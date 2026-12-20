@@ -1,6 +1,6 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 11 HK1 (KNTT) - Bài 4. Phương trình lượng giác cơ bản
-% Tổng số câu: 54 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 77 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
 %---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (31 câu) ----------
@@ -538,7 +538,7 @@ Vì $\cos \dfrac{2\pi}{3} = -\dfrac{1}{2}$ nên phương trình tương đương
 	}
 \end{ex}
 
-%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (10 câu) ----------
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (18 câu) ----------
 \begin{ex}%[1D1H4-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thái Bình (TP.HCM)]
 Tìm số nghiệm của phương trình $\sin\left(2x + \dfrac{\pi}{3}\right) = \dfrac{1}{2}$ trên $[-2\pi; 5\pi]$.
 \shortans{14}
@@ -669,6 +669,77 @@ Vậy vào lúc $20$ giờ trong ngày thì chiều cao của mực nước tron
 }
 \end{ex}
 
+\begin{ex}%[1D1V4-3][Nguồn: Bộ bổ sung chuẩn Ma trận HK1 Toán 11]
+Độ cao (m) của một cabin đu quay so với mặt đất sau $t$ phút ($0\le t\le30$) là $h(t)=30-25\cos\dfrac{\pi t}{15}$. Trong một vòng quay, có bao nhiêu phút cabin ở độ cao từ $42{,}5$ m trở lên?
+\shortans{10}
+\loigiai{
+$h(t)\ge42{,}5\Leftrightarrow\cos\dfrac{\pi t}{15}\le-\dfrac12\Leftrightarrow\dfrac{2\pi}{3}\le\dfrac{\pi t}{15}\le\dfrac{4\pi}{3}\Leftrightarrow10\le t\le20$ (với $0\le t\le30$).\\
+Vậy thời gian là $20-10=10$ phút.
+}
+\end{ex}
+
+\begin{ex}%[1D1V4-3][Nguồn: Bộ bổ sung chuẩn Ma trận HK1 Toán 11]
+Số giờ có ánh sáng mặt trời của một thành phố vào ngày thứ $t$ trong năm (không nhuận) được tính theo công thức $d(t)=3\sin\left[\dfrac{\pi}{182}(t-80)\right]+12$, với $t\in\mathbb Z$, $0<t\le365$. Ngày thứ bao nhiêu trong năm thành phố có nhiều giờ ánh sáng nhất?
+\shortans{171}
+\loigiai{
+$d(t)$ lớn nhất khi $\sin\left[\dfrac{\pi}{182}(t-80)\right]=1\Leftrightarrow\dfrac{\pi}{182}(t-80)=\dfrac{\pi}{2}+k2\pi\Leftrightarrow t=171+364k$.\\
+Vì $0<t\le365$ nên $t=171$.
+}
+\end{ex}
+
+\begin{ex}%[1D1V4-3][Nguồn: Bộ bổ sung chuẩn Ma trận HK1 Toán 11]
+Nhiệt độ ngoài trời ($^\circ$C) tại một địa phương vào lúc $t$ giờ trong ngày được ước tính bởi $T(t)=24+4\sin\dfrac{\pi(t-8)}{12}$, với $0\le t<24$. Nhiệt độ cao nhất trong ngày đạt được lúc mấy giờ?
+\shortans{14}
+\loigiai{
+$T(t)$ lớn nhất khi $\sin\dfrac{\pi(t-8)}{12}=1\Leftrightarrow\dfrac{\pi(t-8)}{12}=\dfrac{\pi}{2}+k2\pi\Leftrightarrow t=14+24k$.\\
+Vì $0\le t<24$ nên $t=14$ (lúc $14$ giờ).
+}
+\end{ex}
+
+\begin{ex}%[1D1V4-3][Nguồn: Bộ bổ sung chuẩn Ma trận HK1 Toán 11]
+Một guồng nước quay đều. Độ cao (m) của một gàu nước so với mặt nước sau $t$ giây là $h(t)=2+3\sin\dfrac{\pi t}{15}$. Sau ít nhất bao nhiêu giây (kể từ $t=0$) thì gàu ở độ cao $3{,}5$ m?
+\shortans{2,5}
+\loigiai{
+$h(t)=3{,}5\Leftrightarrow\sin\dfrac{\pi t}{15}=\dfrac12\Leftrightarrow\left[\begin{array}{l}t=2{,}5+30k\\t=12{,}5+30k\end{array}\right.$\\
+Giá trị dương nhỏ nhất là $t=2{,}5$ giây.
+}
+\end{ex}
+
+\begin{ex}%[1D1V4-3][Nguồn: Bộ bổ sung chuẩn Ma trận HK1 Toán 11]
+Kim phút của một đồng hồ dài $10$ cm. Độ cao (cm) của đầu kim phút so với đường nằm ngang qua tâm đồng hồ sau $t$ phút kể từ lúc $12$ giờ đúng là $h(t)=10\cos\dfrac{\pi t}{30}$. Sau ít nhất bao nhiêu phút thì đầu kim ở độ cao $-5$ cm?
+\shortans{20}
+\loigiai{
+$h(t)=-5\Leftrightarrow\cos\dfrac{\pi t}{30}=-\dfrac12\Leftrightarrow\dfrac{\pi t}{30}=\pm\dfrac{2\pi}{3}+k2\pi\Leftrightarrow t=\pm20+60k$.\\
+Giá trị dương nhỏ nhất là $t=20$ phút.
+}
+\end{ex}
+
+\begin{ex}%[1D1V4-3][Nguồn: Bộ bổ sung chuẩn Ma trận HK1 Toán 11]
+Số áo khoác bán được của một cửa hàng trong tháng thứ $t$ của năm được ước tính bởi $S(t)=500+300\cos\dfrac{\pi t}{6}$ (chiếc), với $t\in\{1;2;\ldots;12\}$. Tháng nào cửa hàng bán được ít áo khoác nhất?
+\shortans{6}
+\loigiai{
+$S(t)$ nhỏ nhất khi $\cos\dfrac{\pi t}{6}=-1\Leftrightarrow\dfrac{\pi t}{6}=\pi+k2\pi\Leftrightarrow t=6+12k$. Vì $1\le t\le12$ nên $t=6$ (tháng 6).
+}
+\end{ex}
+
+\begin{ex}%[1D1V4-3][Nguồn: Bộ bổ sung chuẩn Ma trận HK1 Toán 11]
+Li độ góc (rad) của một con lắc đơn tại thời điểm $t$ (giây) là $\alpha(t)=0{,}1\cos(2\pi t)$. Trong $3$ giây đầu tiên ($0<t\le3$), con lắc đi qua vị trí cân bằng ($\alpha=0$) bao nhiêu lần?
+\shortans{6}
+\loigiai{
+$\alpha(t)=0\Leftrightarrow\cos(2\pi t)=0\Leftrightarrow2\pi t=\dfrac{\pi}{2}+k\pi\Leftrightarrow t=\dfrac14+\dfrac{k}{2}$.\\
+$0<\dfrac14+\dfrac{k}{2}\le3\Leftrightarrow-\dfrac12<k\le5{,}5\Rightarrow k\in\{0;1;2;3;4;5\}$: có $6$ lần.
+}
+\end{ex}
+
+\begin{ex}%[1D1V4-3][Nguồn: Bộ bổ sung chuẩn Ma trận HK1 Toán 11]
+Thể tích khí (lít) trong phổi của một người khi thở bình thường tại thời điểm $t$ (giây) được mô hình hóa bởi $V(t)=2{,}5-0{,}4\cos\dfrac{2\pi t}{5}$. Sau ít nhất bao nhiêu giây (kể từ $t=0$) thì thể tích khí trong phổi đạt lớn nhất?
+\shortans{2,5}
+\loigiai{
+$V(t)$ lớn nhất khi $\cos\dfrac{2\pi t}{5}=-1\Leftrightarrow\dfrac{2\pi t}{5}=\pi+k2\pi\Leftrightarrow t=2{,}5+5k$.\\
+Giá trị dương nhỏ nhất là $t=2{,}5$ giây.
+}
+\end{ex}
+
 \begin{ex}%[1D1V4-3][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Marie Curie (TP.HCM)]
 	\immini{
 		Một vật $M$ gắn vào đầu một lò xo, dao động điều hòa quanh vị trí cân bằng $O$ (hình bên). Li độ $x$ (cm) của vật tại thời điểm $t$ (giây) được cho bởi công thức
@@ -725,7 +796,7 @@ Vậy vào lúc $20$ giờ trong ngày thì chiều cao của mực nước tron
 	}
 \end{ex}
 
-%---------- PHẦN IV. Tự luận. (8 câu) ----------
+%---------- PHẦN IV. Tự luận. (23 câu) ----------
 \begin{ex}%[1D1N4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
 	\textit{(0,5 điểm)} Giải phương trình $\tan(x - 20^\circ) = \tan 10^\circ$.
 	\loigiai{
@@ -813,6 +884,121 @@ Vậy phương trình có nghiệm $x = \dfrac{\pi}{6} + k\pi,\; k \in \mathbb{Z
 		\end{align*}
 		Vậy phương trình có các nghiệm là $x = \dfrac{5\pi}{24} + k\pi$ và $x = \dfrac{11\pi}{24} + k\pi$ ($k \in \mathbb{Z}$).
 	}
+\end{ex}
+
+\begin{ex}%[1D1H4-1][Nguồn: Bộ bổ sung chuẩn Ma trận HK1 Toán 11]
+Giải phương trình $\sin\left(2x-\dfrac{\pi}{3}\right)=\dfrac{\sqrt3}{2}$.
+\loigiai{
+$\sin\left(2x-\dfrac{\pi}{3}\right)=\sin\dfrac{\pi}{3}\Leftrightarrow\left[\begin{array}{l}2x-\dfrac{\pi}{3}=\dfrac{\pi}{3}+k2\pi\\[4pt]2x-\dfrac{\pi}{3}=\dfrac{2\pi}{3}+k2\pi\end{array}\right.\Leftrightarrow\left[\begin{array}{l}x=\dfrac{\pi}{3}+k\pi\\[4pt]x=\dfrac{\pi}{2}+k\pi\end{array}\right.\ (k\in\mathbb Z)$.
+}
+\end{ex}
+
+\begin{ex}%[1D1H4-1][Nguồn: Bộ bổ sung chuẩn Ma trận HK1 Toán 11]
+Giải phương trình $\cos\left(x+\dfrac{\pi}{6}\right)=-\dfrac12$.
+\loigiai{
+$\cos\left(x+\dfrac{\pi}{6}\right)=\cos\dfrac{2\pi}{3}\Leftrightarrow x+\dfrac{\pi}{6}=\pm\dfrac{2\pi}{3}+k2\pi\Leftrightarrow\left[\begin{array}{l}x=\dfrac{\pi}{2}+k2\pi\\[4pt]x=-\dfrac{5\pi}{6}+k2\pi\end{array}\right.\ (k\in\mathbb Z)$.
+}
+\end{ex}
+
+\begin{ex}%[1D1H4-1][Nguồn: Bộ bổ sung chuẩn Ma trận HK1 Toán 11]
+Giải phương trình $\tan\left(3x+\dfrac{\pi}{4}\right)=1$.
+\loigiai{
+Điều kiện: $\cos\left(3x+\dfrac{\pi}{4}\right)\neq0$.\\
+$\tan\left(3x+\dfrac{\pi}{4}\right)=\tan\dfrac{\pi}{4}\Leftrightarrow 3x+\dfrac{\pi}{4}=\dfrac{\pi}{4}+k\pi\Leftrightarrow x=\dfrac{k\pi}{3}\ (k\in\mathbb Z)$ (thỏa điều kiện).
+}
+\end{ex}
+
+\begin{ex}%[1D1H4-1][Nguồn: Bộ bổ sung chuẩn Ma trận HK1 Toán 11]
+Giải phương trình $\cot\left(2x-\dfrac{\pi}{6}\right)=\sqrt3$.
+\loigiai{
+Điều kiện: $\sin\left(2x-\dfrac{\pi}{6}\right)\neq0$.\\
+$\cot\left(2x-\dfrac{\pi}{6}\right)=\cot\dfrac{\pi}{6}\Leftrightarrow 2x-\dfrac{\pi}{6}=\dfrac{\pi}{6}+k\pi\Leftrightarrow x=\dfrac{\pi}{6}+\dfrac{k\pi}{2}\ (k\in\mathbb Z)$ (thỏa điều kiện).
+}
+\end{ex}
+
+\begin{ex}%[1D1H4-1][Nguồn: Bộ bổ sung chuẩn Ma trận HK1 Toán 11]
+Giải phương trình $\cot\left(\dfrac{x}{2}+\dfrac{\pi}{4}\right)=-1$.
+\loigiai{
+Điều kiện: $\sin\left(\dfrac{x}{2}+\dfrac{\pi}{4}\right)\neq0$.\\
+$\cot\left(\dfrac{x}{2}+\dfrac{\pi}{4}\right)=\cot\left(-\dfrac{\pi}{4}\right)\Leftrightarrow\dfrac{x}{2}+\dfrac{\pi}{4}=-\dfrac{\pi}{4}+k\pi\Leftrightarrow x=-\pi+k2\pi\ (k\in\mathbb Z)$ (thỏa điều kiện).
+}
+\end{ex}
+
+\begin{ex}%[1D1H4-1][Nguồn: Bộ bổ sung chuẩn Ma trận HK1 Toán 11]
+Giải phương trình $\cot 3x=\dfrac{\sqrt3}{3}$.
+\loigiai{
+Điều kiện: $\sin3x\neq0$.\\
+$\cot3x=\cot\dfrac{\pi}{3}\Leftrightarrow 3x=\dfrac{\pi}{3}+k\pi\Leftrightarrow x=\dfrac{\pi}{9}+\dfrac{k\pi}{3}\ (k\in\mathbb Z)$ (thỏa điều kiện).
+}
+\end{ex}
+
+\begin{ex}%[1D1H4-1][Nguồn: Bộ bổ sung chuẩn Ma trận HK1 Toán 11]
+Giải phương trình $\sin\left(x+30^\circ\right)=\dfrac12$.
+\loigiai{
+$\sin\left(x+30^\circ\right)=\sin30^\circ\Leftrightarrow\left[\begin{array}{l}x+30^\circ=30^\circ+k360^\circ\\x+30^\circ=150^\circ+k360^\circ\end{array}\right.\Leftrightarrow\left[\begin{array}{l}x=k360^\circ\\x=120^\circ+k360^\circ\end{array}\right.\ (k\in\mathbb Z)$.
+}
+\end{ex}
+
+\begin{ex}%[1D1H4-1][Nguồn: Bộ bổ sung chuẩn Ma trận HK1 Toán 11]
+Giải phương trình $\cos\left(2x-15^\circ\right)=\dfrac{\sqrt2}{2}$.
+\loigiai{
+$\cos\left(2x-15^\circ\right)=\cos45^\circ\Leftrightarrow 2x-15^\circ=\pm45^\circ+k360^\circ\Leftrightarrow\left[\begin{array}{l}x=30^\circ+k180^\circ\\x=-15^\circ+k180^\circ\end{array}\right.\ (k\in\mathbb Z)$.
+}
+\end{ex}
+
+\begin{ex}%[1D1H4-1][Nguồn: Bộ bổ sung chuẩn Ma trận HK1 Toán 11]
+Giải phương trình $\tan\left(x-20^\circ\right)=-\sqrt3$.
+\loigiai{
+Điều kiện: $\cos\left(x-20^\circ\right)\neq0$.\\
+$\tan\left(x-20^\circ\right)=\tan\left(-60^\circ\right)\Leftrightarrow x-20^\circ=-60^\circ+k180^\circ\Leftrightarrow x=-40^\circ+k180^\circ\ (k\in\mathbb Z)$.
+}
+\end{ex}
+
+\begin{ex}%[1D1H4-1][Nguồn: Bộ bổ sung chuẩn Ma trận HK1 Toán 11]
+Giải phương trình $\cot\left(2x+15^\circ\right)=-1$.
+\loigiai{
+Điều kiện: $\sin\left(2x+15^\circ\right)\neq0$.\\
+$\cot\left(2x+15^\circ\right)=\cot135^\circ\Leftrightarrow 2x+15^\circ=135^\circ+k180^\circ\Leftrightarrow x=60^\circ+k90^\circ\ (k\in\mathbb Z)$.
+}
+\end{ex}
+
+\begin{ex}%[1D1H4-1][Nguồn: Bộ bổ sung chuẩn Ma trận HK1 Toán 11]
+Giải phương trình $\sin3x=-1$.
+\loigiai{
+$\sin3x=-1\Leftrightarrow 3x=-\dfrac{\pi}{2}+k2\pi\Leftrightarrow x=-\dfrac{\pi}{6}+\dfrac{k2\pi}{3}\ (k\in\mathbb Z)$.
+}
+\end{ex}
+
+\begin{ex}%[1D1H4-1][Nguồn: Bộ bổ sung chuẩn Ma trận HK1 Toán 11]
+Giải phương trình $\cos\left(2x+\dfrac{\pi}{4}\right)=0$.
+\loigiai{
+$\cos\left(2x+\dfrac{\pi}{4}\right)=0\Leftrightarrow 2x+\dfrac{\pi}{4}=\dfrac{\pi}{2}+k\pi\Leftrightarrow x=\dfrac{\pi}{8}+\dfrac{k\pi}{2}\ (k\in\mathbb Z)$.
+}
+\end{ex}
+
+\begin{ex}%[1D1H4-1][Nguồn: Bộ bổ sung chuẩn Ma trận HK1 Toán 11]
+Giải phương trình $\sin\left(2x+\dfrac{\pi}{5}\right)=\sin\left(x-\dfrac{\pi}{5}\right)$.
+\loigiai{
+$\left[\begin{array}{l}2x+\dfrac{\pi}{5}=x-\dfrac{\pi}{5}+k2\pi\\[4pt]2x+\dfrac{\pi}{5}=\pi-\left(x-\dfrac{\pi}{5}\right)+k2\pi\end{array}\right.\Leftrightarrow\left[\begin{array}{l}x=-\dfrac{2\pi}{5}+k2\pi\\[4pt]x=\dfrac{\pi}{3}+\dfrac{k2\pi}{3}\end{array}\right.\ (k\in\mathbb Z)$.
+}
+\end{ex}
+
+\begin{ex}%[1D1H4-1][Nguồn: Bộ bổ sung chuẩn Ma trận HK1 Toán 11]
+Giải phương trình $\tan2x=\tan\left(x+\dfrac{\pi}{3}\right)$.
+\loigiai{
+Điều kiện: $\cos2x\neq0$ và $\cos\left(x+\dfrac{\pi}{3}\right)\neq0$.\\
+$2x=x+\dfrac{\pi}{3}+k\pi\Leftrightarrow x=\dfrac{\pi}{3}+k\pi\ (k\in\mathbb Z)$.\\
+Với $x=\dfrac{\pi}{3}+k\pi$: $\cos2x=\cos\dfrac{2\pi}{3}\neq0$, $\cos\left(x+\dfrac{\pi}{3}\right)=\pm\cos\dfrac{2\pi}{3}\neq0$ nên thỏa điều kiện.\\
+Vậy $x=\dfrac{\pi}{3}+k\pi\ (k\in\mathbb Z)$.
+}
+\end{ex}
+
+\begin{ex}%[1D1H4-1][Nguồn: Bộ bổ sung chuẩn Ma trận HK1 Toán 11]
+Giải phương trình $\cot\left(x-\dfrac{\pi}{4}\right)=\cot\dfrac{\pi}{3}$.
+\loigiai{
+Điều kiện: $\sin\left(x-\dfrac{\pi}{4}\right)\neq0$.\\
+$x-\dfrac{\pi}{4}=\dfrac{\pi}{3}+k\pi\Leftrightarrow x=\dfrac{7\pi}{12}+k\pi\ (k\in\mathbb Z)$ (thỏa điều kiện).
+}
 \end{ex}
 
 \begin{ex}%[1D1H4-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]

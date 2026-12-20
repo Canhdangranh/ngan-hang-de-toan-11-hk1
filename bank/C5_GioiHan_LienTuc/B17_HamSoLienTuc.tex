@@ -1,6 +1,6 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 11 HK1 (KNTT) - Bài 17. Hàm số liên tục
-% Tổng số câu: 73 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 83 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
 %---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (31 câu) ----------
@@ -979,7 +979,7 @@ Với $x \ne 1$, ta có $f(x) = \dfrac{x^2-1}{x-1} = \dfrac{(x-1)(x+1)}{x-1} = x
 	}
 \end{ex}
 
-%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (14 câu) ----------
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (24 câu) ----------
 \begin{ex}%[1D5H3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Hồng Phong 1 (Đắk Lắk)]
 Cho hàm số $y = f(x) = \begin{cases} |x^2-3x+2| & \text{khi } x \ge 0 \\ x+1 & \text{khi } x < 0 \end{cases}$. Hàm số $f(x)$ gián đoạn tại bao nhiêu điểm?
 \shortans{1}
@@ -1172,6 +1172,100 @@ Xét tại điểm $x = 200$:
 \[
 \lim\limits_{x \to 200^+} P(x) = \lim\limits_{x \to 200^-} P(x) = P(200) \Leftrightarrow 600 + a = 900 \Leftrightarrow a = 300.
 \]
+}
+\end{ex}
+
+\begin{ex}%[1D5V3-2][Nguồn: Bộ bổ sung chuẩn Ma trận HK1 Toán 11]
+Cho hàm số $f(x)=\begin{cases}\dfrac{\sqrt{x+3}-2}{x-1} & \text{khi } x\neq1\\ m & \text{khi } x=1\end{cases}$. Tìm $m$ để hàm số liên tục tại $x=1$.
+\shortans{0,25}
+\loigiai{
+$\lim\limits_{x\to1}\dfrac{\sqrt{x+3}-2}{x-1}=\lim\limits_{x\to1}\dfrac{x-1}{(x-1)\left(\sqrt{x+3}+2\right)}=\lim\limits_{x\to1}\dfrac{1}{\sqrt{x+3}+2}=\dfrac14$.\\
+Hàm số liên tục tại $x=1\Leftrightarrow m=\dfrac14=0{,}25$.
+}
+\end{ex}
+
+\begin{ex}%[1D5V3-2][Nguồn: Bộ bổ sung chuẩn Ma trận HK1 Toán 11]
+Cho hàm số $f(x)=\begin{cases}\dfrac{x-4}{\sqrt x-2} & \text{khi } x\neq4\\ 3m-2 & \text{khi } x=4\end{cases}$. Tìm $m$ để hàm số liên tục tại $x=4$.
+\shortans{2}
+\loigiai{
+$\lim\limits_{x\to4}\dfrac{x-4}{\sqrt x-2}=\lim\limits_{x\to4}\left(\sqrt x+2\right)=4$.\\
+Liên tục tại $x=4\Leftrightarrow3m-2=4\Leftrightarrow m=2$.
+}
+\end{ex}
+
+\begin{ex}%[1D5V3-2][Nguồn: Bộ bổ sung chuẩn Ma trận HK1 Toán 11]
+Cho hàm số $f(x)=\begin{cases}\dfrac{x-8}{\sqrt[3]{x}-2} & \text{khi } x\neq8\\ m+5 & \text{khi } x=8\end{cases}$. Tìm $m$ để hàm số liên tục tại $x=8$.
+\shortans{7}
+\loigiai{
+$x-8=\left(\sqrt[3]{x}-2\right)\left(\sqrt[3]{x^2}+2\sqrt[3]{x}+4\right)$ nên
+$\lim\limits_{x\to8}\dfrac{x-8}{\sqrt[3]{x}-2}=\lim\limits_{x\to8}\left(\sqrt[3]{x^2}+2\sqrt[3]{x}+4\right)=4+4+4=12$.\\
+Liên tục tại $x=8\Leftrightarrow m+5=12\Leftrightarrow m=7$.
+}
+\end{ex}
+
+\begin{ex}%[1D5V3-2][Nguồn: Bộ bổ sung chuẩn Ma trận HK1 Toán 11]
+Cho hàm số $f(x)=\begin{cases}\dfrac{x-1}{\sqrt{x+3}-2} & \text{khi } x>1\\ 2x+m & \text{khi } x\le1\end{cases}$. Tìm $m$ để hàm số liên tục tại $x=1$.
+\shortans{2}
+\loigiai{
+$\lim\limits_{x\to1^+}f(x)=\lim\limits_{x\to1^+}\left(\sqrt{x+3}+2\right)=4$; $\lim\limits_{x\to1^-}f(x)=f(1)=2+m$.\\
+Liên tục tại $x=1\Leftrightarrow2+m=4\Leftrightarrow m=2$.
+}
+\end{ex}
+
+\begin{ex}%[1D5V3-2][Nguồn: Bộ bổ sung chuẩn Ma trận HK1 Toán 11]
+Cho hàm số $f(x)=\begin{cases}\dfrac{\sqrt{ax+1}-1}{x} & \text{khi } x\neq0\\ 2 & \text{khi } x=0\end{cases}$ ($a$ là tham số). Tìm $a$ để hàm số liên tục tại $x=0$.
+\shortans{4}
+\loigiai{
+$\lim\limits_{x\to0}\dfrac{\sqrt{ax+1}-1}{x}=\lim\limits_{x\to0}\dfrac{ax}{x\left(\sqrt{ax+1}+1\right)}=\lim\limits_{x\to0}\dfrac{a}{\sqrt{ax+1}+1}=\dfrac a2$.\\
+Liên tục tại $x=0\Leftrightarrow\dfrac a2=2\Leftrightarrow a=4$.
+}
+\end{ex}
+
+\begin{ex}%[1D5V3-2][Nguồn: Bộ bổ sung chuẩn Ma trận HK1 Toán 11]
+Cho hàm số $f(x)=\begin{cases}\dfrac{x^2+ax+b}{x-2} & \text{khi } x\neq2\\ 5 & \text{khi } x=2\end{cases}$. Biết hàm số liên tục tại $x=2$. Tính $a+b$.
+\shortans{-5}
+\loigiai{
+Để $\lim\limits_{x\to2}f(x)$ hữu hạn thì $4+2a+b=0\Rightarrow b=-4-2a$.\\
+Khi đó $x^2+ax+b=(x-2)(x+a+2)$, nên $\lim\limits_{x\to2}f(x)=\lim\limits_{x\to2}(x+a+2)=a+4$.\\
+Liên tục tại $x=2\Leftrightarrow a+4=5\Leftrightarrow a=1$, suy ra $b=-6$. Vậy $a+b=-5$.
+}
+\end{ex}
+
+\begin{ex}%[1D5V3-2][Nguồn: Bộ bổ sung chuẩn Ma trận HK1 Toán 11]
+Cho hàm số $f(x)=\begin{cases}\dfrac{x^2+ax+b}{x+1} & \text{khi } x\neq-1\\ -3 & \text{khi } x=-1\end{cases}$. Biết hàm số liên tục tại $x=-1$. Tính $a\cdot b$.
+\shortans{2}
+\loigiai{
+Để giới hạn hữu hạn thì $1-a+b=0\Rightarrow b=a-1$.\\
+Khi đó $x^2+ax+b=(x+1)(x+a-1)$, nên $\lim\limits_{x\to-1}f(x)=a-2$.\\
+Liên tục tại $x=-1\Leftrightarrow a-2=-3\Leftrightarrow a=-1$, suy ra $b=-2$. Vậy $a\cdot b=2$.
+}
+\end{ex}
+
+\begin{ex}%[1D5V3-2][Nguồn: Bộ bổ sung chuẩn Ma trận HK1 Toán 11]
+Cho hàm số $f(x)=\begin{cases}\dfrac{x^3-8}{x-2} & \text{khi } x\neq2\\ m^2+m & \text{khi } x=2\end{cases}$. Tính tổng tất cả các giá trị của tham số $m$ để hàm số liên tục tại $x=2$.
+\shortans{-1}
+\loigiai{
+$\lim\limits_{x\to2}\dfrac{x^3-8}{x-2}=\lim\limits_{x\to2}\left(x^2+2x+4\right)=12$.\\
+Liên tục tại $x=2\Leftrightarrow m^2+m=12\Leftrightarrow m=3$ hoặc $m=-4$. Tổng là $-1$.
+}
+\end{ex}
+
+\begin{ex}%[1D5V3-2][Nguồn: Bộ bổ sung chuẩn Ma trận HK1 Toán 11]
+Một hãng taxi tính cước (nghìn đồng) theo quãng đường $x$ (km) như sau: $C(x)=\begin{cases}15x & \text{khi } 0<x\le2\\ 12x+m & \text{khi } x>2\end{cases}$. Tìm $m$ để hàm số $C(x)$ liên tục tại $x=2$ (không có bước nhảy giá cước tại km thứ 2).
+\shortans{6}
+\loigiai{
+$\lim\limits_{x\to2^-}C(x)=C(2)=30$; $\lim\limits_{x\to2^+}C(x)=24+m$.\\
+Liên tục tại $x=2\Leftrightarrow24+m=30\Leftrightarrow m=6$.
+}
+\end{ex}
+
+\begin{ex}%[1D5V3-2][Nguồn: Bộ bổ sung chuẩn Ma trận HK1 Toán 11]
+Một xưởng bán gạo với giá: mua không quá $100$ kg thì giá $50$ nghìn đồng/kg; mua trên $100$ kg thì tổng số tiền (nghìn đồng) là $45x+k$, với $x$ là số kilôgam gạo. Gọi $T(x)$ là số tiền phải trả khi mua $x$ kg. Tìm $k$ để hàm số $T(x)$ liên tục tại $x=100$.
+\shortans{500}
+\loigiai{
+$T(x)=\begin{cases}50x & \text{khi } 0<x\le100\\ 45x+k & \text{khi } x>100\end{cases}$.\\
+$\lim\limits_{x\to100^-}T(x)=T(100)=5000$; $\lim\limits_{x\to100^+}T(x)=4500+k$.\\
+Liên tục tại $x=100\Leftrightarrow4500+k=5000\Leftrightarrow k=500$.
 }
 \end{ex}
 
