@@ -17249,7 +17249,7 @@ window.BANK_DATA = {
       "rawLatex": "\\begin{ex}%[1D5N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]\n\tMệnh đề nào sau đây \\textbf{sai}?\n\t\\choice\n\t{$\\lim\\limits_{n \\to +\\infty} \\left(\\dfrac{2026}{2025}\\right)^n = +\\infty$}\n\t{$\\lim\\limits_{n \\to +\\infty} \\left(\\sqrt{3}\\right)^n = +\\infty$}\n\t{$\\lim\\limits_{n \\to +\\infty} \\left(\\dfrac{1}{3}\\right)^n = 0$}\n\t{\\True $\\lim\\limits_{n \\to +\\infty} \\left(\\dfrac{5}{3}\\right)^n = 0$}\n\t\\loigiai{\n\t\tTa có $\\lim\\limits_{n \\to +\\infty} q^n = 0$ nếu $|q| < 1$ và $\\lim\\limits_{n \\to +\\infty} q^n = +\\infty$ nếu $q > 1$.\\\\\n\t\tVì $\\dfrac{5}{3} > 1$ nên $\\lim\\limits_{n \\to +\\infty} \\left(\\dfrac{5}{3}\\right)^n = +\\infty$. Do đó mệnh đề ở đáp án D sai.\n\t}\n\\end{ex}"
     },
     {
-      "uid": "30236f3299",
+      "uid": "a262f37bf9",
       "id6": "1D1N3-4",
       "chapter": "1D1",
       "chapterName": "Chương I",
@@ -17260,7 +17260,7 @@ window.BANK_DATA = {
       "qtype": "MC",
       "source": "Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)",
       "figures": [
-        "figures/fig_5677ba5564c2.svg"
+        "figures/fig_4757aba35c16.svg"
       ],
       "solFigures": [],
       "stem": "Đồ thị sau đây là đồ thị của hàm số nào?",
@@ -17288,7 +17288,7 @@ window.BANK_DATA = {
       ],
       "answer": "D",
       "solution": "Quan sát đồ thị, ta thấy đồ thị hàm số đối xứng qua trục $Oy$ (hàm số chẵn), đi qua các điểm $(0; 1)$, $(\\pi; -1)$, $(2\\pi; 1)$, $(-\\pi; -1)$ và có tập giá trị là $[-1; 1]$.\\\\\n\t\tVậy đây là đồ thị của hàm số $y = \\cos x$.",
-      "rawLatex": "\\begin{ex}%[1D1N3-4][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]\n\tĐồ thị sau đây là đồ thị của hàm số nào?\n\t\\begin{center}\n\t\t\\begin{tikzpicture}[scale=0.8, >=stealth]\n\t\t\t\\draw[->] (-4.6,0) -- (6.8,0) node[below] {$x$};\n\t\t\t\\draw[->] (0,-1.6) -- (0,1.6) node[right] {$y$};\n\t\t\t\\node[below left] at (0,0) {$O$};\n\t\t\t\\draw[thick, smooth, samples=120, domain=-4.3:6.5] plot (\\x, {cos(\\x r)});\n\t\t\t\\draw[dashed] (-3.1416,0) node[above] {$-\\pi$} -- (-3.1416,-1) -- (0,-1) node[left] {$-1$};\n\t\t\t\\draw[dashed] (3.1416,0) node[above] {$\\pi$} -- (3.1416,-1) -- (0,-1);\n\t\t\t\\draw[dashed] (6.2832,0) node[below] {$2\\pi$} -- (6.2832,1) -- (0,1) node[above left] {$1$};\n\t\t\\end{tikzpicture}\n\t\\end{center}\n\t\\choice\n\t{$y = \\cot x$}\n\t{$y = \\sin x$}\n\t{$y = \\tan x$}\n\t{\\True $y = \\cos x$}\n\t\\loigiai{\n\t\tQuan sát đồ thị, ta thấy đồ thị hàm số đối xứng qua trục $Oy$ (hàm số chẵn), đi qua các điểm $(0; 1)$, $(\\pi; -1)$, $(2\\pi; 1)$, $(-\\pi; -1)$ và có tập giá trị là $[-1; 1]$.\\\\\n\t\tVậy đây là đồ thị của hàm số $y = \\cos x$.\n\t}\n\\end{ex}"
+      "rawLatex": "\\begin{ex}%[1D1N3-4][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]\n\tĐồ thị sau đây là đồ thị của hàm số nào?\n\t\\begin{center}\n\t\t\\begin{tikzpicture}[scale=0.82, >=stealth, font=\\normalsize]\n\t\t\t\\draw[->, line width=1.1pt] (-6.8,0) -- (7.1,0) node[below] {$x$};\n\t\t\t\\draw[->, line width=1.1pt] (0,-1.7) -- (0,1.8) node[right] {$y$};\n\t\t\t\\node[below left] at (0,0) {$O$};\n\t\t\t\\draw[line width=1.6pt, smooth, samples=160, domain=-6.55:6.55] plot (\\x, {cos(\\x r)});\n\t\t\t\\draw[dashed] (-3.1416,0) node[above] {$-\\pi$} -- (-3.1416,-1) -- (0,-1) node[left] {$-1$};\n\t\t\t\\draw[dashed] (3.1416,0) node[above] {$\\pi$} -- (3.1416,-1) -- (0,-1);\n\t\t\t\\draw[dashed] (-6.2832,0) node[below] {$-2\\pi$} -- (-6.2832,1) -- (0,1) node[above left] {$1$};\n\t\t\t\\draw[dashed] (6.2832,0) node[below] {$2\\pi$} -- (6.2832,1) -- (0,1);\n\t\t\\end{tikzpicture}\n\t\\end{center}\n\t\\choice\n\t{$y = \\cot x$}\n\t{$y = \\sin x$}\n\t{$y = \\tan x$}\n\t{\\True $y = \\cos x$}\n\t\\loigiai{\n\t\tQuan sát đồ thị, ta thấy đồ thị hàm số đối xứng qua trục $Oy$ (hàm số chẵn), đi qua các điểm $(0; 1)$, $(\\pi; -1)$, $(2\\pi; 1)$, $(-\\pi; -1)$ và có tập giá trị là $[-1; 1]$.\\\\\n\t\tVậy đây là đồ thị của hàm số $y = \\cos x$.\n\t}\n\\end{ex}"
     },
     {
       "uid": "975af86fa0",
@@ -23768,7 +23768,7 @@ window.BANK_DATA = {
       "rawLatex": "\\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]\n\tGiới hạn $\\lim\\limits_{x \\to 3} \\dfrac{x^2 - 5x + 6}{x^2 - 9} = \\dfrac{a}{b}$, với $\\dfrac{a}{b}$ là phân số tối giản và $a, b \\in \\mathbb{Z}$. Khi đó $a + b$ bằng\n\t\\choice\n\t{$5$}\n\t{\\True $7$}\n\t{$6$}\n\t{$0$}\n\t\\loigiai{\n\t\tTa có:\n\t\t$$\\lim\\limits_{x \\to 3} \\dfrac{x^2 - 5x + 6}{x^2 - 9} = \\lim\\limits_{x \\to 3} \\dfrac{(x - 2)(x - 3)}{(x - 3)(x + 3)} = \\lim\\limits_{x \\to 3} \\dfrac{x - 2}{x + 3} = \\dfrac{3 - 2}{3 + 3} = \\dfrac{1}{6}.$$\n\t\tSuy ra $a = 1$, $b = 6$, do đó $a + b = 1 + 6 = 7$.\n\t}\n\\end{ex}"
     },
     {
-      "uid": "eb0fe1eab8",
+      "uid": "da66ba532e",
       "id6": "1D1N3-4",
       "chapter": "1D1",
       "chapterName": "Chương I",
@@ -23779,7 +23779,7 @@ window.BANK_DATA = {
       "qtype": "MC",
       "source": "Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)",
       "figures": [
-        "figures/fig_108d7bae4d2f.svg"
+        "figures/fig_fd22bc61faec.svg"
       ],
       "solFigures": [],
       "stem": "Cho đồ thị hàm số $f(x)$ như hình vẽ là đồ thị của hàm số nào dưới đây?",
@@ -23807,7 +23807,7 @@ window.BANK_DATA = {
       ],
       "answer": "A",
       "solution": "Quan sát đồ thị, ta thấy đồ thị nhận trục tung $Oy$ làm trục đối xứng (hàm số chẵn), tập giá trị là $[-1; 1]$ và đi qua các điểm $(0; 1)$, $\\left(\\dfrac{\\pi}{2}; 0\\right)$, $(\\pi; -1)$. Do đó đây là đồ thị của hàm số $y = \\cos x$.",
-      "rawLatex": "\\begin{ex}%[1D1N3-4][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]\n\tCho đồ thị hàm số $f(x)$ như hình vẽ là đồ thị của hàm số nào dưới đây?\n\t\\begin{center}\n\t\t\\begin{tikzpicture}[scale=0.8, font=\\footnotesize]\n\t\t\t\\draw[thin, gray!60] (-4.5,-2) -- (4.5,-2) (-4.5,-1) -- (4.5,-1) (-4.5,1) -- (4.5,1) (-4.5,2) -- (4.5,2);\n\t\t\t\\draw[thin, gray!60] (-3.14,-2.2) -- (-3.14,2.5) (3.14,-2.2) -- (3.14,2.5);\n\t\t\t\\draw[->, thick] (-4.7,0) -- (4.9,0) node[above left] {$x$};\n\t\t\t\\draw[->, thick] (0,-2.3) -- (0,2.7) node[below right] {$y$};\n\t\t\t\\draw[thick, smooth, samples=100, domain=-4.6:4.6] plot (\\x, {cos(\\x r)});\n\t\t\t\\node[below left] at (0,0) {$0$};\n\t\t\t\\node[left] at (0,1) {$1$};\n\t\t\t\\node[left] at (0,2) {$2$};\n\t\t\t\\node[left] at (0,-1) {$-1$};\n\t\t\t\\node[above right] at (1.57,0) {$\\dfrac{\\pi}{2}$};\n\t\t\t\\node[below] at (3.14,0) {$\\pi$};\n\t\t\t\\node[above] at (4.71,0) {$\\dfrac{3\\pi}{2}$};\n\t\t\t\\node[above left] at (-1.57,0) {$-\\dfrac{\\pi}{2}$};\n\t\t\t\\node[below] at (-3.14,0) {$-\\pi$};\n\t\t\t\\node[above] at (-4.3,0) {$-\\dfrac{3\\pi}{2}$};\n\t\t\\end{tikzpicture}\n\t\\end{center}\n\t\\choice\n\t{\\True $y = \\cos x$}\n\t{$y = \\sin x$}\n\t{$y = \\cot x$}\n\t{$y = \\tan x$}\n\t\\loigiai{\n\t\tQuan sát đồ thị, ta thấy đồ thị nhận trục tung $Oy$ làm trục đối xứng (hàm số chẵn), tập giá trị là $[-1; 1]$ và đi qua các điểm $(0; 1)$, $\\left(\\dfrac{\\pi}{2}; 0\\right)$, $(\\pi; -1)$. Do đó đây là đồ thị của hàm số $y = \\cos x$.\n\t}\n\\end{ex}"
+      "rawLatex": "\\begin{ex}%[1D1N3-4][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]\n\tCho đồ thị hàm số $f(x)$ như hình vẽ là đồ thị của hàm số nào dưới đây?\n\t\\begin{center}\n\t\t\\begin{tikzpicture}[scale=0.82, >=stealth, font=\\normalsize]\n\t\t\t\\draw[thin, gray!55] (-6.5,-2) -- (6.5,-2) (-6.5,-1) -- (6.5,-1) (-6.5,1) -- (6.5,1) (-6.5,2) -- (6.5,2);\n\t\t\t\\draw[thin, gray!55] (-6.283,-2.2) -- (-6.283,2.4) (-3.1416,-2.2) -- (-3.1416,2.4) (3.1416,-2.2) -- (3.1416,2.4) (6.283,-2.2) -- (6.283,2.4);\n\t\t\t\\draw[->, line width=1.1pt] (-6.8,0) -- (7.1,0) node[below] {$x$};\n\t\t\t\\draw[->, line width=1.1pt] (0,-2.3) -- (0,2.7) node[right] {$y$};\n\t\t\t\\draw[line width=1.6pt, smooth, samples=160, domain=-6.55:6.55] plot (\\x, {cos(\\x r)});\n\t\t\t\\node[below left] at (0,0) {$O$};\n\t\t\t\\node[above left] at (0,1) {$1$};\n\t\t\t\\node[left] at (0,2) {$2$};\n\t\t\t\\node[below left] at (0,-1) {$-1$};\n\t\t\t\\node[above right] at (1.57,0) {$\\frac{\\pi}{2}$};\n\t\t\t\\node[below] at (3.1416,0) {$\\pi$};\n\t\t\t\\node[above] at (4.712,0) {$\\frac{3\\pi}{2}$};\n\t\t\t\\node[below] at (6.283,0) {$2\\pi$};\n\t\t\t\\node[above left] at (-1.57,0) {$-\\frac{\\pi}{2}$};\n\t\t\t\\node[below] at (-3.1416,0) {$-\\pi$};\n\t\t\t\\node[above] at (-4.712,0) {$-\\frac{3\\pi}{2}$};\n\t\t\t\\node[below] at (-6.283,0) {$-2\\pi$};\n\t\t\\end{tikzpicture}\n\t\\end{center}\n\t\\choice\n\t{\\True $y = \\cos x$}\n\t{$y = \\sin x$}\n\t{$y = \\cot x$}\n\t{$y = \\tan x$}\n\t\\loigiai{\n\t\tQuan sát đồ thị, ta thấy đồ thị nhận trục tung $Oy$ làm trục đối xứng (hàm số chẵn), tập giá trị là $[-1; 1]$ và đi qua các điểm $(0; 1)$, $\\left(\\dfrac{\\pi}{2}; 0\\right)$, $(\\pi; -1)$. Do đó đây là đồ thị của hàm số $y = \\cos x$.\n\t}\n\\end{ex}"
     },
     {
       "uid": "6ce402b5a4",

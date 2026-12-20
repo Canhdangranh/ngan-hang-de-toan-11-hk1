@@ -392,13 +392,19 @@
       margin: 10px 0 14px;
     }
     .q-figures img {
-      max-width: 100%;
-      max-height: 280px;
+      min-width: 300px;
+      max-width: min(100%, 660px);
+      max-height: 420px;
+      width: auto;
+      height: auto;
       border: 1px solid var(--border);
-      border-radius: 8px;
+      border-radius: 10px;
       background: #fff;
-      padding: 6px;
+      padding: 14px;
       cursor: zoom-in;
+    }
+    @media (max-width: 640px) {
+      .q-figures img { min-width: 0; max-height: 300px; padding: 8px; }
     }
 
     /* MC Options */
@@ -1431,12 +1437,11 @@
       s = expandBalancedMacro(s, "\\hoac", "\\left[\\begin{aligned}", "\\end{aligned}\\right.");
       s = expandBalancedMacro(s, "\\heva", "\\left\\{\\begin{aligned}", "\\end{aligned}\\right.");
 
-      // Stash $$...$$, \[...\], and \begin{aligned|cases|matrix|pmatrix|bmatrix|array}...
+      // Stash $$...$$, \[...\], and inline $...$ (including multiline cases/aligned inside $...$) BEFORE standalone environments
       s = s.replace(/\$\$[\s\S]*?\$\$/g, stash);
       s = s.replace(/\\\[[\s\S]*?\\\]/g, stash);
+      s = s.replace(/\$(?!\$)([\s\S]+?)\$/g, stash);
       s = s.replace(/\\begin\{(aligned|gathered|cases|pmatrix|bmatrix|vmatrix|matrix|array)\}[\s\S]*?\\end\{\1\}/g, (m) => stash(`$$${m}$$`));
-      // Stash inline $...$ so text-formatting regexes don't break math
-      s = s.replace(/\$(?!\$)([^$\n]+?)\$/g, stash);
 
       // Text formatting macros outside math
       s = s.replace(/\\textbf\{([^{}]*)\}/g, "<strong>$1</strong>");
@@ -1472,8 +1477,11 @@
       s = s.replace(/\\\\/g, "<br/>");
       s = s.replace(/\\par\b/g, "<br/>");
 
-      // Restore math blocks
-      s = s.replace(/@@MATHBLOCK_(\d+)@@/g, (_, idx) => mathBlocks[Number(idx)]);
+      // Restore math blocks (loop in case of nested stashes)
+      let restoreGuard = 0;
+      while (/@@MATHBLOCK_\d+@@/.test(s) && restoreGuard++ < 10) {
+        s = s.replace(/@@MATHBLOCK_(\d+)@@/g, (_, idx) => mathBlocks[Number(idx)]);
+      }
       return s;
     }
 

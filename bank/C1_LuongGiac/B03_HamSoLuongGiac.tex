@@ -280,14 +280,15 @@ Vậy đây là đồ thị của hàm số $y = \sin x$.
 \begin{ex}%[1D1N3-4][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]
 	Đồ thị sau đây là đồ thị của hàm số nào?
 	\begin{center}
-		\begin{tikzpicture}[scale=0.8, >=stealth]
-			\draw[->] (-4.6,0) -- (6.8,0) node[below] {$x$};
-			\draw[->] (0,-1.6) -- (0,1.6) node[right] {$y$};
+		\begin{tikzpicture}[scale=0.82, >=stealth, font=\normalsize]
+			\draw[->, line width=1.1pt] (-6.8,0) -- (7.1,0) node[below] {$x$};
+			\draw[->, line width=1.1pt] (0,-1.7) -- (0,1.8) node[right] {$y$};
 			\node[below left] at (0,0) {$O$};
-			\draw[thick, smooth, samples=120, domain=-4.3:6.5] plot (\x, {cos(\x r)});
+			\draw[line width=1.6pt, smooth, samples=160, domain=-6.55:6.55] plot (\x, {cos(\x r)});
 			\draw[dashed] (-3.1416,0) node[above] {$-\pi$} -- (-3.1416,-1) -- (0,-1) node[left] {$-1$};
 			\draw[dashed] (3.1416,0) node[above] {$\pi$} -- (3.1416,-1) -- (0,-1);
-			\draw[dashed] (6.2832,0) node[below] {$2\pi$} -- (6.2832,1) -- (0,1) node[above left] {$1$};
+			\draw[dashed] (-6.2832,0) node[below] {$-2\pi$} -- (-6.2832,1) -- (0,1) node[above left] {$1$};
+			\draw[dashed] (6.2832,0) node[below] {$2\pi$} -- (6.2832,1) -- (0,1);
 		\end{tikzpicture}
 	\end{center}
 	\choice
@@ -304,22 +305,24 @@ Vậy đây là đồ thị của hàm số $y = \sin x$.
 \begin{ex}%[1D1N3-4][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
 	Cho đồ thị hàm số $f(x)$ như hình vẽ là đồ thị của hàm số nào dưới đây?
 	\begin{center}
-		\begin{tikzpicture}[scale=0.8, font=\footnotesize]
-			\draw[thin, gray!60] (-4.5,-2) -- (4.5,-2) (-4.5,-1) -- (4.5,-1) (-4.5,1) -- (4.5,1) (-4.5,2) -- (4.5,2);
-			\draw[thin, gray!60] (-3.14,-2.2) -- (-3.14,2.5) (3.14,-2.2) -- (3.14,2.5);
-			\draw[->, thick] (-4.7,0) -- (4.9,0) node[above left] {$x$};
-			\draw[->, thick] (0,-2.3) -- (0,2.7) node[below right] {$y$};
-			\draw[thick, smooth, samples=100, domain=-4.6:4.6] plot (\x, {cos(\x r)});
-			\node[below left] at (0,0) {$0$};
-			\node[left] at (0,1) {$1$};
+		\begin{tikzpicture}[scale=0.82, >=stealth, font=\normalsize]
+			\draw[thin, gray!55] (-6.5,-2) -- (6.5,-2) (-6.5,-1) -- (6.5,-1) (-6.5,1) -- (6.5,1) (-6.5,2) -- (6.5,2);
+			\draw[thin, gray!55] (-6.283,-2.2) -- (-6.283,2.4) (-3.1416,-2.2) -- (-3.1416,2.4) (3.1416,-2.2) -- (3.1416,2.4) (6.283,-2.2) -- (6.283,2.4);
+			\draw[->, line width=1.1pt] (-6.8,0) -- (7.1,0) node[below] {$x$};
+			\draw[->, line width=1.1pt] (0,-2.3) -- (0,2.7) node[right] {$y$};
+			\draw[line width=1.6pt, smooth, samples=160, domain=-6.55:6.55] plot (\x, {cos(\x r)});
+			\node[below left] at (0,0) {$O$};
+			\node[above left] at (0,1) {$1$};
 			\node[left] at (0,2) {$2$};
-			\node[left] at (0,-1) {$-1$};
-			\node[above right] at (1.57,0) {$\dfrac{\pi}{2}$};
-			\node[below] at (3.14,0) {$\pi$};
-			\node[above] at (4.71,0) {$\dfrac{3\pi}{2}$};
-			\node[above left] at (-1.57,0) {$-\dfrac{\pi}{2}$};
-			\node[below] at (-3.14,0) {$-\pi$};
-			\node[above] at (-4.3,0) {$-\dfrac{3\pi}{2}$};
+			\node[below left] at (0,-1) {$-1$};
+			\node[above right] at (1.57,0) {$\frac{\pi}{2}$};
+			\node[below] at (3.1416,0) {$\pi$};
+			\node[above] at (4.712,0) {$\frac{3\pi}{2}$};
+			\node[below] at (6.283,0) {$2\pi$};
+			\node[above left] at (-1.57,0) {$-\frac{\pi}{2}$};
+			\node[below] at (-3.1416,0) {$-\pi$};
+			\node[above] at (-4.712,0) {$-\frac{3\pi}{2}$};
+			\node[below] at (-6.283,0) {$-2\pi$};
 		\end{tikzpicture}
 	\end{center}
 	\choice

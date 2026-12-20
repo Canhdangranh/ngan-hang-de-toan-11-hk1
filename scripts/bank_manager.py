@@ -124,13 +124,15 @@ def render_tikz_to_svg(tikz_code: str) -> str | None:
         return f"figures/{svg_name}"
 
     tex_src = (
-        r"\documentclass[border=4pt]{standalone}" "\n"
+        r"\documentclass[12pt,border=6pt]{standalone}" "\n"
         r"\usepackage[utf8]{inputenc}" "\n"
         r"\usepackage[T5]{fontenc}" "\n"
         r"\usepackage[vietnamese]{babel}" "\n"
         r"\usepackage{mathptmx,amsmath,amssymb,tikz,tkz-tab}" "\n"
         r"\usetikzlibrary{calc,angles,quotes,intersections,patterns,arrows.meta}" "\n"
+        r"\tikzset{every picture/.append style={line width=1.1pt}, every node/.append style={font=\normalsize\bfseries}}" "\n"
         r"\begin{document}" "\n"
+        r"\boldmath" "\n"
         + tikz_code.strip() + "\n"
         r"\end{document}" "\n"
     )
