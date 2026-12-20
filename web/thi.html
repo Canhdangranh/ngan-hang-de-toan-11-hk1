@@ -1450,6 +1450,9 @@
       s = s.replace(/\\underline\{([^{}]*)\}/g, "<u>$1</u>");
       s = s.replace(/\\qquad\b/g, "&emsp;&emsp;");
       s = s.replace(/\\quad\b/g, "&emsp;");
+      // Convert LaTeX text-mode dashes and quotes outside math
+      s = s.replace(/---/g, "—").replace(/--/g, "–");
+      s = s.replace(/``/g, "“").replace(/''/g, "”");
 
       // Convert nested & outer \begin{tabular}{...}...\end{tabular} cleanly
       s = convertTabulars(s);

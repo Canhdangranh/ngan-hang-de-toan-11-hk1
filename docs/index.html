@@ -590,6 +590,8 @@
       s = expandMacro(s, "\\hoac", "\\left[\\begin{aligned}", "\\end{aligned}\\right.");
       s = expandMacro(s, "\\heva", "\\left\\{\\begin{aligned}", "\\end{aligned}\\right.");
       s = s.replace(/\\text\{([^}]*)\}/g, "\\text{$1}");
+      s = s.replace(/---/g, "—").replace(/--/g, "–");
+      s = s.replace(/``/g, "“").replace(/''/g, "”");
 
       // Convert tabular to HTML table
       s = s.replace(/\\begin\{tabular\}\{[^}]*\}([\s\S]*?)\\end\{tabular\}/g, (_, body) => {
