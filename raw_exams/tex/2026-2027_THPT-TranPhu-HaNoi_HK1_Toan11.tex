@@ -1,0 +1,455 @@
+%==============================================================================
+% ĐỀ KIỂM TRA HỌC KÌ I NĂM HỌC 2026 - 2027
+% Trường THPT Trần Phú - Hoàn Kiếm (Hà Nội) - Môn Toán 11 - Mã đề 1106
+%==============================================================================
+
+\begin{center}
+	\textbf{PHẦN I. Câu hỏi trắc nghiệm nhiều phương án lựa chọn.}
+	\textit{Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi, thí sinh chỉ chọn một phương án.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-TranPhu2026-P1]
+
+%--- Câu 1 ---
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	$\lim\limits_{n\to+\infty}\dfrac{3n+2}{2n-1}$ bằng
+	\choice
+	{\True $\dfrac{3}{2}$}
+	{$-2$}
+	{$1$}
+	{$-3$}
+	\loigiai{
+		Ta có $\lim\limits_{n\to+\infty}\dfrac{3n+2}{2n-1} = \lim\limits_{n\to+\infty}\dfrac{3+\dfrac{2}{n}}{2-\dfrac{1}{n}} = \dfrac{3}{2}$.
+	}
+\end{ex}
+
+%--- Câu 2 ---
+\begin{ex}%[1H4N5-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	Cho hình lăng trụ tam giác $MNP.M'N'P'$ như hình bên dưới.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.95, line join=round, line cap=round]
+			\coordinate (M') at (0,0);
+			\coordinate (P') at (3.2,0);
+			\coordinate (N') at (1.2,-1.0);
+			\coordinate (M) at (0.7,2.1);
+			\coordinate (P) at ($(P')+(0.7,2.1)$);
+			\coordinate (N) at ($(N')+(0.7,2.1)$);
+			\draw[dashed] (M')--(P');
+			\draw (M)--(N)--(P)--(M) (M')--(N')--(P') (M)--(M') (N)--(N') (P)--(P');
+			\node[above left] at (M) {$M$};
+			\node[above right] at (P) {$P$};
+			\node[below right] at (N) {$N$};
+			\node[left] at (M') {$M'$};
+			\node[right] at (P') {$P'$};
+			\node[below] at (N') {$N'$};
+		\end{tikzpicture}
+	\end{center}
+	Hình chiếu song song của điểm $M$ lên mặt phẳng $(NPP'N')$ theo phương chiếu $M'P'$ là điểm nào trong các điểm sau đây?
+	\choice
+	{Điểm $M'$}
+	{\True Điểm $P$}
+	{Điểm $N$}
+	{Điểm $P'$}
+	\loigiai{
+		Vì $MNP.M'N'P'$ là hình lăng trụ nên $MPP'M'$ là hình bình hành, suy ra $MP \parallel M'P'$.\\
+		Do đó đường thẳng đi qua $M$ và song song với phương chiếu $M'P'$ là đường thẳng $MP$.\\
+		Mà $MP \cap (NPP'N') = P$ nên hình chiếu song song của điểm $M$ lên mặt phẳng $(NPP'N')$ theo phương chiếu $M'P'$ là điểm $P$.
+	}
+\end{ex}
+
+%--- Câu 3 ---
+\begin{ex}%[1D1N4-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	Phương trình $2\sin x - \sqrt{3} = 0$ có tập nghiệm là
+	\choice
+	{$\left\{\pm\dfrac{\pi}{3}+k2\pi, k\in\mathbb{Z}\right\}$}
+	{$\left\{\dfrac{\pi}{6}+k2\pi, \dfrac{5\pi}{6}+k2\pi, k\in\mathbb{Z}\right\}$}
+	{$\left\{\pm\dfrac{\pi}{6}+k2\pi, k\in\mathbb{Z}\right\}$}
+	{\True $\left\{\dfrac{\pi}{3}+k2\pi, \dfrac{2\pi}{3}+k2\pi, k\in\mathbb{Z}\right\}$}
+	\loigiai{
+		Ta có $2\sin x - \sqrt{3} = 0 \Leftrightarrow \sin x = \dfrac{\sqrt{3}}{2} = \sin\dfrac{\pi}{3} \Leftrightarrow \left[\begin{aligned}&x = \dfrac{\pi}{3}+k2\pi\\ &x = \dfrac{2\pi}{3}+k2\pi\end{aligned}\right.\;(k\in\mathbb{Z})$.\\
+		Vậy tập nghiệm của phương trình là $\left\{\dfrac{\pi}{3}+k2\pi, \dfrac{2\pi}{3}+k2\pi, k\in\mathbb{Z}\right\}$.
+	}
+\end{ex}
+
+%--- Câu 4 ---
+\begin{ex}%[1D5N3-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	Cho hàm số $y=f(x)$ có đồ thị như hình bên dưới.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, >=stealth]
+			\draw[->] (-1.5,0) -- (3.6,0) node[below] {$x$};
+			\draw[->] (0,-0.8) -- (0,4.2) node[right] {$y$};
+			\draw[thick, smooth, domain=-1.2:1] plot (\x, {2*\x*\x + 1});
+			\draw[thick, domain=1:3.2] plot (\x, {\x - 1});
+			\draw[dashed] (1,0) node[below] {$1$} -- (1,3) -- (0,3) node[left] {$3$};
+			\draw[dashed] (2,0) node[below] {$2$} -- (2,1) -- (0,1) node[left] {$1$};
+			\node[below left] at (0,0) {$O$};
+		\end{tikzpicture}
+	\end{center}
+	Hàm số $y=f(x)$ gián đoạn tại điểm nào?
+	\choice
+	{\True $x=1$}
+	{$x=2$}
+	{$x=3$}
+	{$x=0$}
+	\loigiai{
+		Từ đồ thị hàm số ta thấy $\lim\limits_{x\to 1^-} f(x) = 3$ và $\lim\limits_{x\to 1^+} f(x) = 0$.\\
+		Vì $\lim\limits_{x\to 1^-} f(x) \ne \lim\limits_{x\to 1^+} f(x)$ nên hàm số không có giới hạn tại $x=1$, do đó hàm số gián đoạn tại $x=1$.
+	}
+\end{ex}
+
+%--- Câu 5 ---
+\begin{ex}%[1D1N2-2][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	Khẳng định nào sai trong các khẳng định sau?
+	\choice
+	{\True $\sin^2 x = \dfrac{\cos 2x - 1}{2}$}
+	{$\cos 2x = \cos^2 x - \sin^2 x$}
+	{$\sin 2x = 2\sin x\cos x$}
+	{$\cos^2 x = \dfrac{\cos 2x + 1}{2}$}
+	\loigiai{
+		Theo công thức hạ bậc, ta có $\sin^2 x = \dfrac{1 - \cos 2x}{2}$.\\
+		Do đó khẳng định $\sin^2 x = \dfrac{\cos 2x - 1}{2}$ là sai.
+	}
+\end{ex}
+
+%--- Câu 6 ---
+\begin{ex}%[1D3H2-4][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	Cho mẫu số liệu ghép nhóm về điểm môn Toán của một nhóm học sinh như sau.
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|}
+			\hline
+			Điểm & $[6;7)$ & $[7;8)$ & $[8;9)$ & $[9;10]$ \\
+			\hline
+			Số học sinh & $8$ & $7$ & $10$ & $5$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Mốt của mẫu số liệu ghép nhóm trên bằng bao nhiêu? \textit{(Làm tròn kết quả đến hàng phần trăm.)}
+	\choice
+	{\True $8,38$}
+	{$8,37$}
+	{$7,91$}
+	{$7,95$}
+	\loigiai{
+		Nhóm có tần số lớn nhất là nhóm $[8;9)$ với $u_m = 8$, $u_{m+1} = 9$, $n_m = 10$, $n_{m-1} = 7$, $n_{m+1} = 5$.\\
+		Mốt của mẫu số liệu ghép nhóm là
+		\[M_o = 8 + \dfrac{10-7}{(10-7)+(10-5)}\cdot(9-8) = 8 + \dfrac{3}{8} = 8,375 \approx 8,38.\]
+	}
+\end{ex}
+
+%--- Câu 7 ---
+\begin{ex}%[1D2H3-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	Cho cấp số nhân $(u_n)$ có $u_1 = 3$ và $q = -2$. Số $768$ là số hạng thứ mấy của cấp số nhân đã cho?
+	\choice
+	{\True Số hạng thứ $9$}
+	{Số hạng thứ $7$}
+	{Số hạng thứ $10$}
+	{Số hạng thứ $8$}
+	\loigiai{
+		Ta có $u_n = u_1 q^{n-1} = 3\cdot(-2)^{n-1}$.\\
+		Theo đề bài: $u_n = 768 \Leftrightarrow 3\cdot(-2)^{n-1} = 768 \Leftrightarrow (-2)^{n-1} = 256 = (-2)^8 \Leftrightarrow n - 1 = 8 \Leftrightarrow n = 9$.\\
+		Vậy $768$ là số hạng thứ $9$ của cấp số nhân đã cho.
+	}
+\end{ex}
+
+%--- Câu 8 ---
+\begin{ex}%[1D2N1-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	Cho dãy số $(u_n)$, với $u_{n-1} = 2^n + 1$. Giá trị $u_5$ bằng
+	\choice
+	{$127$}
+	{\True $65$}
+	{$33$}
+	{$15$}
+	\loigiai{
+		Thay $n = 6$ vào hệ thức $u_{n-1} = 2^n + 1$, ta được $u_5 = 2^6 + 1 = 64 + 1 = 65$.
+	}
+\end{ex}
+
+%--- Câu 9 ---
+\begin{ex}%[1D2H2-2][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	Cho cấp số cộng $(u_n)$, $n\in\mathbb{N}^*$ có số hạng tổng quát $u_n = 1 - 3n$. Tổng của $10$ số hạng đầu tiên của cấp số cộng bằng
+	\choice
+	{$-59049$}
+	{$-59048$}
+	{$-310$}
+	{\True $-155$}
+	\loigiai{
+		Ta có $u_1 = 1 - 3\cdot 1 = -2$ và $u_{10} = 1 - 3\cdot 10 = -29$.\\
+		Tổng của $10$ số hạng đầu tiên của cấp số cộng là
+		\[S_{10} = \dfrac{10(u_1 + u_{10})}{2} = 5\cdot(-2 - 29) = -155.\]
+	}
+\end{ex}
+
+%--- Câu 10 ---
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	Biết $\lim\limits_{x\to 1}\dfrac{4x^2-5x+1}{x^2-1} = \dfrac{a}{b}$, trong đó $a, b \in \mathbb{N}^*$ và phân số $\dfrac{a}{b}$ là tối giản. Tính $S = a^3 + b^3$.
+	\choice
+	{$29$}
+	{\True $35$}
+	{$13$}
+	{$25$}
+	\loigiai{
+		Ta có $\lim\limits_{x\to 1}\dfrac{4x^2-5x+1}{x^2-1} = \lim\limits_{x\to 1}\dfrac{(x-1)(4x-1)}{(x-1)(x+1)} = \lim\limits_{x\to 1}\dfrac{4x-1}{x+1} = \dfrac{3}{2}$.\\
+		Suy ra $a = 3$, $b = 2$. Do đó $S = a^3 + b^3 = 3^3 + 2^3 = 27 + 8 = 35$.
+	}
+\end{ex}
+
+%--- Câu 11 ---
+\begin{ex}%[1H4N4-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	Cho hình hộp $ABCD.A'B'C'D'$ (Hình vẽ). Mệnh đề nào sau đây sai?
+	\begin{center}
+		\begin{tikzpicture}[scale=0.9, line join=round, line cap=round]
+			\coordinate (D') at (0,0);
+			\coordinate (C') at (3.2,0);
+			\coordinate (A') at (1.2,1.1);
+			\coordinate (B') at (4.4,1.1);
+			\coordinate (D) at (0,2.2);
+			\coordinate (C) at (3.2,2.2);
+			\coordinate (A) at (1.2,3.3);
+			\coordinate (B) at (4.4,3.3);
+			\draw[dashed] (D')--(A')--(B') (A)--(A') (A')--(B) (A')--(C') (A)--(D') (B)--(D');
+			\draw (D')--(C')--(B')--(B)--(A)--(D)--(C)--(B) (D)--(D') (C)--(C') (A)--(C) (C)--(D') (C')--(B);
+			\node[above left] at (A) {$A$};
+			\node[above right] at (B) {$B$};
+			\node[right] at (C) {$C$};
+			\node[left] at (D) {$D$};
+			\node[left] at (A') {$A'$};
+			\node[right] at (B') {$B'$};
+			\node[below right] at (C') {$C'$};
+			\node[below left] at (D') {$D'$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$(ABCD) \parallel (A'B'C'D')$}
+	{$(ADD'A') \parallel (BCC'B')$}
+	{$(ACD') \parallel (A'C'B)$}
+	{\True $(ABC'D') \parallel (BCC'B')$}
+	\loigiai{
+		Hai mặt phẳng $(ABC'D')$ và $(BCC'B')$ có chung đường thẳng $BC'$ (cắt nhau theo giao tuyến $BC'$) nên chúng không song song.\\
+		Vậy mệnh đề $(ABC'D') \parallel (BCC'B')$ là sai.
+	}
+\end{ex}
+
+%--- Câu 12 ---
+\begin{ex}%[1D3N2-3][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	Khảo sát thời gian tập thể dục của một số học sinh khối 11 thu được mẫu số liệu ghép nhóm như sau.
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[0;20)$ & $[20;40)$ & $[40;60)$ & $[60;80)$ & $[80;100)$ \\
+			\hline
+			Số học sinh & $5$ & $9$ & $12$ & $10$ & $6$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Nhóm chứa tứ phân vị thứ nhất của mẫu số liệu trên là
+	\choice
+	{$[60;80)$}
+	{$[80;100)$}
+	{$[40;60)$}
+	{\True $[20;40)$}
+	\loigiai{
+		Cỡ mẫu $n = 5 + 9 + 12 + 10 + 6 = 42$, suy ra $\dfrac{n}{4} = 10,5$.\\
+		Ta có $5 < 10,5 \le 5 + 9 = 14$ nên nhóm chứa tứ phân vị thứ nhất $Q_1$ là $[20;40)$.
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN II. Trắc nghiệm lựa chọn đúng sai.}
+	\textit{Thí sinh trả lời từ câu 1 đến câu 2. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-TranPhu2026-P2]
+
+%--- Phần II Câu 1 ---
+\begin{ex}%[1H4H3-2][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $I, J$ lần lượt là trung điểm của các đoạn thẳng $AB, SC$. Xét tính đúng sai của các mệnh đề sau.
+	\choiceTF
+	{\True Giao tuyến của $(SAC)$ và $(SBD)$ là $SO$}
+	{\True Đường thẳng $OI$ song song với mặt phẳng $(SAD)$}
+	{Giao điểm của đường thẳng $AJ$ và mặt phẳng $(SBD)$ là điểm $J$}
+	{\True Gọi $(\alpha)$ là mặt phẳng qua $BD$ và song song với $SA$. Khi đó $OJ$ là giao tuyến của hai mặt phẳng $(\alpha)$ và $(SAC)$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} $S$ là điểm chung thứ nhất của $(SAC)$ và $(SBD)$. Vì $O = AC \cap BD$ nên $O$ là điểm chung thứ hai của $(SAC)$ và $(SBD)$. Vậy $(SAC) \cap (SBD) = SO$.
+			\itemch \textbf{Đúng.} Vì $O, I$ lần lượt là trung điểm của $AC, AB$ nên $OI$ là đường trung bình của tam giác $ABC$, suy ra $OI \parallel BC$. Mà $BC \parallel AD$ nên $OI \parallel AD$. Lại có $AD \subset (SAD)$ và $OI \not\subset (SAD)$ nên $OI \parallel (SAD)$.
+			\itemch \textbf{Sai.} Trong mặt phẳng $(SAC)$, gọi $G = AJ \cap SO$. Vì $SO \subset (SBD)$ nên $G = AJ \cap (SBD)$. Do $AJ, SO$ là hai đường trung tuyến của tam giác $SAC$ nên $G$ là trọng tâm tam giác $SAC$, suy ra $G$ không trùng với $J$.
+			\itemch \textbf{Đúng.} Vì $O, J$ lần lượt là trung điểm của $AC, SC$ nên $OJ$ là đường trung bình của tam giác $SAC$, suy ra $OJ \parallel SA$. Ta có $O \in BD \subset (\alpha)$ và $O \in AC \subset (SAC)$ nên $O$ là điểm chung của $(\alpha)$ và $(SAC)$. Mà $SA \parallel (\alpha)$ và $SA \subset (SAC)$ nên giao tuyến của $(\alpha)$ và $(SAC)$ là đường thẳng qua $O$ song song với $SA$, chính là đường thẳng $OJ$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+%--- Phần II Câu 2 ---
+\begin{ex}%[1D2H2-3][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	Giá của một cái máy phục vụ sản xuất lúc mới mua là $922$ triệu đồng. Cứ sau mỗi năm sử dụng, giá của chiếc máy đó giảm $20$ triệu đồng. Gọi $u_n$ (triệu đồng) là giá của chiếc máy sau năm thứ $n$ sử dụng. Xét tính đúng sai của các mệnh đề sau.
+	\choiceTF
+	{\True $u_2 = 882$}
+	{\True Dãy số $(u_n)$ là một cấp số cộng có công sai $d = -20$}
+	{Sau ít nhất $25$ năm thì giá chiếc máy nhỏ hơn một nửa giá trị ban đầu}
+	{\True Giá chiếc máy sau $11$ năm sử dụng nhỏ hơn $720$ triệu đồng}
+	\loigiai{
+		Giá chiếc máy sau năm thứ nhất sử dụng là $u_1 = 922 - 20 = 902$ (triệu đồng).\\
+		Cứ sau mỗi năm giá giảm $20$ triệu đồng nên $u_{n+1} = u_n - 20$ với mọi $n \in \mathbb{N}^*$.\\
+		Do đó $(u_n)$ là cấp số cộng có $u_1 = 902$, công sai $d = -20$, và số hạng tổng quát $u_n = u_1 + (n-1)d = 902 - 20(n-1) = 922 - 20n$.
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} $u_2 = u_1 + d = 902 - 20 = 882$.
+			\itemch \textbf{Đúng.} Theo lập luận trên, $(u_n)$ là cấp số cộng có công sai $d = -20$.
+			\itemch \textbf{Sai.} Giá chiếc máy nhỏ hơn một nửa giá trị ban đầu khi
+			\[u_n < \dfrac{922}{2} = 461 \Leftrightarrow 922 - 20n < 461 \Leftrightarrow n > 23,05.\]
+			Vì $n \in \mathbb{N}^*$ nên chỉ cần sau ít nhất $24$ năm thì giá chiếc máy đã nhỏ hơn một nửa giá trị ban đầu.
+			\itemch \textbf{Đúng.} Ta có $u_{11} = 922 - 20\cdot 11 = 702 < 720$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN III. Câu hỏi trắc nghiệm trả lời ngắn.}
+	\textit{Thí sinh trả lời từ câu 1 đến câu 4.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-TranPhu2026-P3]
+
+%--- Phần III Câu 1 ---
+\begin{ex}%[1H4V5-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh bằng $16$. Gọi $M$ là trung điểm của đoạn thẳng $SB$ và điểm $N$ thuộc đoạn thẳng $SC$ sao cho $NS = 3NC$. Phép chiếu song song lên mặt phẳng $(SCD)$ theo phương chiếu $BD$ biến điểm $M$ thành điểm $P$. Phép chiếu song song lên mặt phẳng $(ABCD)$ theo phương chiếu $SA$ biến tam giác $MNP$ thành hình $T$. Khi đó diện tích hình $T$ bằng bao nhiêu?
+	\shortans{64}
+	\loigiai{
+		Trong mặt phẳng $(SBD)$, qua $M$ kẻ đường thẳng song song với $BD$ cắt $SD$ tại $P$. Vì $P \in SD \subset (SCD)$ nên $P$ là ảnh của $M$ qua phép chiếu song song lên $(SCD)$ theo phương $BD$. Do $M$ là trung điểm của $SB$ nên $P$ là trung điểm của $SD$.\\
+		Gọi $M', N', P'$ lần lượt là hình chiếu song song của $M, N, P$ lên mặt phẳng $(ABCD)$ theo phương chiếu $SA$. Khi đó hình $T$ là tam giác $M'N'P'$.
+		\begin{itemize}
+			\item Vì $MM' \parallel SA$, $M' \in AB$ và $M$ là trung điểm $SB$ nên $M'$ là trung điểm $AB$.
+			\item Tương tự, $P'$ là trung điểm $AD$.
+			\item Vì $NN' \parallel SA$, $N' \in AC$ nên $\dfrac{CN'}{CA} = \dfrac{CN}{CS} = \dfrac{1}{4}$, suy ra $AN' = \dfrac{3}{4}AC = \dfrac{3}{4}\cdot 16\sqrt{2} = 12\sqrt{2}$.
+		\end{itemize}
+		Ta có $M'P'$ là đường trung bình của tam giác $ABD$ nên $M'P' \parallel BD$ và $M'P' = \dfrac{1}{2}BD = 8\sqrt{2}$.\\
+		Gọi $O = AC \cap BD$ và $H = AC \cap M'P'$. Trong tam giác $ABO$, có $M'H \parallel BO$ và $M'$ là trung điểm $AB$ nên $H$ là trung điểm $AO$, suy ra $AH = \dfrac{1}{4}AC = 4\sqrt{2}$.\\
+		Vì $AC \perp BD$ và $M'P' \parallel BD$ nên $N'H \perp M'P'$, với $N'H = AN' - AH = 12\sqrt{2} - 4\sqrt{2} = 8\sqrt{2}$.\\
+		Vậy diện tích hình $T$ là $S_T = \dfrac{1}{2}\cdot N'H \cdot M'P' = \dfrac{1}{2}\cdot 8\sqrt{2}\cdot 8\sqrt{2} = 64$.
+	}
+\end{ex}
+
+%--- Phần III Câu 2 ---
+\begin{ex}%[1D2V2-2][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	Cho cấp số cộng $(u_n)$ có số hạng đầu bằng $1$ và tổng $100$ số hạng đầu bằng $14950$. Giá trị của tổng $\dfrac{1}{u_1 u_2} + \dfrac{1}{u_2 u_3} + \cdots + \dfrac{1}{u_{49} u_{50}}$ bằng $\dfrac{a}{b}$, với $\dfrac{a}{b}$ là phân số tối giản và $a, b \in \mathbb{N}^*$. Giá trị của $b - a$ bằng bao nhiêu?
+	\shortans{99}
+	\loigiai{
+		Gọi $d$ là công sai của cấp số cộng $(u_n)$. Ta có $u_1 = 1$ và
+		\[S_{100} = \dfrac{100(2u_1 + 99d)}{2} = 14950 \Leftrightarrow 50(2 + 99d) = 14950 \Leftrightarrow 2 + 99d = 299 \Leftrightarrow d = 3.\]
+		Khi đó $u_{50} = u_1 + 49d = 1 + 49\cdot 3 = 148$.\\
+		Với mọi $k \in \mathbb{N}^*$, ta có $\dfrac{1}{u_k u_{k+1}} = \dfrac{1}{d}\cdot\dfrac{u_{k+1} - u_k}{u_k u_{k+1}} = \dfrac{1}{3}\left(\dfrac{1}{u_k} - \dfrac{1}{u_{k+1}}\right)$.\\
+		Do đó
+		\[\dfrac{1}{u_1 u_2} + \dfrac{1}{u_2 u_3} + \cdots + \dfrac{1}{u_{49} u_{50}} = \dfrac{1}{3}\left(\dfrac{1}{u_1} - \dfrac{1}{u_{50}}\right) = \dfrac{1}{3}\left(1 - \dfrac{1}{148}\right) = \dfrac{49}{148}.\]
+		Vì $\dfrac{49}{148}$ là phân số tối giản nên $a = 49$, $b = 148$. Vậy $b - a = 148 - 49 = 99$.
+	}
+\end{ex}
+
+%--- Phần III Câu 3 ---
+\begin{ex}%[1D5V3-2][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	Cho hàm số $f(x) = \begin{cases} \dfrac{\sqrt{4x+5}-3}{x^2+5x-6}, & \text{khi } x > 1 \\ m^2 x^2 - \dfrac{19}{21}x - 3m, & \text{khi } x \le 1 \end{cases}$. Tìm tích tất cả các giá trị của tham số $m$ để hàm số $f(x)$ liên tục tại $x = 1$.
+	\shortans{-1}
+	\loigiai{
+		Ta có:
+		\[\lim\limits_{x\to 1^+} f(x) = \lim\limits_{x\to 1^+}\dfrac{\sqrt{4x+5}-3}{x^2+5x-6} = \lim\limits_{x\to 1^+}\dfrac{4(x-1)}{(x-1)(x+6)(\sqrt{4x+5}+3)} = \lim\limits_{x\to 1^+}\dfrac{4}{(x+6)(\sqrt{4x+5}+3)} = \dfrac{4}{7\cdot 6} = \dfrac{2}{21}.\]
+		Lại có $\lim\limits_{x\to 1^-} f(x) = f(1) = m^2 - 3m - \dfrac{19}{21}$.\\
+		Hàm số $f(x)$ liên tục tại $x = 1$ khi và chỉ khi
+		\[\lim\limits_{x\to 1^+} f(x) = \lim\limits_{x\to 1^-} f(x) = f(1) \Leftrightarrow m^2 - 3m - \dfrac{19}{21} = \dfrac{2}{21} \Leftrightarrow m^2 - 3m - 1 = 0.\]
+		Phương trình có $\Delta = (-3)^2 - 4\cdot 1\cdot(-1) = 13 > 0$ nên có hai nghiệm phân biệt $m_1, m_2$.\\
+		Theo định lí Vi-ét, tích tất cả các giá trị của $m$ là $m_1 m_2 = -1$.
+	}
+\end{ex}
+
+%--- Phần III Câu 4 ---
+\begin{ex}%[1D3H2-3][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	Khảo sát chiều cao của học sinh lớp 11, ta có kết quả như sau.
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Chiều cao (cm) & $[150;155)$ & $[155;160)$ & $[160;165)$ & $[165;170)$ & $[170;175)$ \\
+			\hline
+			Số học sinh & $6$ & $9$ & $14$ & $16$ & $5$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tính tứ phân vị thứ nhất \textit{(làm tròn kết quả đến hàng đơn vị)}.
+	\shortans{159}
+	\loigiai{
+		Cỡ mẫu $n = 6 + 9 + 14 + 16 + 5 = 50$, suy ra $\dfrac{n}{4} = 12,5$.\\
+		Vì $6 < 12,5 \le 6 + 9 = 15$ nên nhóm chứa tứ phân vị thứ nhất là $[155;160)$.\\
+		Do đó tứ phân vị thứ nhất là
+		\[Q_1 = 155 + \dfrac{12,5 - 6}{9}\cdot(160 - 155) = 155 + \dfrac{65}{18} \approx 158,61.\]
+		Làm tròn đến hàng đơn vị, ta được $Q_1 \approx 159$.
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN IV. Câu hỏi tự luận.}
+\end{center}
+
+%--- Phần IV Câu 1 ---
+\begin{ex}%[1D1H4-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	\textit{(0,5 điểm)} Giải phương trình $\cos\left(2x - \dfrac{\pi}{4}\right) = \dfrac{1}{2}$.
+	\loigiai{
+		Ta có:
+		\[\cos\left(2x - \dfrac{\pi}{4}\right) = \dfrac{1}{2} \Leftrightarrow \cos\left(2x - \dfrac{\pi}{4}\right) = \cos\dfrac{\pi}{3} \Leftrightarrow \left[\begin{aligned}&2x - \dfrac{\pi}{4} = \dfrac{\pi}{3} + k2\pi\\ &2x - \dfrac{\pi}{4} = -\dfrac{\pi}{3} + k2\pi\end{aligned}\right. \Leftrightarrow \left[\begin{aligned}&x = \dfrac{7\pi}{24} + k\pi\\ &x = -\dfrac{\pi}{24} + k\pi\end{aligned}\right.\;(k \in \mathbb{Z}).\]
+		Vậy phương trình có các nghiệm là $x = \dfrac{7\pi}{24} + k\pi$ và $x = -\dfrac{\pi}{24} + k\pi$ ($k \in \mathbb{Z}$).
+	}
+\end{ex}
+
+%--- Phần IV Câu 2 ---
+\begin{ex}%[1D2V3-3][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	\textit{(0,5 điểm)} Một người ký hợp đồng với một công ty theo thỏa thuận: Năm đầu tiên người đó nhận mức lương $12$ triệu đồng mỗi tháng, từ năm thứ hai trở đi mức lương hàng tháng của mỗi năm được tăng $12\%$ so với mức lương hàng tháng của năm trước đó. Hỏi sau $5$ năm tổng số tiền người đó nhận được là bao nhiêu triệu đồng \textit{(làm tròn kết quả tới hàng đơn vị)}?
+	\loigiai{
+		Gọi $v_k$ (triệu đồng) là mức lương mỗi tháng trong năm thứ $k$ ($k \in \{1;2;3;4;5\}$).\\
+		Khi đó dãy $(v_k)$ lập thành một cấp số nhân với số hạng đầu $v_1 = 12$ và công bội $q = 1 + 12\% = 1,12$.\\
+		Số tiền người đó nhận được trong năm thứ $k$ là $12 v_k$ (triệu đồng).\\
+		Tổng số tiền người đó nhận được sau $5$ năm là
+		\[S = 12(v_1 + v_2 + v_3 + v_4 + v_5) = 12\cdot\dfrac{v_1(q^5 - 1)}{q - 1} = 12\cdot\dfrac{12(1,12^5 - 1)}{1,12 - 1} = 1200(1,12^5 - 1) \approx 914,81\text{ (triệu đồng)}.\]
+		Vậy sau $5$ năm tổng số tiền người đó nhận được khoảng $915$ triệu đồng.
+	}
+\end{ex}
+
+%--- Phần IV Câu 3 ---
+\begin{ex}%[1H4V4-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	\textit{(1,0 điểm)} Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M$ là điểm nằm trên cạnh $SC$ sao cho $SM = \dfrac{1}{4}SC$ và $N$ là trung điểm của $AO$.
+	\begin{enumerate}
+		\item[a)] Chứng minh $MN \parallel (SAB)$.
+		\item[b)] Gọi $P$ là điểm nằm trên cạnh $AD$ sao cho $DP = 3PA$. Chứng minh $(MNP) \parallel (SAB)$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item[a)] Vì $M \in SC$ và $SM = \dfrac{1}{4}SC$ nên $\dfrac{CM}{CS} = \dfrac{3}{4}$.\\
+			Vì $O$ là tâm hình bình hành $ABCD$ nên $AO = \dfrac{1}{2}AC$. Lại có $N$ là trung điểm của $AO$ nên $AN = \dfrac{1}{2}AO = \dfrac{1}{4}AC$, suy ra $\dfrac{CN}{CA} = \dfrac{3}{4}$.\\
+			Trong tam giác $SAC$ có $\dfrac{CM}{CS} = \dfrac{CN}{CA} = \dfrac{3}{4}$ nên theo định lí Thales đảo ta có $MN \parallel SA$.\\
+			Mà $SA \subset (SAB)$ và $MN \not\subset (SAB)$ nên $MN \parallel (SAB)$.
+			\item[b)] Vì $P \in AD$ và $DP = 3PA$ nên $\dfrac{AP}{AD} = \dfrac{1}{4}$. Lại có $\dfrac{AN}{AC} = \dfrac{1}{4}$.\\
+			Trong tam giác $ACD$ có $\dfrac{AP}{AD} = \dfrac{AN}{AC} = \dfrac{1}{4}$ nên theo định lí Thales đảo ta có $NP \parallel CD$.\\
+			Mà $CD \parallel AB$ (do $ABCD$ là hình bình hành) nên $NP \parallel AB$.\\
+			Do $AB \subset (SAB)$ và $NP \not\subset (SAB)$ nên $NP \parallel (SAB)$.\\
+			Mặt phẳng $(MNP)$ chứa hai đường thẳng cắt nhau $MN$ và $NP$ cùng song song với mặt phẳng $(SAB)$ nên $(MNP) \parallel (SAB)$.
+		\end{enumerate}
+	}
+\end{ex}
+
+%--- Phần IV Câu 4 ---
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	\textit{(1,0 điểm)} Tính các giới hạn sau:
+	\begin{enumerate}
+		\item[a)] $\lim\limits_{n\to+\infty}\dfrac{3n^2 - 4n + 2027}{-5n^2 + 1}$.
+		\item[b)] $\lim\limits_{x\to 2}\dfrac{-3x^2 + 5x + 2}{\sqrt{4x+1} - 3}$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item[a)] Ta có
+			\[\lim\limits_{n\to+\infty}\dfrac{3n^2 - 4n + 2027}{-5n^2 + 1} = \lim\limits_{n\to+\infty}\dfrac{3 - \dfrac{4}{n} + \dfrac{2027}{n^2}}{-5 + \dfrac{1}{n^2}} = -\dfrac{3}{5}.\]
+			\item[b)] Ta có
+			\begin{align*}
+				\lim\limits_{x\to 2}\dfrac{-3x^2 + 5x + 2}{\sqrt{4x+1} - 3}
+				&= \lim\limits_{x\to 2}\dfrac{-(x-2)(3x+1)\left(\sqrt{4x+1}+3\right)}{(4x+1)-9}\\
+				&= \lim\limits_{x\to 2}\dfrac{-(x-2)(3x+1)\left(\sqrt{4x+1}+3\right)}{4(x-2)}\\
+				&= \lim\limits_{x\to 2}\dfrac{-(3x+1)\left(\sqrt{4x+1}+3\right)}{4} = \dfrac{-7\cdot 6}{4} = -\dfrac{21}{2}.
+			\end{align*}
+		\end{enumerate}
+	}
+\end{ex}

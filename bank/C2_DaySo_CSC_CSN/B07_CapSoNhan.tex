@@ -1,0 +1,955 @@
+%=============================================================================
+% NGÂN HÀNG CÂU HỎI TOÁN 11 HK1 (KNTT) - Bài 7. Cấp số nhân
+% Tổng số câu: 65 (tự động cập nhật bởi scripts/bank_manager.py)
+%=============================================================================
+
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (38 câu) ----------
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
+	Cho cấp số nhân $(u_n)$ có số hạng đầu $u_1 = -2$ và $u_9 = -13122$. Tính công bội $q$ biết $q$ có giá trị âm.
+	\choice
+	{\True $-3$}
+	{$-5$}
+	{$-2$}
+	{$-1$}
+	\loigiai{
+		Theo công thức số hạng tổng quát của cấp số nhân, ta có
+		$$u_9 = u_1 \cdot q^8 \Rightarrow q^8 = \dfrac{u_9}{u_1} = \dfrac{-13122}{-2} = 6561 = 3^8.$$
+		Suy ra $q = 3$ hoặc $q = -3$. Vì $q < 0$ nên $q = -3$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
+Cho cấp số nhân $(u_n)$ có số hạng đầu $u_1 = \dfrac{3}{2}$ và công bội $q = 4$. Giá trị của $u_3$ bằng
+\choice
+{$\dfrac{27}{2}$}
+{\True $24$}
+{$144$}
+{$\dfrac{19}{2}$}
+\loigiai{
+Ta có $u_3 = u_1 \cdot q^2 = \dfrac{3}{2} \cdot 4^2 = \dfrac{3}{2} \cdot 16 = 24$.
+}
+\end{ex}
+
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Sở GD&ĐT Hưng Yên]
+	Cho cấp số nhân $(u_n)$, biết $u_2 = 4$ và $u_3 = 16$. Công bội của cấp số nhân đó bằng
+	\choice
+	{$2$}
+	{$-4$}
+	{\True $4$}
+	{$12$}
+	\loigiai{
+		Công bội của cấp số nhân là $q = \dfrac{u_3}{u_2} = \dfrac{16}{4} = 4$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trung học Thực hành ĐHSP (TP.HCM)]
+Dãy số nào sau đây không phải là cấp số nhân?
+\choice
+{$1; 2; 4; 8; \ldots$}
+{$3; 3^2; 3^3; 3^4; \ldots$}
+{\True $4; 2; \dfrac{1}{2}; \dfrac{1}{4}; \ldots$}
+{$\dfrac{1}{3}; \dfrac{1}{3^2}; \dfrac{1}{3^4}; \dfrac{1}{3^6}; \ldots$}
+\loigiai{
+Xét dãy số $4; 2; \dfrac{1}{2}; \dfrac{1}{4}; \ldots$ ta có:
+\[\dfrac{u_2}{u_1} = \dfrac{2}{4} = \dfrac{1}{2} \ne \dfrac{u_3}{u_2} = \dfrac{\dfrac{1}{2}}{2} = \dfrac{1}{4}.\]
+Do đó dãy số ở phương án C không phải là cấp số nhân.\\
+(Lưu ý: Trong đề gốc in ấn, phương án D có lỗi đánh máy ở số mũ khi ghi $\dfrac{1}{3}; \dfrac{1}{3^2}; \dfrac{1}{3^4}; \dfrac{1}{3^6}; \ldots$ thay vì $\dfrac{1}{3}; \dfrac{1}{3^2}; \dfrac{1}{3^3}; \dfrac{1}{3^4}; \ldots$).
+}
+\end{ex}
+
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THCS-THPT Diên Hồng (TP.HCM)]
+	Cho cấp số nhân $(u_n)$ có số hạng đầu $u_1 = 4$, công bội $q = -3$. Tính $u_{11}$.
+	\choice
+	{$236199$}
+	{\True $236196$}
+	{$236197$}
+	{$236193$}
+	\loigiai{
+		Ta có $u_{11} = u_1 \cdot q^{10} = 4 \cdot (-3)^{10} = 4 \cdot 59049 = 236196$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Kiến An (Hải Phòng)]
+	Cấp số nhân $(u_n)$ có số hạng tổng quát là $u_n = \dfrac{3}{5} \cdot 2^{n-1},\ n \in \mathbb{N}^*$. Số hạng đầu tiên và công bội của cấp số nhân đó là
+	\choice
+	{$u_1 = \dfrac{3}{5},\ q = -2$}
+	{$u_1 = \dfrac{6}{5},\ q = 2$}
+	{$u_1 = \dfrac{6}{5},\ q = -2$}
+	{\True $u_1 = \dfrac{3}{5},\ q = 2$}
+	\loigiai{
+		So sánh $u_n = \dfrac{3}{5} \cdot 2^{n-1}$ với công thức số hạng tổng quát của cấp số nhân $u_n = u_1 \cdot q^{n-1}$, ta có $u_1 = \dfrac{3}{5}$ và $q = 2$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Kiến An (Hải Phòng)]
+	Cho dãy số $(u_n)$ là một cấp số nhân có số hạng đầu $u_1$ và công bội $q$. Đẳng thức nào sau đây đúng?
+	\choice
+	{$u_n = q \cdot (u_1)^{n-1},\ (n \ge 2)$}
+	{$u_n = u_1 + (n - 1)q,\ (n \ge 2)$}
+	{$u_n = \dfrac{u_1}{q^{n-1}},\ (n \ge 2)$}
+	{\True $u_n = u_1 q^{n-1},\ (n \ge 2)$}
+	\loigiai{
+		Theo định lí về số hạng tổng quát của cấp số nhân, với mọi $n \ge 2$ ta có $u_n = u_1 q^{n-1}$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lương Thế Vinh (TP.HCM)]
+	Tìm $x$ để các số $8$; $x$; $128$ theo thứ tự đó lập thành một cấp số nhân.
+	\choice
+	{$x = 64$}
+	{$x = 14$}
+	{\True $x = 32$}
+	{$x = 68$}
+	\loigiai{
+		Vì $8$; $x$; $128$ theo thứ tự lập thành một cấp số nhân nên ta có
+		\[x^2 = 8 \cdot 128 = 1024 \Leftrightarrow x = \pm 32.\]
+		Đối chiếu với các phương án, ta chọn $x = 32$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lương Thế Vinh (TP.HCM)]
+	Cho cấp số nhân $(u_n)$ với $u_1 = 1$ và $u_2 = 2$. Công bội của cấp số nhân đã cho là
+	\choice
+	{$q = -\dfrac{1}{2}$}
+	{$q = -2$}
+	{$q = \dfrac{1}{2}$}
+	{\True $q = 2$}
+	\loigiai{
+		Công bội của cấp số nhân là $q = \dfrac{u_2}{u_1} = \dfrac{2}{1} = 2$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Mạc Đĩnh Chi (TP.HCM)]
+Cho $(u_n)$ là một cấp số nhân có $u_1 = -3$, $u_2 = 6$. Tìm công bội của cấp số nhân $(u_n)$.
+\choice
+{\True $-2$}
+{$2$}
+{$\dfrac{1}{2}$}
+{$-\dfrac{1}{2}$}
+\loigiai{
+Công bội của cấp số nhân $(u_n)$ là $q = \dfrac{u_2}{u_1} = \dfrac{6}{-3} = -2$.
+}
+\end{ex}
+
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Marie Curie (TP.HCM)]
+Trong các dãy số sau, dãy số nào là một cấp số nhân?
+\choice
+{\True $128; -64; 32; -16; 8; \dots$}
+{$5; 6; 7; 8; \dots$}
+{$\sqrt{2}; 2; 4; 4\sqrt{2}; \dots$}
+{$15; 5; 1; \dfrac{1}{5}; \dots$}
+\loigiai{
+Xét dãy số $128; -64; 32; -16; 8; \dots$, ta có:
+\[
+\dfrac{-64}{128} = \dfrac{32}{-64} = \dfrac{-16}{32} = \dfrac{8}{-16} = -\dfrac{1}{2}.
+\]
+Do đó dãy số này là một cấp số nhân với số hạng đầu $u_1 = 128$ và công bội $q = -\dfrac{1}{2}$.
+}
+\end{ex}
+
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Cho cấp số nhân $-4; 12; -36; \ldots$. Công bội của cấp số nhân đã cho bằng
+\choice
+{$3$}
+{\True $-3$}
+{$\dfrac{1}{3}$}
+{$-\dfrac{1}{3}$}
+\loigiai{
+Công bội của cấp số nhân đã cho là
+\[
+q = \dfrac{u_2}{u_1} = \dfrac{12}{-4} = -3.
+\]
+}
+\end{ex}
+
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Dãy số nào sau đây \textbf{không phải} là cấp số nhân?
+\choice
+{\True $\dfrac{1}{2}; \dfrac{1}{4}; \dfrac{1}{6}; \dfrac{1}{8}$}
+{$16; 8; 4; 2$}
+{$1; 0; 0; 0$}
+{$1; -1; 1; -1$}
+\loigiai{
+Xét dãy số $\dfrac{1}{2}; \dfrac{1}{4}; \dfrac{1}{6}; \dfrac{1}{8}$, ta có
+\[
+\dfrac{u_2}{u_1} = \dfrac{\frac{1}{4}}{\frac{1}{2}} = \dfrac{1}{2} \ne \dfrac{2}{3} = \dfrac{\frac{1}{6}}{\frac{1}{4}} = \dfrac{u_3}{u_2}.
+\]
+Suy ra dãy số này không phải là cấp số nhân.\\
+Các dãy số còn lại lần lượt là cấp số nhân với công bội $q = \dfrac{1}{2}$, $q = 0$ và $q = -1$.
+}
+\end{ex}
+
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thị Minh Khai (Hà Tĩnh)]
+	Cho cấp số nhân $(u_n)$ có số hạng đầu $u_1 = 5$ và công bội $q = -2$. Số hạng thứ sáu của $(u_n)$ là:
+	\choice
+	{\True $u_6 = -160$}
+	{$u_6 = -320$}
+	{$u_6 = 320$}
+	{$u_6 = 160$}
+	\loigiai{
+		Số hạng thứ sáu của cấp số nhân $(u_n)$ là:
+		\[u_6 = u_1 \cdot q^5 = 5 \cdot (-2)^5 = 5 \cdot (-32) = -160.\]
+	}
+\end{ex}
+
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thị Minh Khai (TP.HCM)]
+	Cho cấp số nhân $(u_n)$ có $u_1 = 1$ và $q = 2$. Hỏi số $1024$ là số hạng thứ mấy?
+	\choice
+	{\True $11$}
+	{$9$}
+	{$10$}
+	{$8$}
+	\loigiai{
+		Số hạng tổng quát của cấp số nhân $(u_n)$ là $u_n = u_1 \cdot q^{n-1} = 1 \cdot 2^{n-1} = 2^{n-1}$.\\
+		Ta có $u_n = 1024 \Leftrightarrow 2^{n-1} = 2^{10} \Leftrightarrow n - 1 = 10 \Leftrightarrow n = 11$.\\
+		Vậy số $1024$ là số hạng thứ $11$ của cấp số nhân.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quảng Trị (Quảng Trị)]
+	Cho cấp số nhân $(u_n)$ có số hạng đầu $u_1 = \dfrac{1}{2}$ và công bội $q = 3$. Tìm $u_5$.
+	\choice
+	{\True $\dfrac{81}{2}$}
+	{$\dfrac{163}{2}$}
+	{$\dfrac{27}{2}$}
+	{$\dfrac{55}{2}$}
+	\loigiai{
+		Ta có $u_5 = u_1 \cdot q^4 = \dfrac{1}{2} \cdot 3^4 = \dfrac{81}{2}$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quế Sơn (Đà Nẵng)]
+	Trong các dãy số cho bởi công thức của số hạng tổng quát $u_n$ dưới đây, dãy số nào là một cấp số nhân?
+	\choice
+	{$u_n = n^2$}
+	{\True $u_n = 5^n$}
+	{$u_n = 3n + 1$}
+	{$u_n = \dfrac{1}{n}$}
+	\loigiai{
+		Xét dãy số $u_n = 5^n$. Với mọi $n \in \mathbb{N}^*$, ta có $\dfrac{u_{n+1}}{u_n} = \dfrac{5^{n+1}}{5^n} = 5$ (không đổi).\\
+		Vậy dãy số $u_n = 5^n$ là một cấp số nhân với số hạng đầu $u_1 = 5$ và công bội $q = 5$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Số 1 Lê Lợi (Quảng Trị)]
+	Trong các dãy số sau, dãy số nào là một cấp số nhân?
+	\choice
+	{$3; -6; 12; -24; -48; \ldots$}
+	{$2; 4; 6; 8; 10; \ldots$}
+	{$1^2; 2^2; 3^2; 4^2; 5^2; \ldots$}
+	{\True $3; -3; 3; -3; 3; \ldots$}
+	\loigiai{
+		Dãy số $3; -3; 3; -3; 3; \ldots$ là một cấp số nhân với số hạng đầu $u_1 = 3$ và công bội $q = -1$.\\
+		Các dãy số còn lại không có tỉ số hai số hạng liên tiếp không đổi (ở đáp án A, $\dfrac{-6}{3} = -2$ nhưng $\dfrac{-48}{-24} = 2$).
+	}
+\end{ex}
+
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Tây Thạnh (TP.HCM)]
+Trong các dãy số sau, dãy số nào là một cấp số nhân?
+\choice
+{$u_n = 2n + 3$}
+{$u_n = n^3$}
+{\True $u_n = 2 \cdot 3^n$}
+{$u_n = \dfrac{2}{n}$}
+\loigiai{
+Xét dãy số $u_n = 2 \cdot 3^n$, ta có $\dfrac{u_{n+1}}{u_n} = \dfrac{2 \cdot 3^{n+1}}{2 \cdot 3^n} = 3$ (không đổi với mọi $n \ge 1$).\\
+Vậy dãy số $u_n = 2 \cdot 3^n$ là một cấp số nhân với công bội $q = 3$.
+}
+\end{ex}
+
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Thanh Miện (Hải Phòng)]
+	Cho cấp số nhân $(u_n)$: $u_1 = -3$ và công bội $q = \dfrac{2}{3}$. Số hạng thứ $5$ của $(u_n)$ là:
+	\choice
+	{$u_5 = -\dfrac{27}{16}$}
+	{$u_5 = \dfrac{16}{27}$}
+	{$u_5 = \dfrac{27}{16}$}
+	{\True $u_5 = -\dfrac{16}{27}$}
+	\loigiai{
+		Ta có $u_5 = u_1 \cdot q^4 = -3 \cdot \left(\dfrac{2}{3}\right)^4 = -3 \cdot \dfrac{16}{81} = -\dfrac{16}{27}$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
+	Trong các dãy số sau, dãy số nào là cấp số nhân?
+	\choice
+	{\True $1; -1; 1; -1; 1; \ldots$}
+	{$-1; -3; -5; -7; -9; \ldots$}
+	{$-1; 2; 4; 8; 16; \ldots$}
+	{$-2; 4; 8; -16; 32$}
+	\loigiai{
+		Dãy số $1; -1; 1; -1; 1; \ldots$ là cấp số nhân có số hạng đầu $u_1 = 1$ và công bội $q = -1$ (vì tỉ số giữa hai số hạng liên tiếp luôn bằng $-1$).
+	}
+\end{ex}
+
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trường Chinh (TP.HCM)]
+	Cấp số nhân $(u_n)$ có số hạng tổng quát là $u_n = \dfrac{3}{5} \cdot 2^{n-1}$, $n \in \mathbb{N}^*$. Số hạng đầu tiên và công bội của cấp số nhân đó là
+	\choice
+	{$u_1 = \dfrac{6}{5}, q = 2$}
+	{$u_1 = \dfrac{3}{5}, q = -2$}
+	{\True $u_1 = \dfrac{3}{5}, q = 2$}
+	{$u_1 = \dfrac{6}{5}, q = -2$}
+	\loigiai{
+		Với $u_n = \dfrac{3}{5} \cdot 2^{n-1}$, ta có số hạng đầu tiên $u_1 = \dfrac{3}{5} \cdot 2^{1-1} = \dfrac{3}{5}$ và công bội $q = \dfrac{u_{n+1}}{u_n} = 2$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
+	Cho cấp số nhân có số hạng $u_1 = 1$, $u_2 = 3$. Công bội của cấp số nhân là
+	\choice
+	{$q = 2$}
+	{\True $q = 3$}
+	{$q = \dfrac{1}{3}$}
+	{$q = -3$}
+	\loigiai{
+		Công bội của cấp số nhân là $q = \dfrac{u_2}{u_1} = \dfrac{3}{1} = 3$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	Cho cấp số nhân $(u_n)$ có số hạng đầu $u_1 = -2$ và công bội $q = \dfrac{1}{2}$. Tính số hạng $u_{10}$ của cấp số nhân.
+	\choice
+	{\True $-\dfrac{1}{256}$}
+	{$\dfrac{1}{512}$}
+	{$\dfrac{1}{256}$}
+	{$-\dfrac{1}{512}$}
+	\loigiai{
+		Áp dụng công thức số hạng tổng quát của cấp số nhân $u_n = u_1 \cdot q^{n-1}$, ta có:
+		$$u_{10} = u_1 \cdot q^9 = (-2) \cdot \left(\dfrac{1}{2}\right)^9 = -\dfrac{2}{512} = -\dfrac{1}{256}.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	Cho cấp số nhân $(u_n)$ có $u_1 = 2$, $u_2 = 8$. Công bội $q$ bằng
+	\choice
+	{$6$}
+	{$-4$}
+	{$\dfrac{1}{4}$}
+	{\True $4$}
+	\loigiai{
+		Công bội của cấp số nhân là $q = \dfrac{u_2}{u_1} = \dfrac{8}{2} = 4$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Marie Curie (TP.HCM)]
+	Cho cấp số nhân $(u_n)$ có $u_1 = 3$ và công bội $q = -2$. Số hạng $u_5$ bằng
+	\choice
+	{\True $48$}
+	{$-96$}
+	{$96$}
+	{$-48$}
+	\loigiai{
+		Ta có $u_5 = u_1 q^4 = 3 \cdot (-2)^4 = 3 \cdot 16 = 48$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Cho cấp số nhân $(u_n)$ có số hạng đầu $u_1 = 3$ và công bội $q = \dfrac{1}{3}$. Tìm số hạng thứ $4$.
+\choice
+{$1$}
+{$\dfrac{1}{27}$}
+{$\dfrac{1}{3}$}
+{\True $\dfrac{1}{9}$}
+\loigiai{
+Ta có $u_4 = u_1\cdot q^3 = 3\cdot \left(\dfrac{1}{3}\right)^3 = \dfrac{1}{9}$.
+}
+\end{ex}
+
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Trong các dãy số sau, dãy số nào là cấp số nhân?
+\choice
+{\True $u_n = 4\cdot 2^n$}
+{$u_n = 3n^2+1$}
+{$u_n = 5n-2$}
+{$u_n = n^3$}
+\loigiai{
+Xét dãy số $u_n = 4\cdot 2^n$, với mọi $n \in \mathbb{N}^*$ ta có
+\[\dfrac{u_{n+1}}{u_n} = \dfrac{4\cdot 2^{n+1}}{4\cdot 2^n} = 2.\]
+Vậy dãy số $u_n = 4\cdot 2^n$ là một cấp số nhân với công bội $q = 2$.
+}
+\end{ex}
+
+\begin{ex}%[1D2H3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trung học Thực hành ĐHSP (TP.HCM)]
+Tìm số hạng đầu $u_1$ và công bội $q$ của cấp số nhân $(u_n)$, biết $\heva{&u_6 = 192 \\ &u_7 = 384.}$
+\choice
+{$\heva{&u_1 = 5 \\ &q = 2}$}
+{\True $\heva{&u_1 = 6 \\ &q = 2}$}
+{$\heva{&u_1 = 6 \\ &q = 3}$}
+{$\heva{&u_1 = 5 \\ &q = 3}$}
+\loigiai{
+Ta có công bội $q = \dfrac{u_7}{u_6} = \dfrac{384}{192} = 2$.\\
+Lại có $u_6 = u_1 \cdot q^5 \Leftrightarrow 192 = u_1 \cdot 2^5 \Leftrightarrow u_1 = \dfrac{192}{32} = 6$.
+}
+\end{ex}
+
+\begin{ex}%[1D2H3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trung học Thực hành Sài Gòn (TP.HCM)]
+Có bao nhiêu giá trị nguyên của $x$ để $2x - 1$; $x$; $2x + 1$ theo thứ tự lập thành một cấp số nhân?
+\choice
+{$2$}
+{$1$}
+{\True $0$}
+{$3$}
+\loigiai{
+Ba số $2x - 1$; $x$; $2x + 1$ theo thứ tự lập thành một cấp số nhân khi và chỉ khi:
+$$x^2 = (2x - 1)(2x + 1) \Leftrightarrow x^2 = 4x^2 - 1 \Leftrightarrow 3x^2 = 1 \Leftrightarrow x = \pm \dfrac{1}{\sqrt{3}}.$$
+Vì $\pm \dfrac{1}{\sqrt{3}} \notin \mathbb{Z}$ nên không có giá trị nguyên nào của $x$ thỏa mãn yêu cầu bài toán.
+}
+\end{ex}
+
+\begin{ex}%[1D2H3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Hồng Phong 1 (Đắk Lắk)]
+Cho cấp số nhân $(u_n)$, biết $u_1 = 1$, $q = 2$. Hỏi số $1024$ là số hạng thứ mấy?
+\choice
+{Số hạng thứ $9$}
+{Số hạng thứ $8$}
+{Số hạng thứ $10$}
+{\True Số hạng thứ $11$}
+\loigiai{
+Số hạng tổng quát của cấp số nhân là $u_n = u_1 \cdot q^{n-1} = 1\cdot 2^{n-1} = 2^{n-1}$.\\
+Ta có $u_n = 1024 \Leftrightarrow 2^{n-1} = 2^{10} \Leftrightarrow n-1 = 10 \Leftrightarrow n = 11$.\\
+Vậy $1024$ là số hạng thứ $11$.
+}
+\end{ex}
+
+\begin{ex}%[1D2H3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]
+	Cho cấp số nhân $(u_n)$ thỏa mãn $\begin{cases} u_{20} = 8u_{17} \\ u_1 + u_5 = 272 \end{cases}$. Chọn khẳng định đúng?
+	\choice
+	{$q = -2$}
+	{$q = -4$}
+	{$q = 4$}
+	{\True $q = 2$}
+	\loigiai{
+		Gọi $q$ là công bội của cấp số nhân $(u_n)$. Vì $u_1 + u_5 = 272 \ne 0$ nên $u_1 \ne 0$ và $q \ne 0$.\\
+		Ta có $u_{20} = 8u_{17} \Leftrightarrow u_1 q^{19} = 8u_1 q^{16} \Leftrightarrow q^3 = 8 \Leftrightarrow q = 2$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2H3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Ngô Gia Tự 1 (Đắk Lắk)]
+Cho cấp số nhân $(u_n)$ với $u_1 = -9$, $u_4 = \dfrac{1}{3}$. Công bội của cấp số nhân đã cho bằng
+\choice
+{\True $-\dfrac{1}{3}$}
+{$3$}
+{$\dfrac{1}{3}$}
+{$-3$}
+\loigiai{
+Gọi $q$ là công bội của cấp số nhân $(u_n)$. Ta có:
+\[
+u_4 = u_1 q^3 \Leftrightarrow \dfrac{1}{3} = -9 q^3 \Leftrightarrow q^3 = -\dfrac{1}{27} \Leftrightarrow q = -\dfrac{1}{3}.
+\]
+}
+\end{ex}
+
+\begin{ex}%[1D2H3-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	Cho cấp số nhân $(u_n)$ có $u_1 = 3$ và $q = -2$. Số $768$ là số hạng thứ mấy của cấp số nhân đã cho?
+	\choice
+	{\True Số hạng thứ $9$}
+	{Số hạng thứ $7$}
+	{Số hạng thứ $10$}
+	{Số hạng thứ $8$}
+	\loigiai{
+		Ta có $u_n = u_1 q^{n-1} = 3\cdot(-2)^{n-1}$.\\
+		Theo đề bài: $u_n = 768 \Leftrightarrow 3\cdot(-2)^{n-1} = 768 \Leftrightarrow (-2)^{n-1} = 256 = (-2)^8 \Leftrightarrow n - 1 = 8 \Leftrightarrow n = 9$.\\
+		Vậy $768$ là số hạng thứ $9$ của cấp số nhân đã cho.
+	}
+\end{ex}
+
+\begin{ex}%[1D2H3-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Việt Đức (Hà Nội)]
+	Cho cấp số nhân hữu hạn $(u_n)$ với $n \ge 1$, có $u_1 = 2$ và công bội $q = 3$. Biết rằng $1458$ là số hạng chính giữa. Cấp số nhân đã cho có bao nhiêu số hạng?
+	\choice
+	{$7$ số hạng}
+	{\True $13$ số hạng}
+	{$10$ số hạng}
+	{$9$ số hạng}
+	\loigiai{
+		Ta có $u_k = u_1 \cdot q^{k-1} = 2 \cdot 3^{k-1}$.\\
+		Từ $2 \cdot 3^{k-1} = 1458$ suy ra $3^{k-1} = 729 = 3^6$, do đó $k = 7$.\\
+		Vì số hạng chính giữa là $u_7$ nên cấp số nhân đã cho có $2 \cdot 7 - 1 = 13$ số hạng.
+	}
+\end{ex}
+
+\begin{ex}%[1D2H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thị Minh Khai (Hà Tĩnh)]
+	Cho cấp số nhân $(u_n)$ có $u_1 = -3$ và $q = -2$. Tổng $10$ số hạng đầu tiên của cấp số nhân đã cho là:
+	\choice
+	{$S_{10} = -511$}
+	{\True $S_{10} = 1023$}
+	{$S_{10} = -1025$}
+	{$S_{10} = 1025$}
+	\loigiai{
+		Tổng $10$ số hạng đầu tiên của cấp số nhân $(u_n)$ là:
+		\[S_{10} = u_1 \cdot \dfrac{1 - q^{10}}{1 - q} = (-3) \cdot \dfrac{1 - (-2)^{10}}{1 - (-2)} = (-3) \cdot \dfrac{1 - 1024}{3} = 1023.\]
+	}
+\end{ex}
+
+\begin{ex}%[1D2H3-3][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	Người ta thiết kế một cái tháp gồm $11$ tầng. Diện tích bề mặt trên của mỗi tầng bằng nửa diện tích của mặt trên của tầng ngay bên dưới và diện tích mặt trên của tầng $1$ bằng nửa diện tích của đế tháp (có diện tích là $12288\,\text{m}^2$). Tính diện tích mặt trên cùng.
+	\choice
+	{\True $6\,\text{m}^2$}
+	{$8\,\text{m}^2$}
+	{$12\,\text{m}^2$}
+	{$10\,\text{m}^2$}
+	\loigiai{
+		Gọi $u_n$ là diện tích bề mặt trên của tầng thứ $n$ ($1 \le n \le 11$).\\
+		Theo đề bài, dãy số $(u_n)$ là một cấp số nhân có số hạng đầu $u_1 = \dfrac{1}{2} \cdot 12288 = 6144$ và công bội $q = \dfrac{1}{2}$.\\
+		Diện tích mặt trên cùng (tầng thứ $11$) là:
+		$$u_{11} = u_1 \cdot q^{10} = 6144 \cdot \left(\dfrac{1}{2}\right)^{10} = \dfrac{6144}{1024} = 6\,(\text{m}^2).$$
+	}
+\end{ex}
+
+\begin{ex}%[1D2H3-3][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Một du khách vào trường đua ngựa đặt cược, lần đầu đặt $20000$ đồng, mỗi lần sau tiền đặt gấp đôi tiền đặt cược lần trước. Người đó thua $9$ lần liên tiếp và thắng ở lần thứ $10$. Hỏi du khách trên thắng hay thua bao nhiêu?
+\choice
+{Thua $20000$ đồng}
+{\True Thắng $20000$ đồng}
+{Thua $40000$ đồng}
+{Hòa vốn}
+\loigiai{
+Số tiền đặt cược mỗi lần lập thành một cấp số nhân có số hạng đầu $u_1 = 20000$ và công bội $q = 2$.\\
+Tổng số tiền người đó thua trong $9$ lần đầu là
+\[S_9 = \dfrac{u_1\left(2^9-1\right)}{2-1} = 20000\left(2^9-1\right)\text{ (đồng)}.\]
+Số tiền người đó thắng ở lần thứ $10$ là $u_{10} = u_1\cdot 2^9 = 20000\cdot 2^9$ (đồng).\\
+Ta có $u_{10} - S_9 = 20000\cdot 2^9 - 20000\left(2^9-1\right) = 20000$ (đồng).\\
+Vậy du khách trên thắng $20000$ đồng.
+}
+\end{ex}
+
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (9 câu) ----------
+\begin{ex}%[1D2H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
+	Cho cấp số nhân $(u_n)$ có tổng $n$ số hạng đầu tiên là $S_n = 5^n - 1$ với $n = 1, 2, \ldots$
+	\choiceTF
+	{Công bội của cấp số nhân đã cho là $q = 6$.}
+	{\True Số hạng đầu của cấp số nhân đã cho là $u_1 = 4$.}
+	{\True Tổng $5$ số hạng đầu của cấp số nhân là $3124$.}
+	{Số hạng thứ $5$ của cấp số nhân là $2600$.}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Sai.} Ta có $u_1 = S_1 = 5^1 - 1 = 4$ và $S_2 = 5^2 - 1 = 24$, suy ra $u_2 = S_2 - S_1 = 24 - 4 = 20$.\\
+			Do đó công bội của cấp số nhân là $q = \dfrac{u_2}{u_1} = \dfrac{20}{4} = 5 \ne 6$.
+			\itemch \textbf{Đúng.} $u_1 = S_1 = 5^1 - 1 = 4$.
+			\itemch \textbf{Đúng.} Tổng $5$ số hạng đầu là $S_5 = 5^5 - 1 = 3125 - 1 = 3124$.
+			\itemch \textbf{Sai.} Số hạng thứ $5$ là $u_5 = u_1 \cdot q^4 = 4 \cdot 5^4 = 4 \cdot 625 = 2500 \ne 2600$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[1D2H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Chiểu (TP.HCM)]
+	Cho cấp số nhân $(u_n)$, biết $u_1 + u_3 = 5$; $u_2 + u_4 = 15$.
+	\choiceTF
+	{Số hạng $u_1 = 2$}
+	{\True Số hạng $u_4 = \dfrac{27}{2}$}
+	{Số $\dfrac{729}{2}$ là số hạng thứ $8$ của cấp số nhân $(u_n)$}
+	{\True Tổng mười số hạng đầu của cấp số nhân là: $14762$}
+	\loigiai{
+		Gọi $q$ là công bội của cấp số nhân $(u_n)$. Theo đề bài ta có hệ phương trình
+		$$\begin{cases} u_1 + u_3 = 5 \\ u_2 + u_4 = 15 \end{cases} \Leftrightarrow \begin{cases} u_1(1 + q^2) = 5 \\ u_1 q(1 + q^2) = 15. \end{cases}$$
+		Chia vế theo vế phương trình thứ hai cho phương trình thứ nhất, ta được $q = \dfrac{15}{5} = 3$.\\
+		Thay $q = 3$ vào phương trình đầu: $u_1(1 + 3^2) = 5 \Leftrightarrow 10u_1 = 5 \Leftrightarrow u_1 = \dfrac{1}{2}$.
+		\begin{itemchoice}
+			\itemch \textbf{Sai.} Số hạng đầu là $u_1 = \dfrac{1}{2} \ne 2$.
+			\itemch \textbf{Đúng.} Ta có $u_4 = u_1 q^3 = \dfrac{1}{2}\cdot 3^3 = \dfrac{27}{2}$.
+			\itemch \textbf{Sai.} Xét $u_n = \dfrac{729}{2} \Leftrightarrow \dfrac{1}{2}\cdot 3^{n-1} = \dfrac{729}{2} \Leftrightarrow 3^{n-1} = 729 = 3^6 \Leftrightarrow n - 1 = 6 \Leftrightarrow n = 7$. Vậy $\dfrac{729}{2}$ là số hạng thứ $7$ của cấp số nhân.
+			\itemch \textbf{Đúng.} Tổng $10$ số hạng đầu của cấp số nhân là
+			$$S_{10} = u_1 \cdot \dfrac{q^{10} - 1}{q - 1} = \dfrac{1}{2} \cdot \dfrac{3^{10} - 1}{3 - 1} = \dfrac{59049 - 1}{4} = 14762.$$
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[1D2H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Hồng Phong 1 (Đắk Lắk)]
+Cho cấp số nhân $(u_n)$ có $u_1 = -3$ và $q = -2$.
+\choiceTF
+{\True Số hạng tổng quát của cấp số nhân đã cho là $u_n = -3\cdot (-2)^{n-1}$}
+{\True Tổng $10$ số hạng đầu tiên của cấp số nhân đã cho $S_{10} = 1023$}
+{\True Số hạng thứ $2$ của cấp số nhân đã cho là $u_2 = 6$}
+{Số $192$ là số hạng thứ $7$}
+\loigiai{
+\begin{itemchoice}
+\itemch Đúng. Số hạng tổng quát của cấp số nhân là $u_n = u_1 \cdot q^{n-1} = -3\cdot (-2)^{n-1}$.
+\itemch Đúng. Ta có $S_{10} = u_1 \cdot \dfrac{1-q^{10}}{1-q} = -3 \cdot \dfrac{1-(-2)^{10}}{1-(-2)} = -3 \cdot \dfrac{1-1024}{3} = 1023$.
+\itemch Đúng. Ta có $u_2 = u_1 \cdot q = (-3)\cdot (-2) = 6$.
+\itemch Sai. Số hạng thứ $7$ là $u_7 = -3\cdot (-2)^6 = -3\cdot 64 = -192 \ne 192$.
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[1D2H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Marie Curie (TP.HCM)]
+Cho cấp số nhân $(u_n)$ có $u_1 = 3$, công bội $q = -2$ và số hạng cuối là $192$.
+\choiceTF
+{\True Số hạng thứ hai $u_2 = -6$}
+{$(u_n)$ là dãy số giảm}
+{Cấp số nhân có $6$ số hạng}
+{\True Tổng các số hạng là $S_n = 129$}
+\loigiai{
+\begin{itemchoice}
+\itemch \textbf{Đúng.} Ta có $u_2 = u_1 \cdot q = 3 \cdot (-2) = -6$.
+\itemch \textbf{Sai.} Ta có $u_1 = 3$, $u_2 = -6$, $u_3 = 12$, nên $u_2 < u_3$. Vì các số hạng đan dấu nên $(u_n)$ không phải là dãy số giảm.
+\itemch \textbf{Sai.} Số hạng tổng quát là $u_n = u_1 \cdot q^{n-1} = 3 \cdot (-2)^{n-1}$.\\
+Theo đề bài, $u_n = 192 \Leftrightarrow 3 \cdot (-2)^{n-1} = 192 \Leftrightarrow (-2)^{n-1} = 64 = (-2)^6 \Leftrightarrow n - 1 = 6 \Leftrightarrow n = 7$.\\
+Vậy cấp số nhân có $7$ số hạng.
+\itemch \textbf{Đúng.} Tổng $7$ số hạng của cấp số nhân là:
+\[
+S_7 = u_1 \cdot \dfrac{1 - q^7}{1 - q} = 3 \cdot \dfrac{1 - (-2)^7}{1 - (-2)} = 3 \cdot \dfrac{1 - (-128)}{3} = 129.
+\]
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[1D2H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thái Bình (TP.HCM)]
+Cho cấp số nhân $(u_n)$ có $u_3 = 18$ và $u_6 = 486$. Các mệnh đề sau đúng hay sai?
+\choiceTF
+{\True Công bội của cấp số nhân là $q = 3$}
+{\True Tổng $5$ số hạng đầu tiên của cấp số nhân là $S_5 = 242$}
+{Số hạng đầu của cấp số nhân là $u_1 = -2$}
+{Số hạng thứ $5$ của cấp số nhân là $u_5 = 54$}
+\loigiai{
+Gọi $u_1$ là số hạng đầu và $q$ là công bội của cấp số nhân $(u_n)$. Ta có:
+$$\begin{cases} u_3 = 18 \\ u_6 = 486 \end{cases} \Leftrightarrow \begin{cases} u_1 q^2 = 18 \\ u_1 q^5 = 486 \end{cases} \Leftrightarrow \begin{cases} q^3 = 27 \\ u_1 q^2 = 18 \end{cases} \Leftrightarrow \begin{cases} q = 3 \\ u_1 = 2. \end{cases}$$
+\begin{itemchoice}
+	\itemch Đúng. Công bội của cấp số nhân là $q = 3$.
+	\itemch Đúng. Tổng $5$ số hạng đầu tiên là $S_5 = u_1 \cdot \dfrac{q^5 - 1}{q - 1} = 2 \cdot \dfrac{3^5 - 1}{3 - 1} = 242$.
+	\itemch Sai. Số hạng đầu của cấp số nhân là $u_1 = 2 \ne -2$.
+	\itemch Sai. Số hạng thứ $5$ của cấp số nhân là $u_5 = u_1 q^4 = 2 \cdot 3^4 = 162 \ne 54$.
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[1D2H3-2][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Việt Đức (Hà Nội)]
+	Cho dãy số $(u_n)$ với $u_n = 2^n + 2n + 1$, $\forall n \ge 1$. Xét hai dãy số: dãy số $(a_n)$ cho bởi công thức $a_n = u_n - 2^n$, $\forall n \ge 1$; dãy số $(b_n)$ cho bởi công thức $b_n = u_n - (2n + 1)$, $\forall n \ge 1$.
+	\choiceTF
+	{\True Dãy số $(u_n)$ là dãy tăng}
+	{\True Dãy số $(a_n)$ là một cấp số cộng có công sai $d = 2$}
+	{Dãy số $(b_n)$ là một cấp số nhân có số hạng đầu $b_1 = 6$}
+	{Đặt $S_n = u_1 + u_2 + \dots + u_n$, $\forall n \ge 1$. Với $n \ge 18$ thì $S_n > 2\,000\,000$}
+	\loigiai{
+		Từ giả thiết ta có $a_n = 2n + 1$ và $b_n = 2^n$ với mọi $n \ge 1$.
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} Xét hiệu $u_{n+1} - u_n = \left(2^{n+1} + 2(n+1) + 1\right) - \left(2^n + 2n + 1\right) = 2^n + 2 > 0$ với mọi $n \ge 1$, nên $(u_n)$ là dãy số tăng.
+			\itemch \textbf{Đúng.} Ta có $a_{n+1} - a_n = 2(n+1) + 1 - (2n + 1) = 2$ với mọi $n \ge 1$, nên $(a_n)$ là một cấp số cộng có công sai $d = 2$.
+			\itemch \textbf{Sai.} Ta có $\dfrac{b_{n+1}}{b_n} = \dfrac{2^{n+1}}{2^n} = 2$, nên $(b_n)$ là một cấp số nhân có công bội $q = 2$ và số hạng đầu $b_1 = 2^1 = 2 \ne 6$.
+			\itemch \textbf{Sai.} Ta có
+			\[S_n = (b_1 + b_2 + \dots + b_n) + (a_1 + a_2 + \dots + a_n) = \dfrac{2(1 - 2^n)}{1 - 2} + \dfrac{n(3 + 2n + 1)}{2} = 2^{n+1} - 2 + n^2 + 2n.\]
+			Với $n = 18$, ta có $S_{18} = 2^{19} - 2 + 18^2 + 2 \cdot 18 = 524\,288 - 2 + 324 + 36 = 524\,646 < 2\,000\,000$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[1D2V3-3][Nguồn: Đề HK1 Toán 11 2025-2026 - Sở GD&ĐT Hưng Yên]
+	Một công ty lập quỹ từ thiện trong hai giai đoạn:\\
+	Giai đoạn 1 ($6$ tháng đầu): Tháng đầu số tiền đưa vào quỹ $20$ triệu đồng, mỗi tháng sau số tiền đưa vào quỹ tăng đều $2$ triệu đồng so với tháng liền trước.\\
+	Giai đoạn 2 (từ tháng thứ $7$ trở đi): Mỗi tháng số tiền đưa vào quỹ tăng $10\%$ so với tháng liền trước.
+	\choiceTF
+	{\True Số tiền hàng tháng đưa vào quỹ ở $6$ tháng đầu là một cấp số cộng}
+	{\True Số tiền đưa vào quỹ ở tháng thứ $6$ là $30$ triệu đồng}
+	{Tổng số tiền đưa vào quỹ của $7$ tháng đầu là $193$ triệu đồng}
+	{Tồn tại số nguyên dương $n$ với $9 \le n \le 36$ để tổng số tiền đưa vào quỹ của $n$ tháng đầu lớn hơn $12$ lần số tiền đưa vào quỹ ở tháng thứ $n - 1$}
+	\loigiai{
+		Gọi $u_k$ (triệu đồng) là số tiền đưa vào quỹ ở tháng thứ $k$ ($k \in \mathbb{N}^*$).
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} Trong $6$ tháng đầu, $u_1 = 20$ và $u_{k+1} = u_k + 2$ với $1 \le k \le 5$, nên đây là một cấp số cộng với công sai $d = 2$.
+			\itemch \textbf{Đúng.} Số tiền đưa vào quỹ ở tháng thứ $6$ là $u_6 = u_1 + 5d = 20 + 5 \cdot 2 = 30$ (triệu đồng).
+			\itemch \textbf{Sai.} Tổng số tiền đưa vào quỹ trong $6$ tháng đầu là:
+			$$S_6 = \dfrac{6(u_1 + u_6)}{2} = \dfrac{6(20 + 30)}{2} = 150 \text{ (triệu đồng)}.$$
+			Số tiền đưa vào quỹ ở tháng thứ $7$ là $u_7 = u_6 \cdot (1 + 10\%) = 30 \cdot 1{,}1 = 33$ (triệu đồng).\\
+			Vậy tổng số tiền của $7$ tháng đầu là $S_7 = S_6 + u_7 = 150 + 33 = 183$ (triệu đồng) $\ne 193$ triệu đồng.
+			\itemch \textbf{Sai.} Kể từ tháng thứ $6$ trở đi, dãy $u_6, u_7, \dots, u_n$ là một cấp số nhân với $u_6 = 30$ và công bội $q = 1{,}1$. Do đó $u_k = 30 \cdot 1{,}1^{k-6}$ với mọi $k \ge 6$.\\
+			Với $n \ge 9$, ta có $S_5 = \dfrac{5(u_1 + u_5)}{2} = \dfrac{5(20 + 28)}{2} = 120$, suy ra tổng $n$ tháng đầu là:
+			$$S_n = S_5 + (u_6 + u_7 + \dots + u_n) = 120 + 30 \cdot \dfrac{1{,}1^{n-5} - 1}{1{,}1 - 1} = 300 \cdot 1{,}1^{n-5} - 180.$$
+			Số tiền ở tháng thứ $n - 1$ là $u_{n-1} = 30 \cdot 1{,}1^{n-7}$.\\
+			Điều kiện $S_n > 12 u_{n-1}$ tương đương với:
+			\begin{align*}
+				300 \cdot 1{,}1^{n-5} - 180 &> 12 \cdot 30 \cdot 1{,}1^{n-7} \\
+				\Leftrightarrow 10 \cdot 1{,}1^2 \cdot 1{,}1^{n-7} - 12 \cdot 1{,}1^{n-7} &> 6 \\
+				\Leftrightarrow 0{,}1 \cdot 1{,}1^{n-7} &> 6 \Leftrightarrow 1{,}1^{n-7} > 60.
+			\end{align*}
+			Vì $1{,}1^{29} \approx 15{,}86 < 60$ nên với mọi $9 \le n \le 36$ (tức $2 \le n - 7 \le 29$) ta đều có $1{,}1^{n-7} \le 1{,}1^{29} < 60$. Do đó không tồn tại số nguyên dương $n \in [9; 36]$ thỏa mãn yêu cầu.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[1D2V3-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Du (TP.HCM)]
+	Do nhu cầu đi lại của gia đình, anh Bình quyết định thực hiện tích góp tiền để mua một chiếc ôtô trị giá $2452$ triệu đồng.
+	\begin{itemize}
+		\item \textbf{Đợt thứ nhất:} Anh Bình đã tích góp theo nguyên tắc tháng sau tích góp nhiều hơn tháng ngay trước đó số tiền là $3$ triệu đồng và cứ như thế đến tháng thứ $8$ anh phải góp $24$ triệu đồng. Đến hết đợt thứ nhất anh Bình có tất cả $408$ triệu đồng.
+		\item \textbf{Đợt thứ hai kế tiếp:} Do muốn rút ngắn thời gian mua xe thì số tiền còn lại anh tiếp tục tích góp với tháng đầu là $4$ triệu đồng và mỗi tháng tiếp theo số tiền gấp đôi tháng kề trước nó.
+	\end{itemize}
+	\choiceTF
+	{\True Đợt thứ nhất anh Bình tích lũy tiền theo dãy số với cấp số cộng có công sai là $3$ triệu và $u_1 = 3$ triệu}
+	{\True Đợt thứ hai anh Bình tích lũy tiền theo dãy số với cấp số nhân có công bội là $q = 2$ và $u_1 = 4$ triệu}
+	{Anh Bình tích lũy tiền hết đợt thứ nhất trong $14$ tháng}
+	{\True Thời gian tối thiểu để anh Bình tích góp đủ tiền mua xe là $25$ tháng}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} Số tiền tích góp mỗi tháng ở đợt thứ nhất lập thành cấp số cộng $(u_n)$ với công sai $d = 3$ (triệu đồng). Ta có
+			$$u_8 = 24 \Leftrightarrow u_1 + 7d = 24 \Leftrightarrow u_1 + 21 = 24 \Leftrightarrow u_1 = 3 \text{ (triệu đồng)}.$$
+			\itemch \textbf{Đúng.} Số tiền tích góp mỗi tháng ở đợt thứ hai lập thành cấp số nhân với số hạng đầu bằng $4$ (triệu đồng) và công bội $q = 2$.
+			\itemch \textbf{Sai.} Gọi $n$ ($n \in \mathbb{N}^*$) là số tháng tích góp ở đợt thứ nhất. Ta có
+			$$S_n = \dfrac{n}{2}\left[2u_1 + (n - 1)d\right] = \dfrac{n}{2}\left(6 + 3n - 3\right) = \dfrac{3n(n + 1)}{2} = 408 \Leftrightarrow n(n + 1) = 272 \Leftrightarrow n = 16.$$
+			Vậy đợt thứ nhất kéo dài $16$ tháng, không phải $14$ tháng.
+			\itemch \textbf{Đúng.} Số tiền còn lại cần tích góp ở đợt thứ hai là $2452 - 408 = 2044$ (triệu đồng).\\
+			Tổng số tiền tích góp được sau $k$ tháng ở đợt thứ hai là
+			$$T_k = 4 \cdot \dfrac{2^k - 1}{2 - 1} = 4(2^k - 1).$$
+			Để đủ tiền mua xe, cần $4(2^k - 1) \ge 2044 \Leftrightarrow 2^k - 1 \ge 511 \Leftrightarrow 2^k \ge 512 = 2^9 \Leftrightarrow k \ge 9$.\\
+			Vậy thời gian tối thiểu để anh Bình tích góp đủ tiền mua xe là $16 + 9 = 25$ tháng.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[1D2V3-3][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Trong chiến dịch gây quỹ trồng rừng phủ xanh đồi trọc kéo dài $8$ tháng, hai doanh nghiệp A và B cam kết tài trợ kinh phí hằng tháng theo hai phương án như sau:
+\begin{itemize}
+	\item Doanh nghiệp A tài trợ tháng đầu tiên $15$ triệu đồng; mỗi tháng tiếp theo tài trợ tăng thêm $2{,}5$ triệu đồng so với tháng liền trước.
+	\item Doanh nghiệp B tài trợ tháng đầu tiên $8$ triệu đồng; mỗi tháng tiếp theo số tiền tài trợ tăng thêm $20\%$ so với số tiền của tháng liền trước.
+\end{itemize}
+\choiceTF
+{\True Số tiền doanh nghiệp B tài trợ hằng tháng lập thành một cấp số nhân với số hạng đầu $v_1 = 8$ và công bội $q = 1{,}2$}
+{\True Sau $8$ tháng, tổng số tiền doanh nghiệp A tài trợ nhiều hơn tổng số tiền doanh nghiệp B tài trợ (làm tròn kết quả đến hàng phần chục) là $58{,}0$ triệu đồng}
+{\True Số tiền doanh nghiệp B tài trợ ở tháng thứ $4$ là $13{,}824$ triệu đồng}
+{Vào tháng thứ $6$, số tiền doanh nghiệp A tài trợ là $30$ triệu đồng}
+\loigiai{
+Gọi $u_n$, $v_n$ (triệu đồng) lần lượt là số tiền doanh nghiệp A và doanh nghiệp B tài trợ ở tháng thứ $n$ ($1 \le n \le 8$).\\
+Ta có $u_{n+1} = u_n + 2{,}5$ nên $(u_n)$ là cấp số cộng với $u_1 = 15$, $d = 2{,}5$.
+\begin{itemchoice}
+	\itemch \textbf{Đúng.} Ta có $v_{n+1} = v_n + 20\% v_n = 1{,}2 v_n$ nên $(v_n)$ là cấp số nhân với $v_1 = 8$ và công bội $q = 1{,}2$.
+	\itemch \textbf{Đúng.} Tổng số tiền doanh nghiệp A tài trợ sau $8$ tháng là
+	\[S_8 = \dfrac{8(2u_1 + 7d)}{2} = 4(30 + 17{,}5) = 190\text{ (triệu đồng)}.\]
+	Tổng số tiền doanh nghiệp B tài trợ sau $8$ tháng là
+	\[T_8 = \dfrac{v_1\left(q^8-1\right)}{q-1} = \dfrac{8\left(1{,}2^8-1\right)}{0{,}2} = 40\left(1{,}2^8-1\right) = 131{,}9926784\text{ (triệu đồng)}.\]
+	Hiệu số tiền tài trợ là $S_8 - T_8 = 190 - 131{,}9926784 = 58{,}0073216 \approx 58{,}0$ (triệu đồng).
+	\itemch \textbf{Đúng.} Ta có $v_4 = v_1 q^3 = 8\cdot 1{,}2^3 = 13{,}824$ (triệu đồng).
+	\itemch \textbf{Sai.} Ta có $u_6 = u_1 + 5d = 15 + 5\cdot 2{,}5 = 27{,}5 \ne 30$ (triệu đồng).
+\end{itemchoice}
+}
+\end{ex}
+
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (10 câu) ----------
+\begin{ex}%[1D2H3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
+Cho cấp số nhân $(u_n)$ với $\heva{&u_1 = 3 \\ &u_{n+1} = 5u_n},\; \forall n \in \mathbb{N}^*$. Số $29296875$ là số hạng thứ mấy của cấp số nhân $(u_n)$?
+\shortans{11}
+\loigiai{
+Cấp số nhân $(u_n)$ có số hạng đầu $u_1 = 3$ và công bội $q = 5$.\\
+Số hạng tổng quát là $u_n = u_1 \cdot q^{n-1} = 3 \cdot 5^{n-1}$.\\
+Ta có:
+\[3 \cdot 5^{n-1} = 29296875 \Leftrightarrow 5^{n-1} = 9765625 \Leftrightarrow 5^{n-1} = 5^{10} \Leftrightarrow n - 1 = 10 \Leftrightarrow n = 11.\]
+Vậy $29296875$ là số hạng thứ $11$ của cấp số nhân $(u_n)$.
+}
+\end{ex}
+
+\begin{ex}%[1D2H3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Hồng Phong 1 (Đắk Lắk)]
+Cho cấp số nhân $(u_n)$ xác định bởi $\begin{cases} u_1 = 3 \\ u_{n+1} = -2u_n,\; \forall n\in\mathbb{N}^* \end{cases}$. Số $3072$ là số hạng thứ mấy của cấp số nhân này?
+\shortans{11}
+\loigiai{
+Cấp số nhân $(u_n)$ có số hạng đầu $u_1 = 3$ và công bội $q = -2$.\\
+Số hạng tổng quát là $u_n = 3\cdot (-2)^{n-1}$.\\
+Ta có:
+$$u_n = 3072 \Leftrightarrow 3\cdot (-2)^{n-1} = 3072 \Leftrightarrow (-2)^{n-1} = 1024 = (-2)^{10} \Leftrightarrow n - 1 = 10 \Leftrightarrow n = 11.$$
+Vậy số $3072$ là số hạng thứ $11$ của cấp số nhân.
+}
+\end{ex}
+
+\begin{ex}%[1D2H3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thị Minh Khai (Hà Tĩnh)]
+	Cho cấp số nhân $(u_n)$ có công bội $q > 0$ thỏa mãn: $\begin{cases} u_1 + u_4 = 11 \\ u_3 + u_6 = 99 \end{cases}$. Giá trị của $q$ bằng bao nhiêu?
+	\shortans{3}
+	\loigiai{
+		Ta có:
+		\[\begin{cases} u_1 + u_4 = 11 \\ u_3 + u_6 = 99 \end{cases} \Leftrightarrow \begin{cases} u_1(1 + q^3) = 11 \\ u_1 q^2 (1 + q^3) = 99 \end{cases}.\]
+		Chia vế theo vế hai phương trình (do $u_1(1 + q^3) = 11 \ne 0$), ta được:
+		\[q^2 = \dfrac{99}{11} = 9.\]
+		Vì $q > 0$ nên $q = 3$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2H3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Phú Lộc (Huế)]
+	Cho cấp số nhân $(u_n)$ có $u_1 = 2$, công bội $q = 3$. Tính $u_5$.
+	\shortans{162}
+	\loigiai{
+		Ta có $u_5 = u_1 \cdot q^4 = 2 \cdot 3^4 = 2 \cdot 81 = 162$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2V3-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]
+	Bác Nam có một căn nhà cho thuê, năm đầu tiên bác cho thuê với giá $120$ triệu đồng/năm, kể từ năm thứ $2$ trở đi giá cho thuê mỗi năm tăng $4\%$ so với năm liền trước nó. Hỏi sau $5$ năm, tổng số tiền bác nhận được từ tiền cho thuê nhà là bao nhiêu triệu đồng? (làm tròn đến hàng đơn vị)
+	\shortans{650}
+	\loigiai{
+		Giá tiền cho thuê nhà mỗi năm lập thành một cấp số nhân $(u_n)$ với số hạng đầu $u_1 = 120$ (triệu đồng) và công bội $q = 1 + 4\% = 1{,}04$.\\
+		Tổng số tiền bác Nam nhận được sau $5$ năm là
+		\[
+			S_5 = u_1 \cdot \dfrac{q^5 - 1}{q - 1} = 120 \cdot \dfrac{1{,}04^5 - 1}{1{,}04 - 1} \approx 649{,}96 \approx 650 \text{ (triệu đồng).}
+		\]
+	}
+\end{ex}
+
+\begin{ex}%[1D2V3-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Mạc Đĩnh Chi (TP.HCM)]
+Một du khách vào trường đua chó ở Phú Quốc và tham gia vào đặt cược, biết rằng nếu thắng anh ta sẽ nhận được số tiền bằng đúng số tiền cược bỏ ra. Anh ta đã nghĩ ra một chiến lược, đó là lần đầu anh ta đặt cược $3$ USD, nếu thua cược anh ta sẽ cược gấp đôi số tiền cược so với lần trước đó đến khi nào thắng cược thì thôi. Du khách đó đã thua $9$ lần liên tiếp và thắng ở lần cược thứ $10$. Hỏi tổng cộng trong $10$ lần cược, du khách đó đã thắng được bao nhiêu USD?
+\shortans{3}
+\loigiai{
+Gọi $u_n$ (USD) là số tiền du khách đặt cược ở lần thứ $n$ ($n \in \mathbb{N}^*$).\\
+Dãy số $(u_n)$ là một cấp số nhân với số hạng đầu $u_1 = 3$ và công bội $q = 2$.\\
+Tổng số tiền du khách đã thua trong $9$ lần đầu tiên là
+$$S_9 = u_1 \cdot \dfrac{q^9 - 1}{q - 1} = 3 \cdot \dfrac{2^9 - 1}{2 - 1} = 3 \cdot 511 = 1533 \text{ (USD)}.$$
+Số tiền du khách đặt cược (cũng là số tiền thắng được) ở lần cược thứ $10$ là
+$$u_{10} = u_1 \cdot q^9 = 3 \cdot 2^9 = 3 \cdot 512 = 1536 \text{ (USD)}.$$
+Vậy tổng cộng trong $10$ lần cược, du khách đó đã thắng được số tiền là $1536 - 1533 = 3$ (USD).
+}
+\end{ex}
+
+\begin{ex}%[1D2V3-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Ngô Gia Tự 1 (Đắk Lắk)]
+Để thưởng cho người phát minh ra bàn cờ vua gồm $64$ ô, nhà vua đã đồng ý làm như sau: ở ô thứ nhất đặt một hạt thóc, ô thứ hai đặt hai hạt thóc, ô thứ ba đặt bốn hạt thóc, cứ tiếp tục như vậy cho đến hết bàn cờ $64$ ô. Hỏi sau mười ô của bàn cờ, nhà vua đã đặt tất cả bao nhiêu hạt thóc?
+\shortans{1023}
+\loigiai{
+Số hạt thóc đặt vào các ô liên tiếp của bàn cờ lập thành một cấp số nhân $(u_n)$ với số hạng đầu $u_1 = 1$ và công bội $q = 2$.\\
+Tổng số hạt thóc nhà vua đã đặt sau $10$ ô đầu tiên là:
+\[
+S_{10} = u_1 \cdot \dfrac{q^{10} - 1}{q - 1} = 1 \cdot \dfrac{2^{10} - 1}{2 - 1} = 1024 - 1 = 1023 \text{ (hạt thóc)}.
+\]
+}
+\end{ex}
+
+\begin{ex}%[1D2V3-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Du (TP.HCM)]
+	Aladin nhặt được cây đèn thần, chàng miết tay vào cây đèn và gọi Thần đèn ra. Thần đèn cho chàng $5$ điều ước. Aladin ước $4$ điều đầu tiên tùy thích, nhưng điều ước thứ $5$ chàng dành để ước: ``Ngày mai tôi lại nhặt được cây đèn và Thần cho tôi số điều ước gấp đôi số điều ước ngày hôm nay''. Thần đèn chấp thuận. Kể từ đó, mỗi ngày Aladin đều thực hiện đúng theo quy tắc: ``Ước hết các điều đầu tiên cho bản thân và dành điều ước cuối cùng để lặp lại yêu cầu gấp đôi số điều ước cho ngày hôm sau''. Hỏi sau $10$ ngày gặp Thần đèn, tổng số điều ước Aladin đã sử dụng (bao gồm cả điều ước để gia hạn) là bao nhiêu?
+	\shortans{5115}
+	\loigiai{
+		Số điều ước Aladin sử dụng mỗi ngày lập thành một cấp số nhân $(u_n)$ với số hạng đầu $u_1 = 5$ và công bội $q = 2$.\\
+		Tổng số điều ước Aladin đã sử dụng sau $10$ ngày là tổng $10$ số hạng đầu của cấp số nhân này:
+		$$S_{10} = u_1 \cdot \dfrac{q^{10} - 1}{q - 1} = 5 \cdot \dfrac{2^{10} - 1}{2 - 1} = 5 \cdot (1024 - 1) = 5 \cdot 1023 = 5115.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D2V3-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Thanh Miện (Hải Phòng)]
+	Vào năm 2020, dân số của một quốc gia là $97$ triệu người và tốc độ tăng trưởng dân số là $0{,}91\%$. Giả sử tốc độ tăng trưởng dân số này được giữ nguyên hàng năm, hãy tính dân số của quốc gia đó vào năm 2030 (đơn vị: triệu người, kết quả làm tròn đến hàng phần mười).
+	\shortans{106,2}
+	\loigiai{
+		Dân số của quốc gia đó qua các năm lập thành một cấp số nhân với số hạng ban đầu $P_0 = 97$ (triệu người) ứng với năm 2020 và công bội $q = 1 + 0{,}91\% = 1{,}0091$.\\
+		Từ năm 2020 đến năm 2030 là $10$ năm, nên dân số của quốc gia đó vào năm 2030 là:
+		$$P_{10} = P_0 \cdot q^{10} = 97 \cdot (1{,}0091)^{10} \approx 106{,}197 \approx 106{,}2 \text{ (triệu người)}.$$
+		(Lưu ý: nếu làm tròn đến hàng đơn vị thì kết quả là $106$ triệu người.)
+	}
+\end{ex}
+
+\begin{ex}%[1D2V3-3][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
+	Một khay đựng nước có nhiệt độ của nước là $28^\circ\text{C}$ được đặt vào ngăn đá của tủ lạnh. Biết rằng, cứ sau $30$ phút thì nhiệt độ của nước sẽ giảm đi $25\%$ so với nhiệt độ của thời gian liền trước đó. Hỏi sau $3$ giờ, kể từ lúc đặt khay nước vào tủ lạnh thì nhiệt độ của nước trong khay là bao nhiêu? \textit{(Kết quả làm tròn về hàng phần trăm)}.
+	\shortans{4,98}
+	\loigiai{
+		Cứ sau mỗi chu kì $30$ phút, nhiệt độ của nước giảm đi $25\%$, tức là còn lại $100\% - 25\% = 75\% = 0{,}75$ so với nhiệt độ của chu kì liền trước đó.\\
+		Đổi $3$ giờ $= 180$ phút $= 6 \times 30$ phút (gồm $6$ chu kì).\\
+		Nhiệt độ của nước sau $n$ chu kì lập thành một cấp số nhân với $u_0 = 28$ và công bội $q = 0{,}75$.\\
+		Do đó sau $3$ giờ ($6$ chu kì), nhiệt độ của nước trong khay là:
+		$$u_6 = 28 \cdot (0{,}75)^6 = 28 \cdot \left(\dfrac{3}{4}\right)^6 = \dfrac{5103}{1024} \approx 4{,}98^\circ\text{C}.$$
+	}
+\end{ex}
+
+%---------- PHẦN IV. Tự luận. (8 câu) ----------
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
+	\textit{(0,5 điểm)} Cho cấp số nhân $(u_n)$ có số hạng đầu $u_1 = -1$ và công bội $q = 2$. Tìm giá trị của số hạng $u_5$.
+	\loigiai{
+		Áp dụng công thức số hạng tổng quát của cấp số nhân $u_n = u_1 \cdot q^{n-1}$, ta có:
+		$$u_5 = u_1 \cdot q^4 = (-1) \cdot 2^4 = -16.$$
+		Vậy $u_5 = -16$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2V3-3][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trung học Thực hành ĐHSP (TP.HCM)]
+(0,4 điểm) Một loại vi khuẩn phát triển trong môi trường theo quy luật: cứ sau mỗi giờ số lượng vi khuẩn sẽ nhân đôi và chết đi $5$ con. Biết rằng ban đầu có $10$ con vi khuẩn, hỏi sau $24$ giờ có bao nhiêu con?
+\loigiai{
+Gọi $u_n$ là số lượng vi khuẩn sau $n$ giờ ($n \in \mathbb{N}$).\\
+Theo đề bài, ta có $u_0 = 10$ và $u_{n+1} = 2u_n - 5$ với mọi $n \ge 0$.\\
+Biến đổi hệ thức truy hồi:
+\[u_{n+1} - 5 = 2u_n - 10 = 2(u_n - 5).\]
+Đặt $v_n = u_n - 5$ với mọi $n \ge 0$. Khi đó:
+\[v_0 = u_0 - 5 = 10 - 5 = 5 \quad \text{và} \quad v_{n+1} = 2v_n \ (\forall n \ge 0).\]
+Suy ra $(v_n)$ là cấp số nhân với $v_0 = 5$ và công bội $q = 2$, do đó $v_n = 5 \cdot 2^n$.\\
+Suy ra $u_n = v_n + 5 = 5 \cdot 2^n + 5$.\\
+Sau $24$ giờ, số lượng vi khuẩn là:
+\[u_{24} = 5 \cdot 2^{24} + 5 = 5 \cdot 16\,777\,216 + 5 = 83\,886\,085 \text{ (con)}.\]
+}
+\end{ex}
+
+\begin{ex}%[1D2V3-3][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trung học Thực hành Sài Gòn (TP.HCM)]
+Một công ti tuyển một chuyên gia về công nghệ thông tin với mức lương năm đầu là $480$ triệu đồng và cam kết sẽ tăng thêm tối thiểu $5\%$ lương mỗi năm so với năm liền trước đó. Trong $5$ năm đầu, công ti thực hiện đúng cam kết và tăng lương đều đặn $5\%$ mỗi năm so với năm liền trước cho chuyên gia. Sang $5$ năm kế tiếp, do chuyên gia đã hoàn thành xuất sắc nhiệm vụ và công ti có lợi nhuận cao nên chuyên gia đã được nâng mức tăng lương lên $10\%$ mỗi năm so với năm liền trước. Tính tổng số lương mà chuyên gia đó nhận được sau $10$ năm làm việc tại công ti (\textit{làm tròn kết quả đến triệu đồng}).
+\loigiai{
+Gọi $u_n$ (triệu đồng) là mức lương chuyên gia nhận được ở năm thứ $n$ ($n \in \{1; 2; \ldots; 10\}$).\\
+\textbf{Trong $5$ năm đầu:} Mức lương các năm $u_1, u_2, u_3, u_4, u_5$ lập thành một cấp số nhân có số hạng đầu $u_1 = 480$ và công bội $q_1 = 1 + 5\% = 1{,}05$.\\
+Tổng số lương nhận được trong $5$ năm đầu là:
+$$S_1 = u_1 \cdot \dfrac{q_1^5 - 1}{q_1 - 1} = 480 \cdot \dfrac{1{,}05^5 - 1}{1{,}05 - 1} = 2652{,}303\text{ (triệu đồng)}.$$
+Mức lương ở năm thứ $5$ là:
+$$u_5 = u_1 \cdot q_1^4 = 480 \cdot 1{,}05^4 = 583{,}443\text{ (triệu đồng)}.$$
+\textbf{Trong $5$ năm kế tiếp:} Mức lương năm thứ $6$ là:
+$$u_6 = u_5 \cdot (1 + 10\%) = 583{,}443 \cdot 1{,}1 = 641{,}7873\text{ (triệu đồng)}.$$
+Mức lương các năm $u_6, u_7, u_8, u_9, u_{10}$ lập thành một cấp số nhân có số hạng đầu $u_6 = 641{,}7873$ và công bội $q_2 = 1 + 10\% = 1{,}1$.\\
+Tổng số lương nhận được trong $5$ năm kế tiếp là:
+$$S_2 = u_6 \cdot \dfrac{q_2^5 - 1}{q_2 - 1} = 641{,}7873 \cdot \dfrac{1{,}1^5 - 1}{1{,}1 - 1} \approx 3918{,}1756\text{ (triệu đồng)}.$$
+Vậy tổng số lương mà chuyên gia nhận được sau $10$ năm làm việc là:
+$$S = S_1 + S_2 \approx 2652{,}303 + 3918{,}1756 = 6570{,}4786 \approx 6570\text{ (triệu đồng)}.$$
+}
+\end{ex}
+
+\begin{ex}%[1D2V3-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Dương Văn Dương (TP.HCM)]
+	Một máy tính Casio fx-580VN X mua với giá $680\,000$ đồng. Cứ sau mỗi năm sử dụng, giá trị của chiếc máy tính lại giảm $10\%$ so với giá trị của nó trong năm liền trước đó. Tìm giá trị của chiếc máy tính sau $7$ năm sử dụng. \textit{(Làm tròn đến hàng đơn vị)}
+	\loigiai{
+		Gọi $u_0 = 680\,000$ (đồng) là giá mua ban đầu của chiếc máy tính và $u_n$ là giá trị của chiếc máy tính sau $n$ năm sử dụng ($n \in \mathbb{N}^*$).\\
+		Vì sau mỗi năm sử dụng, giá trị máy tính giảm $10\%$ nên giá trị còn lại bằng $1 - 10\% = 0{,}9$ lần giá trị của năm liền trước đó.\\
+		Do đó dãy $(u_n)$ là một cấp số nhân với $u_1 = u_0 \cdot 0{,}9$ và công bội $q = 0{,}9$, ta có:
+		$$u_n = u_0 \cdot (0{,}9)^n.$$
+		Giá trị của chiếc máy tính sau $7$ năm sử dụng là:
+		$$u_7 = 680\,000 \cdot (0{,}9)^7 = 325\,241{,}892 \approx 325\,242\text{ (đồng)}.$$
+		Vậy sau $7$ năm sử dụng, giá trị của chiếc máy tính khoảng $325\,242$ đồng.
+	}
+\end{ex}
+
+\begin{ex}%[1D2V3-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Tây Thạnh (TP.HCM)]
+Một công ty mua một chiếc máy với giá $1{,}5$ tỷ đồng vào đầu năm $2024$. Công ty nhận thấy rằng cứ sau mỗi năm sử dụng thì giá trị của chiếc máy giảm đi $25\%$ so với giá trị của năm trước đó. Hỏi đến cuối năm $2028$ thì giá trị chiếc máy đó còn khoảng bao nhiêu triệu đồng (làm tròn kết quả đến hàng đơn vị)?
+\loigiai{
+Giá trị ban đầu của chiếc máy (đầu năm $2024$) là $1{,}5\text{ tỷ đồng} = 1500\text{ triệu đồng}$.\\
+Sau mỗi năm sử dụng, giá trị của chiếc máy giảm đi $25\%$, tức là còn lại $100\% - 25\% = 75\% = 0{,}75$ giá trị của năm trước đó.\\
+Giá trị của chiếc máy sau $1$ năm là: $1500 \cdot 0{,}75 = 1125$ (triệu đồng).\\
+Giá trị của chiếc máy sau $2$ năm là: $1500 \cdot 0{,}75^2 = 843{,}75$ (triệu đồng).\\
+Từ đầu năm $2024$ đến cuối năm $2028$ là đúng $5$ năm sử dụng.\\
+Vậy giá trị của chiếc máy đến cuối năm $2028$ là:
+\[1500 \cdot 0{,}75^5 \approx 356 \text{ (triệu đồng)}.\]
+}
+\end{ex}
+
+\begin{ex}%[1D2V3-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Thanh Miện (Hải Phòng)]
+	\begin{enumerate}
+		\item[a)] Một du khách vào trường đua ngựa xem đua ngựa và đặt cược chọn con thắng cuộc. Nếu chọn đúng con thắng cuộc thì sẽ nhận được số tiền gấp đôi số tiền đặt cược, còn nếu chọn sai thì sẽ mất số tiền đặt cược. Người du khách đó lần đầu tiên đặt $10$ USD, mỗi lần sau tiền đặt gấp đôi tiền đặt lần trước. Người đó chơi tất cả $10$ ván, thắng ở lần thứ $5$ và thứ $10$, thua ở tất cả các lần còn lại. Sau $10$ lần chơi, du khách đó đã lãi hay lỗ và số tiền là bao nhiêu USD?
+		\item[b)] Cho cấp số cộng $(u_n)$ thỏa mãn $\begin{cases} u_2 + u_5 - u_3 = 10 \\ u_4 + u_6 = 26 \end{cases}$. Tìm số hạng đầu và công sai của cấp số cộng đã cho.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item[a)] Số tiền người du khách đặt cược qua từng ván lập thành một cấp số nhân $(u_n)$ có số hạng đầu $u_1 = 10$ (USD) và công bội $q = 2$.\\
+			Tổng số tiền người chơi đặt cược sau $10$ ván là:
+			$$S_{10} = u_1 \cdot \dfrac{1 - q^{10}}{1 - q} = 10 \cdot \dfrac{1 - 2^{10}}{1 - 2} = 10 \cdot (1024 - 1) = 10230 \text{ (USD)}.$$
+			Tổng số tiền người chơi nhận được khi thắng ở ván thứ $5$ và ván thứ $10$ là:
+			$$T = 2(u_5 + u_{10}) = 2\cdot 10\cdot \left(2^4 + 2^9\right) = 20\cdot (16 + 512) = 10560 \text{ (USD)}.$$
+			Vì $T - S_{10} = 10560 - 10230 = 330 > 0$ nên sau $10$ lần chơi, du khách đó đã lãi số tiền là $330$ USD.
+			\item[b)] Gọi $u_1$ là số hạng đầu và $d$ là công sai của cấp số cộng $(u_n)$. Ta có:
+			\begin{align*}
+				\begin{cases} u_2 + u_5 - u_3 = 10 \\ u_4 + u_6 = 26 \end{cases}
+				&\Leftrightarrow \begin{cases} (u_1 + d) + (u_1 + 4d) - (u_1 + 2d) = 10 \\ (u_1 + 3d) + (u_1 + 5d) = 26 \end{cases} \\
+				&\Leftrightarrow \begin{cases} u_1 + 3d = 10 \\ 2u_1 + 8d = 26 \end{cases}
+				\Leftrightarrow \begin{cases} u_1 + 3d = 10 \\ u_1 + 4d = 13 \end{cases}
+				\Leftrightarrow \begin{cases} d = 3 \\ u_1 = 1. \end{cases}
+			\end{align*}
+			Vậy cấp số cộng đã cho có số hạng đầu $u_1 = 1$ và công sai $d = 3$.
+		\end{enumerate}
+	}
+\end{ex}
+
+\begin{ex}%[1D2V3-3][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	\textit{(0,5 điểm)} Một người ký hợp đồng với một công ty theo thỏa thuận: Năm đầu tiên người đó nhận mức lương $12$ triệu đồng mỗi tháng, từ năm thứ hai trở đi mức lương hàng tháng của mỗi năm được tăng $12\%$ so với mức lương hàng tháng của năm trước đó. Hỏi sau $5$ năm tổng số tiền người đó nhận được là bao nhiêu triệu đồng \textit{(làm tròn kết quả tới hàng đơn vị)}?
+	\loigiai{
+		Gọi $v_k$ (triệu đồng) là mức lương mỗi tháng trong năm thứ $k$ ($k \in \{1;2;3;4;5\}$).\\
+		Khi đó dãy $(v_k)$ lập thành một cấp số nhân với số hạng đầu $v_1 = 12$ và công bội $q = 1 + 12\% = 1,12$.\\
+		Số tiền người đó nhận được trong năm thứ $k$ là $12 v_k$ (triệu đồng).\\
+		Tổng số tiền người đó nhận được sau $5$ năm là
+		\[S = 12(v_1 + v_2 + v_3 + v_4 + v_5) = 12\cdot\dfrac{v_1(q^5 - 1)}{q - 1} = 12\cdot\dfrac{12(1,12^5 - 1)}{1,12 - 1} = 1200(1,12^5 - 1) \approx 914,81\text{ (triệu đồng)}.\]
+		Vậy sau $5$ năm tổng số tiền người đó nhận được khoảng $915$ triệu đồng.
+	}
+\end{ex}
+
+\begin{ex}%[1D2V3-3][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Việt Đức (Hà Nội)]
+	Giá trị của một chiếc ô tô lúc mới mua là $500$ triệu đồng. Giả sử giá trị của nó sau mỗi năm sử dụng chỉ còn $80\%$ giá trị năm liền trước đó. Hỏi sau $20$ năm thì giá trị còn lại của chiếc ô tô là bao nhiêu tiền kể từ khi mua? \textit{(Kết quả làm tròn đến hàng phần trăm)}
+	\loigiai{
+		Gọi $u_n$ (triệu đồng) là giá trị còn lại của chiếc ô tô sau $n$ năm sử dụng ($n \ge 1$).\\
+		Ta có $u_1 = 500 \cdot 80\% = 400$ và $u_{n+1} = 0{,}8 u_n$ với mọi $n \ge 1$.\\
+		Suy ra $(u_n)$ là một cấp số nhân với số hạng đầu $u_1 = 400$ và công bội $q = 0{,}8$.\\
+		Giá trị còn lại của chiếc ô tô sau $20$ năm là
+		\[u_{20} = u_1 \cdot q^{19} = 400 \cdot (0{,}8)^{19} \approx 5{,}76 \text{ (triệu đồng)}.\]
+		Vậy sau $20$ năm, giá trị còn lại của chiếc ô tô khoảng $5{,}76$ triệu đồng.
+	}
+\end{ex}

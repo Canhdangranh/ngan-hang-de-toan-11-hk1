@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ngân Hàng Đề Toán 11 HK1 (KNTT) — Xem trước & Kiểm tra</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script src="./bank_data.js"></script>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --primary: #0f4c81;
+      --primary-light: #e8f1fa;
+      --accent: #c02626;
+      --teal: #0d7377;
+      --green: #15803d;
+      --border: #dde5ef;
+      --text: #1e293b;
+      --muted: #64748b;
+      --radius: 12px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      display: flex;
+      min-height: 100vh;
+    }
+    /* Sidebar */
+    aside {
+      width: 300px;
+      background: var(--surface);
+      border-right: 1px solid var(--border);
+      padding: 18px 14px;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow-y: auto;
+      flex-shrink: 0;
+    }
+    .brand {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+    .brand-sub {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+    .chapter-title {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin: 14px 6px 6px;
+    }
+    .nav-btn {
+      width: 100%;
+      text-align: left;
+      border: none;
+      background: transparent;
+      padding: 8px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--text);
+      transition: background 0.15s;
+    }
+    .nav-btn:hover { background: var(--bg); }
+    .nav-btn.active {
+      background: var(--primary-light);
+      color: var(--primary);
+      font-weight: 700;
+    }
+    .badge-count {
+      background: #e2e8f0;
+      color: #334155;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 99px;
+      flex-shrink: 0;
+    }
+    .nav-btn.active .badge-count {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    /* Main */
+    main {
+      flex: 1;
+      padding: 20px 26px 80px;
+      max-width: 1060px;
+      margin: 0 auto;
+    }
+    .topbar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      margin-bottom: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      box-shadow: 0 2px 8px rgba(15, 76, 129, 0.04);
+    }
+    .row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .search-input {
+      flex: 1;
+      min-width: 220px;
+      padding: 8px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 13.5px;
+      outline: none;
+    }
+    .search-input:focus { border-color: var(--primary); }
+    select, .btn {
+      padding: 7px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #fff;
+      font-size: 13px;
+      cursor: pointer;
+      color: var(--text);
+    }
+    .btn:hover { background: #f8fafc; }
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+      font-weight: 600;
+    }
+    .btn-primary:hover { background: #0b3a63; }
+    .btn-teal {
+      background: var(--teal);
+      color: #fff;
+      border-color: var(--teal);
+      font-weight: 600;
+    }
+    .btn-teal:hover { background: #09585b; }
+    .btn-active {
+      background: #fef2f2;
+      color: var(--accent);
+      border-color: #fecaca;
+      font-weight: 600;
+    }
+
+    /* Stats bar */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 14px;
+    }
+    .stat-label { font-size: 11.5px; color: var(--muted); }
+    .stat-val { font-size: 20px; font-weight: 800; color: var(--primary); margin-top: 2px; }
+
+    /* Question card */
+    .q-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      margin-bottom: 14px;
+      box-shadow: 0 1px 4px rgba(15, 23, 42, 0.03);
+    }
+    .q-card.selected-card {
+      border-color: var(--teal);
+      box-shadow: 0 0 0 2px rgba(13, 115, 119, 0.15);
+    }
+    .q-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+      padding-bottom: 8px;
+      border-bottom: 1px dashed var(--border);
+    }
+    .q-tags { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .tag {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+    .tag-id { background: var(--primary-light); color: var(--primary); font-family: monospace; }
+    .tag-mc { background: #e0f2fe; color: #0369a1; }
+    .tag-tf { background: #fef3c7; color: #b45309; }
+    .tag-sa { background: #dcfce7; color: #15803d; }
+    .tag-lv { background: #f1f5f9; color: #475569; }
+    .tag-src { font-size: 11.5px; color: var(--muted); }
+    .q-actions { display: flex; gap: 6px; }
+    .q-actions button {
+      font-size: 12px;
+      padding: 4px 9px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: #fff;
+      cursor: pointer;
+    }
+    .q-actions button:hover { background: #f1f5f9; }
+
+    .q-stem { font-size: 15px; line-height: 1.65; margin-bottom: 10px; }
+    .q-figures {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin: 10px 0 12px;
+    }
+    .q-figures img {
+      max-width: 100%;
+      max-height: 240px;
+      height: auto;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px;
+    }
+    .fig-note {
+      display: inline-block;
+      margin: 6px 0;
+      padding: 5px 10px;
+      background: #fff7ed;
+      border: 1px dashed #fdba74;
+      color: #9a3412;
+      border-radius: 6px;
+      font-size: 12.5px;
+    }
+    table.math-table {
+      border-collapse: collapse;
+      margin: 10px auto;
+      font-size: 14px;
+    }
+    table.math-table td, table.math-table th {
+      border: 1px solid #94a3b8;
+      padding: 5px 10px;
+      text-align: center;
+    }
+
+    /* Options */
+    .mc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 8px;
+      margin: 10px 0;
+    }
+    .opt-item {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 11px;
+      font-size: 14.5px;
+      cursor: pointer;
+      transition: all 0.15s;
+      display: flex;
+      gap: 6px;
+      align-items: baseline;
+    }
+    .opt-item:hover { background: #f8fafc; border-color: #94a3b8; }
+    .opt-item.correct { background: #f0fdf4; border-color: #22c55e; color: #14532d; }
+    .opt-item.wrong { background: #fef2f2; border-color: #ef4444; color: #7f1d1d; }
+    .opt-label { font-weight: 700; }
+
+    .tf-list { display: flex; flex-direction: column; gap: 6px; margin: 10px 0; }
+    .tf-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 11px;
+      font-size: 14.5px;
+    }
+    .tf-btns { display: flex; gap: 4px; flex-shrink: 0; }
+    .tf-btn {
+      padding: 3px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: #fff;
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 12px;
+    }
+    .tf-btn.picked-ok { background: #16a34a; color: #fff; border-color: #16a34a; }
+    .tf-btn.picked-bad { background: #dc2626; color: #fff; border-color: #dc2626; }
+
+    .sa-box {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 10px 0;
+      flex-wrap: wrap;
+    }
+    .sa-input {
+      width: 150px;
+      padding: 6px 10px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 14px;
+    }
+    .ans-pill {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: #ecfeff;
+      border: 1px solid #67e8f9;
+      color: var(--teal);
+      font-weight: 700;
+      font-size: 13.5px;
+    }
+
+    .sol-box {
+      margin-top: 10px;
+      padding: 10px 14px;
+      background: #f6f9fc;
+      border-left: 3px solid var(--primary);
+      border-radius: 0 8px 8px 0;
+      font-size: 14.2px;
+      line-height: 1.65;
+    }
+    .latex-box {
+      margin-top: 10px;
+      background: #0f172a;
+      color: #e2e8f0;
+      padding: 12px;
+      border-radius: 8px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      white-space: pre-wrap;
+      overflow-x: auto;
+    }
+
+    /* Modal */
+    .modal-bg {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.5);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 100;
+      padding: 20px;
+    }
+    .modal-bg.open { display: flex; }
+    .modal {
+      background: #fff;
+      border-radius: 14px;
+      max-width: 820px;
+      width: 100%;
+      max-height: 85vh;
+      display: flex;
+      flex-direction: column;
+      padding: 18px;
+    }
+    .modal textarea {
+      width: 100%;
+      height: 360px;
+      font-family: ui-monospace, Menlo, monospace;
+      font-size: 12px;
+      padding: 10px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin: 10px 0;
+    }
+
+    /* Print / Export PDF A4 */
+    .print-header { display: none; }
+    @media print {
+      @page { size: A4; margin: 14mm 15mm; }
+      body { background: #fff !important; display: block !important; color: #000 !important; }
+      aside, .topbar, .stats-grid, .q-actions, .tag, .tag-src, .sa-box input, .sa-box button, .modal-bg {
+        display: none !important;
+      }
+      main { padding: 0 !important; max-width: 100% !important; margin: 0 !important; }
+      .print-header {
+        display: block !important;
+        margin-bottom: 12px;
+        border-bottom: 1px solid #000;
+        padding-bottom: 8px;
+      }
+      .print-grid {
+        display: flex;
+        justify-content: space-between;
+        text-align: center;
+        font-size: 13px;
+        line-height: 1.45;
+      }
+      .print-student {
+        margin-top: 8px;
+        font-size: 13px;
+        display: flex;
+        justify-content: space-between;
+      }
+      .q-card {
+        border: none !important;
+        box-shadow: none !important;
+        padding: 4px 0 8px !important;
+        margin-bottom: 6px !important;
+        page-break-inside: avoid;
+      }
+      .q-head {
+        border: none !important;
+        padding: 0 !important;
+        margin-bottom: 3px !important;
+      }
+      .opt-item, .tf-row {
+        border: none !important;
+        padding: 2px 4px !important;
+        background: transparent !important;
+      }
+      .tf-btns { display: none !important; }
+      .q-figures img { border: none !important; max-height: 180px !important; padding: 2px !important; }
+      .sol-box {
+        background: #f8fafc !important;
+        border-left: 2px solid #0f4c81 !important;
+        font-size: 13px !important;
+        padding: 6px 10px !important;
+      }
+    }
+
+    @media (max-width: 860px) {
+      body { flex-direction: column; }
+      aside { width: 100%; height: auto; position: static; border-right: none; border-bottom: 1px solid var(--border); }
+    }
+  </style>
+</head>
+<body>
+  <aside id="sidebar"></aside>
+
+  <main>
+    <div class="print-header" id="printHeader">
+      <div class="print-grid">
+        <div style="width:44%">
+          <strong>SỞ GIÁO DỤC VÀ ĐÀO TẠO</strong><br/>
+          <strong>TRƯỜNG THPT ...........................</strong><br/>
+          <span style="border:1px solid #000;padding:1px 8px;display:inline-block;margin-top:3px;font-weight:700">ĐỀ KIỂM TRA</span>
+        </div>
+        <div style="width:54%">
+          <strong>KIỂM TRA CUỐI HỌC KỲ I NĂM HỌC 2026 – 2027</strong><br/>
+          <strong>Môn: TOÁN – LỚP 11 (KNTT)</strong><br/>
+          <em>Thời gian làm bài: 90 phút</em><br/>
+          <span style="border:1px solid #000;padding:1px 8px;display:inline-block;margin-top:3px;font-weight:700">Mã đề: <span id="printMaDe">101</span></span>
+        </div>
+      </div>
+      <div class="print-student">
+        <span><strong>Họ và tên:</strong> ......................................................................</span>
+        <span><strong>SBD:</strong> ..........................</span>
+      </div>
+    </div>
+
+    <div class="stats-grid" id="statsGrid"></div>
+
+    <div class="topbar">
+      <div class="row">
+        <input id="searchInput" class="search-input" placeholder="Tìm theo nội dung, mã ID6 (vd: 1D1N1, 1H4H2), tên trường..." />
+        <select id="typeFilter">
+          <option value="">Tất cả loại câu</option>
+          <option value="MC">Phần I — 4 phương án (MC)</option>
+          <option value="TF">Phần II — Đúng/Sai (TF)</option>
+          <option value="SA">Phần III — Trả lời ngắn (SA)</option>
+          <option value="TL">Phần IV — Tự luận (TL)</option>
+        </select>
+        <select id="levelFilter">
+          <option value="">Tất cả mức độ</option>
+          <option value="N">Nhận biết (N)</option>
+          <option value="H">Thông hiểu (H)</option>
+          <option value="V">Vận dụng (V)</option>
+          <option value="C">Vận dụng cao (C)</option>
+        </select>
+      </div>
+      <div class="row">
+        <button id="toggleAnsBtn" class="btn">Hiện tất cả Đáp án & Lời giải</button>
+        <a href="./thi.html" class="btn btn-primary" style="text-decoration:none">📝 Vào trang Thi Thử Học Sinh</a>
+        <button id="matrixBtn" class="btn btn-primary">Bốc đề 22 câu chuẩn Ma trận</button>
+        <button class="btn btn-teal" onclick="compileOverleaf(false)">🚀 PDF LaTeX (Đề thi)</button>
+        <button class="btn btn-teal" onclick="compileOverleaf(true)">🚀 PDF LaTeX (Lời giải)</button>
+        <button id="cartBtn" class="btn">📄 Tải .tex All-in-One (<span id="cartCount">0</span>)</button>
+        <button id="resetViewBtn" class="btn" style="display:none">Quay lại toàn kho</button>
+      </div>
+    </div>
+
+    <div id="questionList"></div>
+  </main>
+
+  <div class="modal-bg" id="exportModal">
+    <div class="modal">
+      <div class="row" style="justify-content: space-between;">
+        <strong id="modalTitle" style="color: var(--primary); font-size: 16px;">Xuất mã LaTeX (ex_test)</strong>
+        <button class="btn" onclick="closeModal()">Đóng</button>
+      </div>
+      <textarea id="exportTextarea" readonly></textarea>
+      <div class="row" style="justify-content: flex-end;">
+        <button class="btn" onclick="copyExport()">Copy mã LaTeX</button>
+        <button class="btn btn-primary" onclick="downloadExport()">Tải file .tex</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const DATA = window.BANK_DATA || { total: 0, lessons: [], questions: [], matrix: {} };
+    let state = {
+      chapter: "",
+      lesson: "",
+      type: "",
+      level: "",
+      search: "",
+      showAllSolutions: false,
+      matrixModeQuestions: null,
+      selectedUids: new Set(),
+      openSolUids: new Set(),
+      openLatexUids: new Set(),
+    };
+
+    function extractBraceArgIdx(str, pos) {
+      let i = pos;
+      while (i < str.length && /\s/.test(str[i])) i++;
+      if (str[i] !== "{") return null;
+      let depth = 0, start = i + 1;
+      for (; i < str.length; i++) {
+        if (str[i] === "\\" && i + 1 < str.length) { i++; continue; }
+        if (str[i] === "{") depth++;
+        else if (str[i] === "}") {
+          depth--;
+          if (depth === 0) return { content: str.slice(start, i), next: i + 1 };
+        }
+      }
+      return null;
+    }
+
+    function latexToHtml(raw) {
+      if (!raw) return "";
+      let s = String(raw);
+      s = s.replace(/\\renewcommand\{\\arraystretch\}\{[^}]*\}/g, "");
+      s = s.replace(/\\setlength\{[^}]*\}\{[^}]*\}/g, "");
+      s = s.replace(/\\begin\{minipage\}(?:\[[^\]]*\])?\{[^}]*\}/g, "");
+      s = s.replace(/\\end\{minipage\}/g, "");
+      s = s.replace(/\\lq\\lq/g, "“").replace(/\\rq\\rq/g, "”").replace(/\\lq\b/g, "‘").replace(/\\rq\b/g, "’");
+      s = s.replace(/\[\[SOL_FIG:([^\]]+)\]\]/g, (_, src) =>
+        `<div class="q-figures"><img src="./${src}" alt="Hình lời giải" loading="lazy" /></div>`
+      );
+      let imGuard = 0;
+      while (s.includes("\\immini") && imGuard++ < 20) {
+        const idx = s.indexOf("\\immini");
+        const a1 = extractBraceArgIdx(s, idx + 7);
+        if (!a1) break;
+        const a2 = extractBraceArgIdx(s, a1.next);
+        if (!a2) break;
+        s = s.slice(0, idx) + a1.content + "\n" + a2.content + s.slice(a2.next);
+      }
+      const expandMacro = (str, macro, openTpl, closeTpl) => {
+        let out = str, g = 0;
+        while (out.includes(macro) && g++ < 50) {
+          const idx = out.indexOf(macro);
+          const arg = extractBraceArgIdx(out, idx + macro.length);
+          if (!arg) break;
+          out = out.slice(0, idx) + openTpl + arg.content + closeTpl + out.slice(arg.next);
+        }
+        return out;
+      };
+      // Convert \hoac{...} and \heva{...} for KaTeX (balanced braces)
+      s = expandMacro(s, "\\hoac", "\\left[\\begin{aligned}", "\\end{aligned}\\right.");
+      s = expandMacro(s, "\\heva", "\\left\\{\\begin{aligned}", "\\end{aligned}\\right.");
+      s = s.replace(/\\text\{([^}]*)\}/g, "\\text{$1}");
+
+      // Convert tabular to HTML table
+      s = s.replace(/\\begin\{tabular\}\{[^}]*\}([\s\S]*?)\\end\{tabular\}/g, (_, body) => {
+        const rows = body.replace(/\\hline/g, "").trim().split(/\\\\/).map(r => r.trim()).filter(Boolean);
+        let html = '<table class="math-table">';
+        rows.forEach((r, idx) => {
+          const cells = r.split("&").map(c => c.trim());
+          const tag = idx === 0 ? "th" : "td";
+          html += "<tr>" + cells.map(c => `<${tag}>${c}</${tag}>`).join("") + "</tr>";
+        });
+        html += "</table>";
+        return html;
+      });
+
+      // Convert itemchoice & itemize
+      s = s.replace(/\\begin\{itemchoice\}([\s\S]*?)\\end\{itemchoice\}/g, (_, body) => {
+        const items = body.split(/\\itemch\b/).map(x => x.trim()).filter(Boolean);
+        const lbls = ["a)", "b)", "c)", "d)"];
+        return '<div style="margin-top:6px">' + items.map((it, i) => `<div><strong>${lbls[i] || ""}</strong> ${it}</div>`).join("") + "</div>";
+      });
+      s = s.replace(/\\begin\{itemize\}([\s\S]*?)\\end\{itemize\}/g, (_, body) => {
+        const items = body.split(/\\item\b/).map(x => x.trim()).filter(Boolean);
+        return '<ul style="margin:6px 0 6px 18px">' + items.map(it => `<li>${it}</li>`).join("") + "</ul>";
+      });
+
+      // Placeholder for TikZ
+      s = s.replace(/\[HÌNH VẼ \/ BẢNG BIẾN THIÊN TRONG MÃ LATEX\]/g,
+        '<div class="fig-note">📐 Có hình vẽ / bảng biến thiên TikZ (xem trong mã LaTeX hoặc bản PDF)</div>');
+
+      // Line breaks outside display math
+      s = s.replace(/\\\\/g, "<br/>");
+      return s;
+    }
+
+    function renderSidebar() {
+      const sb = document.getElementById("sidebar");
+      const allCount = DATA.questions.length;
+      let html = `
+        <div class="brand">📚 Ngân Hàng Toán 11</div>
+        <div class="brand-sub">HK1 — Kết nối tri thức với cuộc sống</div>
+        <button class="nav-btn ${!state.chapter && !state.lesson ? "active" : ""}" onclick="selectNav('', '')">
+          <span>Tất cả câu hỏi</span>
+          <span class="badge-count">${allCount}</span>
+        </button>
+      `;
+      const chapters = [
+        { code: "1D1", name: "Chương I. Lượng giác" },
+        { code: "1D2", name: "Chương II. Dãy số, CSC, CSN" },
+        { code: "1D3", name: "Chương III. Thống kê ghép nhóm" },
+        { code: "1H4", name: "Chương IV. Quan hệ song song" },
+        { code: "1D5", name: "Chương V. Giới hạn & Liên tục" },
+      ];
+      chapters.forEach(ch => {
+        const chCount = DATA.questions.filter(q => q.chapter === ch.code).length;
+        html += `<div class="chapter-title">${ch.name} (${chCount})</div>`;
+        DATA.lessons.filter(l => l.chapter === ch.code).forEach(l => {
+          const cnt = DATA.questions.filter(q => q.chapter === l.chapter && q.lesson === l.lesson).length;
+          const isAct = state.chapter === l.chapter && state.lesson === l.lesson;
+          html += `
+            <button class="nav-btn ${isAct ? "active" : ""}" onclick="selectNav('${l.chapter}', '${l.lesson}')">
+              <span>${l.lessonName}</span>
+              <span class="badge-count">${cnt}</span>
+            </button>
+          `;
+        });
+      });
+      sb.innerHTML = html;
+    }
+
+    function selectNav(chap, les) {
+      state.chapter = chap;
+      state.lesson = les;
+      state.matrixModeQuestions = null;
+      document.getElementById("resetViewBtn").style.display = "none";
+      renderSidebar();
+      renderQuestions();
+    }
+
+    function getFilteredQuestions() {
+      if (state.matrixModeQuestions) return state.matrixModeQuestions;
+      return DATA.questions.filter(q => {
+        if (state.chapter && q.chapter !== state.chapter) return false;
+        if (state.lesson && q.lesson !== state.lesson) return false;
+        if (state.type && q.qtype !== state.type) return false;
+        if (state.level && q.level !== state.level) return false;
+        if (state.search) {
+          const kw = state.search.toLowerCase();
+          const hay = (q.id6 + " " + q.source + " " + q.stem + " " + q.lessonName).toLowerCase();
+          if (!hay.includes(kw)) return false;
+        }
+        return true;
+      });
+    }
+
+    function renderStats(list) {
+      const mc = list.filter(q => q.qtype === "MC").length;
+      const tf = list.filter(q => q.qtype === "TF").length;
+      const sa = list.filter(q => q.qtype === "SA").length;
+      const tl = list.filter(q => q.qtype === "TL").length;
+      document.getElementById("statsGrid").innerHTML = `
+        <div class="stat-card"><div class="stat-label">${state.matrixModeQuestions ? "Đề Ma Trận đang xem" : "Đang hiển thị"}</div><div class="stat-val">${list.length} câu</div></div>
+        <div class="stat-card"><div class="stat-label">Phần I (4 phương án)</div><div class="stat-val">${mc}</div></div>
+        <div class="stat-card"><div class="stat-label">Phần II (Đúng / Sai)</div><div class="stat-val">${tf}</div></div>
+        <div class="stat-card"><div class="stat-label">Phần III (TLN) / IV (TL)</div><div class="stat-val">${sa} / ${tl}</div></div>
+      `;
+    }
+
+    function renderQuestions() {
+      const list = getFilteredQuestions();
+      renderStats(list);
+      const container = document.getElementById("questionList");
+      if (!list.length) {
+        container.innerHTML = '<div class="q-card" style="text-align:center;color:var(--muted)">Không có câu hỏi nào khớp bộ lọc hiện tại.</div>';
+        return;
+      }
+
+      const lvMap = { N: "Nhận biết", H: "Thông hiểu", V: "Vận dụng", C: "VDC" };
+      container.innerHTML = list.map((q, idx) => {
+        const showSol = state.showAllSolutions || state.openSolUids.has(q.uid);
+        const showTex = state.openLatexUids.has(q.uid);
+        const isSel = state.selectedUids.has(q.uid);
+        const typeTag = q.qtype === "MC" ? '<span class="tag tag-mc">MC</span>'
+          : q.qtype === "TF" ? '<span class="tag tag-tf">Đúng/Sai</span>'
+          : q.qtype === "SA" ? '<span class="tag tag-sa">Trả lời ngắn</span>'
+          : '<span class="tag" style="background:#fef3c7;color:#92400e;">Tự luận</span>';
+
+        let bodyHtml = "";
+        if (q.qtype === "MC") {
+          bodyHtml = '<div class="mc-grid">' + q.options.map(op => `
+            <div class="opt-item ${showSol && op.isTrue ? "correct" : ""}" onclick="checkMC(this, ${op.isTrue})">
+              <span class="opt-label">${op.label}.</span>
+              <span>${latexToHtml(op.text)}</span>
+            </div>
+          `).join("") + "</div>";
+        } else if (q.qtype === "TF") {
+          bodyHtml = '<div class="tf-list">' + q.options.map(op => `
+            <div class="tf-row">
+              <div><strong>${op.label})</strong> ${latexToHtml(op.text)}</div>
+              <div class="tf-btns">
+                <button class="tf-btn ${showSol && op.isTrue ? "picked-ok" : ""}" onclick="checkTF(this, true, ${op.isTrue})">Đ</button>
+                <button class="tf-btn ${showSol && !op.isTrue ? "picked-ok" : ""}" onclick="checkTF(this, false, ${op.isTrue})">S</button>
+              </div>
+            </div>
+          `).join("") + "</div>";
+        } else if (q.qtype === "SA") {
+          bodyHtml = `
+            <div class="sa-box">
+              <input class="sa-input" placeholder="Nhập đáp án thử..." onkeydown="if(event.key==='Enter') checkSA(this, '${q.answer.replace(/'/g, "\\'")}')" />
+              <button class="btn" onclick="checkSA(this.previousElementSibling, '${q.answer.replace(/'/g, "\\'")}')">Kiểm tra</button>
+              <span class="sa-feedback"></span>
+              ${showSol ? `<span class="ans-pill">Đáp án: ${q.answer}</span>` : ""}
+            </div>
+          `;
+        } else {
+          bodyHtml = `<div style="font-size:13px;color:var(--muted);font-style:italic;margin-top:6px;">Câu hỏi Tự luận — bấm "Xem lời giải" để xem hướng dẫn giải chi tiết.</div>`;
+        }
+
+        const figHtml = (q.figures && q.figures.length)
+          ? '<div class="q-figures">' + q.figures.map(src => `<img src="./${src}" alt="Hình vẽ TikZ" loading="lazy" />`).join("") + '</div>'
+          : '';
+
+        return `
+          <div class="q-card ${isSel ? "selected-card" : ""}">
+            <div class="q-head">
+              <div class="q-tags">
+                <strong style="color:var(--primary)">Câu ${idx + 1}</strong>
+                <span class="tag tag-id">${q.id6}</span>
+                ${typeTag}
+                <span class="tag tag-lv">${lvMap[q.level] || q.level}</span>
+                <span class="tag-src">${q.source}</span>
+              </div>
+              <div class="q-actions">
+                <button onclick="toggleSol('${q.uid}')">${showSol ? "Ẩn lời giải" : "Xem lời giải"}</button>
+                <button onclick="toggleLatex('${q.uid}')">${showTex ? "Ẩn LaTeX" : "LaTeX"}</button>
+                <button onclick="toggleSelect('${q.uid}')" style="${isSel ? "background:var(--teal);color:#fff;border-color:var(--teal)" : ""}">${isSel ? "✓ Đã chọn" : "+ Chọn"}</button>
+              </div>
+            </div>
+            <div class="q-stem">${latexToHtml(q.stem)}</div>
+            ${figHtml}
+            ${bodyHtml}
+            ${showSol ? `<div class="sol-box"><strong>Lời giải:</strong><br/>${latexToHtml(q.solution || "Chưa có lời giải.")}</div>` : ""}
+            ${showTex ? `<div class="latex-box">${q.rawLatex.replace(/</g, "&lt;")}</div>` : ""}
+          </div>
+        `;
+      }).join("");
+
+      if (window.renderMathInElement) {
+        renderMathInElement(container, {
+          delimiters: [
+            { left: "$$", right: "$$", display: true },
+            { left: "$", right: "$", display: false },
+            { left: "\\[", right: "\\]", display: true },
+            { left: "\\(", right: "\\)", display: false }
+          ],
+          throwOnError: false
+        });
+      }
+    }
+
+    function checkMC(el, isTrue) {
+      el.classList.remove("correct", "wrong");
+      el.classList.add(isTrue ? "correct" : "wrong");
+    }
+    function checkTF(btn, picked, actual) {
+      const siblings = btn.parentElement.querySelectorAll(".tf-btn");
+      siblings.forEach(b => b.classList.remove("picked-ok", "picked-bad"));
+      btn.classList.add(picked === actual ? "picked-ok" : "picked-bad");
+    }
+    function checkSA(input, ans) {
+      const norm = v => v.trim().replace(".", ",").replace(/\s+/g, "");
+      const fb = input.parentElement.querySelector(".sa-feedback");
+      if (norm(input.value) === norm(ans)) {
+        fb.innerHTML = '<strong style="color:var(--green)">✓ Chính xác!</strong>';
+      } else {
+        fb.innerHTML = `<strong style="color:var(--accent)">✗ Chưa đúng (Đáp án: ${ans})</strong>`;
+      }
+    }
+
+    function toggleSol(uid) {
+      state.openSolUids.has(uid) ? state.openSolUids.delete(uid) : state.openSolUids.add(uid);
+      renderQuestions();
+    }
+    function toggleLatex(uid) {
+      state.openLatexUids.has(uid) ? state.openLatexUids.delete(uid) : state.openLatexUids.add(uid);
+      renderQuestions();
+    }
+    function toggleSelect(uid) {
+      state.selectedUids.has(uid) ? state.selectedUids.delete(uid) : state.selectedUids.add(uid);
+      document.getElementById("cartCount").textContent = state.selectedUids.size;
+      renderQuestions();
+    }
+
+    function buildMatrixExam() {
+      const slots = (DATA.matrix && DATA.matrix.slots) || [];
+      const picked = [];
+      const used = new Set();
+      slots.forEach(sl => {
+        const pool = DATA.questions.filter(q => q.chapter === sl.chapter && q.qtype === sl.type && !used.has(q.uid));
+        const shuffled = pool.slice().sort(() => Math.random() - 0.5);
+        shuffled.slice(0, sl.count).forEach(q => { used.add(q.uid); picked.push(q); });
+      });
+      state.matrixModeQuestions = picked;
+      state.selectedUids = new Set(picked.map(q => q.uid));
+      document.getElementById("cartCount").textContent = state.selectedUids.size;
+      document.getElementById("resetViewBtn").style.display = "inline-block";
+      renderQuestions();
+    }
+
+    function buildStandaloneTex(picked, withSolutions) {
+      const maDe = String(Math.floor(100 + Math.random() * 899));
+      const modeFlags = withSolutions
+        ? "\\myex@showanstrue\n\\myex@showsoltrue"
+        : "\\myex@showansfalse\n\\myex@showsolfalse";
+      const parts = [
+        { type: "MC", title: "PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn.", intro: "Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án." },
+        { type: "TF", title: "PHẦN II. Câu trắc nghiệm đúng sai.", intro: "Thí sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai." },
+        { type: "SA", title: "PHẦN III. Câu trắc nghiệm trả lời ngắn.", intro: "Thí sinh trả lời từ câu 1 đến câu 6." },
+      ];
+      let body = "";
+      parts.forEach((p, idx) => {
+        const sub = picked.filter(q => q.qtype === p.type);
+        if (!sub.length) return;
+        body += `\\begin{center}\n\t\\textbf{${p.title}}\n\t\\textit{${p.intro}}\n\\end{center}\n\\Opensolutionfile{ans}[ans/auto-P${idx+1}]\n\n`;
+        sub.forEach(q => { body += q.rawLatex + "\n\n"; });
+        body += `\\Closesolutionfile{ans}\n\n`;
+      });
+
+      return `\\documentclass[12pt,a4paper]{article}
+\\usepackage[utf8]{inputenc}
+\\usepackage[T5]{fontenc}
+\\usepackage[vietnamese]{babel}
+\\usepackage{mathptmx}
+\\usepackage[top=1.5cm,bottom=1.8cm,left=1.6cm,right=1.6cm]{geometry}
+\\usepackage{fancyhdr,lastpage}
+
+\\makeatletter
+${DATA.standaloneStyle || ""}
+${modeFlags}
+\\makeatother
+
+\\newcommand{\\TenSo}{SỞ GIÁO DỤC VÀ ĐÀO TẠO}
+\\newcommand{\\TenTruong}{TRƯỜNG THPT \\ldots\\ldots\\ldots\\ldots\\ldots}
+\\newcommand{\\TenKyThi}{KIỂM TRA CUỐI HỌC KỲ I NĂM HỌC 2026 -- 2027}
+\\newcommand{\\MonThi}{Môn: TOÁN -- LỚP 11 (KNTT)}
+\\newcommand{\\ThoiGian}{Thời gian làm bài: 90 phút \\textit{(không kể thời gian phát đề)}}
+\\newcommand{\\MaDe}{${maDe}}
+
+\\pagestyle{fancy}
+\\fancyhf{}
+\\renewcommand{\\headrulewidth}{0pt}
+\\renewcommand{\\footrulewidth}{0.4pt}
+\\lfoot{\\footnotesize\\textit{\\TenTruong}}
+\\cfoot{\\footnotesize Trang \\thepage/\\pageref{LastPage}}
+\\rfoot{\\footnotesize\\textbf{Mã đề \\MaDe}}
+
+\\begin{document}
+\\noindent
+\\begin{minipage}[t]{0.42\\linewidth}
+\\centering
+\\textbf{\\TenSo}\\\\
+\\textbf{\\TenTruong}\\\\[3pt]
+\\fbox{\\textbf{ĐỀ CHÍNH THỨC}}\\\\[2pt]
+\\textit{\\small (Đề kiểm tra có \\pageref{LastPage} trang)}
+\\end{minipage}\\hfill
+\\begin{minipage}[t]{0.56\\linewidth}
+\\centering
+\\textbf{\\TenKyThi}\\\\
+\\textbf{\\MonThi}\\\\
+\\small\\ThoiGian\\\\[4pt]
+\\fbox{\\textbf{Mã đề thi: \\MaDe}}
+\\end{minipage}
+
+\\vspace{6pt}
+\\noindent
+\\textbf{Họ và tên học sinh:} \\dotfill\\quad \\textbf{Số báo danh:} \\makebox[3.2cm]{\\dotfill}
+\\vspace{4pt}
+\\hrule
+\\vspace{6pt}
+
+${body}
+\\begin{center}
+\\textbf{------------- HẾT -------------}\\\\
+\\textit{\\small (Thí sinh không được sử dụng tài liệu. Cán bộ coi thi không giải thích gì thêm.)}
+\\end{center}
+
+\\printanswerkey
+\\end{document}
+`;
+    }
+
+    function getTargetQuestionsForExport() {
+      if (state.selectedUids.size > 0) {
+        return DATA.questions.filter(q => state.selectedUids.has(q.uid));
+      }
+      // Nếu chưa chọn câu nào, tự động bốc 22 câu chuẩn Ma trận trước
+      buildMatrixExam();
+      return DATA.questions.filter(q => state.selectedUids.has(q.uid));
+    }
+
+    let HAS_LOCAL_LATEX = false;
+    fetch("/api/health").then(r => r.ok ? r.json() : null).then(d => {
+      if (d && d.localLatex) HAS_LOCAL_LATEX = true;
+    }).catch(() => {});
+
+    async function compileOverleaf(withSolutions) {
+      const picked = getTargetQuestionsForExport();
+      if (!picked.length) return;
+      const fullTex = buildStandaloneTex(picked, withSolutions);
+      const pdfName = withSolutions ? "De_Toan11_HK1_LoiGiai.pdf" : "De_Toan11_HK1_DeThi.pdf";
+
+      // Nếu đang chạy qua scripts/web_server.py trên máy Mac -> biên dịch pdflatex trực tiếp!
+      if (HAS_LOCAL_LATEX) {
+        const btns = document.querySelectorAll(".btn-teal");
+        btns.forEach(b => { b.disabled = true; b.dataset.old = b.textContent; b.textContent = "⏳ Đang biên dịch PDF..."; });
+        try {
+          const resp = await fetch("/api/compile-pdf", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ tex: fullTex, filename: pdfName }),
+          });
+          if (!resp.ok) {
+            const err = await resp.json().catch(() => ({ error: "Lỗi biên dịch LaTeX" }));
+            alert("Lỗi biên dịch PDF:\n" + err.error);
+            return;
+          }
+          const blob = await resp.blob();
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement("a");
+          a.href = url;
+          a.download = pdfName;
+          a.click();
+          setTimeout(() => URL.revokeObjectURL(url), 5000);
+        } finally {
+          btns.forEach(b => { b.disabled = false; b.textContent = b.dataset.old || b.textContent; });
+        }
+        return;
+      }
+
+      // Nếu mở trên GitHub Pages / file:// -> gửi sang Overleaf biên dịch 1 bấm
+      const form = document.createElement("form");
+      form.method = "POST";
+      form.action = "https://www.overleaf.com/docs";
+      form.target = "_blank";
+      const input = document.createElement("input");
+      input.type = "hidden";
+      input.name = "snip";
+      input.value = fullTex;
+      const nameInput = document.createElement("input");
+      nameInput.type = "hidden";
+      nameInput.name = "snip_name";
+      nameInput.value = withSolutions ? "De_Toan11_HK1_LoiGiai.tex" : "De_Toan11_HK1_DeThi.tex";
+      form.appendChild(input);
+      form.appendChild(nameInput);
+      document.body.appendChild(form);
+      form.submit();
+      document.body.removeChild(form);
+    }
+
+    function openExportModal() {
+      const picked = getTargetQuestionsForExport();
+      if (!picked.length) return;
+      const tex = buildStandaloneTex(picked, state.showAllSolutions);
+      document.getElementById("modalTitle").textContent = `Mã LaTeX All-in-One (${picked.length} câu — biên dịch trực tiếp bằng pdfLaTeX / Overleaf)`;
+      document.getElementById("exportTextarea").value = tex;
+      document.getElementById("exportModal").classList.add("open");
+    }
+    function closeModal() { document.getElementById("exportModal").classList.remove("open"); }
+    function copyExport() {
+      navigator.clipboard.writeText(document.getElementById("exportTextarea").value);
+      alert("Đã copy mã LaTeX!");
+    }
+    function downloadExport() {
+      const blob = new Blob([document.getElementById("exportTextarea").value], { type: "text/plain;charset=utf-8" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "de_xuat_tu_ngan_hang.tex";
+      a.click();
+    }
+
+    // Events
+    document.getElementById("searchInput").addEventListener("input", e => { state.search = e.target.value; renderQuestions(); });
+    document.getElementById("typeFilter").addEventListener("change", e => { state.type = e.target.value; renderQuestions(); });
+    document.getElementById("levelFilter").addEventListener("change", e => { state.level = e.target.value; renderQuestions(); });
+    document.getElementById("toggleAnsBtn").addEventListener("click", e => {
+      state.showAllSolutions = !state.showAllSolutions;
+      e.target.textContent = state.showAllSolutions ? "Ẩn tất cả Đáp án & Lời giải" : "Hiện tất cả Đáp án & Lời giải";
+      e.target.classList.toggle("btn-active", state.showAllSolutions);
+      renderQuestions();
+    });
+    document.getElementById("matrixBtn").addEventListener("click", buildMatrixExam);
+    document.getElementById("cartBtn").addEventListener("click", openExportModal);
+    document.getElementById("resetViewBtn").addEventListener("click", () => selectNav("", ""));
+
+    window.addEventListener("DOMContentLoaded", () => {
+      renderSidebar();
+      renderQuestions();
+    });
+  </script>
+</body>
+</html>

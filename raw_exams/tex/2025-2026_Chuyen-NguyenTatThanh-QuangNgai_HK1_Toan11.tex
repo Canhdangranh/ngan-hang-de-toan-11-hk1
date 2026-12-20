@@ -1,0 +1,491 @@
+%=============================================================================
+% ĐỀ KIỂM TRA CUỐI HỌC KÌ I — MÔN TOÁN LỚP 11 — NĂM HỌC 2025 - 2026
+% Trường THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi) — Mã đề 1101
+%=============================================================================
+
+\begin{center}
+\textbf{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-2025-2026-Chuyen-NguyenTatThanh-QN-I]
+
+% --- Câu 1 ---
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
+Cho hai dãy số $(u_n)$ và $(v_n)$ có $\lim u_n = 8$ và $\lim v_n = -2$. Khi đó $\lim(u_n + v_n)$ bằng
+\choice
+{$-16$}
+{\True $6$}
+{$-10$}
+{$10$}
+\loigiai{
+Ta có $\lim(u_n + v_n) = \lim u_n + \lim v_n = 8 + (-2) = 6$.
+}
+\end{ex}
+
+% --- Câu 2 ---
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
+Cho cấp số cộng $(u_n)$ biết $u_1 = 2$ và công sai $d = 4$. Số hạng tổng quát của cấp số cộng là
+\choice
+{$u_n = 4n + 2$}
+{$u_n = 2n + 4$}
+{$u_n = 2n - 4$}
+{\True $u_n = 4n - 2$}
+\loigiai{
+Số hạng tổng quát của cấp số cộng $(u_n)$ là
+\[u_n = u_1 + (n - 1)d = 2 + (n - 1)\cdot 4 = 4n - 2.\]
+}
+\end{ex}
+
+% --- Câu 3 ---
+\begin{ex}%[1D3N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
+Khảo sát về thời gian tập thể dục của một số học sinh khối 11 được cho ở bảng sau:
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+Thời gian (phút) & $[0; 20)$ & $[20; 40)$ & $[40; 60)$ & $[60; 80)$ & $[80; 100)$ \\
+\hline
+Số học sinh & $5$ & $9$ & $12$ & $10$ & $6$ \\
+\hline
+\end{tabular}
+\end{center}
+Giá trị đại diện của nhóm $[40; 60)$ là
+\choice
+{\True $50$}
+{$40$}
+{$30$}
+{$20$}
+\loigiai{
+Giá trị đại diện của nhóm $[40; 60)$ là $\dfrac{40 + 60}{2} = 50$.
+}
+\end{ex}
+
+% --- Câu 4 ---
+\begin{ex}%[1D3N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
+Khảo sát về số tiền trả cho việc tiêu thụ điện của một số hộ gia đình được cho ở bảng sau:
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+Số tiền (nghìn đồng) & $[350; 400)$ & $[400; 450)$ & $[450; 500)$ & $[500; 550)$ & $[550; 600)$ \\
+\hline
+Số hộ gia đình & $6$ & $14$ & $21$ & $17$ & $2$ \\
+\hline
+\end{tabular}
+\end{center}
+Mẫu số liệu trên cho biết có bao nhiêu hộ gia đình được khảo sát?
+\choice
+{$350$}
+{\True $60$}
+{$250$}
+{$50$}
+\loigiai{
+Số hộ gia đình được khảo sát là cỡ mẫu:
+\[n = 6 + 14 + 21 + 17 + 2 = 60.\]
+}
+\end{ex}
+
+% --- Câu 5 ---
+\begin{ex}%[1H4N5-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
+Cho hình hộp $ABCD.A'B'C'D'$ (tham khảo hình vẽ bên dưới).
+\begin{center}
+\begin{tikzpicture}[scale=0.85, line join=round, line cap=round]
+\coordinate (A) at (0,0);
+\coordinate (B) at (3,0);
+\coordinate (D) at (1.2,1.1);
+\coordinate (C) at ($(B)+(D)-(A)$);
+\coordinate (A') at (0.6,2.5);
+\coordinate (B') at ($(B)+(A')-(A)$);
+\coordinate (C') at ($(C)+(A')-(A)$);
+\coordinate (D') at ($(D)+(A')-(A)$);
+\draw[dashed] (A)--(D)--(C) (D)--(D');
+\draw (A)--(B)--(C)--(C')--(B')--(A')--(A) (B)--(B') (A')--(D')--(C');
+\foreach \p/\g in {A/left, B/below, C/right, D/above left, A'/left, B'/right, C'/right, D'/above left}
+  \node[\g, font=\footnotesize] at (\p) {$\p$};
+\end{tikzpicture}
+\end{center}
+Hình chiếu của điểm $C'$ trên mặt phẳng $(ABCD)$ theo phương $A'A$ là điểm nào?
+\choice
+{\True Điểm $C$}
+{Điểm $D$}
+{Điểm $A$}
+{Điểm $B$}
+\loigiai{
+Vì $ABCD.A'B'C'D'$ là hình hộp nên $C'C \parallel A'A$ và $C \in (ABCD)$.\\
+Do đó, hình chiếu song song của điểm $C'$ trên mặt phẳng $(ABCD)$ theo phương $A'A$ là điểm $C$.
+}
+\end{ex}
+
+% --- Câu 6 ---
+\begin{ex}%[1D2N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
+Cho dãy số $(u_n)$ có số hạng tổng quát $u_n = 8 - 3n$. Giá trị của $u_4$ bằng
+\choice
+{$-2$}
+{\True $-4$}
+{$-5$}
+{$-7$}
+\loigiai{
+Thay $n = 4$ vào công thức $u_n = 8 - 3n$, ta được $u_4 = 8 - 3\cdot 4 = -4$.
+}
+\end{ex}
+
+% --- Câu 7 ---
+\begin{ex}%[1H4N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
+Cho hình chóp $S.ABCD$ có đáy là hình bình hành tâm $O$ (tham khảo hình vẽ bên dưới). Giao tuyến mặt phẳng $(SAB)$ với mặt phẳng $(ABCD)$ là đường thẳng nào sau đây?
+\begin{center}
+\begin{tikzpicture}[scale=0.85, line join=round, line cap=round]
+\coordinate (D) at (0,0);
+\coordinate (C) at (3.2,0);
+\coordinate (A) at (1.1,1.1);
+\coordinate (B) at ($(C)+(A)-(D)$);
+\coordinate (O) at ($(A)!0.5!(C)$);
+\coordinate (S) at (1.2,3.4);
+\draw[dashed] (D)--(A)--(B) (A)--(C) (B)--(D) (S)--(A);
+\draw (S)--(D)--(C)--(B)--(S) (S)--(C);
+\foreach \p/\g in {S/above, A/above left, B/right, C/below right, D/below left, O/below}
+  \node[\g, font=\footnotesize] at (\p) {$\p$};
+\end{tikzpicture}
+\end{center}
+\choice
+{$SA$}
+{$SO$}
+{$AD$}
+{\True $AB$}
+\loigiai{
+Ta có hai điểm $A, B$ cùng thuộc mặt phẳng $(SAB)$ và mặt phẳng $(ABCD)$ nên giao tuyến của $(SAB)$ và $(ABCD)$ là đường thẳng $AB$.
+}
+\end{ex}
+
+% --- Câu 8 ---
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
+Cho cấp số nhân $(u_n)$ có số hạng đầu $u_1 = \dfrac{3}{2}$ và công bội $q = 4$. Giá trị của $u_3$ bằng
+\choice
+{$\dfrac{27}{2}$}
+{\True $24$}
+{$144$}
+{$\dfrac{19}{2}$}
+\loigiai{
+Ta có $u_3 = u_1 \cdot q^2 = \dfrac{3}{2} \cdot 4^2 = \dfrac{3}{2} \cdot 16 = 24$.
+}
+\end{ex}
+
+% --- Câu 9 ---
+\begin{ex}%[1H4N2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$ (tham khảo hình vẽ bên dưới). Gọi $I$ là trung điểm của $SA$. Đường thẳng $OI$ song song với đường thẳng nào sau đây?
+\begin{center}
+\begin{tikzpicture}[scale=0.85, line join=round, line cap=round]
+\coordinate (D) at (0,0);
+\coordinate (C) at (3.2,0);
+\coordinate (A) at (1.1,1.1);
+\coordinate (B) at ($(C)+(A)-(D)$);
+\coordinate (O) at ($(A)!0.5!(C)$);
+\coordinate (S) at (1.2,3.4);
+\draw[dashed] (D)--(A)--(B) (A)--(C) (B)--(D) (S)--(A);
+\draw (S)--(D)--(C)--(B)--(S) (S)--(C);
+\foreach \p/\g in {S/above, A/above left, B/right, C/below right, D/below left, O/below}
+  \node[\g, font=\footnotesize] at (\p) {$\p$};
+\end{tikzpicture}
+\end{center}
+\choice
+{\True $SC$}
+{$SA$}
+{$SB$}
+{$BC$}
+\loigiai{
+Trong tam giác $SAC$, ta có $O$ là trung điểm của $AC$ và $I$ là trung điểm của $SA$.\\
+Suy ra $OI$ là đường trung bình của tam giác $SAC$, do đó $OI \parallel SC$.
+}
+\end{ex}
+
+% --- Câu 10 ---
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
+Cho dãy số $(u_n)$ thỏa mãn $\lim_{n \to +\infty}(u_n + 4) = 9$. Giá trị của $\lim_{n \to +\infty} u_n$ bằng
+\choice
+{$13$}
+{$9$}
+{$4$}
+{\True $5$}
+\loigiai{
+Ta có $\lim_{n \to +\infty} u_n = \lim_{n \to +\infty}\left[(u_n + 4) - 4\right] = 9 - 4 = 5$.
+}
+\end{ex}
+
+% --- Câu 11 ---
+\begin{ex}%[1D1N4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
+Phương trình $\sin x = 1$ có tất cả các nghiệm là
+\choice
+{$x = k2\pi, k \in \mathbb{Z}$}
+{$x = k\pi, k \in \mathbb{Z}$}
+{\True $x = \dfrac{\pi}{2} + k2\pi, k \in \mathbb{Z}$}
+{$x = -\dfrac{\pi}{2} + k2\pi, k \in \mathbb{Z}$}
+\loigiai{
+Ta có $\sin x = 1 \Leftrightarrow x = \dfrac{\pi}{2} + k2\pi,\; k \in \mathbb{Z}$.
+}
+\end{ex}
+
+% --- Câu 12 ---
+\begin{ex}%[1D1N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
+Góc $\dfrac{2\pi}{5}$ đổi sang độ bằng bao nhiêu?
+\choice
+{\True $72^\circ$}
+{$144$}
+{$144^\circ$}
+{$72$}
+\loigiai{
+Ta có $\dfrac{2\pi}{5} = \dfrac{2\pi}{5} \cdot \left(\dfrac{180}{\pi}\right)^\circ = 72^\circ$.
+}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+%=============================================================================
+\begin{center}
+\textbf{PHẦN II. Câu trắc nghiệm đúng sai.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-2025-2026-Chuyen-NguyenTatThanh-QN-II]
+
+% --- Câu 1 (TF) ---
+\begin{ex}%[1D3H2-4][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
+Khi đo mắt cho học sinh khối 11 ở một trường THPT, nhân viên y tế ghi nhận lại ở bảng sau:
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+Độ cận (D) & $[0,25; 0,75)$ & $[0,75; 1,25)$ & $[1,25; 1,75)$ & $[1,75; 2,25)$ & $[2,25; 2,75)$ \\
+\hline
+Số học sinh & $25$ & $32$ & $14$ & $12$ & $4$ \\
+\hline
+\end{tabular}
+\end{center}
+Khi đó
+\choiceTF
+{\True Nhóm chứa mốt của mẫu số liệu trên là $[0,75; 1,25)$}
+{\True Mốt của mẫu số liệu trên là $M_o = 0,89$}
+{Giá trị đại diện của nhóm $[2,25; 2,75)$ là $2,45$}
+{Trung vị của mẫu số liệu trên là $M_e = 1,5$}
+\loigiai{
+Cỡ mẫu của mẫu số liệu là $n = 25 + 32 + 14 + 12 + 4 = 87$.
+\begin{itemchoice}
+\itemch \textbf{Đúng.} Nhóm có tần số lớn nhất là nhóm $[0,75; 1,25)$ với tần số $32$, nên đây là nhóm chứa mốt.
+\itemch \textbf{Đúng.} Mốt của mẫu số liệu ghép nhóm là
+\[M_o = 0,75 + \dfrac{32 - 25}{(32 - 25) + (32 - 14)} \cdot (1,25 - 0,75) = 0,75 + \dfrac{7}{25} \cdot 0,5 = 0,89.\]
+\itemch \textbf{Sai.} Giá trị đại diện của nhóm $[2,25; 2,75)$ là $\dfrac{2,25 + 2,75}{2} = 2,5 \ne 2,45$.
+\itemch \textbf{Sai.} Ta có $\dfrac{n}{2} = \dfrac{87}{2} = 43,5$. Vì $25 < 43,5 < 25 + 32 = 57$ nên nhóm chứa trung vị là $[0,75; 1,25)$.\\
+Trung vị của mẫu số liệu là
+\[M_e = 0,75 + \dfrac{43,5 - 25}{32} \cdot 0,5 = 0,75 + \dfrac{18,5}{64} \approx 1,04 \ne 1,5.\]
+\end{itemchoice}
+}
+\end{ex}
+
+% --- Câu 2 (TF) ---
+\begin{ex}%[1H4H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
+Cho hình hộp $ABCD.A'B'C'D'$ (tham khảo hình vẽ bên dưới). Gọi $O$ là tâm của hình bình hành $ABCD$, $G$ là trọng tâm tam giác $A'BD$ và $G'$ là điểm thuộc đoạn thẳng $AO$ sao cho $GG'$ song song với $AA'$.
+\begin{center}
+\begin{tikzpicture}[scale=0.85, line join=round, line cap=round]
+\coordinate (A) at (0,0);
+\coordinate (B) at (3,0);
+\coordinate (D) at (1.2,1.1);
+\coordinate (C) at ($(B)+(D)-(A)$);
+\coordinate (A') at (0.6,2.5);
+\coordinate (B') at ($(B)+(A')-(A)$);
+\coordinate (C') at ($(C)+(A')-(A)$);
+\coordinate (D') at ($(D)+(A')-(A)$);
+\draw[dashed] (A)--(D)--(C) (D)--(D');
+\draw (A)--(B)--(C)--(C')--(B')--(A')--(A) (B)--(B') (A')--(D')--(C');
+\foreach \p/\g in {A/left, B/below, C/right, D/above left, A'/left, B'/right, C'/right, D'/above left}
+  \node[\g, font=\footnotesize] at (\p) {$\p$};
+\end{tikzpicture}
+\end{center}
+\choiceTF
+{Giao tuyến của mặt phẳng $(A'AC)$ với mặt phẳng $(A'BD)$ là đường thẳng $AO$}
+{\True Đường thẳng $A'B$ song song với đường thẳng $CD'$}
+{\True Đường thẳng $GG'$ song song với mặt phẳng $(BB'C'C)$}
+{Tỉ số độ dài của hai đoạn thẳng $\dfrac{AC}{AG'}$ bằng $4$}
+\loigiai{
+\begin{itemchoice}
+\itemch \textbf{Sai.} Ta có $A' \in (A'AC) \cap (A'BD)$ và $O = AC \cap BD \Rightarrow O \in (A'AC) \cap (A'BD)$.\\
+Do đó giao tuyến của hai mặt phẳng $(A'AC)$ và $(A'BD)$ là đường thẳng $A'O$ (không phải $AO$).
+\itemch \textbf{Đúng.} Trong hình hộp $ABCD.A'B'C'D'$, ta có $A'D' \parallel BC$ và $A'D' = BC$ nên tứ giác $A'BCD'$ là hình bình hành, suy ra $A'B \parallel CD'$.
+\itemch \textbf{Đúng.} Theo giả thiết $GG' \parallel AA'$, mà $AA' \parallel BB'$ nên $GG' \parallel BB'$.\\
+Lại có $BB' \subset (BB'C'C)$ và $GG' \not\subset (BB'C'C)$ nên $GG' \parallel (BB'C'C)$.
+\itemch \textbf{Sai.} Vì $O$ là trung điểm của $BD$ và $G$ là trọng tâm tam giác $A'BD$ nên $G \in A'O$ và $\dfrac{A'G}{A'O} = \dfrac{2}{3}$.\\
+Trong tam giác $A'AO$, vì $GG' \parallel AA'$ nên theo định lí Thales ta có:
+\[\dfrac{AG'}{AO} = \dfrac{A'G}{A'O} = \dfrac{2}{3} \Rightarrow AG' = \dfrac{2}{3}AO = \dfrac{2}{3}\cdot \dfrac{1}{2}AC = \dfrac{1}{3}AC \Rightarrow \dfrac{AC}{AG'} = 3 \ne 4.\]
+\end{itemchoice}
+}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+%=============================================================================
+\begin{center}
+\textbf{PHẦN III. Câu trắc nghiệm trả lời ngắn.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-2025-2026-Chuyen-NguyenTatThanh-QN-III]
+
+% --- Câu 1 (SA) ---
+\begin{ex}%[1D2H3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
+Cho cấp số nhân $(u_n)$ với $\heva{&u_1 = 3 \\ &u_{n+1} = 5u_n},\; \forall n \in \mathbb{N}^*$. Số $29296875$ là số hạng thứ mấy của cấp số nhân $(u_n)$?
+\shortans{11}
+\loigiai{
+Cấp số nhân $(u_n)$ có số hạng đầu $u_1 = 3$ và công bội $q = 5$.\\
+Số hạng tổng quát là $u_n = u_1 \cdot q^{n-1} = 3 \cdot 5^{n-1}$.\\
+Ta có:
+\[3 \cdot 5^{n-1} = 29296875 \Leftrightarrow 5^{n-1} = 9765625 \Leftrightarrow 5^{n-1} = 5^{10} \Leftrightarrow n - 1 = 10 \Leftrightarrow n = 11.\]
+Vậy $29296875$ là số hạng thứ $11$ của cấp số nhân $(u_n)$.
+}
+\end{ex}
+
+% --- Câu 2 (SA) ---
+\begin{ex}%[1D5H1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
+Biết rằng $\lim_{n \to +\infty} \dfrac{n^2 + 2n + 1}{3n^2 + 1} = \dfrac{a}{b}$ với $a, b$ là các số tự nhiên và $\dfrac{a}{b}$ là phân số tối giản. Tính $a + b$.
+\shortans{4}
+\loigiai{
+Ta có:
+\[\lim_{n \to +\infty} \dfrac{n^2 + 2n + 1}{3n^2 + 1} = \lim_{n \to +\infty} \dfrac{1 + \dfrac{2}{n} + \dfrac{1}{n^2}}{3 + \dfrac{1}{n^2}} = \dfrac{1}{3}.\]
+Vì $\dfrac{1}{3}$ là phân số tối giản với $a, b \in \mathbb{N}$ nên $a = 1$ và $b = 3$.\\
+Vậy $a + b = 1 + 3 = 4$.
+}
+\end{ex}
+
+% --- Câu 3 (SA) ---
+\begin{ex}%[1D1V4-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
+Một chất điểm dao động điều hòa theo phương trình $h = 8\sin\left(\dfrac{\pi}{4}t\right)$, trong đó $h$ là độ cao tính bằng cm và $t$ là thời gian tính bằng giây. Hãy xác định thời điểm $t$ trong vòng $8$ giây đầu khi chất điểm đạt độ cao $h = 8$ cm.
+\shortans{2}
+\loigiai{
+Chất điểm đạt độ cao $h = 8$ cm khi và chỉ khi:
+\[8\sin\left(\dfrac{\pi}{4}t\right) = 8 \Leftrightarrow \sin\left(\dfrac{\pi}{4}t\right) = 1 \Leftrightarrow \dfrac{\pi}{4}t = \dfrac{\pi}{2} + k2\pi \Leftrightarrow t = 2 + 8k,\quad (k \in \mathbb{Z}).\]
+Vì xét trong vòng $8$ giây đầu nên $0 \le t \le 8$:
+\[0 \le 2 + 8k \le 8 \Leftrightarrow -\dfrac{1}{4} \le k \le \dfrac{3}{4}.\]
+Do $k \in \mathbb{Z}$ nên $k = 0$, suy ra $t = 2$ (giây).
+}
+\end{ex}
+
+% --- Câu 4 (SA) ---
+\begin{ex}%[1H4V4-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
+Một kệ để đồ bằng gỗ có mâm tầng dưới là tứ giác $ABCD$ và mâm tầng trên là tứ giác $EFGH$. Biết mặt phẳng $(ABCD)$ song song với mặt phẳng $(EFGH)$. Bác thợ mộc đo được $AE = 90$ cm, $CG = 100$ cm và muốn đóng thêm một mâm tầng giữa là tứ giác $IJKL$ sao cho mặt phẳng $(IJKL)$ song song với mặt phẳng $(ABCD)$ và khoảng cách $EI = 54$ cm (tham khảo hình vẽ minh họa bên dưới). Em hãy giúp bác thợ tính độ dài đoạn $GK$ (theo đơn vị cm) để đặt mâm tầng giữa cho đúng vị trí.
+\begin{center}
+\begin{tikzpicture}[scale=0.85, line join=round, line cap=round]
+\coordinate (A) at (0,0);
+\coordinate (D) at (3.2,0);
+\coordinate (B) at (1.0,0.7);
+\coordinate (C) at (4.2,0.7);
+\coordinate (E) at (0.2,2.7);
+\coordinate (H) at (2.2,2.7);
+\coordinate (F) at (1.0,3.2);
+\coordinate (G) at (3.0,3.2);
+\coordinate (I) at ($(E)!0.55!(A)$);
+\coordinate (J) at ($(F)!0.55!(B)$);
+\coordinate (K) at ($(G)!0.55!(C)$);
+\coordinate (L) at ($(H)!0.55!(D)$);
+\draw[dashed] (A)--(B)--(C) (F)--(B) (I)--(J)--(K);
+\draw (A)--(D)--(C) (E)--(A) (H)--(D) (G)--(C);
+\draw (E)--(F)--(G)--(H)--cycle;
+\draw (I)--(L)--(K);
+\foreach \p/\g in {A/below left, B/below, C/right, D/below right, E/left, F/above, G/above right, H/above, I/left, J/left, K/right, L/below left}
+  \node[\g, font=\footnotesize] at (\p) {$\p$};
+\end{tikzpicture}
+\end{center}
+\shortans{60}
+\loigiai{
+Vì $(EFGH) \parallel (IJKL) \parallel (ABCD)$, áp dụng định lí Thales trong không gian cho hai cát tuyến $EA$ và $GC$ cắt ba mặt phẳng song song nói trên lần lượt tại $E, I, A$ và $G, K, C$, ta có:
+\[\dfrac{EI}{EA} = \dfrac{GK}{GC} \Rightarrow \dfrac{54}{90} = \dfrac{GK}{100} \Rightarrow GK = \dfrac{54 \cdot 100}{90} = 60\text{ (cm)}.\]
+Vậy độ dài đoạn $GK$ bằng $60$ cm.
+}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+%=============================================================================
+\begin{center}
+\textbf{PHẦN IV. Tự luận.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-2025-2026-Chuyen-NguyenTatThanh-QN-IV]
+
+% --- Câu 1 (TL) ---
+\begin{ex}%[1D1H4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
+(1,0 điểm) Giải phương trình $\tan\left(x + \dfrac{\pi}{6}\right) = \sqrt{3}$.
+\loigiai{
+Ta có:
+\begin{align*}
+\tan\left(x + \dfrac{\pi}{6}\right) = \sqrt{3}
+&\Leftrightarrow \tan\left(x + \dfrac{\pi}{6}\right) = \tan\dfrac{\pi}{3} \\
+&\Leftrightarrow x + \dfrac{\pi}{6} = \dfrac{\pi}{3} + k\pi,\quad (k \in \mathbb{Z}) \\
+&\Leftrightarrow x = \dfrac{\pi}{6} + k\pi,\quad (k \in \mathbb{Z}).
+\end{align*}
+Vậy phương trình có nghiệm $x = \dfrac{\pi}{6} + k\pi,\; k \in \mathbb{Z}$.
+}
+\end{ex}
+
+% --- Câu 2 (TL) ---
+\begin{ex}%[1D5V1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
+(1,0 điểm) Cho hình vuông cạnh bằng $4$. Chia hình vuông đó thành bốn hình vuông nhỏ bằng nhau, sau đó tô màu hình vuông nhỏ góc dưới bên trái (tham khảo hình bên dưới). Lặp lại các thao tác này với hình vuông nhỏ góc trên bên phải. Giả sử quá trình trên tiếp diễn vô hạn lần.
+\begin{center}
+\begin{tikzpicture}[scale=0.9]
+\fill[yellow!70!orange] (0,0) rectangle (2,2);
+\fill[yellow!70!orange] (2,2) rectangle (3,3);
+\fill[yellow!70!orange] (3,3) rectangle (3.5,3.5);
+\draw[thick] (0,0) rectangle (4,4);
+\draw (2,0)--(2,4) (0,2)--(4,2);
+\draw (3,2)--(3,4) (2,3)--(4,3);
+\draw (3.5,3)--(3.5,4) (3,3.5)--(4,3.5);
+\node[font=\footnotesize] at (1,1) {$S_1$};
+\node[font=\footnotesize] at (2.5,2.5) {$S_2$};
+\node[font=\scriptsize] at (3.25,3.25) {$S_3$};
+\draw[dashed] (0,0) to[bend left=18] node[left, font=\footnotesize] {$4$} (0,4);
+\end{tikzpicture}
+\end{center}
+Gọi $S_1, S_2, \ldots, S_n, \ldots$ lần lượt là diện tích các hình vuông được tô màu. Tính tổng $T = S_1 + S_2 + \ldots + S_n + \ldots$
+\loigiai{
+Diện tích hình vuông ban đầu có cạnh bằng $4$ là $S = 4^2 = 16$.\\
+Diện tích hình vuông thứ nhất được tô màu là $S_1 = \dfrac{S}{4}$.\\
+Diện tích hình vuông thứ hai được tô màu là $S_2 = \dfrac{1}{4}S_1 = \dfrac{S}{4^2}$.\\
+Cứ tiếp tục như thế, ta được $S_3 = \dfrac{S}{4^3}, \ldots, S_n = \dfrac{S}{4^n}, \ldots$\\
+Vậy tổng cần tính là:
+\[T = S \cdot \left(\dfrac{1}{4} + \dfrac{1}{4^2} + \dfrac{1}{4^3} + \ldots + \dfrac{1}{4^n} + \ldots\right).\]
+Dãy số $(u_n)$ với $u_n = \dfrac{1}{4^n}$ là một cấp số nhân lùi vô hạn có số hạng đầu $u_1 = \dfrac{1}{4}$ và công bội $q = \dfrac{1}{4}$ (thỏa mãn $|q| < 1$).\\
+Khi đó:
+\[\dfrac{1}{4} + \dfrac{1}{4^2} + \dfrac{1}{4^3} + \ldots + \dfrac{1}{4^n} + \ldots = \dfrac{\dfrac{1}{4}}{1 - \dfrac{1}{4}} = \dfrac{1}{3}.\]
+Vậy $T = 16 \cdot \dfrac{1}{3} = \dfrac{16}{3}$.
+}
+\end{ex}
+
+% --- Câu 3 (TL) ---
+\begin{ex}%[1H4V3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
+(1,0 điểm) Cho hình chóp $S.ABCD$ có $AD$ và $BC$ không song song. Gọi $M$ là điểm trên đoạn thẳng $AB$ sao cho $MB = 2MA$.
+\begin{enumerate}
+\item[a)] Tìm giao tuyến của hai mặt phẳng $(SAD)$ và $(SBC)$.
+\item[b)] Gọi $G$ là trọng tâm của tam giác $SBD$. Chứng minh rằng $MG$ song song với mặt phẳng $(SAD)$.
+\end{enumerate}
+\loigiai{
+\begin{center}
+\begin{tikzpicture}[scale=0.85, line join=round, line cap=round]
+\coordinate (A) at (0,0);
+\coordinate (D) at (4,0);
+\coordinate (B) at (1.1,-1.5);
+\coordinate (C) at (3.4,-1.0);
+\coordinate (S) at (1.6,3.4);
+\coordinate (E) at (intersection of A--D and B--C);
+\coordinate (M) at ($(A)!0.333!(B)$);
+\coordinate (N) at ($(S)!0.5!(D)$);
+\coordinate (G) at ($(B)!0.667!(N)$);
+\draw[dashed] (A)--(D) (B)--(D) (A)--(N) (B)--(N) (M)--(G);
+\draw (S)--(A)--(B)--(C)--(S) (S)--(B) (S)--(D) (D)--(E)--(C) (S)--(E);
+\foreach \p/\g in {S/above, A/left, B/below left, C/below, D/above right, E/right, M/below left, N/above right, G/right}
+  \fill (\p) circle (1.2pt) node[\g, font=\footnotesize] {$\p$};
+\end{tikzpicture}
+\end{center}
+\begin{enumerate}
+\item[a)] Trong mặt phẳng $(ABCD)$, do $AD$ và $BC$ không song song nên chúng cắt nhau. Gọi $E$ là giao điểm của $AD$ và $BC$.\\
+Ta có:
+\begin{itemize}
+\item $S \in (SAD) \cap (SBC)$.
+\item $E \in AD \subset (SAD)$ và $E \in BC \subset (SBC) \Rightarrow E \in (SAD) \cap (SBC)$.
+\end{itemize}
+Suy ra đường thẳng $SE$ là giao tuyến của hai mặt phẳng $(SAD)$ và $(SBC)$.
+\item[b)] Gọi $N$ là trung điểm của đoạn thẳng $SD$.\\
+Vì $G$ là trọng tâm tam giác $SBD$ nên $G \in BN$ và $\dfrac{BG}{BN} = \dfrac{2}{3}$.\\
+Theo giả thiết $M$ thuộc đoạn thẳng $AB$ thỏa mãn $MB = 2MA$ nên $\dfrac{BM}{BA} = \dfrac{2}{3}$.\\
+Trong tam giác $ABN$, ta có $\dfrac{BG}{BN} = \dfrac{BM}{BA} = \dfrac{2}{3}$, suy ra $MG \parallel AN$ (theo định lí Thales đảo).\\
+Ta có $MG \parallel AN$, mà $AN \subset (SAD)$ và $MG \not\subset (SAD)$, nên đường thẳng $MG$ song song với mặt phẳng $(SAD)$.
+\end{enumerate}
+}
+\end{ex}
+
+\Closesolutionfile{ans}

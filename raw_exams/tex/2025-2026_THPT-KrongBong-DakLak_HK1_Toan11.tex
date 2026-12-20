@@ -1,0 +1,553 @@
+%=============================================================================
+% ĐỀ KIỂM TRA, ĐÁNH GIÁ CUỐI HỌC KÌ I - NĂM HỌC 2025 - 2026
+% TRƯỜNG THPT KRÔNG BÔNG - SỞ GD&ĐT ĐẮK LẮK
+% MÔN TOÁN - KHỐI LỚP 11 (Mã đề 011)
+%=============================================================================
+
+\begin{center}
+	\textbf{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn (3,0 điểm).}\\
+	\textit{Thí sinh trả lời từ câu 1 đến câu 12, mỗi câu hỏi thí sinh chỉ lựa chọn một phương án.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-2025-2026_THPT-KrongBong-DakLak_HK1_Toan11-MC]
+
+% Câu 1
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Krông Bông (Đắk Lắk)]
+Khẳng định nào sau đây là sai?
+\choice
+{\True $\lim\limits_{n\to +\infty} q^n = 0$, $q > 1$}
+{$\lim\limits_{n\to +\infty} n^k = +\infty$ ($k \in \mathbb{N}^*$)}
+{$\lim\limits_{n\to +\infty} q^n = 0$ với $|q| < 1$}
+{$\lim\limits_{n\to +\infty} \dfrac{1}{n} = 0$}
+\loigiai{
+Ta có các giới hạn cơ bản:
+\begin{itemize}
+	\item $\lim\limits_{n\to +\infty} \dfrac{1}{n} = 0$;
+	\item $\lim\limits_{n\to +\infty} q^n = 0$ nếu $|q| < 1$;
+	\item $\lim\limits_{n\to +\infty} q^n = +\infty$ nếu $q > 1$;
+	\item $\lim\limits_{n\to +\infty} n^k = +\infty$ với $k \in \mathbb{N}^*$.
+\end{itemize}
+Do đó khẳng định $\lim\limits_{n\to +\infty} q^n = 0$, $q > 1$ là sai.
+}
+\end{ex}
+
+% Câu 2
+\begin{ex}%[1D5N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Krông Bông (Đắk Lắk)]
+Trong các hàm số sau đây, hàm số nào liên tục trên $\mathbb{R}$?
+\choice
+{$y = \tan x$}
+{$y = \sqrt{x}$}
+{\True $y = x^3 - 2x^2 + 1$}
+{$y = \dfrac{x+2}{x-1}$}
+\loigiai{
+Hàm số đa thức $y = x^3 - 2x^2 + 1$ xác định và liên tục trên $\mathbb{R}$.\\
+Các hàm số còn lại đều có tập xác định khác $\mathbb{R}$ nên không liên tục trên $\mathbb{R}$.
+}
+\end{ex}
+
+% Câu 3
+\begin{ex}%[1H4N4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Krông Bông (Đắk Lắk)]
+Trong các hình sau, hình nào không là hình lăng trụ?
+\begin{center}
+\begin{tikzpicture}[scale=0.75, line join=round, line cap=round]
+	% Hình 1: Lăng trụ tam giác (lịch để bàn)
+	\begin{scope}[shift={(0,0)}]
+		\coordinate (A) at (0,0);
+		\coordinate (B) at (1.2,0);
+		\coordinate (C) at (0.6,1.6);
+		\coordinate (A1) at (1.4,0.8);
+		\coordinate (B1) at (2.6,0.8);
+		\coordinate (C1) at (2.0,2.4);
+		\draw[dashed] (A)--(A1)--(B1) (A1)--(C1);
+		\draw[thick] (A)--(B)--(C)--cycle (B)--(B1)--(C1)--(C);
+		\node at (1.3,-0.6) {Hình 1};
+	\end{scope}
+	% Hình 2: Lăng trụ lục giác (đèn kéo quân)
+	\begin{scope}[shift={(4.2,0)}]
+		\coordinate (A) at (0,0.3);
+		\coordinate (B) at (0.7,0);
+		\coordinate (C) at (1.6,0);
+		\coordinate (D) at (2.3,0.3);
+		\coordinate (E) at (1.6,0.6);
+		\coordinate (F) at (0.7,0.6);
+		\coordinate (A1) at (0,2.1);
+		\coordinate (B1) at (0.7,1.8);
+		\coordinate (C1) at (1.6,1.8);
+		\coordinate (D1) at (2.3,2.1);
+		\coordinate (E1) at (1.6,2.4);
+		\coordinate (F1) at (0.7,2.4);
+		\draw[dashed] (A)--(F)--(E)--(D) (F)--(F1) (E)--(E1);
+		\draw[thick] (A)--(B)--(C)--(D) (A1)--(B1)--(C1)--(D1)--(E1)--(F1)--cycle;
+		\draw[thick] (A)--(A1) (B)--(B1) (C)--(C1) (D)--(D1);
+		\node at (1.15,-0.6) {Hình 2};
+	\end{scope}
+	% Hình 3: Hình lập phương (khối Rubik)
+	\begin{scope}[shift={(8.2,0)}]
+		\coordinate (A) at (0,0);
+		\coordinate (B) at (1.6,0);
+		\coordinate (C) at (2.3,0.6);
+		\coordinate (D) at (0.7,0.6);
+		\coordinate (A1) at (0,1.6);
+		\coordinate (B1) at (1.6,1.6);
+		\coordinate (C1) at (2.3,2.2);
+		\coordinate (D1) at (0.7,2.2);
+		\draw[dashed] (A)--(D)--(C) (D)--(D1);
+		\draw[thick] (A)--(B)--(C) (A1)--(B1)--(C1)--(D1)--cycle (A)--(A1) (B)--(B1) (C)--(C1);
+		\node at (1.15,-0.6) {Hình 3};
+	\end{scope}
+	% Hình 4: Hình trụ (hộp sữa)
+	\begin{scope}[shift={(12.2,0)}]
+		\draw[thick] (0,0.3)--(0,2.1) (1.8,0.3)--(1.8,2.1);
+		\draw[thick] (0.9,2.1) ellipse (0.9 and 0.3);
+		\draw[thick] (0,0.3) arc (180:360:0.9 and 0.3);
+		\draw[dashed] (1.8,0.3) arc (0:180:0.9 and 0.3);
+		\node at (0.9,-0.6) {Hình 4};
+	\end{scope}
+\end{tikzpicture}
+\end{center}
+\choice
+{hình 3}
+{\True hình 4}
+{hình 1}
+{hình 2}
+\loigiai{
+Hình 1 là hình lăng trụ tam giác, Hình 2 là hình lăng trụ lục giác, Hình 3 là hình lập phương (lăng trụ tứ giác đặc biệt).\\
+Hình 4 có hai đáy là hai hình tròn nên là hình trụ, không phải là hình lăng trụ.
+}
+\end{ex}
+
+% Câu 4
+\begin{ex}%[1H4H4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Krông Bông (Đắk Lắk)]
+Một cái bánh chưng có dạng là một hình hộp chữ nhật. Nếu dùng dao để cắt bánh theo hai đường chéo của mặt trên cái bánh thì sẽ chia bánh thành các phần có hình dạng là
+\begin{center}
+\begin{tikzpicture}[scale=0.85, line join=round, line cap=round]
+	\coordinate (A) at (0,0);
+	\coordinate (B) at (2.6,0);
+	\coordinate (C) at (3.6,0.9);
+	\coordinate (D) at (1.0,0.9);
+	\coordinate (A1) at (0,1.0);
+	\coordinate (B1) at (2.6,1.0);
+	\coordinate (C1) at (3.6,1.9);
+	\coordinate (D1) at (1.0,1.9);
+	\draw[dashed] (A)--(D)--(C) (D)--(D1);
+	\draw[thick] (A)--(B)--(C) (A1)--(B1)--(C1)--(D1)--cycle (A)--(A1) (B)--(B1) (C)--(C1);
+	\draw[thick, red] (A1)--(C1) (B1)--(D1);
+\end{tikzpicture}
+\end{center}
+\choice
+{\True $4$ lăng trụ tam giác}
+{$4$ hình chóp tam giác}
+{$4$ tam giác}
+{$4$ hình hộp chữ nhật}
+\loigiai{
+Khi cắt thẳng đứng cái bánh chưng dạng hình hộp chữ nhật theo hai đường chéo của mặt trên, hai mặt đáy hình chữ nhật đều được chia thành $4$ tam giác tương ứng song song và bằng nhau, các cạnh bên song song và bằng nhau nên bánh được chia thành $4$ hình lăng trụ tam giác.
+}
+\end{ex}
+
+% Câu 5
+\begin{ex}%[1D5N2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Krông Bông (Đắk Lắk)]
+Tính $L = \lim\limits_{x\to -\infty} (-x^4 + x^2 + 2)$.
+\choice
+{$-1\cdot 10^{40}$}
+{$L = +\infty$}
+{$L = 2$}
+{\True $L = -\infty$}
+\loigiai{
+Ta có
+\[
+L = \lim\limits_{x\to -\infty} (-x^4 + x^2 + 2) = \lim\limits_{x\to -\infty} x^4\left(-1 + \dfrac{1}{x^2} + \dfrac{2}{x^4}\right).
+\]
+Vì $\lim\limits_{x\to -\infty} x^4 = +\infty$ và $\lim\limits_{x\to -\infty} \left(-1 + \dfrac{1}{x^2} + \dfrac{2}{x^4}\right) = -1 < 0$ nên $L = -\infty$.
+}
+\end{ex}
+
+% Câu 6
+\begin{ex}%[1H4N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Krông Bông (Đắk Lắk)]
+Cho hình chóp $S.ABCD$ có $O$ là giao điểm của hai đường chéo (tham khảo hình vẽ). Theo quy tắc vẽ hình biểu diễn của một hình không gian, các đoạn thẳng nào đã vẽ sai?
+\begin{center}
+\begin{tikzpicture}[scale=0.9, line join=round, line cap=round]
+	\coordinate (S) at (1.5,3.2);
+	\coordinate (A) at (0,1.0);
+	\coordinate (B) at (1.4,-0.3);
+	\coordinate (C) at (3.6,0.2);
+	\coordinate (D) at (4.2,1.1);
+	\coordinate (O) at (intersection of A--C and B--D);
+	\draw[thick] (S)--(A)--(B)--(C)--(D)--(S) (S)--(B) (S)--(C);
+	\draw[thick] (A)--(D) (S)--(O);
+	\draw[thick, dashed] (A)--(C) (B)--(D);
+	\node[above] at (S) {$S$};
+	\node[left] at (A) {$A$};
+	\node[below] at (B) {$B$};
+	\node[below right] at (C) {$C$};
+	\node[right] at (D) {$D$};
+	\node[below] at (O) {$O$};
+\end{tikzpicture}
+\end{center}
+\choice
+{$AD, BD$}
+{$AC, SO$}
+{\True $AD, SO$}
+{$AC, BD$}
+\loigiai{
+Theo quy tắc vẽ hình biểu diễn của một hình không gian, những đoạn thẳng bị che khuất phải được vẽ bằng nét đứt.\\
+Trong hình vẽ trên, các đoạn thẳng $AD$ và $SO$ đều bị che khuất nhưng lại được vẽ bằng nét liền, nên $AD$ và $SO$ là các đoạn thẳng đã vẽ sai.
+}
+\end{ex}
+
+% Câu 7
+\begin{ex}%[1H4N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Krông Bông (Đắk Lắk)]
+Trong các hình sau, có bao nhiêu hình chóp?
+\begin{center}
+\begin{tikzpicture}[scale=0.75, line join=round, line cap=round]
+	% Hình 1: Tứ diện D.ABC
+	\begin{scope}[shift={(0,0)}]
+		\coordinate (A) at (0,0.8);
+		\coordinate (B) at (1.3,0);
+		\coordinate (C) at (2.4,0.8);
+		\coordinate (D) at (1.0,2.5);
+		\draw[dashed] (A)--(C);
+		\draw[thick] (D)--(A)--(B)--(C)--(D) (D)--(B);
+		\node[left] at (A) {$A$};
+		\node[below] at (B) {$B$};
+		\node[right] at (C) {$C$};
+		\node[above] at (D) {$D$};
+	\end{scope}
+	% Hình 2: Hình chóp tứ giác S.ABCD
+	\begin{scope}[shift={(4.0,0)}]
+		\coordinate (A) at (0,0.6);
+		\coordinate (B) at (1.2,0);
+		\coordinate (C) at (2.7,0.3);
+		\coordinate (D) at (1.5,0.9);
+		\coordinate (S) at (1.0,2.5);
+		\draw[dashed] (A)--(D)--(C) (S)--(D);
+		\draw[thick] (S)--(A)--(B)--(C)--(S) (S)--(B);
+		\node[left] at (A) {$A$};
+		\node[below] at (B) {$B$};
+		\node[right] at (C) {$C$};
+		\node[above right] at (D) {$D$};
+		\node[above] at (S) {$S$};
+	\end{scope}
+	% Hình 3: Hình hộp ABCD.A'B'C'D'
+	\begin{scope}[shift={(8.4,0)}]
+		\coordinate (A1) at (0,0);
+		\coordinate (B1) at (1.6,0);
+		\coordinate (C1) at (2.3,0.7);
+		\coordinate (D1) at (0.7,0.7);
+		\coordinate (A) at (0.4,1.6);
+		\coordinate (B) at (2.0,1.6);
+		\coordinate (C) at (2.7,2.3);
+		\coordinate (D) at (1.1,2.3);
+		\draw[dashed] (A1)--(D1)--(C1) (D1)--(D);
+		\draw[thick] (A1)--(B1)--(C1) (A)--(B)--(C)--(D)--cycle (A1)--(A) (B1)--(B) (C1)--(C);
+		\node[left] at (A1) {$A'$};
+		\node[below] at (B1) {$B'$};
+		\node[right] at (C1) {$C'$};
+		\node[left] at (D1) {$D'$};
+		\node[left] at (A) {$A$};
+		\node[right] at (B) {$B$};
+		\node[right] at (C) {$C$};
+		\node[left] at (D) {$D$};
+	\end{scope}
+	% Hình 4: Hình nón đỉnh S
+	\begin{scope}[shift={(12.8,0)}]
+		\coordinate (S) at (1.2,2.4);
+		\coordinate (O) at (1.2,0.4);
+		\coordinate (A) at (0,0.4);
+		\coordinate (B) at (2.4,0.4);
+		\draw[thick] (S)--(A) (S)--(B);
+		\draw[thick] (0,0.4) arc (180:360:1.2 and 0.3);
+		\draw[dashed] (2.4,0.4) arc (0:180:1.2 and 0.3) (A)--(B);
+		\node[above] at (S) {$S$};
+		\node[left] at (A) {$A$};
+		\node[right] at (B) {$B$};
+		\node[below] at (O) {$O$};
+	\end{scope}
+\end{tikzpicture}
+\end{center}
+\choice
+{$3$}
+{$1$}
+{$4$}
+{\True $2$}
+\loigiai{
+Trong $4$ hình đã cho:
+\begin{itemize}
+	\item Hình thứ nhất là hình chóp tam giác (tứ diện) $D.ABC$.
+	\item Hình thứ hai là hình chóp tứ giác $S.ABCD$.
+	\item Hình thứ ba là hình hộp (không phải hình chóp).
+	\item Hình thứ tư là hình nón có đáy là hình tròn (không phải hình chóp).
+\end{itemize}
+Vậy có $2$ hình chóp.
+}
+\end{ex}
+
+% Câu 8
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Krông Bông (Đắk Lắk)]
+Cho dãy số $(u_n)$ có $\lim\limits_{n\to +\infty} (u_n - 2025) = 0$. Tính $\lim\limits_{n\to +\infty} u_n$.
+\choice
+{$\lim\limits_{n\to +\infty} u_n = +\infty$}
+{\True $\lim\limits_{n\to +\infty} u_n = 2025$}
+{$\lim\limits_{n\to +\infty} u_n = -2025$}
+{$\lim\limits_{n\to +\infty} u_n = 0$}
+\loigiai{
+Theo định nghĩa giới hạn hữu hạn của dãy số, $\lim\limits_{n\to +\infty} (u_n - 2025) = 0 \Leftrightarrow \lim\limits_{n\to +\infty} u_n = 2025$.
+}
+\end{ex}
+
+% Câu 9
+\begin{ex}%[1H4N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Krông Bông (Đắk Lắk)]
+Trong không gian, cho hai đường thẳng $a$ và $b$. Số vị trí tương đối giữa hai đường thẳng là
+\choice
+{$3$}
+{$2$}
+{\True $4$}
+{$1$}
+\loigiai{
+Trong không gian, giữa hai đường thẳng $a$ và $b$ bất kì có $4$ vị trí tương đối là: trùng nhau, cắt nhau, song song và chéo nhau.
+}
+\end{ex}
+
+% Câu 10
+\begin{ex}%[1D5N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Krông Bông (Đắk Lắk)]
+Biết $\lim\limits_{x\to 2025} f(x) = a$, $\lim\limits_{x\to 2025} g(x) = b$. Tính $\lim\limits_{x\to 2025} [f(x) + g(x)]$.
+\choice
+{$2025$}
+{$2025(a+b)$}
+{$a\cdot b$}
+{\True $a+b$}
+\loigiai{
+Theo quy tắc tính giới hạn của tổng hai hàm số, ta có:
+\[
+\lim\limits_{x\to 2025} [f(x) + g(x)] = \lim\limits_{x\to 2025} f(x) + \lim\limits_{x\to 2025} g(x) = a + b.
+\]
+}
+\end{ex}
+
+% Câu 11
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Krông Bông (Đắk Lắk)]
+Tính $L = \lim\limits_{n\to +\infty} \dfrac{2n+3}{n+2}$.
+\choice
+{\True $L = 2$}
+{$L = -\infty$}
+{$L = +\infty$}
+{$L = \dfrac{3}{2}$}
+\loigiai{
+Ta có $L = \lim\limits_{n\to +\infty} \dfrac{2n+3}{n+2} = \lim\limits_{n\to +\infty} \dfrac{2 + \dfrac{3}{n}}{1 + \dfrac{2}{n}} = 2$.
+}
+\end{ex}
+
+% Câu 12
+\begin{ex}%[1D5H3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Krông Bông (Đắk Lắk)]
+Hàm số $y = f(x)$ có đồ thị như hình bên dưới không liên tục tại điểm có hoành độ là bao nhiêu?
+\begin{center}
+\begin{tikzpicture}[scale=0.75, >=Stealth]
+	\draw[->] (-2.5,0) -- (5.5,0) node[below] {$x$};
+	\draw[->] (0,-1.6) -- (0,4.2) node[left] {$y$};
+	\node[below left] at (0,0) {$O$};
+	\draw[thick, domain=-1.9:2, samples=60] plot (\x, {\x*\x - 1});
+	\draw[thick] (2,2) -- (4.8,2);
+	\draw[dashed] (2,0) -- (2,3) -- (0,3);
+	\fill[blue!60] (-1,0) circle (2pt) (2,0) circle (2pt) (0,3) circle (2pt);
+	\node[below left] at (-1,0) {$-1$};
+	\node[below] at (2,0) {$2$};
+	\node[above right] at (0,3) {$3$};
+\end{tikzpicture}
+\end{center}
+\choice
+{\True $x = 2$}
+{$x = 3$}
+{$x = -1$}
+{$x = 0$}
+\loigiai{
+Quan sát đồ thị hàm số $y = f(x)$, ta thấy tại điểm có hoành độ $x = 2$, đồ thị bị đứt đoạn (giới hạn trái $\lim\limits_{x\to 2^-} f(x) = 3$ khác giới hạn phải $\lim\limits_{x\to 2^+} f(x) = 2$).\\
+Vậy hàm số không liên tục tại $x = 2$.
+}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN II. Câu trắc nghiệm đúng sai (4,0 điểm).}\\
+	\textit{Thí sinh trả lời từ câu 13 đến câu 16, trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-2025-2026_THPT-KrongBong-DakLak_HK1_Toan11-TF]
+
+% Câu 13 (đánh số 1 trong Phần II theo my_extest)
+\begin{ex}%[1H4H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Krông Bông (Đắk Lắk)]
+Cho hình chóp $S.ABCD$ có đáy là hình bình hành tâm $O$. Gọi $M$ là trung điểm của $SC$.
+\begin{center}
+\begin{tikzpicture}[scale=0.85, line join=round, line cap=round]
+	\coordinate (D) at (0,0);
+	\coordinate (C) at (3.2,0);
+	\coordinate (B) at (4.5,1.1);
+	\coordinate (A) at (1.3,1.1);
+	\coordinate (O) at (intersection of A--C and B--D);
+	\coordinate (S) at (2.1,3.4);
+	\draw[dashed] (D)--(A)--(B) (S)--(A) (A)--(C) (B)--(D);
+	\draw[thick] (S)--(D)--(C)--(B)--(S) (S)--(C);
+	\node[above] at (S) {$S$};
+	\node[left] at (A) {$A$};
+	\node[right] at (B) {$B$};
+	\node[below] at (C) {$C$};
+	\node[below left] at (D) {$D$};
+	\node[below] at (O) {$O$};
+\end{tikzpicture}
+\end{center}
+\choiceTF
+{\True Giao tuyến của hai mặt phẳng $(SAC)$ và $(SBD)$ là $SO$}
+{$OM \parallel (SCD)$}
+{\True Giao tuyến của hai mặt phẳng $(ABM)$ và $(SCD)$ là đường thẳng $d$ đi qua $M$ và song song với $AB$}
+{\True Giao điểm của $AM$ và mặt phẳng $(SBD)$ là trọng tâm của tam giác $SAC$}
+\loigiai{
+\begin{itemchoice}
+	\itemch \textbf{Đúng.} Ta có $S \in (SAC) \cap (SBD)$ và $O = AC \cap BD \Rightarrow O \in (SAC) \cap (SBD)$. Do đó $(SAC) \cap (SBD) = SO$.
+	\itemch \textbf{Sai.} Vì $M \in SC \subset (SCD)$ nên đường thẳng $OM$ có điểm chung $M$ với mặt phẳng $(SCD)$ (tức $OM$ cắt $(SCD)$ tại $M$), không song song với $(SCD)$.
+	\itemch \textbf{Đúng.} Ta có $M \in (ABM) \cap (SCD)$; đồng thời $AB \subset (ABM)$, $CD \subset (SCD)$ và $AB \parallel CD$ (do $ABCD$ là hình bình hành). Suy ra giao tuyến của $(ABM)$ và $(SCD)$ là đường thẳng $d$ đi qua $M$ và song song với $AB$.
+	\itemch \textbf{Đúng.} Trong mặt phẳng $(SAC)$, gọi $G = AM \cap SO$. Vì $O$ là trung điểm $AC$ và $M$ là trung điểm $SC$ nên $SO$ và $AM$ là hai đường trung tuyến của tam giác $SAC$, suy ra $G$ là trọng tâm của tam giác $SAC$. Lại có $G \in SO \subset (SBD)$ nên $G = AM \cap (SBD)$.
+\end{itemchoice}
+}
+\end{ex}
+
+% Câu 14
+\begin{ex}%[1D5H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Krông Bông (Đắk Lắk)]
+Cho hàm số $y = f(x) = \begin{cases} \dfrac{x^2 - 25}{x - 5} & \text{khi } x \ne 5 \\ 2m + 4 & \text{khi } x = 5 \end{cases}$ ($m$ là tham số).
+\choiceTF
+{\True Hàm số $f(x)$ liên tục trên từng khoảng $(-\infty; 5)$ và $(5; +\infty)$}
+{$\lim\limits_{x\to 5} f(x) = 0$}
+{Hàm số liên tục trên $\mathbb{R}$ khi $m = 4$}
+{\True Hàm số liên tục tại điểm $x = 2$ với mọi $m$}
+\loigiai{
+\begin{itemchoice}
+	\itemch \textbf{Đúng.} Với $x \ne 5$, $f(x) = \dfrac{x^2 - 25}{x - 5}$ là hàm phân thức hữu tỉ xác định trên $(-\infty; 5) \cup (5; +\infty)$, do đó hàm số liên tục trên từng khoảng $(-\infty; 5)$ và $(5; +\infty)$.
+	\itemch \textbf{Sai.} Ta có $\lim\limits_{x\to 5} f(x) = \lim\limits_{x\to 5} \dfrac{x^2 - 25}{x - 5} = \lim\limits_{x\to 5} (x + 5) = 10 \ne 0$.
+	\itemch \textbf{Sai.} Hàm số liên tục trên $\mathbb{R}$ khi và chỉ khi hàm số liên tục tại $x = 5$, tức là
+	\[
+	\lim\limits_{x\to 5} f(x) = f(5) \Leftrightarrow 10 = 2m + 4 \Leftrightarrow m = 3.
+	\]
+	\itemch \textbf{Đúng.} Vì $2 \in (-\infty; 5)$ và hàm số liên tục trên khoảng $(-\infty; 5)$ với mọi giá trị của $m$, nên hàm số liên tục tại $x = 2$ với mọi $m$.
+\end{itemchoice}
+}
+\end{ex}
+
+% Câu 15
+\begin{ex}%[1H4H4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Krông Bông (Đắk Lắk)]
+Cho hình lăng trụ $ABC.A'B'C'$. Gọi $M, N, M'$ lần lượt là trung điểm các cạnh $AB, AC$ và $A'B'$.
+\begin{center}
+\begin{tikzpicture}[scale=0.85, line join=round, line cap=round]
+	\coordinate (A) at (0,0.8);
+	\coordinate (B) at (1.1,0);
+	\coordinate (C) at (2.8,0.8);
+	\coordinate (A1) at (0.5,3.2);
+	\coordinate (B1) at (1.6,2.4);
+	\coordinate (C1) at (3.3,3.2);
+	\draw[dashed] (A)--(C);
+	\draw[thick] (A)--(B)--(C) (A1)--(B1)--(C1)--cycle (A)--(A1) (B)--(B1) (C)--(C1);
+	\node[left] at (A) {$A$};
+	\node[below] at (B) {$B$};
+	\node[right] at (C) {$C$};
+	\node[left] at (A1) {$A'$};
+	\node[below right] at (B1) {$B'$};
+	\node[right] at (C1) {$C'$};
+\end{tikzpicture}
+\end{center}
+\choiceTF
+{Hình lăng trụ trên có số cạnh là $5$}
+{Gọi $N'$ là giao điểm của $A'C'$ và $(MNM')$ thì tứ giác $MNN'M'$ là hình chữ nhật}
+{\True $(MNM') \parallel (BCC'B')$}
+{\True Hình chiếu của điểm $A$ lên mặt phẳng $(BCC'B')$ theo phương chiếu $A'B'$ là điểm $B$}
+\loigiai{
+\begin{itemchoice}
+	\itemch \textbf{Sai.} Hình lăng trụ tam giác $ABC.A'B'C'$ có $9$ cạnh (gồm $3$ cạnh đáy dưới, $3$ cạnh đáy trên và $3$ cạnh bên) và $5$ mặt.
+	\itemch \textbf{Sai.} Hai mặt phẳng song song $(ABC)$ và $(A'B'C')$ bị cắt bởi $(MNM')$ theo hai giao tuyến song song $MN$ và $M'N'$. Vì $M'$ là trung điểm $A'B'$ và $M'N' \parallel MN \parallel BC \parallel B'C'$ nên $N'$ là trung điểm $A'C'$, suy ra $M'N' = \dfrac{1}{2}B'C' = \dfrac{1}{2}BC = MN$. Do đó tứ giác $MNN'M'$ chỉ là hình bình hành (không đủ điều kiện để là hình chữ nhật).
+	\itemch \textbf{Đúng.} Ta có $MN$ là đường trung bình của $\triangle ABC$ nên $MN \parallel BC \subset (BCC'B') \Rightarrow MN \parallel (BCC'B')$. Tương tự $MM' \parallel BB' \subset (BCC'B') \Rightarrow MM' \parallel (BCC'B')$. Mà $MN, MM' \subset (MNM')$ và cắt nhau tại $M$, suy ra $(MNM') \parallel (BCC'B')$.
+	\itemch \textbf{Đúng.} Do $ABB'A'$ là hình bình hành nên $AB \parallel A'B'$. Đường thẳng qua $A$ song song với phương chiếu $A'B'$ chính là đường thẳng $AB$, cắt $(BCC'B')$ tại $B$. Vậy hình chiếu của $A$ lên $(BCC'B')$ theo phương $A'B'$ là điểm $B$.
+\end{itemchoice}
+}
+\end{ex}
+
+% Câu 16
+\begin{ex}%[1D5H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Krông Bông (Đắk Lắk)]
+Số dân của một xã $X$ sau $t$ năm kể từ ngày $1/7/2025$ được ước tính bởi công thức $f(t) = \dfrac{26t + 10}{t + 5}$ với $t \ge 0$, $f(t)$ được tính bằng nghìn người.
+\choiceTF
+{\True Về lâu dài số dân của xã $X$ không vượt quá $26$ nghìn người}
+{$\lim\limits_{t\to 5} f(t) = 20$}
+{$\lim\limits_{t\to 0^+} f(t) = +\infty$}
+{\True Số dân của xã $X$ vào ngày $1/7/2035$ là $18$ nghìn người}
+\loigiai{
+\begin{itemchoice}
+	\itemch \textbf{Đúng.} Ta có $f(t) = \dfrac{26(t+5) - 120}{t+5} = 26 - \dfrac{120}{t+5} < 26$ với mọi $t \ge 0$, đồng thời $\lim\limits_{t\to +\infty} f(t) = 26$. Vậy về lâu dài số dân của xã $X$ không vượt quá $26$ nghìn người.
+	\itemch \textbf{Sai.} Ta có $\lim\limits_{t\to 5} f(t) = \dfrac{26\cdot 5 + 10}{5 + 5} = \dfrac{140}{10} = 14 \ne 20$.
+	\itemch \textbf{Sai.} Ta có $\lim\limits_{t\to 0^+} f(t) = \dfrac{26\cdot 0 + 10}{0 + 5} = 2 \ne +\infty$.
+	\itemch \textbf{Đúng.} Từ ngày $1/7/2025$ đến ngày $1/7/2035$ ứng với $t = 2035 - 2025 = 10$ (năm). Số dân của xã $X$ khi đó là $f(10) = \dfrac{26\cdot 10 + 10}{10 + 5} = \dfrac{270}{15} = 18$ (nghìn người).
+\end{itemchoice}
+}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN III. Câu trắc nghiệm trả lời ngắn (3,0 điểm).}\\
+	\textit{Thí sinh trả lời từ câu 17 đến câu 19.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-2025-2026_THPT-KrongBong-DakLak_HK1_Toan11-SA]
+
+% Câu 17
+\begin{ex}%[1H4V1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Krông Bông (Đắk Lắk)]
+Cho hình chóp $S.ABCD$ có đáy là hình bình hành. Gọi $I, K$ lần lượt là trung điểm các cạnh $BC$ và $CD$, $M$ là điểm trên cạnh $SB$ sao cho $\dfrac{SM}{SB} = \dfrac{1}{4}$. Gọi $H$ là giao điểm của $MD$ và mặt phẳng $(SIK)$. Tính tỉ số $\dfrac{MD}{MH}$.
+\shortans{3}
+\loigiai{
+Xét $\triangle BCD$, vì $I, K$ lần lượt là trung điểm của $BC, CD$ nên $IK$ là đường trung bình của $\triangle BCD$, suy ra $IK \parallel BD$.\\
+Xét hai mặt phẳng $(SBD)$ và $(SIK)$ có:
+\begin{itemize}
+	\item Điểm chung $S$;
+	\item $BD \subset (SBD)$, $IK \subset (SIK)$ và $BD \parallel IK$.
+\end{itemize}
+Do đó giao tuyến của $(SBD)$ và $(SIK)$ là đường thẳng $Sx$ đi qua $S$ và song song với $BD$.\\
+Trong mặt phẳng $(SBD)$, vì $MD \subset (SBD)$ nên giao điểm $H$ của $MD$ với $(SIK)$ chính là giao điểm của $MD$ với đường thẳng $Sx$.\\
+Do $SH \parallel BD$ và $M$ thuộc đoạn $SB$ nên theo định lí Ta-lét ta có:
+\[
+\dfrac{MD}{MH} = \dfrac{MB}{MS}.
+\]
+Vì $\dfrac{SM}{SB} = \dfrac{1}{4}$ nên $MB = \dfrac{3}{4}SB = 3MS$, suy ra $\dfrac{MD}{MH} = \dfrac{MB}{MS} = 3$.
+}
+\end{ex}
+
+% Câu 18
+\begin{ex}%[1D5V1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Krông Bông (Đắk Lắk)]
+Viêm gan siêu vi B là bệnh do virus HBV (Hepatitis B virus) tấn công trực tiếp trên tế bào gan, gây nhiễm trùng gan cấp tính và mãn tính, hậu quả có thể dẫn đến các biến chứng xơ gan, ung thư tế bào gan. Để điều trị bệnh viêm gan B mãn tính, biệt dược Tenofovir Disoproxil $300\text{ mg}$ là một loại thuốc uống hàng ngày, với ít tác dụng phụ, dùng trong ít nhất một năm hoặc lâu hơn. Đây được xem là một điều trị đầu tay cho người bị viêm gan B mạn tính với tính kháng thuốc rất thấp. Bệnh nhân ngừng điều trị đến khi chỉ số HbsAg $< 1{,}0$. Một bệnh nhân bị viêm gan siêu vi B mãn tính được chỉ định dùng Tenofovir Disoproxil $300\text{ mg}$ với liều dùng $1$ viên mỗi ngày. Sau ngày đầu, trước mỗi lần uống tiếp theo, hàm lượng thuốc cũ trong cơ thể vẫn còn $2\%$. Ước tính lượng thuốc trong cơ thể nếu bệnh nhân sử dụng thuốc trong một thời gian dài (làm tròn đến hàng đơn vị).
+\shortans{306}
+\loigiai{
+Lượng thuốc uống mỗi ngày là $u_1 = 300\text{ (mg)}$, tỉ lệ thuốc cũ còn lại sau mỗi ngày là $q = 2\% = 0{,}02$.
+\begin{itemize}
+	\item Ngay sau lần uống thứ nhất, lượng thuốc trong cơ thể là $S_1 = 300\text{ (mg)}$.
+	\item Ngay sau lần uống thứ hai, lượng thuốc trong cơ thể là $S_2 = 300 + 300\cdot 0{,}02\text{ (mg)}$.
+	\item Tổng quát, ngay sau lần uống thứ $n$, lượng thuốc trong cơ thể là:
+	\[
+	S_n = 300 + 300\cdot 0{,}02 + 300\cdot (0{,}02)^2 + \dots + 300\cdot (0{,}02)^{n-1}.
+	\]
+\end{itemize}
+Khi bệnh nhân sử dụng thuốc trong một thời gian dài ($n \to +\infty$), lượng thuốc trong cơ thể tiến tới tổng của cấp số nhân lùi vô hạn có số hạng đầu $u_1 = 300$ và công bội $q = 0{,}02$:
+\[
+S = \dfrac{u_1}{1 - q} = \dfrac{300}{1 - 0{,}02} = \dfrac{15000}{49} \approx 306{,}12\text{ (mg)}.
+\]
+Làm tròn đến hàng đơn vị ta được $306$.
+}
+\end{ex}
+
+% Câu 19
+\begin{ex}%[1D5H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Krông Bông (Đắk Lắk)]
+Cho hàm số $f(x) = \dfrac{2x^2 - x + 1}{x + 1}$, $x \ne -1$. Biết $a = \lim\limits_{x\to +\infty} \dfrac{f(x)}{x}$ và $b = \lim\limits_{x\to +\infty} [f(x) - ax]$. Tính tổng $T = a^2 + b^2$.
+\shortans{13}
+\loigiai{
+Ta có:
+\[
+a = \lim\limits_{x\to +\infty} \dfrac{f(x)}{x} = \lim\limits_{x\to +\infty} \dfrac{2x^2 - x + 1}{x^2 + x} = \lim\limits_{x\to +\infty} \dfrac{2 - \dfrac{1}{x} + \dfrac{1}{x^2}}{1 + \dfrac{1}{x}} = 2.
+\]
+Khi đó:
+\[
+b = \lim\limits_{x\to +\infty} [f(x) - 2x] = \lim\limits_{x\to +\infty} \left(\dfrac{2x^2 - x + 1}{x + 1} - 2x\right) = \lim\limits_{x\to +\infty} \dfrac{-3x + 1}{x + 1} = \lim\limits_{x\to +\infty} \dfrac{-3 + \dfrac{1}{x}}{1 + \dfrac{1}{x}} = -3.
+\]
+Vậy $T = a^2 + b^2 = 2^2 + (-3)^2 = 4 + 9 = 13$.
+}
+\end{ex}
+
+\Closesolutionfile{ans}

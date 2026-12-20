@@ -1,0 +1,268 @@
+%=============================================================================
+% ĐỀ KIỂM TRA HỌC KÌ I NĂM HỌC 2025 - 2026
+% TRƯỜNG THPT BÌNH CHIỂU - TP. HỒ CHÍ MINH (Mã đề 316)
+% Môn: TOÁN - Khối 11 (Ngày kiểm tra: 30/12/2025)
+%=============================================================================
+
+\begin{center}
+	\textbf{PHẦN I. Trắc nghiệm 4 phương án (3 điểm).} \textit{Thí sinh trả lời từ câu 1 đến câu 6. Mỗi câu hỏi thí sinh chỉ chọn một phương án.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-BinhChieu-TPHCM-MC]
+
+% Câu 1
+\begin{ex}%[1D2N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Chiểu (TP.HCM)]
+	Cho dãy số $(u_n)$ có số hạng tổng quát $u_n = \dfrac{n+2}{3n}$. Số hạng thứ $4$ của dãy số là?
+	\choice
+	{\True $u_4 = \dfrac{1}{2}$}
+	{$u_4 = 2$}
+	{$u_4 = \dfrac{1}{3}$}
+	{$u_4 = 4$}
+	\loigiai{
+		Thay $n = 4$ vào công thức số hạng tổng quát của dãy số, ta được
+		$$u_4 = \dfrac{4+2}{3\cdot 4} = \dfrac{6}{12} = \dfrac{1}{2}.$$
+	}
+\end{ex}
+
+% Câu 2
+\begin{ex}%[1D5N2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Chiểu (TP.HCM)]
+	Tính $\lim\limits_{x\to +\infty} \dfrac{3x^2 - x + 3}{x - x^2 + 5}$.
+	\choice
+	{$3$}
+	{$0$}
+	{$-\infty$}
+	{\True $-3$}
+	\loigiai{
+		Chia cả tử và mẫu cho $x^2$, ta có
+		$$\lim\limits_{x\to +\infty} \dfrac{3x^2 - x + 3}{x - x^2 + 5} = \lim\limits_{x\to +\infty} \dfrac{3 - \dfrac{1}{x} + \dfrac{3}{x^2}}{\dfrac{1}{x} - 1 + \dfrac{5}{x^2}} = \dfrac{3}{-1} = -3.$$
+	}
+\end{ex}
+
+% Câu 3
+\begin{ex}%[1D5H2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Chiểu (TP.HCM)]
+	Tìm giới hạn $\lim\limits_{x\to 4^-} \dfrac{2x^2 - 5x}{x - 4}$.
+	\choice
+	{$+\infty$}
+	{\True $-\infty$}
+	{$0$}
+	{$2$}
+	\loigiai{
+		Ta có $\lim\limits_{x\to 4^-} (2x^2 - 5x) = 2\cdot 4^2 - 5\cdot 4 = 12 > 0$.\\
+		Mặt khác $\lim\limits_{x\to 4^-} (x - 4) = 0$ và với $x < 4$ thì $x - 4 < 0$.\\
+		Do đó $\lim\limits_{x\to 4^-} \dfrac{2x^2 - 5x}{x - 4} = -\infty$.
+	}
+\end{ex}
+
+% Câu 4
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Chiểu (TP.HCM)]
+	Kết quả của $\lim \dfrac{2n^3 - 7n - 4}{3n^4 + 4}$ bằng
+	\choice
+	{$+\infty$}
+	{$-\infty$}
+	{\True $0$}
+	{$\dfrac{2}{3}$}
+	\loigiai{
+		Chia cả tử và mẫu cho $n^4$, ta có
+		$$\lim \dfrac{2n^3 - 7n - 4}{3n^4 + 4} = \lim \dfrac{\dfrac{2}{n} - \dfrac{7}{n^3} - \dfrac{4}{n^4}}{3 + \dfrac{4}{n^4}} = \dfrac{0}{3} = 0.$$
+	}
+\end{ex}
+
+% Câu 5
+\begin{ex}%[1D5V1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Chiểu (TP.HCM)]
+	Một con lắc đồng hồ thực hiện các dao động. Lần quét đầu tiên (từ trái sang phải) dài $20\text{ cm}$. Do lực cản, kể từ lần quét thứ hai trở đi, quãng đường của mỗi lần quét bằng $95\%$ quãng đường của lần quét ngay trước đó. Tính tổng quãng đường ($\text{cm}$) con lắc đi được \textbf{từ trái sang phải} cho đến khi dừng hẳn (làm tròn đến hàng đơn vị).
+	\choice
+	{\True $S = 205$}
+	{$S = 400$}
+	{$S = 779$}
+	{$S = 820$}
+	\loigiai{
+		Gọi $u_n$ là quãng đường con lắc đi được ở lần quét thứ $n$. Ta có $(u_n)$ là cấp số nhân với $u_1 = 20$ và công bội $q = 95\% = 0{,}95$.\\
+		Các lần quét \textbf{từ trái sang phải} tương ứng với các lần quét có chỉ số lẻ: $u_1, u_3, u_5, \dots$, lập thành một cấp số nhân lùi vô hạn có số hạng đầu $v_1 = u_1 = 20$ và công bội $q' = q^2 = (0{,}95)^2 = 0{,}9025$ (với $|q'| < 1$).\\
+		Do đó tổng quãng đường con lắc đi được từ trái sang phải cho đến khi dừng hẳn là
+		$$S = \dfrac{v_1}{1 - q'} = \dfrac{20}{1 - 0{,}9025} = \dfrac{20}{0{,}0975} = \dfrac{8000}{39} \approx 205\text{ (cm)}.$$
+	}
+\end{ex}
+
+% Câu 6
+\begin{ex}%[1H4N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Chiểu (TP.HCM)]
+	Cho hình chóp $S.ABC$. Gọi $M, N$ lần lượt là trung điểm của $BC$ và $AC$. Khẳng định nào sau đây là đúng?
+	\choice
+	{$MN \parallel (ABC)$}
+	{$MN \parallel (SBC)$}
+	{$MN \parallel (SCA)$}
+	{\True $MN \parallel (SBA)$}
+	\loigiai{
+		Trong tam giác $ABC$, $M$ và $N$ lần lượt là trung điểm của $BC$ và $AC$ nên $MN$ là đường trung bình của $\triangle ABC$, suy ra $MN \parallel AB$.\\
+		Mà $AB \subset (SBA)$ và $MN \not\subset (SBA)$, nên $MN \parallel (SBA)$.
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN II. Câu trắc nghiệm đúng -- sai (2 điểm).} \textit{Thí sinh trả lời từ câu 1 đến câu 2. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-BinhChieu-TPHCM-TF]
+
+% Câu 1
+\begin{ex}%[1D2H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Chiểu (TP.HCM)]
+	Một chiếc tháp $15$ tầng được làm từ các thanh gỗ. Tầng trên cùng có $4$ thanh gỗ. Mỗi tầng dưới nhiều hơn tầng ngay bên trên $3$ thanh gỗ.
+	\choiceTF
+	{Số thanh gỗ của mỗi tầng là các số hạng của một cấp số cộng với số hạng đầu $u_1 = 3$ và công sai $d = 4$}
+	{\True Số thanh gỗ của tầng dưới cùng (tầng thứ $15$) là $46$}
+	{$30$ là số thanh gỗ của tầng thứ $8$}
+	{Tổng số thanh gỗ của $10$ tầng đầu tiên là $157$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Sai.} Gọi $u_n$ là số thanh gỗ của tầng thứ $n$ (tính từ trên xuống dưới). Theo giả thiết, $(u_n)$ là một cấp số cộng có số hạng đầu $u_1 = 4$ và công sai $d = 3$.
+			\itemch \textbf{Đúng.} Số thanh gỗ của tầng dưới cùng (tầng thứ $15$) là
+			$$u_{15} = u_1 + 14d = 4 + 14\cdot 3 = 46.$$
+			\itemch \textbf{Sai.} Số thanh gỗ của tầng thứ $8$ là
+			$$u_8 = u_1 + 7d = 4 + 7\cdot 3 = 25 \ne 30.$$
+			\itemch \textbf{Sai.} Tổng số thanh gỗ của $10$ tầng đầu tiên là
+			$$S_{10} = \dfrac{10(2u_1 + 9d)}{2} = 5(2\cdot 4 + 9\cdot 3) = 5\cdot 35 = 175 \ne 157.$$
+		\end{itemchoice}
+	}
+\end{ex}
+
+% Câu 2
+\begin{ex}%[1D2H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Chiểu (TP.HCM)]
+	Cho cấp số nhân $(u_n)$, biết $u_1 + u_3 = 5$; $u_2 + u_4 = 15$.
+	\choiceTF
+	{Số hạng $u_1 = 2$}
+	{\True Số hạng $u_4 = \dfrac{27}{2}$}
+	{Số $\dfrac{729}{2}$ là số hạng thứ $8$ của cấp số nhân $(u_n)$}
+	{\True Tổng mười số hạng đầu của cấp số nhân là: $14762$}
+	\loigiai{
+		Gọi $q$ là công bội của cấp số nhân $(u_n)$. Theo đề bài ta có hệ phương trình
+		$$\begin{cases} u_1 + u_3 = 5 \\ u_2 + u_4 = 15 \end{cases} \Leftrightarrow \begin{cases} u_1(1 + q^2) = 5 \\ u_1 q(1 + q^2) = 15. \end{cases}$$
+		Chia vế theo vế phương trình thứ hai cho phương trình thứ nhất, ta được $q = \dfrac{15}{5} = 3$.\\
+		Thay $q = 3$ vào phương trình đầu: $u_1(1 + 3^2) = 5 \Leftrightarrow 10u_1 = 5 \Leftrightarrow u_1 = \dfrac{1}{2}$.
+		\begin{itemchoice}
+			\itemch \textbf{Sai.} Số hạng đầu là $u_1 = \dfrac{1}{2} \ne 2$.
+			\itemch \textbf{Đúng.} Ta có $u_4 = u_1 q^3 = \dfrac{1}{2}\cdot 3^3 = \dfrac{27}{2}$.
+			\itemch \textbf{Sai.} Xét $u_n = \dfrac{729}{2} \Leftrightarrow \dfrac{1}{2}\cdot 3^{n-1} = \dfrac{729}{2} \Leftrightarrow 3^{n-1} = 729 = 3^6 \Leftrightarrow n - 1 = 6 \Leftrightarrow n = 7$. Vậy $\dfrac{729}{2}$ là số hạng thứ $7$ của cấp số nhân.
+			\itemch \textbf{Đúng.} Tổng $10$ số hạng đầu của cấp số nhân là
+			$$S_{10} = u_1 \cdot \dfrac{q^{10} - 1}{q - 1} = \dfrac{1}{2} \cdot \dfrac{3^{10} - 1}{3 - 1} = \dfrac{59049 - 1}{4} = 14762.$$
+		\end{itemchoice}
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN III. Trắc nghiệm trả lời ngắn (2 điểm).} \textit{Thí sinh trả lời từ câu 1 đến câu 2.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-BinhChieu-TPHCM-SA]
+
+% Câu 1
+\begin{ex}%[1D5H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Chiểu (TP.HCM)]
+	Giới hạn của hàm số $\lim\limits_{x\to -\infty} \dfrac{x^2\sqrt{2} + 2x}{2x^2 - 3x + 7}$ có dạng $\dfrac{\sqrt{m}}{n}$. Tính giá trị biểu thức $T = m + n$.
+	\shortans{4}
+	\loigiai{
+		Chia cả tử và mẫu cho $x^2$, ta được
+		$$\lim\limits_{x\to -\infty} \dfrac{x^2\sqrt{2} + 2x}{2x^2 - 3x + 7} = \lim\limits_{x\to -\infty} \dfrac{\sqrt{2} + \dfrac{2}{x}}{2 - \dfrac{3}{x} + \dfrac{7}{x^2}} = \dfrac{\sqrt{2}}{2}.$$
+		Suy ra $m = 2$ và $n = 2$. Vậy $T = m + n = 2 + 2 = 4$.
+	}
+\end{ex}
+
+% Câu 2
+\begin{ex}%[1D5H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Chiểu (TP.HCM)]
+	Tìm $a$ để hàm số $f(x) = \begin{cases} \dfrac{4x + a}{x + 1} & \text{khi } x \le 1 \\[6pt] \dfrac{x^3 - x^2 + 3x - 3}{x^2 - 1} & \text{khi } x > 1 \end{cases}$ liên tục tại $x = 1$.
+	\shortans{0}
+	\loigiai{
+		Ta có:
+		\begin{itemize}
+			\item $f(1) = \dfrac{4\cdot 1 + a}{1 + 1} = \dfrac{4 + a}{2}$.
+			\item $\lim\limits_{x\to 1^-} f(x) = \lim\limits_{x\to 1^-} \dfrac{4x + a}{x + 1} = \dfrac{4 + a}{2}$.
+			\item $\lim\limits_{x\to 1^+} f(x) = \lim\limits_{x\to 1^+} \dfrac{x^3 - x^2 + 3x - 3}{x^2 - 1} = \lim\limits_{x\to 1^+} \dfrac{(x - 1)(x^2 + 3)}{(x - 1)(x + 1)} = \lim\limits_{x\to 1^+} \dfrac{x^2 + 3}{x + 1} = \dfrac{1^2 + 3}{1 + 1} = 2$.
+		\end{itemize}
+		Để hàm số $f(x)$ liên tục tại $x = 1$ thì
+		$$\lim\limits_{x\to 1^+} f(x) = \lim\limits_{x\to 1^-} f(x) = f(1) \Leftrightarrow \dfrac{4 + a}{2} = 2 \Leftrightarrow 4 + a = 4 \Leftrightarrow a = 0.$$
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN IV. Tự luận (3 điểm).}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-BinhChieu-TPHCM-TL]
+
+% Câu 1
+\begin{ex}%[1D5H1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Chiểu (TP.HCM)]
+	Tìm giới hạn của các dãy số:
+	\begin{enumerate}[label=\alph*)]
+		\item $\lim \dfrac{n^3 - 2n}{5n^3 + n - n^2}$;
+		\item $\lim \dfrac{6^n - 3^n}{2^n + 3\cdot 6^n}$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}[label=\alph*)]
+			\item Chia cả tử và mẫu cho $n^3$, ta có
+			$$\lim \dfrac{n^3 - 2n}{5n^3 + n - n^2} = \lim \dfrac{1 - \dfrac{2}{n^2}}{5 + \dfrac{1}{n^2} - \dfrac{1}{n}} = \dfrac{1}{5}.$$
+			\item Chia cả tử và mẫu cho $6^n$, ta có
+			$$\lim \dfrac{6^n - 3^n}{2^n + 3\cdot 6^n} = \lim \dfrac{1 - \left(\dfrac{1}{2}\right)^n}{\left(\dfrac{1}{3}\right)^n + 3} = \dfrac{1}{3}.$$
+		\end{enumerate}
+	}
+\end{ex}
+
+% Câu 2
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Chiểu (TP.HCM)]
+	Tìm giới hạn của các hàm số sau:
+	\begin{enumerate}[label=\alph*)]
+		\item $\lim\limits_{x\to -5} \dfrac{2x^2 + 9x - 5}{x + 5}$;
+		\item $\lim\limits_{x\to 6} \dfrac{\sqrt{x - 2} - 2}{x^2 - 6x}$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}[label=\alph*)]
+			\item Phân tích tử thức thành nhân tử, ta có
+			$$\lim\limits_{x\to -5} \dfrac{2x^2 + 9x - 5}{x + 5} = \lim\limits_{x\to -5} \dfrac{(x + 5)(2x - 1)}{x + 5} = \lim\limits_{x\to -5} (2x - 1) = 2\cdot(-5) - 1 = -11.$$
+			\item Nhân liên hợp ở tử thức và đặt nhân tử chung ở mẫu thức, ta có
+			\begin{align*}
+				\lim\limits_{x\to 6} \dfrac{\sqrt{x - 2} - 2}{x^2 - 6x}
+				&= \lim\limits_{x\to 6} \dfrac{(\sqrt{x - 2} - 2)(\sqrt{x - 2} + 2)}{x(x - 6)(\sqrt{x - 2} + 2)} \\
+				&= \lim\limits_{x\to 6} \dfrac{x - 6}{x(x - 6)(\sqrt{x - 2} + 2)} \\
+				&= \lim\limits_{x\to 6} \dfrac{1}{x(\sqrt{x - 2} + 2)} = \dfrac{1}{6(\sqrt{6 - 2} + 2)} = \dfrac{1}{24}.
+			\end{align*}
+		\end{enumerate}
+	}
+\end{ex}
+
+% Câu 3
+\begin{ex}%[1H4H4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Chiểu (TP.HCM)]
+	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $H, P$ lần lượt là trung điểm của $SD$ và $CD$.
+	\begin{enumerate}[label=\alph*)]
+		\item Chứng minh: $HP \parallel (SAC)$.
+		\item Chứng minh: $(OHP) \parallel (SBC)$.
+	\end{enumerate}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=1, line join=round, line cap=round]
+				\coordinate (A) at (0,0);
+				\coordinate (B) at (-1.5,-1.5);
+				\coordinate (D) at (4,0);
+				\coordinate (C) at (2.5,-1.5);
+				\coordinate (S) at (0.8,3.6);
+				\coordinate (O) at (1.25,-0.75);
+				\coordinate (H) at (2.4,1.8);
+				\coordinate (P) at (3.25,-0.75);
+
+				\draw[dashed] (S)--(A)--(B) (A)--(D) (A)--(C) (B)--(D) (O)--(P) (O)--(H);
+				\draw (S)--(B)--(C)--(D)--cycle (S)--(C) (H)--(P);
+
+				\foreach \p/\pos in {S/above, A/above left, B/below left, C/below right, D/right, O/below, H/above right, P/below right}
+					\fill (\p) circle (1.3pt) node[\pos] {$\p$};
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumerate}[label=\alph*)]
+			\item Trong tam giác $SCD$, $H$ và $P$ lần lượt là trung điểm của $SD$ và $CD$ nên $HP$ là đường trung bình của $\triangle SCD$, suy ra $HP \parallel SC$.\\
+			Mà $SC \subset (SAC)$ và $HP \not\subset (SAC)$, do đó $HP \parallel (SAC)$.
+			\item Ta có $HP \parallel SC$, mà $SC \subset (SBC)$ và $HP \not\subset (SBC)$ nên $HP \parallel (SBC)$. \quad $(1)$\\
+			Trong tam giác $BCD$, $O$ là trung điểm của $BD$ (vì $ABCD$ là hình bình hành tâm $O$) và $P$ là trung điểm của $CD$, nên $OP$ là đường trung bình của $\triangle BCD$, suy ra $OP \parallel BC$.\\
+			Mà $BC \subset (SBC)$ và $OP \not\subset (SBC)$ nên $OP \parallel (SBC)$. \quad $(2)$\\
+			Lại có $HP \subset (OHP)$, $OP \subset (OHP)$ và $HP \cap OP = P$. \quad $(3)$\\
+			Từ $(1)$, $(2)$ và $(3)$ suy ra $(OHP) \parallel (SBC)$.
+		\end{enumerate}
+	}
+\end{ex}
+
+\Closesolutionfile{ans}

@@ -1,0 +1,488 @@
+%=============================================================================
+% ĐỀ KIỂM TRA CUỐI HỌC KÌ I NĂM HỌC 2025 - 2026
+% TRƯỜNG TH, THCS VÀ THPT TRƯƠNG VĨNH KÝ - TP. HỒ CHÍ MINH (Mã đề 0113)
+% Môn: TOÁN - Lớp 11 (SGK Kết nối tri thức với cuộc sống)
+%=============================================================================
+
+\begin{center}
+	\textbf{PHẦN I. (3,0 điểm) Câu trắc nghiệm nhiều phương án lựa chọn.} \textit{Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-TVK-TPHCM-MC]
+
+% Câu 1
+\begin{ex}%[1H4N4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
+	Cho hình hộp $ABCD.A'B'C'D'$.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, line join=round, line cap=round, >=stealth, font=\footnotesize]
+			\coordinate (B) at (0,0);
+			\coordinate (C) at (2.8,0);
+			\coordinate (A) at (1.2,1.1);
+			\coordinate (D) at (4.0,1.1);
+			\coordinate (B') at (0.6,2.3);
+			\coordinate (C') at ($(B')+(C)-(B)$);
+			\coordinate (A') at ($(B')+(A)-(B)$);
+			\coordinate (D') at ($(B')+(D)-(B)$);
+			\draw[dashed] (B)--(A)--(D) (A)--(A');
+			\draw (B)--(C)--(D)--(D')--(C')--(B')--(B) (C)--(C') (B')--(A')--(D');
+			\node[left] at (B) {$B$};
+			\node[below right] at (C) {$C$};
+			\node[left] at (A) {$A$};
+			\node[right] at (D) {$D$};
+			\node[left] at (B') {$B'$};
+			\node[below right] at (C') {$C'$};
+			\node[above] at (A') {$A'$};
+			\node[above right] at (D') {$D'$};
+		\end{tikzpicture}
+	\end{center}
+	Mặt phẳng $(AB'D')$ song song với mặt phẳng nào sau đây?
+	\choice
+	{$(ACD')$}
+	{$(BA'C')$}
+	{\True $(C'BD)$}
+	{$(BDA')$}
+	\loigiai{
+		Vì $ABCD.A'B'C'D'$ là hình hộp nên:
+		\begin{itemize}
+			\item Tứ giác $BDD'B'$ là hình bình hành nên $B'D' \parallel BD$. Mà $BD \subset (C'BD)$ và $B'D' \not\subset (C'BD)$ nên $B'D' \parallel (C'BD)$.
+			\item Tứ giác $ABC'D'$ là hình bình hành (do $AB \parallel C'D'$ và $AB = C'D'$) nên $AD' \parallel BC'$. Mà $BC' \subset (C'BD)$ và $AD' \not\subset (C'BD)$ nên $AD' \parallel (C'BD)$.
+		\end{itemize}
+		Trong mặt phẳng $(AB'D')$, hai đường thẳng $B'D'$ và $AD'$ cắt nhau tại $D'$. Suy ra $(AB'D') \parallel (C'BD)$.
+	}
+\end{ex}
+
+% Câu 2
+\begin{ex}%[1D1N1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
+	Trong các hệ thức dưới đây, hệ thức nào sai?
+	\choice
+	{$1 + \cot^2 \alpha = \dfrac{1}{\sin^2 \alpha}$ với $\alpha \ne k\pi$, $k \in \mathbb{Z}$}
+	{$1 + \tan^2 \alpha = \dfrac{1}{\cos^2 \alpha}$ với $\alpha \ne \dfrac{\pi}{2} + k\pi$, $k \in \mathbb{Z}$}
+	{$\sin^2 \alpha + \cos^2 \alpha = 1$}
+	{\True $\tan\alpha \cdot \cot\alpha = -1$ với $\alpha \ne k\dfrac{\pi}{2}$, $k \in \mathbb{Z}$}
+	\loigiai{
+		Theo các hằng đẳng thức lượng giác cơ bản, với $\alpha \ne k\dfrac{\pi}{2}$ ($k \in \mathbb{Z}$) ta có $\tan\alpha \cdot \cot\alpha = 1$. Do đó hệ thức $\tan\alpha \cdot \cot\alpha = -1$ là sai.
+	}
+\end{ex}
+
+% Câu 3
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
+	Giới hạn $\lim\limits_{x \to 3} \dfrac{x^2 - 5x + 6}{x^2 - 9} = \dfrac{a}{b}$, với $\dfrac{a}{b}$ là phân số tối giản và $a, b \in \mathbb{Z}$. Khi đó $a + b$ bằng
+	\choice
+	{$5$}
+	{\True $7$}
+	{$6$}
+	{$0$}
+	\loigiai{
+		Ta có:
+		$$\lim\limits_{x \to 3} \dfrac{x^2 - 5x + 6}{x^2 - 9} = \lim\limits_{x \to 3} \dfrac{(x - 2)(x - 3)}{(x - 3)(x + 3)} = \lim\limits_{x \to 3} \dfrac{x - 2}{x + 3} = \dfrac{3 - 2}{3 + 3} = \dfrac{1}{6}.$$
+		Suy ra $a = 1$, $b = 6$, do đó $a + b = 1 + 6 = 7$.
+	}
+\end{ex}
+
+% Câu 4
+\begin{ex}%[1D1N3-4][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
+	Cho đồ thị hàm số $f(x)$ như hình vẽ là đồ thị của hàm số nào dưới đây?
+	\begin{center}
+		\begin{tikzpicture}[scale=0.8, font=\footnotesize]
+			\draw[thin, gray!60] (-4.5,-2) -- (4.5,-2) (-4.5,-1) -- (4.5,-1) (-4.5,1) -- (4.5,1) (-4.5,2) -- (4.5,2);
+			\draw[thin, gray!60] (-3.14,-2.2) -- (-3.14,2.5) (3.14,-2.2) -- (3.14,2.5);
+			\draw[->, thick] (-4.7,0) -- (4.9,0) node[above left] {$x$};
+			\draw[->, thick] (0,-2.3) -- (0,2.7) node[below right] {$y$};
+			\draw[thick, smooth, samples=100, domain=-4.6:4.6] plot (\x, {cos(\x r)});
+			\node[below left] at (0,0) {$0$};
+			\node[left] at (0,1) {$1$};
+			\node[left] at (0,2) {$2$};
+			\node[left] at (0,-1) {$-1$};
+			\node[above right] at (1.57,0) {$\dfrac{\pi}{2}$};
+			\node[below] at (3.14,0) {$\pi$};
+			\node[above] at (4.71,0) {$\dfrac{3\pi}{2}$};
+			\node[above left] at (-1.57,0) {$-\dfrac{\pi}{2}$};
+			\node[below] at (-3.14,0) {$-\pi$};
+			\node[above] at (-4.3,0) {$-\dfrac{3\pi}{2}$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{\True $y = \cos x$}
+	{$y = \sin x$}
+	{$y = \cot x$}
+	{$y = \tan x$}
+	\loigiai{
+		Quan sát đồ thị, ta thấy đồ thị nhận trục tung $Oy$ làm trục đối xứng (hàm số chẵn), tập giá trị là $[-1; 1]$ và đi qua các điểm $(0; 1)$, $\left(\dfrac{\pi}{2}; 0\right)$, $(\pi; -1)$. Do đó đây là đồ thị của hàm số $y = \cos x$.
+	}
+\end{ex}
+
+% Câu 5
+\begin{ex}%[1D1N4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
+	Phương trình $2\cos x - \sqrt{3} = 0$ có các nghiệm là
+	\choice
+	{$x = \pm \dfrac{\pi}{3} + k\pi \; (k \in \mathbb{Z})$}
+	{$x = \pm \dfrac{\pi}{6} + k\pi \; (k \in \mathbb{Z})$}
+	{\True $x = \pm \dfrac{\pi}{6} + k2\pi \; (k \in \mathbb{Z})$}
+	{$x = \pm \dfrac{\pi}{3} + k2\pi \; (k \in \mathbb{Z})$}
+	\loigiai{
+		Ta có:
+		$$2\cos x - \sqrt{3} = 0 \Leftrightarrow \cos x = \dfrac{\sqrt{3}}{2} = \cos\dfrac{\pi}{6} \Leftrightarrow x = \pm \dfrac{\pi}{6} + k2\pi \; (k \in \mathbb{Z}).$$
+	}
+\end{ex}
+
+% Câu 6
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
+	Cho cấp số nhân có số hạng $u_1 = 1$, $u_2 = 3$. Công bội của cấp số nhân là
+	\choice
+	{$q = 2$}
+	{\True $q = 3$}
+	{$q = \dfrac{1}{3}$}
+	{$q = -3$}
+	\loigiai{
+		Công bội của cấp số nhân là $q = \dfrac{u_2}{u_1} = \dfrac{3}{1} = 3$.
+	}
+\end{ex}
+
+% Câu 7
+\begin{ex}%[1H4N2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
+	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, line join=round, line cap=round, >=stealth, font=\footnotesize]
+			\coordinate (B) at (0,0);
+			\coordinate (C) at (3.2,0);
+			\coordinate (A) at (1.0,1.0);
+			\coordinate (D) at (4.2,1.0);
+			\coordinate (S) at (0.5,3.0);
+			\draw[dashed] (B)--(A)--(D) (S)--(A);
+			\draw (S)--(B)--(C)--(D)--(S) (S)--(C);
+			\node[above] at (S) {$S$};
+			\node[below] at (B) {$B$};
+			\node[below] at (C) {$C$};
+			\node[left] at (A) {$A$};
+			\node[right] at (D) {$D$};
+		\end{tikzpicture}
+	\end{center}
+	Giao tuyến của hai mặt phẳng $(SAD)$ và $(SBC)$ là đường thẳng đi qua $S$ song song với đường thẳng
+	\choice
+	{\True $AD$}
+	{$BD$}
+	{$DC$}
+	{$AC$}
+	\loigiai{
+		Ta có $S \in (SAD) \cap (SBC)$. Mặt khác $AD \subset (SAD)$, $BC \subset (SBC)$ và $AD \parallel BC$ (do $ABCD$ là hình bình hành). Do đó giao tuyến của hai mặt phẳng $(SAD)$ và $(SBC)$ là đường thẳng đi qua $S$ và song song với $AD$ (và $BC$).
+	}
+\end{ex}
+
+% Câu 8
+\begin{ex}%[1D3H2-4][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
+	Số lượng người đi xem một bộ phim mới theo độ tuổi trong một rạp chiếu phim (sau $1$ giờ đầu công chiếu) được ghi lại theo bảng phân phối ghép nhóm sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			\textbf{Độ tuổi} & $[10; 20)$ & $[20; 30)$ & $[30; 40)$ & $[40; 50)$ & $[50; 60)$ \\
+			\hline
+			\textbf{Số người} & $30$ & $48$ & $11$ & $9$ & $2$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Độ tuổi được dự báo là thích xem phim đó nhiều nhất là
+	\choice
+	{$22$}
+	{$25$}
+	{\True $23$}
+	{$24$}
+	\loigiai{
+		Nhóm chứa mốt là nhóm có tần số lớn nhất, tức là nhóm $[20; 30)$ với $n_2 = 48$, $n_1 = 30$, $n_3 = 11$, đầu mút trái $u_2 = 20$ và độ dài nhóm $u_3 - u_2 = 10$.\\
+		Mốt của mẫu số liệu ghép nhóm là:
+		$$M_o = 20 + \dfrac{48 - 30}{(48 - 30) + (48 - 11)} \cdot 10 = 20 + \dfrac{18}{18 + 37} \cdot 10 = 20 + \dfrac{180}{55} = \dfrac{256}{11} \approx 23{,}27.$$
+		Làm tròn đến hàng đơn vị, độ tuổi được dự báo thích xem phim đó nhiều nhất là $23$.
+	}
+\end{ex}
+
+% Câu 9
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
+	Giới hạn $\lim \dfrac{2}{n^3}$ bằng
+	\choice
+	{$+\infty$}
+	{$2$}
+	{\True $0$}
+	{$\dfrac{2}{3}$}
+	\loigiai{
+		Ta có $\lim \dfrac{2}{n^3} = 2 \cdot \lim \dfrac{1}{n^3} = 2 \cdot 0 = 0$.
+	}
+\end{ex}
+
+% Câu 10
+\begin{ex}%[1D2N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
+	Cho dãy số $(u_n)$ có số hạng tổng quát $u_n = 2^n + 1$. Giá trị $u_5$ là
+	\choice
+	{$127$}
+	{\True $33$}
+	{$65$}
+	{$15$}
+	\loigiai{
+		Thay $n = 5$ vào công thức số hạng tổng quát ta được: $u_5 = 2^5 + 1 = 32 + 1 = 33$.
+	}
+\end{ex}
+
+% Câu 11
+\begin{ex}%[1D1N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
+	Cho góc lượng giác $\alpha$ có số đo bằng $120^\circ$. Số đo theo đơn vị radian của góc $\alpha$ là
+	\choice
+	{$\dfrac{\pi}{3}$}
+	{\True $\dfrac{2\pi}{3}$}
+	{$\dfrac{\pi}{6}$}
+	{$\dfrac{3\pi}{2}$}
+	\loigiai{
+		Ta có $120^\circ = 120 \cdot \dfrac{\pi}{180} = \dfrac{2\pi}{3}$ (rad).
+	}
+\end{ex}
+
+% Câu 12
+\begin{ex}%[1D3H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
+	Một công ty xây dựng khảo sát $300$ khách hàng xem họ có nhu cầu mua nhà ở mức giá nào. Kết quả khảo sát ghi lại ở bảng sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			\textbf{Mức giá (triệu đồng/$\text{m}^2$)} & $[10; 14)$ & $[14; 18)$ & $[18; 22)$ & $[22; 26)$ & $[26; 30)$ \\
+			\hline
+			\textbf{Số khách hàng} & $55$ & $78$ & $110$ & $45$ & $12$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Mức giá mua nhà trung bình là
+	\choice
+	{\True $\dfrac{1381}{75}$ triệu đồng/$\text{m}^2$}
+	{$\dfrac{92}{5}$ triệu đồng/$\text{m}^2$}
+	{$18{,}41$ triệu đồng/$\text{m}^2$}
+	{$18{,}42$ triệu đồng/$\text{m}^2$}
+	\loigiai{
+		Giá trị đại diện của các nhóm lần lượt là $12$, $16$, $20$, $24$, $28$.\\
+		Cỡ mẫu là $n = 55 + 78 + 110 + 45 + 12 = 300$.\\
+		Mức giá mua nhà trung bình là:
+		$$\overline{x} = \dfrac{55 \cdot 12 + 78 \cdot 16 + 110 \cdot 20 + 45 \cdot 24 + 12 \cdot 28}{300} = \dfrac{5524}{300} = \dfrac{1381}{75} \text{ (triệu đồng/m}^2\text{)}.$$
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN II. (2,0 điểm) Câu trắc nghiệm đúng sai.} \textit{Thí sinh trả lời từ câu 1 đến câu 2. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-TVK-TPHCM-TF]
+
+% Câu 1
+\begin{ex}%[1D3H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
+	Một công ty cung cấp nước sạch thống kê lượng nước các hộ gia đình trong một khu vực tiêu thụ trong một tháng ở bảng sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			\textbf{Lượng nước tiêu thụ ($\text{m}^3$)} & $[3; 6)$ & $[6; 9)$ & $[9; 12)$ & $[12; 15)$ & $[15; 18)$ \\
+			\hline
+			\textbf{Số hộ gia đình} & $24$ & $57$ & $42$ & $29$ & $8$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	\choiceTF
+	{\True Cỡ mẫu của mẫu số liệu ghép nhóm đã cho là $160$}
+	{\True Mốt của mẫu số liệu là $M_o = 8{,}0625$}
+	{\True Số trung bình của mẫu số liệu ghép nhóm đã cho là $9{,}375$}
+	{Công ty muốn gửi một thông báo khuyến nghị tiết kiệm nước đến $25\%$ các hộ gia đình có lượng nước tiêu thụ cao nhất. Khi đó công ty nên gửi thông báo tiết kiệm nước đến các hộ gia đình có lượng nước tiêu thụ từ $14{,}79\,\text{m}^3$ nước trở lên \textit{(Kết quả làm tròn đến hàng phần trăm)}}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} Cỡ mẫu của mẫu số liệu ghép nhóm là $n = 24 + 57 + 42 + 29 + 8 = 160$.
+			\itemch \textbf{Đúng.} Nhóm chứa mốt là nhóm $[6; 9)$ có tần số lớn nhất là $57$. Ta có:
+			$$M_o = 6 + \dfrac{57 - 24}{(57 - 24) + (57 - 42)} \cdot 3 = 6 + \dfrac{33}{33 + 15} \cdot 3 = 6 + \dfrac{33}{16} = 8{,}0625.$$
+			\itemch \textbf{Đúng.} Giá trị đại diện của các nhóm lần lượt là $4{,}5$; $7{,}5$; $10{,}5$; $13{,}5$; $16{,}5$. Số trung bình là:
+			$$\overline{x} = \dfrac{24 \cdot 4{,}5 + 57 \cdot 7{,}5 + 42 \cdot 10{,}5 + 29 \cdot 13{,}5 + 8 \cdot 16{,}5}{160} = \dfrac{1500}{160} = 9{,}375.$$
+			\itemch \textbf{Sai.} Để chọn $25\%$ các hộ gia đình có lượng nước tiêu thụ cao nhất, ta cần tìm tứ phân vị thứ ba $Q_3$.\\
+			Ta có $\dfrac{3n}{4} = \dfrac{3 \cdot 160}{4} = 120$. Tần số tích lũy đến nhóm $[6; 9)$ là $24 + 57 = 81$ và đến nhóm $[9; 12)$ là $81 + 42 = 123$.\\
+			Do $81 < 120 \le 123$ nên nhóm chứa $Q_3$ là $[9; 12)$. Suy ra:
+			$$Q_3 = 9 + \dfrac{120 - 81}{42} \cdot 3 = 9 + \dfrac{39}{14} = \dfrac{165}{14} \approx 11{,}79\,\text{m}^3.$$
+			Vậy công ty nên gửi thông báo đến các hộ gia đình tiêu thụ từ $11{,}79\,\text{m}^3$ trở lên (không phải $14{,}79\,\text{m}^3$).
+		\end{itemchoice}
+	}
+\end{ex}
+
+% Câu 2
+\begin{ex}%[1D5H3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
+	Cho hàm số $f(x) = \begin{cases} \dfrac{4 - \sqrt{3x + 4}}{4 - x} & \text{khi } x > 4 \\ 2x - 4 & \text{khi } x \le 4 \end{cases}$.
+	\choiceTF
+	{\True $f(4) = 4$}
+	{$\lim\limits_{x \to 4^+} f(x) = 4$}
+	{Hàm số $y = f(x)$ liên tục tại $x = 4$}
+	{\True $\lim\limits_{x \to -\infty} \dfrac{f^2(x) - 2f(x)}{x^2 - 5x + 12} = 4$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} Với $x = 4 \le 4$, ta có $f(4) = 2 \cdot 4 - 4 = 4$.
+			\itemch \textbf{Sai.} Ta có:
+			\begin{align*}
+				\lim\limits_{x \to 4^+} f(x) &= \lim\limits_{x \to 4^+} \dfrac{4 - \sqrt{3x + 4}}{4 - x} = \lim\limits_{x \to 4^+} \dfrac{16 - (3x + 4)}{(4 - x)\left(4 + \sqrt{3x + 4}\right)} \\
+				&= \lim\limits_{x \to 4^+} \dfrac{3(4 - x)}{(4 - x)\left(4 + \sqrt{3x + 4}\right)} = \lim\limits_{x \to 4^+} \dfrac{3}{4 + \sqrt{3x + 4}} = \dfrac{3}{4 + 4} = \dfrac{3}{8} \ne 4.
+			\end{align*}
+			\itemch \textbf{Sai.} Vì $\lim\limits_{x \to 4^+} f(x) = \dfrac{3}{8} \ne 4 = f(4)$ nên hàm số không liên tục tại $x = 4$.
+			\itemch \textbf{Đúng.} Khi $x \to -\infty$ thì $x \le 4$ nên $f(x) = 2x - 4$. Khi đó:
+			$$f^2(x) - 2f(x) = (2x - 4)^2 - 2(2x - 4) = 4x^2 - 20x + 24.$$
+			Suy ra:
+			$$\lim\limits_{x \to -\infty} \dfrac{f^2(x) - 2f(x)}{x^2 - 5x + 12} = \lim\limits_{x \to -\infty} \dfrac{4x^2 - 20x + 24}{x^2 - 5x + 12} = \lim\limits_{x \to -\infty} \dfrac{4 - \dfrac{20}{x} + \dfrac{24}{x^2}}{1 - \dfrac{5}{x} + \dfrac{12}{x^2}} = 4.$$
+		\end{itemchoice}
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN III. (2,0 điểm) Câu trắc nghiệm trả lời ngắn.} \textit{Thí sinh trả lời từ câu 1 đến câu 4. Ở mỗi câu, thí sinh chỉ cần ghi kết quả của bài toán.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-TVK-TPHCM-SA]
+
+% Câu 1
+\begin{ex}%[1H4V4-2][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
+	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang vuông tại $A$ và $D$, $AB = 3CD$. Gọi $O$ là giao điểm của $AC$ và $BD$. Mặt phẳng $(\alpha)$ đi qua $O$, song song với mặt phẳng $(SCD)$ và cắt các cạnh $AD, BC, SA, SB$ lần lượt tại các điểm $M, N, Q, P$. Biết rằng tam giác $SCD$ là tam giác vuông tại $D$ và $CD = 4$, $SD = 8$. Diện tích của tứ giác $MNPQ$ bằng bao nhiêu?
+	\shortans{27}
+	\loigiai{
+		Vì $ABCD$ là hình thang có $AB \parallel CD$ và $AB = 3CD$, theo định lí Thalès ta có:
+		$$\dfrac{OA}{OC} = \dfrac{OB}{OD} = \dfrac{AB}{CD} = 3 \Rightarrow \dfrac{DO}{DB} = \dfrac{CO}{CA} = \dfrac{1}{4}, \quad \dfrac{BO}{BD} = \dfrac{AO}{AC} = \dfrac{3}{4}.$$
+		Ta xác định thiết diện $MNPQ$ tạo bởi $(\alpha)$ song song với $(SCD)$:
+		\begin{itemize}
+			\item $(\alpha) \cap (ABCD) = MN$ với $MN$ đi qua $O$ và $MN \parallel CD$ ($M \in AD$, $N \in BC$).\\
+			Vì $MN \parallel AB \parallel CD$ nên trong $\triangle ABD$ ta có $\dfrac{OM}{AB} = \dfrac{DO}{DB} = \dfrac{1}{4}$ và $\dfrac{AM}{AD} = \dfrac{BO}{BD} = \dfrac{3}{4}$.\\
+			Tương tự, trong $\triangle ABC$ ta có $\dfrac{ON}{AB} = \dfrac{CO}{CA} = \dfrac{1}{4}$.\\
+			Suy ra $MN = OM + ON = \dfrac{1}{2}AB = \dfrac{3}{2}CD = \dfrac{3}{2} \cdot 4 = 6$.
+			\item $(\alpha) \cap (SAD) = MQ$ với $MQ \parallel SD$ ($Q \in SA$).\\
+			Trong $\triangle SAD$, theo định lí Thalès ta có $\dfrac{AQ}{AS} = \dfrac{AM}{AD} = \dfrac{3}{4}$ và $MQ = \dfrac{3}{4}SD = \dfrac{3}{4} \cdot 8 = 6$.
+			\item $(\alpha) \cap (SAB) = QP$. Vì $(SAB) \cap (SCD)$ là đường thẳng qua $S$ song song với $AB$ và $CD$, mà $(\alpha) \parallel (SCD)$ nên $QP \parallel AB \parallel MN$.\\
+			Trong $\triangle SAB$, ta có $\dfrac{SQ}{SA} = 1 - \dfrac{AQ}{AS} = \dfrac{1}{4}$, suy ra $QP = \dfrac{1}{4}AB = \dfrac{3}{4}CD = \dfrac{3}{4} \cdot 4 = 3$.
+		\end{itemize}
+		Mặt khác, $\triangle SCD$ vuông tại $D$ nên $SD \perp CD$. Do $MQ \parallel SD$ và $MN \parallel CD$ nên $MQ \perp MN$.\\
+		Vậy tứ giác $MNPQ$ là hình thang vuông tại $M$ và $Q$, có hai đáy $MN = 6$, $QP = 3$ và chiều cao $MQ = 6$.\\
+		Diện tích tứ giác $MNPQ$ là:
+		$$S_{MNPQ} = \dfrac{(MN + QP) \cdot MQ}{2} = \dfrac{(6 + 3) \cdot 6}{2} = 27.$$
+	}
+\end{ex}
+
+% Câu 2
+\begin{ex}%[1D2V3-3][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
+	Một khay đựng nước có nhiệt độ của nước là $28^\circ\text{C}$ được đặt vào ngăn đá của tủ lạnh. Biết rằng, cứ sau $30$ phút thì nhiệt độ của nước sẽ giảm đi $25\%$ so với nhiệt độ của thời gian liền trước đó. Hỏi sau $3$ giờ, kể từ lúc đặt khay nước vào tủ lạnh thì nhiệt độ của nước trong khay là bao nhiêu? \textit{(Kết quả làm tròn về hàng phần trăm)}.
+	\shortans{4,98}
+	\loigiai{
+		Cứ sau mỗi chu kì $30$ phút, nhiệt độ của nước giảm đi $25\%$, tức là còn lại $100\% - 25\% = 75\% = 0{,}75$ so với nhiệt độ của chu kì liền trước đó.\\
+		Đổi $3$ giờ $= 180$ phút $= 6 \times 30$ phút (gồm $6$ chu kì).\\
+		Nhiệt độ của nước sau $n$ chu kì lập thành một cấp số nhân với $u_0 = 28$ và công bội $q = 0{,}75$.\\
+		Do đó sau $3$ giờ ($6$ chu kì), nhiệt độ của nước trong khay là:
+		$$u_6 = 28 \cdot (0{,}75)^6 = 28 \cdot \left(\dfrac{3}{4}\right)^6 = \dfrac{5103}{1024} \approx 4{,}98^\circ\text{C}.$$
+	}
+\end{ex}
+
+% Câu 3
+\begin{ex}%[1D5V2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
+	Kết quả của giới hạn $\lim\limits_{x \to +\infty} \left(\sqrt{4x^2 - 8x + 5} - 2x + 2025\right)$ bằng bao nhiêu?
+	\shortans{2023}
+	\loigiai{
+		Ta có:
+		\begin{align*}
+			\lim\limits_{x \to +\infty} \left(\sqrt{4x^2 - 8x + 5} - 2x + 2025\right) &= \lim\limits_{x \to +\infty} \dfrac{(4x^2 - 8x + 5) - 4x^2}{\sqrt{4x^2 - 8x + 5} + 2x} + 2025 \\
+			&= \lim\limits_{x \to +\infty} \dfrac{-8x + 5}{\sqrt{4x^2 - 8x + 5} + 2x} + 2025 \\
+			&= \lim\limits_{x \to +\infty} \dfrac{-8 + \dfrac{5}{x}}{\sqrt{4 - \dfrac{8}{x} + \dfrac{5}{x^2}} + 2} + 2025 \\
+			&= \dfrac{-8}{2 + 2} + 2025 = -2 + 2025 = 2023.
+		\end{align*}
+	}
+\end{ex}
+
+% Câu 4
+\begin{ex}%[1D1V3-4][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
+	Trong dịp Tết Nguyên Đán, nhu cầu sử dụng Internet (dữ liệu di động) của người dân tại một thành phố lớn thường xuyên thay đổi trong ngày. Lượng dữ liệu sử dụng $D$ (MegaBytes/phút) được tính tại thời điểm $t$ (giờ) trong một ngày (tính từ $0$ giờ) bởi công thức:
+	$$D(t) = 4\sin\left(\dfrac{\pi}{12}(t - 10) + \dfrac{\pi}{6}\right) + 20 \quad (\text{với } 0 \le t < 24).$$
+	Lượng dữ liệu sử dụng đạt mức cao nhất vào thời điểm nào trong ngày?
+	\shortans{14}
+	\loigiai{
+		Vì $\sin\left(\dfrac{\pi}{12}(t - 10) + \dfrac{\pi}{6}\right) \le 1$ với mọi $t \in [0; 24)$ nên $D(t) \le 4 \cdot 1 + 20 = 24$.\\
+		Lượng dữ liệu sử dụng đạt mức cao nhất khi và chỉ khi:
+		\begin{align*}
+			\sin\left(\dfrac{\pi}{12}(t - 10) + \dfrac{\pi}{6}\right) = 1 &\Leftrightarrow \dfrac{\pi}{12}(t - 10) + \dfrac{\pi}{6} = \dfrac{\pi}{2} + k2\pi \quad (k \in \mathbb{Z}) \\
+			&\Leftrightarrow \dfrac{\pi}{12}(t - 10) = \dfrac{\pi}{3} + k2\pi \\
+			&\Leftrightarrow t - 10 = 4 + 24k \\
+			&\Leftrightarrow t = 14 + 24k \quad (k \in \mathbb{Z}).
+		\end{align*}
+		Do $0 \le t < 24$ nên $k = 0$, suy ra $t = 14$ (tức $14$ giờ).
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN IV. (3,0 điểm) Câu tự luận.} \textit{Thí sinh viết lời giải đầy đủ lập luận từ câu 1 đến câu 4.}
+\end{center}
+
+% Câu 1
+\begin{ex}%[1D1N4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
+	\textit{(0,5 điểm)} Giải phương trình $\tan(x - 20^\circ) = \tan 10^\circ$.
+	\loigiai{
+		Ta có:
+		$$\tan(x - 20^\circ) = \tan 10^\circ \Leftrightarrow x - 20^\circ = 10^\circ + k180^\circ \; (k \in \mathbb{Z}) \Leftrightarrow x = 30^\circ + k180^\circ \; (k \in \mathbb{Z}).$$
+		Vậy phương trình có các nghiệm là $x = 30^\circ + k180^\circ \; (k \in \mathbb{Z})$.
+	}
+\end{ex}
+
+% Câu 2
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
+	\textit{(0,5 điểm)} Cho cấp số nhân $(u_n)$ có số hạng đầu $u_1 = -1$ và công bội $q = 2$. Tìm giá trị của số hạng $u_5$.
+	\loigiai{
+		Áp dụng công thức số hạng tổng quát của cấp số nhân $u_n = u_1 \cdot q^{n-1}$, ta có:
+		$$u_5 = u_1 \cdot q^4 = (-1) \cdot 2^4 = -16.$$
+		Vậy $u_5 = -16$.
+	}
+\end{ex}
+
+% Câu 3
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
+	\textit{(0,5 điểm)} Tính giới hạn $\lim\limits_{x \to 45} \dfrac{x^2 - 2025}{x - 45}$.
+	\loigiai{
+		Ta có $2025 = 45^2$, nên:
+		$$\lim\limits_{x \to 45} \dfrac{x^2 - 2025}{x - 45} = \lim\limits_{x \to 45} \dfrac{(x - 45)(x + 45)}{x - 45} = \lim\limits_{x \to 45} (x + 45) = 45 + 45 = 90.$$
+	}
+\end{ex}
+
+% Câu 4
+\begin{ex}%[1H4H4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
+	\textit{(1,5 điểm)} Cho hình chóp $S.ABCD$, có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M, N$ lần lượt là trung điểm $SC, SD$.
+	\begin{enumerate}
+		\item[a)] Tìm giao tuyến của mặt phẳng $(SAD)$ và mặt phẳng $(SBC)$.
+		\item[b)] Chứng minh $(OMN) \parallel (SAB)$.
+		\item[c)] Tìm giao điểm của đường thẳng $AM$ và mặt phẳng $(SBD)$.
+	\end{enumerate}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=0.9, line join=round, line cap=round, >=stealth, font=\footnotesize]
+				\coordinate (B) at (0,0);
+				\coordinate (C) at (3.6,0);
+				\coordinate (A) at (1.4,1.3);
+				\coordinate (D) at (5.0,1.3);
+				\coordinate (S) at (1.0,3.8);
+				\coordinate (O) at ($(A)!0.5!(C)$);
+				\coordinate (M) at ($(S)!0.5!(C)$);
+				\coordinate (N) at ($(S)!0.5!(D)$);
+				\coordinate (I) at (intersection of A--M and S--O);
+				\draw[dashed] (B)--(A)--(D) (S)--(A) (A)--(C) (B)--(D) (S)--(O) (A)--(M) (O)--(M) (O)--(N);
+				\draw (S)--(B)--(C)--(D)--(S) (S)--(C) (M)--(N);
+				\foreach \p/\pos in {S/above, B/below left, C/below right, A/left, D/right, O/below, M/above right, N/above right, I/left}
+					\fill (\p) circle (1.2pt) node[\pos] {$\p$};
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumerate}
+			\item[a)] Ta có $S$ là điểm chung của hai mặt phẳng $(SAD)$ và $(SBC)$.\\
+			Lại có $AD \subset (SAD)$, $BC \subset (SBC)$ và $AD \parallel BC$ (do $ABCD$ là hình bình hành).\\
+			Vậy giao tuyến của hai mặt phẳng $(SAD)$ và $(SBC)$ là đường thẳng $Sx$ đi qua $S$ và song song với $AD$ (và $BC$).
+			\item[b)] Trong tam giác $SCD$, vì $M, N$ lần lượt là trung điểm của $SC, SD$ nên $MN$ là đường trung bình của tam giác $SCD$, suy ra $MN \parallel CD$.\\
+			Mà $CD \parallel AB$ (do $ABCD$ là hình bình hành) nên $MN \parallel AB$.\\
+			Vì $AB \subset (SAB)$ và $MN \not\subset (SAB)$ nên $MN \parallel (SAB)$. \hfill (1)\\
+			Trong tam giác $SAC$, vì $O, M$ lần lượt là trung điểm của $AC, SC$ nên $OM$ là đường trung bình của tam giác $SAC$, suy ra $OM \parallel SA$.\\
+			Vì $SA \subset (SAB)$ và $OM \not\subset (SAB)$ nên $OM \parallel (SAB)$. \hfill (2)\\
+			Trong mặt phẳng $(OMN)$, hai đường thẳng $MN$ và $OM$ cắt nhau tại $M$. Từ (1) và (2) suy ra $(OMN) \parallel (SAB)$.
+			\item[c)] Xét mặt phẳng phụ $(SAC)$ chứa đường thẳng $AM$.\\
+			Tìm giao tuyến của $(SAC)$ và $(SBD)$:
+			\begin{itemize}
+				\item $S \in (SAC) \cap (SBD)$.
+				\item $O = AC \cap BD \Rightarrow O \in (SAC) \cap (SBD)$.
+			\end{itemize}
+			Suy ra $(SAC) \cap (SBD) = SO$.\\
+			Trong mặt phẳng $(SAC)$, gọi $I = AM \cap SO$ ($I$ tồn tại và chính là trọng tâm tam giác $SAC$ vì $AM, SO$ là hai đường trung tuyến của $\triangle SAC$).\\
+			Khi đó $I \in AM$ và $I \in SO \subset (SBD)$.\\
+			Vậy $I = AM \cap (SBD)$.
+		\end{enumerate}
+	}
+\end{ex}

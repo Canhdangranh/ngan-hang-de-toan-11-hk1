@@ -1,0 +1,403 @@
+%=============================================================================
+% NGÂN HÀNG CÂU HỎI TOÁN 11 HK1 (KNTT) - Bài 5. Dãy số
+% Tổng số câu: 29 (tự động cập nhật bởi scripts/bank_manager.py)
+%=============================================================================
+
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (29 câu) ----------
+\begin{ex}%[1D2N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
+	Cho dãy số $(u_n)$ có $u_n = \dfrac{3}{n+2}$. Tính $u_{20}$?
+	\choice
+	{\True $\dfrac{3}{22}$}
+	{$\dfrac{1}{11}$}
+	{$0$}
+	{$\dfrac{2}{11}$}
+	\loigiai{
+		Thay $n = 20$ vào công thức $u_n = \dfrac{3}{n+2}$, ta được $u_{20} = \dfrac{3}{20+2} = \dfrac{3}{22}$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
+Cho dãy số $(u_n)$ có số hạng tổng quát $u_n = 8 - 3n$. Giá trị của $u_4$ bằng
+\choice
+{$-2$}
+{\True $-4$}
+{$-5$}
+{$-7$}
+\loigiai{
+Thay $n = 4$ vào công thức $u_n = 8 - 3n$, ta được $u_4 = 8 - 3\cdot 4 = -4$.
+}
+\end{ex}
+
+\begin{ex}%[1D2N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trung học Thực hành ĐHSP (TP.HCM)]
+Cho dãy số $(u_n)$, biết $\heva{&u_1 = -1 \\ &u_{n+1} = u_n + 3 \ (n \ge 1)}$. Tìm số hạng thứ ba của dãy số.
+\choice
+{\True $5$}
+{$2$}
+{$7$}
+{$10$}
+\loigiai{
+Ta có:
+\begin{itemize}
+\item $u_2 = u_1 + 3 = -1 + 3 = 2$.
+\item $u_3 = u_2 + 3 = 2 + 3 = 5$.
+\end{itemize}
+Vậy số hạng thứ ba của dãy số là $5$.
+}
+\end{ex}
+
+\begin{ex}%[1D2N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THCS-THPT Diên Hồng (TP.HCM)]
+	Cho dãy số $(u_n)$ có $u_n = \dfrac{5}{n+5}$. Tính $u_{15}$?
+	\choice
+	{\True $\dfrac{1}{4}$}
+	{$1$}
+	{$-\dfrac{1}{2}$}
+	{$\dfrac{3}{4}$}
+	\loigiai{
+		Thay $n = 15$ vào công thức tổng quát, ta được $u_{15} = \dfrac{5}{15 + 5} = \dfrac{5}{20} = \dfrac{1}{4}$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Chiểu (TP.HCM)]
+	Cho dãy số $(u_n)$ có số hạng tổng quát $u_n = \dfrac{n+2}{3n}$. Số hạng thứ $4$ của dãy số là?
+	\choice
+	{\True $u_4 = \dfrac{1}{2}$}
+	{$u_4 = 2$}
+	{$u_4 = \dfrac{1}{3}$}
+	{$u_4 = 4$}
+	\loigiai{
+		Thay $n = 4$ vào công thức số hạng tổng quát của dãy số, ta được
+		$$u_4 = \dfrac{4+2}{3\cdot 4} = \dfrac{6}{12} = \dfrac{1}{2}.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D2N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Dương Văn Dương (TP.HCM)]
+	Cho dãy số $(u_n)$ xác định bởi $u_n = \dfrac{n-1}{n^2+2n+3}$. Giá trị $u_{21}$ là
+	\choice
+	{$\dfrac{19}{443}$}
+	{\True $\dfrac{10}{243}$}
+	{$\dfrac{11}{243}$}
+	{$\dfrac{21}{443}$}
+	\loigiai{
+		Thay $n = 21$ vào công thức số hạng tổng quát, ta được
+		$$u_{21} = \dfrac{21-1}{21^2 + 2 \cdot 21 + 3} = \dfrac{20}{441 + 42 + 3} = \dfrac{20}{486} = \dfrac{10}{243}.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D2N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]
+	Cho dãy số $(u_n)$, biết $u_n = \dfrac{2n}{2^n+1}$. Ba số hạng đầu tiên của dãy số đó là
+	\choice
+	{\True $\dfrac{2}{3}; \dfrac{4}{5}; \dfrac{2}{3}$}
+	{$\dfrac{1}{2}; \dfrac{1}{4}; \dfrac{1}{8}$}
+	{$\dfrac{4}{5}; \dfrac{2}{3}; \dfrac{3}{4}$}
+	{$\dfrac{1}{2}; \dfrac{3}{4}; \dfrac{4}{5}$}
+	\loigiai{
+		Ta tính ba số hạng đầu tiên của dãy số:
+		\begin{itemize}
+			\item $u_1 = \dfrac{2\cdot 1}{2^1 + 1} = \dfrac{2}{3}$.
+			\item $u_2 = \dfrac{2\cdot 2}{2^2 + 1} = \dfrac{4}{5}$.
+			\item $u_3 = \dfrac{2\cdot 3}{2^3 + 1} = \dfrac{6}{9} = \dfrac{2}{3}$.
+		\end{itemize}
+		Vậy ba số hạng đầu tiên của dãy số là $\dfrac{2}{3}; \dfrac{4}{5}; \dfrac{2}{3}$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Hồng Phong 1 (Đắk Lắk)]
+Cho dãy số $(u_n)$, biết $u_n = \dfrac{2n^2-1}{n^2+3}$. Tìm số hạng $u_5$.
+\choice
+{$u_5 = \dfrac{71}{39}$}
+{$u_5 = \dfrac{1}{4}$}
+{$u_5 = \dfrac{17}{12}$}
+{\True $u_5 = \dfrac{7}{4}$}
+\loigiai{
+Thay $n=5$ vào công thức tổng quát, ta được:
+$$u_5 = \dfrac{2\cdot 5^2 - 1}{5^2+3} = \dfrac{49}{28} = \dfrac{7}{4}.$$
+}
+\end{ex}
+
+\begin{ex}%[1D2N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lương Thế Vinh (TP.HCM)]
+	Cho dãy số $(u_n)\colon u_n = 13n + 5$. Tính số hạng thứ $12$ của dãy.
+	\choice
+	{$u_{12} = 174$}
+	{$u_{12} = 31$}
+	{\True $u_{12} = 161$}
+	{$u_{12} = 148$}
+	\loigiai{
+		Thay $n = 12$ vào công thức số hạng tổng quát, ta được $u_{12} = 13 \cdot 12 + 5 = 161$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Marie Curie (TP.HCM)]
+Cho dãy số $(u_n)$, biết $u_n = \dfrac{n+1}{2n+1}$, $\forall n \in \mathbb{N}^*$. Số $\dfrac{8}{15}$ là số hạng thứ mấy của dãy số đã cho?
+\choice
+{$6$}
+{\True $7$}
+{$8$}
+{$5$}
+\loigiai{
+Ta có:
+\[
+u_n = \dfrac{8}{15} \Leftrightarrow \dfrac{n+1}{2n+1} = \dfrac{8}{15} \Leftrightarrow 15(n+1) = 8(2n+1) \Leftrightarrow 15n + 15 = 16n + 8 \Leftrightarrow n = 7.
+\]
+Vậy $\dfrac{8}{15}$ là số hạng thứ $7$ của dãy số đã cho.
+}
+\end{ex}
+
+\begin{ex}%[1D2N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Cho dãy số $(u_n)$ xác định bởi $\begin{cases} u_1 = 2 \\ u_n = u_{n-1} + n \end{cases}$ ($n \in \mathbb{N}^*$). Giá trị $u_3$ là
+\choice
+{\True $7$}
+{$8$}
+{$10$}
+{$5$}
+\loigiai{
+Ta có:
+\begin{align*}
+u_2 &= u_1 + 2 = 2 + 2 = 4, \\
+u_3 &= u_2 + 3 = 4 + 3 = 7.
+\end{align*}
+}
+\end{ex}
+
+\begin{ex}%[1D2N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thái Bình (TP.HCM)]
+Cho dãy số $(u_n)$ có số hạng tổng quát $u_n = \dfrac{2n - 3}{n^2}$. Số hạng thứ $5$ của dãy số là
+\choice
+{\True $u_5 = \dfrac{7}{25}$}
+{$u_5 = -\dfrac{6}{25}$}
+{$u_5 = \dfrac{6}{25}$}
+{$u_5 = -\dfrac{7}{25}$}
+\loigiai{
+Thay $n = 5$ vào công thức số hạng tổng quát, ta được:
+$$u_5 = \dfrac{2 \cdot 5 - 3}{5^2} = \dfrac{7}{25}.$$
+}
+\end{ex}
+
+\begin{ex}%[1D2N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
+	Cho dãy số $(u_n)$ có số hạng tổng quát $u_n = 2^n + 1$. Giá trị $u_5$ là
+	\choice
+	{$127$}
+	{\True $33$}
+	{$65$}
+	{$15$}
+	\loigiai{
+		Thay $n = 5$ vào công thức số hạng tổng quát ta được: $u_5 = 2^5 + 1 = 32 + 1 = 33$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	Cho dãy số $(u_n)$ xác định bởi $u_n = \dfrac{n-1}{2n+3}$. Giá trị $u_{21}$ là
+	\choice
+	{\True $\dfrac{4}{9}$}
+	{$\dfrac{1}{3}$}
+	{$\dfrac{-1}{3}$}
+	{$\dfrac{-1}{2}$}
+	\loigiai{
+		Thay $n = 21$ vào công thức tổng quát của dãy số, ta được:
+		$$u_{21} = \dfrac{21 - 1}{2 \cdot 21 + 3} = \dfrac{20}{45} = \dfrac{4}{9}.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D2N1-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Marie Curie (TP.HCM)]
+	Cho dãy số $(u_n)$ xác định bởi $u_1 = 2$ và $u_{n+1} = 3u_n - 1$ với mọi $n \ge 1$. Số hạng $u_4$ bằng
+	\choice
+	{$43$}
+	{$14$}
+	{$40$}
+	{\True $41$}
+	\loigiai{
+		Ta có:
+		\begin{align*}
+			u_2 &= 3u_1 - 1 = 3 \cdot 2 - 1 = 5,\\
+			u_3 &= 3u_2 - 1 = 3 \cdot 5 - 1 = 14,\\
+			u_4 &= 3u_3 - 1 = 3 \cdot 14 - 1 = 41.
+		\end{align*}
+		Vậy $u_4 = 41$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N1-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Cho dãy số $(u_n)$ có số hạng tổng quát $u_n = \dfrac{3n-1}{n+2}$. Giá trị của số hạng thứ $4$ là
+\choice
+{$u_4 = \dfrac{11}{4}$}
+{$u_4 = \dfrac{7}{6}$}
+{\True $u_4 = \dfrac{11}{6}$}
+{$u_4 = \dfrac{5}{3}$}
+\loigiai{
+Thay $n = 4$ vào công thức số hạng tổng quát ta được $u_4 = \dfrac{3\cdot 4 - 1}{4 + 2} = \dfrac{11}{6}$.
+}
+\end{ex}
+
+\begin{ex}%[1D2N1-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	Cho dãy số $(u_n)$, với $u_{n-1} = 2^n + 1$. Giá trị $u_5$ bằng
+	\choice
+	{$127$}
+	{\True $65$}
+	{$33$}
+	{$15$}
+	\loigiai{
+		Thay $n = 6$ vào hệ thức $u_{n-1} = 2^n + 1$, ta được $u_5 = 2^6 + 1 = 64 + 1 = 65$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N1-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Việt Đức (Hà Nội)]
+	Cho dãy số $(u_n)$ với $u_n = \dfrac{2n^2 - 1}{n^2 + 2}$, $n \ge 1$. Tính $u_3$.
+	\choice
+	{$u_3 = \dfrac{7}{6}$}
+	{$u_3 = \dfrac{31}{18}$}
+	{$u_3 = \dfrac{1}{3}$}
+	{\True $u_3 = \dfrac{17}{11}$}
+	\loigiai{
+		Thay $n = 3$ vào công thức số hạng tổng quát ta được
+		\[u_3 = \dfrac{2 \cdot 3^2 - 1}{3^2 + 2} = \dfrac{17}{11}.\]
+	}
+\end{ex}
+
+\begin{ex}%[1D2H1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Du (TP.HCM)]
+	Cho dãy số $(u_n)$ có $u_n = \dfrac{3 - 5n}{2 - 5n}$. Số $\dfrac{232}{233}$ là số hạng thứ mấy của dãy số đã cho?
+	\choice
+	{\True $u_{47}$}
+	{$u_{48}$}
+	{$u_{49}$}
+	{$u_{54}$}
+	\loigiai{
+		Ta có
+		$$u_n = \dfrac{232}{233} \Leftrightarrow \dfrac{3 - 5n}{2 - 5n} = \dfrac{232}{233} \Leftrightarrow 233(3 - 5n) = 232(2 - 5n) \Leftrightarrow 699 - 1165n = 464 - 1160n \Leftrightarrow 5n = 235 \Leftrightarrow n = 47.$$
+		Vậy số $\dfrac{232}{233}$ là số hạng $u_{47}$ của dãy số đã cho.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lương Thế Vinh (TP.HCM)]
+	Trong các dãy số $(u_n)$ cho bởi số hạng tổng quát $u_n$ dưới đây, dãy số nào là dãy số tăng?
+	\choice
+	{\True $u_n = \left(\dfrac{5}{2}\right)^n$}
+	{$u_n = \dfrac{1}{2^n}$}
+	{$u_n = \dfrac{1}{n^2}$}
+	{$u_n = (-1)^n$}
+	\loigiai{
+		Với $u_n = \left(\dfrac{5}{2}\right)^n > 0$ ($\forall n \in \mathbb{N}^*$), ta xét tỉ số:
+		\[\dfrac{u_{n+1}}{u_n} = \dfrac{\left(\dfrac{5}{2}\right)^{n+1}}{\left(\dfrac{5}{2}\right)^n} = \dfrac{5}{2} > 1 \Rightarrow u_{n+1} > u_n, \quad \forall n \in \mathbb{N}^*.\]
+		Do đó dãy số $u_n = \left(\dfrac{5}{2}\right)^n$ là dãy số tăng.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thị Minh Khai (Hà Tĩnh)]
+	Dãy số $(u_n)$ được gọi là dãy số tăng nếu:
+	\choice
+	{$u_{n+1} > u_{n+2}$ với mọi $n \in \mathbb{N}^*$}
+	{$u_{n+1} < u_n$ với mọi $n \in \mathbb{N}^*$}
+	{\True $u_{n+1} > u_n$ với mọi $n \in \mathbb{N}^*$}
+	{$u_{n+3} < u_{n+2}$ với mọi $n \in \mathbb{N}^*$}
+	\loigiai{
+		Theo định nghĩa, dãy số $(u_n)$ là dãy số tăng khi và chỉ khi $u_{n+1} > u_n$ với mọi $n \in \mathbb{N}^*$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Phú Lộc (Huế)]
+	Trong các dãy số sau, dãy số nào là dãy giảm?
+	\choice
+	{$\dfrac{1}{9}; \dfrac{1}{6}; \dfrac{1}{3}$}
+	{$7; 7; 7$}
+	{$3; 0; 9$}
+	{\True $\dfrac{1}{5}; \dfrac{1}{10}; \dfrac{1}{15}$}
+	\loigiai{
+		Vì $\dfrac{1}{5} > \dfrac{1}{10} > \dfrac{1}{15}$ nên dãy số $\dfrac{1}{5}; \dfrac{1}{10}; \dfrac{1}{15}$ là dãy số giảm.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quảng Trị (Quảng Trị)]
+	Dãy số $(u_n)$ nào sau đây là dãy số tăng?
+	\choice
+	{$u_n = 3^{-n} + 1$}
+	{$u_n = \sin n$}
+	{\True $u_n = 2n - 3$}
+	{$u_n = \dfrac{n+2}{n+1}$}
+	\loigiai{
+		Xét dãy số $u_n = 2n - 3$. Với mọi $n \in \mathbb{N}^*$, ta có
+		$$u_{n+1} - u_n = [2(n+1) - 3] - (2n - 3) = 2 > 0.$$
+		Vậy dãy số $u_n = 2n - 3$ là dãy số tăng.\\
+		(Các dãy $u_n = 3^{-n} + 1$ và $u_n = \dfrac{n+2}{n+1} = 1 + \dfrac{1}{n+1}$ là dãy số giảm; dãy $u_n = \sin n$ không tăng không giảm.)
+	}
+\end{ex}
+
+\begin{ex}%[1D2N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quế Sơn (Đà Nẵng)]
+	Trong các dãy số $(u_n)$ cho bởi công thức của số hạng tổng quát $u_n$ dưới đây, dãy số nào là dãy số tăng?
+	\choice
+	{\True $u_n = \dfrac{n-2}{n+1}$}
+	{$u_n = -2n + 5$}
+	{$u_n = \dfrac{1}{n}$}
+	{$u_n = -n^2$}
+	\loigiai{
+		Xét dãy số $u_n = \dfrac{n-2}{n+1} = 1 - \dfrac{3}{n+1}$ với mọi $n \in \mathbb{N}^*$.\\
+		Ta có:
+		\[u_{n+1} - u_n = \left(1 - \dfrac{3}{n+2}\right) - \left(1 - \dfrac{3}{n+1}\right) = \dfrac{3}{n+1} - \dfrac{3}{n+2} = \dfrac{3}{(n+1)(n+2)} > 0, \quad \forall n \in \mathbb{N}^*.\]
+		Do đó dãy số $u_n = \dfrac{n-2}{n+1}$ là dãy số tăng.\\
+		Các dãy số $u_n = -2n+5$, $u_n = \dfrac{1}{n}$ và $u_n = -n^2$ đều là dãy số giảm.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Số 1 Lê Lợi (Quảng Trị)]
+	Cho các dãy số sau. Dãy số nào là dãy số \textbf{giảm}?
+	\choice
+	{\True $-\dfrac{2}{3}; -\dfrac{3}{4}; -\dfrac{4}{5}; -\dfrac{5}{6}; -\dfrac{6}{7}; \ldots$}
+	{$-1; -2; -3; -4; 5; \ldots$}
+	{$1; 3; 5; 7; 9; \ldots$}
+	{$1; -\dfrac{1}{3}; \dfrac{1}{9}; -\dfrac{1}{27}; \dfrac{1}{81}; \ldots$}
+	\loigiai{
+		Xét dãy số ở đáp án A có số hạng tổng quát $u_n = -\dfrac{n + 1}{n + 2} = -1 + \dfrac{1}{n + 2}$.\\
+		Với mọi $n \in \mathbb{N}^*$, ta có $u_{n+1} - u_n = \dfrac{1}{n + 3} - \dfrac{1}{n + 2} < 0 \Rightarrow u_{n+1} < u_n$.\\
+		Vậy dãy số $-\dfrac{2}{3}; -\dfrac{3}{4}; -\dfrac{4}{5}; -\dfrac{5}{6}; -\dfrac{6}{7}; \ldots$ là dãy số giảm.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
+	Dãy số $(u_n)$ được gọi là dãy số tăng nếu với mọi số tự nhiên $n \ge 1$ thì
+	\choice
+	{\True $u_{n+1} > u_n$}
+	{$u_{n+1} \ge u_n$}
+	{$u_{n+1} < u_n$}
+	{$u_{n+1} = u_n$}
+	\loigiai{
+		Theo định nghĩa, dãy số $(u_n)$ được gọi là dãy số tăng nếu $u_{n+1} > u_n$ với mọi $n \in \mathbb{N}^*$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	Dãy số nào dưới đây là dãy số tăng?
+	\choice
+	{$2; 2; 2; 2; 2$}
+	{$1; \dfrac{1}{2}; \dfrac{1}{3}; \dfrac{1}{4}; \dfrac{1}{5}$}
+	{$1; 3; -5; 7; -9$}
+	{\True $-5; -4; -3; -2; -1$}
+	\loigiai{
+		Dãy số $-5; -4; -3; -2; -1$ có $-5 < -4 < -3 < -2 < -1$, tức là $u_{n+1} > u_n$ với mọi $n \in \{1; 2; 3; 4\}$, nên đây là dãy số tăng.
+	}
+\end{ex}
+
+\begin{ex}%[1D2H1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Trong các dãy số $(u_n)$ cho bởi số hạng tổng quát $u_n$ sau, dãy số nào tăng?
+\choice
+{$u_n = 3 - 4n$}
+{$u_n = \dfrac{1}{n}$}
+{$u_n = (-1)^n$}
+{\True $u_n = \dfrac{n}{n+1}$}
+\loigiai{
+Xét dãy số $u_n = \dfrac{n}{n+1}$. Với mọi $n \in \mathbb{N}^*$, ta có:
+\[
+u_{n+1} - u_n = \dfrac{n+1}{n+2} - \dfrac{n}{n+1} = \dfrac{(n+1)^2 - n(n+2)}{(n+2)(n+1)} = \dfrac{1}{(n+1)(n+2)} > 0.
+\]
+Do đó dãy số $u_n = \dfrac{n}{n+1}$ là dãy số tăng.
+}
+\end{ex}
+
+\begin{ex}%[1D2N1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - Sở GD&ĐT Hưng Yên]
+	Trong các dãy số sau, dãy số nào là dãy số bị chặn?
+	\choice
+	{\True $u_n = \dfrac{1}{n+2025}$}
+	{$u_n = 2025 - n$}
+	{$u_n = (-1)^n \cdot 2025^n$}
+	{$u_n = n - 2025$}
+	\loigiai{
+		Với mọi $n \in \mathbb{N}^*$, ta có $n + 2025 \ge 2026 > 0$, suy ra:
+		$$0 < \dfrac{1}{n+2025} \le \dfrac{1}{2026}.$$
+		Do đó dãy số $u_n = \dfrac{1}{n+2025}$ là dãy số bị chặn.
+	}
+\end{ex}

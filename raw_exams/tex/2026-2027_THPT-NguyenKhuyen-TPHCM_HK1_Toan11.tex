@@ -1,0 +1,469 @@
+%=============================================================================
+% ĐỀ KIỂM TRA HỌC KÌ I NĂM HỌC 2026 - 2027
+% Trường THPT Nguyễn Khuyến - TP. Hồ Chí Minh (Mã đề 1111)
+% Môn: Toán 11 (SGK Kết nối tri thức với cuộc sống)
+%=============================================================================
+
+\begin{center}
+	\textbf{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn (4,0 điểm).}\\
+	\textit{Thí sinh trả lời từ câu 1 đến câu 16. Mỗi câu hỏi thí sinh chỉ chọn một phương án.}
+\end{center}
+\Opensolutionfile{ans}[ans/NK2026-MC]
+
+%--- Câu 1 ---
+\begin{ex}%[1D5N2-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Tính giới hạn $\lim\limits_{x\to 2}\left(x^2-3x+5\right)$.
+\choice
+{$7$}
+{$5$}
+{\True $3$}
+{$1$}
+\loigiai{
+Ta có $\lim\limits_{x\to 2}\left(x^2-3x+5\right) = 2^2 - 3\cdot 2 + 5 = 3$.
+}
+\end{ex}
+
+%--- Câu 2 ---
+\begin{ex}%[1D2H3-3][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Một du khách vào trường đua ngựa đặt cược, lần đầu đặt $20000$ đồng, mỗi lần sau tiền đặt gấp đôi tiền đặt cược lần trước. Người đó thua $9$ lần liên tiếp và thắng ở lần thứ $10$. Hỏi du khách trên thắng hay thua bao nhiêu?
+\choice
+{Thua $20000$ đồng}
+{\True Thắng $20000$ đồng}
+{Thua $40000$ đồng}
+{Hòa vốn}
+\loigiai{
+Số tiền đặt cược mỗi lần lập thành một cấp số nhân có số hạng đầu $u_1 = 20000$ và công bội $q = 2$.\\
+Tổng số tiền người đó thua trong $9$ lần đầu là
+\[S_9 = \dfrac{u_1\left(2^9-1\right)}{2-1} = 20000\left(2^9-1\right)\text{ (đồng)}.\]
+Số tiền người đó thắng ở lần thứ $10$ là $u_{10} = u_1\cdot 2^9 = 20000\cdot 2^9$ (đồng).\\
+Ta có $u_{10} - S_9 = 20000\cdot 2^9 - 20000\left(2^9-1\right) = 20000$ (đồng).\\
+Vậy du khách trên thắng $20000$ đồng.
+}
+\end{ex}
+
+%--- Câu 3 ---
+\begin{ex}%[1D5N2-2][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Tính giới hạn một bên $\lim\limits_{x\to 1^+}\dfrac{2x+1}{x-1}$.
+\choice
+{$-\infty$}
+{$2$}
+{\True $+\infty$}
+{$-1$}
+\loigiai{
+Ta có $\lim\limits_{x\to 1^+}(2x+1) = 3 > 0$, $\lim\limits_{x\to 1^+}(x-1) = 0$ và $x-1 > 0$ khi $x > 1$.\\
+Do đó $\lim\limits_{x\to 1^+}\dfrac{2x+1}{x-1} = +\infty$.
+}
+\end{ex}
+
+%--- Câu 4 ---
+\begin{ex}%[1D2H2-3][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Tại một góc công viên, kiến trúc sư thiết kế một vườn hoa hình bán nguyệt gồm nhiều hàng hoa xếp theo các cung tròn đồng tâm. Hàng trong cùng trồng $10$ chậu hoa cúc. Để các chậu hoa phân bố đều khi vòng cung mở rộng ra phía ngoài, mỗi hàng sau được bố trí nhiều hơn hàng liền trước $4$ chậu hoa. Biết ban quản lý công viên sử dụng vừa hết $384$ chậu hoa để trồng hoàn chỉnh vườn hoa này. Hỏi vườn hoa được thiết kế gồm bao nhiêu hàng hoa?
+\choice
+{\True $12$}
+{$10$}
+{$11$}
+{$13$}
+\loigiai{
+Số chậu hoa ở mỗi hàng tính từ trong ra ngoài lập thành một cấp số cộng với $u_1 = 10$ và công sai $d = 4$.\\
+Gọi $n$ ($n \in \mathbb{N}^*$) là số hàng hoa của vườn hoa. Tổng số chậu hoa của $n$ hàng là
+\[S_n = \dfrac{n\left[2u_1 + (n-1)d\right]}{2} = \dfrac{n\left[20 + 4(n-1)\right]}{2} = 2n^2 + 8n.\]
+Theo giả thiết ta có
+\[2n^2 + 8n = 384 \Leftrightarrow n^2 + 4n - 192 = 0 \Leftrightarrow \hoac{&n = 12 \text{ (nhận)}\\&n = -16 \text{ (loại).}}\]
+Vậy vườn hoa được thiết kế gồm $12$ hàng hoa.
+}
+\end{ex}
+
+%--- Câu 5 ---
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Cho cấp số nhân $(u_n)$ có số hạng đầu $u_1 = 3$ và công bội $q = \dfrac{1}{3}$. Tìm số hạng thứ $4$.
+\choice
+{$1$}
+{$\dfrac{1}{27}$}
+{$\dfrac{1}{3}$}
+{\True $\dfrac{1}{9}$}
+\loigiai{
+Ta có $u_4 = u_1\cdot q^3 = 3\cdot \left(\dfrac{1}{3}\right)^3 = \dfrac{1}{9}$.
+}
+\end{ex}
+
+%--- Câu 6 ---
+\begin{ex}%[1D5N2-3][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Giới hạn $\lim\limits_{x\to -\infty}\left(2x^3+5x^2-4\right)$ bằng
+\choice
+{$0$}
+{\True $-\infty$}
+{$-2$}
+{$+\infty$}
+\loigiai{
+Ta có $\lim\limits_{x\to -\infty}\left(2x^3+5x^2-4\right) = \lim\limits_{x\to -\infty} x^3\left(2 + \dfrac{5}{x} - \dfrac{4}{x^3}\right)$.\\
+Vì $\lim\limits_{x\to -\infty} x^3 = -\infty$ và $\lim\limits_{x\to -\infty}\left(2 + \dfrac{5}{x} - \dfrac{4}{x^3}\right) = 2 > 0$ nên $\lim\limits_{x\to -\infty}\left(2x^3+5x^2-4\right) = -\infty$.
+}
+\end{ex}
+
+%--- Câu 7 ---
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Trong các dãy số sau, dãy số nào là cấp số nhân?
+\choice
+{\True $u_n = 4\cdot 2^n$}
+{$u_n = 3n^2+1$}
+{$u_n = 5n-2$}
+{$u_n = n^3$}
+\loigiai{
+Xét dãy số $u_n = 4\cdot 2^n$, với mọi $n \in \mathbb{N}^*$ ta có
+\[\dfrac{u_{n+1}}{u_n} = \dfrac{4\cdot 2^{n+1}}{4\cdot 2^n} = 2.\]
+Vậy dãy số $u_n = 4\cdot 2^n$ là một cấp số nhân với công bội $q = 2$.
+}
+\end{ex}
+
+%--- Câu 8 ---
+\begin{ex}%[1D2N2-2][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Một cấp số cộng có $u_1 = -1$ và công sai $d = 3$. Tính tổng $S_{12}$ của $12$ số hạng đầu tiên.
+\choice
+{$198$}
+{\True $186$}
+{$180$}
+{$174$}
+\loigiai{
+Ta có $S_{12} = \dfrac{12\left(2u_1 + 11d\right)}{2} = 6\left[2\cdot(-1) + 11\cdot 3\right] = 6\cdot 31 = 186$.
+}
+\end{ex}
+
+%--- Câu 9 ---
+\begin{ex}%[1D5H2-3][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Tính giới hạn $\lim\limits_{x\to +\infty}\dfrac{\sqrt{4x^2+x}+3x}{2x-1}$.
+\choice
+{$\dfrac{1}{2}$}
+{$\dfrac{7}{2}$}
+{$2$}
+{\True $\dfrac{5}{2}$}
+\loigiai{
+Với $x > 0$ ta có $\sqrt{4x^2+x} = x\sqrt{4+\dfrac{1}{x}}$. Do đó
+\[\lim\limits_{x\to +\infty}\dfrac{\sqrt{4x^2+x}+3x}{2x-1} = \lim\limits_{x\to +\infty}\dfrac{x\sqrt{4+\dfrac{1}{x}}+3x}{2x-1} = \lim\limits_{x\to +\infty}\dfrac{\sqrt{4+\dfrac{1}{x}}+3}{2-\dfrac{1}{x}} = \dfrac{2+3}{2} = \dfrac{5}{2}.\]
+}
+\end{ex}
+
+%--- Câu 10 ---
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Giá trị của $\lim\limits_{x\to 1}\dfrac{x^2-x}{x^2-1}$ bằng
+\choice
+{$1$}
+{\True $\dfrac{1}{2}$}
+{$-\dfrac{1}{2}$}
+{$0$}
+\loigiai{
+Ta có $\lim\limits_{x\to 1}\dfrac{x^2-x}{x^2-1} = \lim\limits_{x\to 1}\dfrac{x(x-1)}{(x-1)(x+1)} = \lim\limits_{x\to 1}\dfrac{x}{x+1} = \dfrac{1}{2}$.
+}
+\end{ex}
+
+%--- Câu 11 ---
+\begin{ex}%[1D2N1-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Cho dãy số $(u_n)$ có số hạng tổng quát $u_n = \dfrac{3n-1}{n+2}$. Giá trị của số hạng thứ $4$ là
+\choice
+{$u_4 = \dfrac{11}{4}$}
+{$u_4 = \dfrac{7}{6}$}
+{\True $u_4 = \dfrac{11}{6}$}
+{$u_4 = \dfrac{5}{3}$}
+\loigiai{
+Thay $n = 4$ vào công thức số hạng tổng quát ta được $u_4 = \dfrac{3\cdot 4 - 1}{4 + 2} = \dfrac{11}{6}$.
+}
+\end{ex}
+
+%--- Câu 12 ---
+\begin{ex}%[1D5N3-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Hàm số nào sau đây gián đoạn tại $x = 1$?
+\choice
+{\True $y = \dfrac{x^2+1}{x-1}$}
+{$y = x^2-3x+2$}
+{$y = \dfrac{x+2}{x^2+1}$}
+{$y = \dfrac{x-1}{x+1}$}
+\loigiai{
+Các hàm số đa thức và phân thức hữu tỉ liên tục trên tập xác định của chúng.\\
+Trong bốn hàm số đã cho, chỉ có hàm số $y = \dfrac{x^2+1}{x-1}$ không xác định tại $x = 1$ nên gián đoạn tại $x = 1$.
+}
+\end{ex}
+
+%--- Câu 13 ---
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Tính giới hạn $L = \lim\limits_{n\to +\infty}\dfrac{4n^5-3n+1}{n^5+5}$.
+\choice
+{$L = 0$}
+{$L = \dfrac{1}{5}$}
+{\True $L = 4$}
+{$L = +\infty$}
+\loigiai{
+Ta có $L = \lim\limits_{n\to +\infty}\dfrac{4n^5-3n+1}{n^5+5} = \lim\limits_{n\to +\infty}\dfrac{4 - \dfrac{3}{n^4} + \dfrac{1}{n^5}}{1 + \dfrac{5}{n^5}} = 4$.
+}
+\end{ex}
+
+%--- Câu 14 ---
+\begin{ex}%[1D5N1-3][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Cho cấp số nhân lùi vô hạn $(u_n)$ có số hạng đầu $u_1 = 3$ và công bội $q = \dfrac{1}{3}$. Khi đó tổng $S$ của cấp số nhân này bằng
+\choice
+{$9$}
+{$\dfrac{5}{2}$}
+{$\dfrac{3}{2}$}
+{\True $\dfrac{9}{2}$}
+\loigiai{
+Tổng của cấp số nhân lùi vô hạn là $S = \dfrac{u_1}{1-q} = \dfrac{3}{1 - \dfrac{1}{3}} = \dfrac{9}{2}$.
+}
+\end{ex}
+
+%--- Câu 15 ---
+\begin{ex}%[1D5V3-2][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Cho hàm số $f(x) = \begin{cases} \dfrac{\sqrt{x^2+ax+b}-(x+1)}{x-2} & \text{khi } x \ne 2 \\ \dfrac{1}{2} & \text{khi } x = 2 \end{cases}$ (với $a, b$ là các tham số thực). Để hàm số $f(x)$ liên tục tại $x = 2$ thì giá trị của $3a - b$ bằng
+\choice
+{\True $20$}
+{$5$}
+{$10$}
+{$15$}
+\loigiai{
+Hàm số $f(x)$ liên tục tại $x = 2$ khi và chỉ khi $\lim\limits_{x\to 2} f(x) = f(2) = \dfrac{1}{2}$.\\
+Vì $\lim\limits_{x\to 2}(x-2) = 0$ nên để giới hạn trên hữu hạn thì
+\[\lim\limits_{x\to 2}\left[\sqrt{x^2+ax+b}-(x+1)\right] = 0 \Leftrightarrow \sqrt{4+2a+b} - 3 = 0 \Leftrightarrow 4+2a+b = 9 \Leftrightarrow b = 5 - 2a.\]
+Thay $b = 5 - 2a$ vào tử thức và nhân lượng liên hợp, ta có
+\[\sqrt{x^2+ax+b}-(x+1) = \dfrac{x^2+ax+5-2a-(x+1)^2}{\sqrt{x^2+ax+b}+x+1} = \dfrac{(a-2)x - 2a + 4}{\sqrt{x^2+ax+b}+x+1} = \dfrac{(a-2)(x-2)}{\sqrt{x^2+ax+b}+x+1}.\]
+Suy ra
+\[\lim\limits_{x\to 2} f(x) = \lim\limits_{x\to 2}\dfrac{a-2}{\sqrt{x^2+ax+b}+x+1} = \dfrac{a-2}{3+3} = \dfrac{a-2}{6}.\]
+Từ điều kiện liên tục ta có $\dfrac{a-2}{6} = \dfrac{1}{2} \Rightarrow a = 5$, suy ra $b = 5 - 2\cdot 5 = -5$.\\
+Vậy $3a - b = 3\cdot 5 - (-5) = 20$.
+}
+\end{ex}
+
+%--- Câu 16 ---
+\begin{ex}%[1D5V1-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Cho dãy số $(u_n)$ thỏa mãn $u_n = \dfrac{1}{1\cdot 3} + \dfrac{1}{3\cdot 5} + \dfrac{1}{5\cdot 7} + \dots + \dfrac{1}{(2n-1)(2n+1)}$ với mọi $n \in \mathbb{N}^*$. Giá trị của $\lim\limits_{n\to +\infty}(3u_n+1)$ bằng
+\choice
+{$5$}
+{$2$}
+{$\dfrac{7}{2}$}
+{\True $\dfrac{5}{2}$}
+\loigiai{
+Với mọi $k \in \mathbb{N}^*$, ta có $\dfrac{1}{(2k-1)(2k+1)} = \dfrac{1}{2}\left(\dfrac{1}{2k-1} - \dfrac{1}{2k+1}\right)$.\\
+Do đó
+\[u_n = \dfrac{1}{2}\left(1 - \dfrac{1}{3} + \dfrac{1}{3} - \dfrac{1}{5} + \dots + \dfrac{1}{2n-1} - \dfrac{1}{2n+1}\right) = \dfrac{1}{2}\left(1 - \dfrac{1}{2n+1}\right) = \dfrac{n}{2n+1}.\]
+Suy ra
+\[\lim\limits_{n\to +\infty}(3u_n+1) = \lim\limits_{n\to +\infty}\left(\dfrac{3n}{2n+1}+1\right) = \lim\limits_{n\to +\infty}\left(\dfrac{3}{2+\dfrac{1}{n}}+1\right) = \dfrac{3}{2} + 1 = \dfrac{5}{2}.\]
+}
+\end{ex}
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN II. Câu trắc nghiệm đúng sai (2,0 điểm).}\\
+	\textit{Thí sinh trả lời từ câu 1 đến câu 2. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.}
+\end{center}
+\Opensolutionfile{ans}[ans/NK2026-TF]
+
+%--- Câu 1 ---
+\begin{ex}%[1D2V3-3][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Trong chiến dịch gây quỹ trồng rừng phủ xanh đồi trọc kéo dài $8$ tháng, hai doanh nghiệp A và B cam kết tài trợ kinh phí hằng tháng theo hai phương án như sau:
+\begin{itemize}
+	\item Doanh nghiệp A tài trợ tháng đầu tiên $15$ triệu đồng; mỗi tháng tiếp theo tài trợ tăng thêm $2{,}5$ triệu đồng so với tháng liền trước.
+	\item Doanh nghiệp B tài trợ tháng đầu tiên $8$ triệu đồng; mỗi tháng tiếp theo số tiền tài trợ tăng thêm $20\%$ so với số tiền của tháng liền trước.
+\end{itemize}
+\choiceTF
+{\True Số tiền doanh nghiệp B tài trợ hằng tháng lập thành một cấp số nhân với số hạng đầu $v_1 = 8$ và công bội $q = 1{,}2$}
+{\True Sau $8$ tháng, tổng số tiền doanh nghiệp A tài trợ nhiều hơn tổng số tiền doanh nghiệp B tài trợ (làm tròn kết quả đến hàng phần chục) là $58{,}0$ triệu đồng}
+{\True Số tiền doanh nghiệp B tài trợ ở tháng thứ $4$ là $13{,}824$ triệu đồng}
+{Vào tháng thứ $6$, số tiền doanh nghiệp A tài trợ là $30$ triệu đồng}
+\loigiai{
+Gọi $u_n$, $v_n$ (triệu đồng) lần lượt là số tiền doanh nghiệp A và doanh nghiệp B tài trợ ở tháng thứ $n$ ($1 \le n \le 8$).\\
+Ta có $u_{n+1} = u_n + 2{,}5$ nên $(u_n)$ là cấp số cộng với $u_1 = 15$, $d = 2{,}5$.
+\begin{itemchoice}
+	\itemch \textbf{Đúng.} Ta có $v_{n+1} = v_n + 20\% v_n = 1{,}2 v_n$ nên $(v_n)$ là cấp số nhân với $v_1 = 8$ và công bội $q = 1{,}2$.
+	\itemch \textbf{Đúng.} Tổng số tiền doanh nghiệp A tài trợ sau $8$ tháng là
+	\[S_8 = \dfrac{8(2u_1 + 7d)}{2} = 4(30 + 17{,}5) = 190\text{ (triệu đồng)}.\]
+	Tổng số tiền doanh nghiệp B tài trợ sau $8$ tháng là
+	\[T_8 = \dfrac{v_1\left(q^8-1\right)}{q-1} = \dfrac{8\left(1{,}2^8-1\right)}{0{,}2} = 40\left(1{,}2^8-1\right) = 131{,}9926784\text{ (triệu đồng)}.\]
+	Hiệu số tiền tài trợ là $S_8 - T_8 = 190 - 131{,}9926784 = 58{,}0073216 \approx 58{,}0$ (triệu đồng).
+	\itemch \textbf{Đúng.} Ta có $v_4 = v_1 q^3 = 8\cdot 1{,}2^3 = 13{,}824$ (triệu đồng).
+	\itemch \textbf{Sai.} Ta có $u_6 = u_1 + 5d = 15 + 5\cdot 2{,}5 = 27{,}5 \ne 30$ (triệu đồng).
+\end{itemchoice}
+}
+\end{ex}
+
+%--- Câu 2 ---
+\begin{ex}%[1D5H3-2][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Cho hàm số $f(x) = \dfrac{x^2-1}{x-1}$ với $x \ne 1$ và hàm số $g(x) = \begin{cases} f(x) & \text{khi } x \ne 1 \\ m & \text{khi } x = 1 \end{cases}$ (với $m$ là tham số thực). Xét tính đúng sai của các khẳng định sau:
+\choiceTF
+{\True $\lim\limits_{x\to 1} f(x) = 2$}
+{\True $\lim\limits_{x\to +\infty}\dfrac{f(x)}{x} = 1$}
+{\True Tập xác định của hàm số $f(x)$ là $D = \mathbb{R}\setminus\{1\}$}
+{\True Hàm số $g(x)$ liên tục trên $\mathbb{R}$ khi và chỉ khi $m = 2$}
+\loigiai{
+Với $x \ne 1$, ta có $f(x) = \dfrac{x^2-1}{x-1} = \dfrac{(x-1)(x+1)}{x-1} = x+1$.
+\begin{itemchoice}
+	\itemch \textbf{Đúng.} Ta có $\lim\limits_{x\to 1} f(x) = \lim\limits_{x\to 1}(x+1) = 2$.
+	\itemch \textbf{Đúng.} Ta có $\lim\limits_{x\to +\infty}\dfrac{f(x)}{x} = \lim\limits_{x\to +\infty}\dfrac{x+1}{x} = \lim\limits_{x\to +\infty}\left(1 + \dfrac{1}{x}\right) = 1$.
+	\itemch \textbf{Đúng.} Hàm số $f(x)$ xác định khi và chỉ khi $x - 1 \ne 0 \Leftrightarrow x \ne 1$. Vậy $D = \mathbb{R}\setminus\{1\}$.
+	\itemch \textbf{Đúng.} Trên các khoảng $(-\infty; 1)$ và $(1; +\infty)$, hàm số $g(x) = x+1$ là hàm đa thức nên liên tục.\\
+	Tại $x = 1$, ta có $\lim\limits_{x\to 1} g(x) = \lim\limits_{x\to 1}(x+1) = 2$ và $g(1) = m$.\\
+	Do đó $g(x)$ liên tục trên $\mathbb{R}$ khi và chỉ khi $g(x)$ liên tục tại $x = 1$, tức là $m = 2$.
+\end{itemchoice}
+}
+\end{ex}
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN III. Câu trắc nghiệm trả lời ngắn (1,0 điểm).}\\
+	\textit{Thí sinh trả lời từ câu 1 đến câu 2.}
+\end{center}
+\Opensolutionfile{ans}[ans/NK2026-SA]
+
+%--- Câu 1 ---
+\begin{ex}%[1D2V2-3][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Một tòa nhà thiết kế phần mái nghiêng dạng hình thang cân để lắp đặt hệ thống pin năng lượng mặt trời xếp thành các hàng ngang song song. Hàng trên cùng sát đỉnh mái lắp được $6$ tấm pin, mỗi hàng bên dưới lắp nhiều hơn hàng liền trên $2$ tấm pin và hàng dưới cùng lắp được $20$ tấm pin. Biết công suất định mức của mỗi tấm pin là $400\text{ W}$. Hỏi tổng công suất thiết kế của toàn bộ hệ thống pin mặt trời trên mái nhà đó là bao nhiêu $\text{kW}$?
+\begin{center}
+\begin{tikzpicture}[scale=0.85, font=\footnotesize]
+	% Mái nhà hình thang cân
+	\fill[gray!35] (-3.2,0) -- (3.2,0) -- (1.4,2.4) -- (-1.4,2.4) -- cycle;
+	\draw[thick] (-3.2,0) -- (3.2,0) -- (1.4,2.4) -- (-1.4,2.4) -- cycle;
+	\draw[thick] (-3.35,-0.12) rectangle (3.35,0);
+	% Thân nhà
+	\draw (-2.3,-0.12) rectangle (2.3,-1.25);
+	\draw (-3.5,-1.25) -- (3.5,-1.25);
+	\draw (-0.5,-1.25) rectangle (0.5,-0.45);
+	\draw (0,-1.25) -- (0,-0.45);
+	\draw (-1.9,-1.05) rectangle (-1.55,-0.35);
+	\draw (1.35,-1.05) rectangle (1.95,-0.45);
+	\draw (1.65,-1.05) -- (1.65,-0.45);
+	% Hàng trên cùng (6 tấm)
+	\foreach \i in {0,...,5} {
+		\fill[gray!80, draw=black] (-0.9 + \i*0.3, 2.02) rectangle (-0.63 + \i*0.3, 2.25);
+	}
+	% Hàng thứ hai (8 tấm)
+	\foreach \i in {0,...,7} {
+		\fill[gray!80, draw=black] (-1.2 + \i*0.3, 1.72) rectangle (-0.93 + \i*0.3, 1.95);
+	}
+	% Dấu chấm dọc
+	\node at (0,1.22) {$\vdots$};
+	% Hàng dưới cùng (mô phỏng trái + ... + phải)
+	\foreach \i in {0,...,4} {
+		\fill[gray!80, draw=black] (-2.75 + \i*0.32, 0.25) rectangle (-2.46 + \i*0.32, 0.48);
+	}
+	\node at (0,0.36) {$\cdots$};
+	\foreach \i in {0,...,4} {
+		\fill[gray!80, draw=black] (1.15 + \i*0.32, 0.25) rectangle (1.44 + \i*0.32, 0.48);
+	}
+	% Chú thích
+	\node[draw, align=center, font=\scriptsize] (L1) at (-3.8,2.1) {Mái nghiêng\\hình thang cân};
+	\draw[-{Stealth[length=2mm]}] (L1.east) -- (-1.65,2.1);
+	\node[draw, align=center, font=\scriptsize] (R1) at (3.6,2.15) {Hàng trên cùng\\$6$ tấm pin};
+	\draw[-{Stealth[length=2mm]}] (R1.west) -- (0.95,2.13);
+	\node[draw, align=center, font=\scriptsize] (R2) at (3.6,1.35) {$+2$ tấm mỗi hàng};
+	\draw[-{Stealth[length=2mm]}] (R2.west) -- (1.25,1.82);
+	\node[draw, align=center, font=\scriptsize] (R3) at (3.6,-0.45) {Hàng dưới cùng\\$20$ tấm pin};
+	\draw[-{Stealth[length=2mm]}] (R3.north) -- (2.55,0.22);
+\end{tikzpicture}
+\end{center}
+\shortans{41,6}
+\loigiai{
+Số tấm pin ở các hàng từ trên xuống lập thành một cấp số cộng có số hạng đầu $u_1 = 6$ và công sai $d = 2$.\\
+Gọi $n$ ($n \in \mathbb{N}^*$) là số hàng pin. Vì hàng dưới cùng có $20$ tấm pin nên
+\[u_n = 20 \Leftrightarrow u_1 + (n-1)d = 20 \Leftrightarrow 6 + 2(n-1) = 20 \Leftrightarrow n = 8.\]
+Tổng số tấm pin lắp đặt trên mái nhà là
+\[S_8 = \dfrac{8(u_1 + u_8)}{2} = 4(6 + 20) = 104\text{ (tấm)}.\]
+Tổng công suất thiết kế của toàn bộ hệ thống pin mặt trời là
+\[104 \cdot 400 = 41600\text{ (W)} = 41{,}6\text{ (kW)}.\]
+}
+\end{ex}
+
+%--- Câu 2 ---
+\begin{ex}%[1D5V3-2][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Một cửa hàng văn phòng phẩm áp dụng chính sách giá bán buôn theo số lượng mua đối với một loại hộp bút bi như sau:
+\begin{itemize}
+	\item Nếu khách hàng mua không quá $20$ hộp thì giá bán là $45$ nghìn đồng/hộp.
+	\item Nếu khách hàng mua nhiều hơn $20$ hộp thì giá mỗi hộp giảm còn $40$ nghìn đồng, đồng thời đơn hàng được tính thêm một khoản phí đóng gói và vận chuyển cố định là $m$ (nghìn đồng).
+\end{itemize}
+Gọi $C(x)$ (đơn vị: nghìn đồng) là tổng số tiền khách hàng phải trả khi mua $x$ hộp bút bi ($x$ là số nguyên dương). Biết rằng để không xảy ra sự chênh lệch giá đột ngột tại mốc mua $20$ hộp, cửa hàng đã điều chỉnh khoản phí $m$ sao cho hàm số $C(x)$ liên tục trên $(0; +\infty)$. Khi đó, nếu một trường học đặt mua $60$ hộp bút bi tại cửa hàng thì tổng số tiền phải trả là bao nhiêu nghìn đồng?
+\shortans{2500}
+\loigiai{
+Theo đề bài, hàm số biểu thị tổng số tiền phải trả là
+\[C(x) = \begin{cases} 45x & \text{khi } 0 < x \le 20 \\ 40x + m & \text{khi } x > 20. \end{cases}\]
+Trên các khoảng $(0; 20)$ và $(20; +\infty)$, $C(x)$ là hàm đa thức nên liên tục.\\
+Hàm số $C(x)$ liên tục trên $(0; +\infty)$ khi và chỉ khi $C(x)$ liên tục tại $x = 20$.\\
+Ta có:
+\begin{itemize}
+	\item $\lim\limits_{x\to 20^-} C(x) = \lim\limits_{x\to 20^-}(45x) = 900 = C(20)$;
+	\item $\lim\limits_{x\to 20^+} C(x) = \lim\limits_{x\to 20^+}(40x + m) = 800 + m$.
+\end{itemize}
+Để $C(x)$ liên tục tại $x = 20$ thì $800 + m = 900 \Leftrightarrow m = 100$.\\
+Khi trường học đặt mua $60$ hộp bút bi, tổng số tiền phải trả là
+\[C(60) = 40\cdot 60 + 100 = 2500\text{ (nghìn đồng)}.\]
+}
+\end{ex}
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN IV. Tự luận (3,0 điểm).}
+\end{center}
+\Opensolutionfile{ans}[ans/NK2026-TL]
+
+%--- Câu 1 ---
+\begin{ex}%[1H4V3-2][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Cho hình chóp $S.ABCD$ với $ABCD$ là hình bình hành tâm $O$. Lấy điểm $M$ trên cạnh $SA$ và $K$ là điểm thuộc cạnh $SD$ sao cho $KD = 2SK$.
+\begin{enumerate}[label=\alph*)]
+	\item Xác định giao tuyến của $(SAB)$ và $(SCD)$; xác định giao điểm $N$ của đường thẳng $SD$ và mặt phẳng $(MBC)$.
+	\item Gọi $E$ là trọng tâm tam giác $ABC$. Chứng minh $EK \parallel (SAB)$.
+	\item Gọi $I$ là giao điểm của $BM$ và $CN$. Chứng minh $I$ luôn di động trên đường thẳng cố định khi $M$ thay đổi trên cạnh $SA$.
+\end{enumerate}
+\loigiai{
+\begin{center}
+\begin{tikzpicture}[scale=1, font=\footnotesize]
+	\coordinate (A) at (0,0);
+	\coordinate (B) at (-1.5,-1.5);
+	\coordinate (D) at (4.2,0);
+	\coordinate (C) at ($(B)+(D)-(A)$);
+	\coordinate (O) at ($(A)!0.5!(C)$);
+	\coordinate (S) at (0.6,3.8);
+	\coordinate (M) at ($(S)!0.42!(A)$);
+	\coordinate (N) at ($(S)!0.42!(D)$);
+	\coordinate (K) at ($(S)!0.333!(D)$);
+	\coordinate (E) at ($(B)!0.333!(D)$);
+	\coordinate (d1) at ($(S)+(-1.1,-1.1)$);
+	\coordinate (d2) at ($(S)+(1.5,1.5)$);
+
+	% Nét đứt
+	\draw[dashed] (A) -- (B) (A) -- (D) (S) -- (A) (A) -- (C) (B) -- (D);
+	\draw[dashed] (M) -- (N) (M) -- (B) (E) -- (K);
+	% Nét liền
+	\draw (S) -- (B) -- (C) -- (D) -- cycle (S) -- (C) (C) -- (N);
+	\draw[thick, blue!70!black] (d1) -- (d2);
+
+	% Các điểm
+	\foreach \p/\g in {S/above left, A/above left, B/below left, C/below right, D/right, O/below, M/left, N/right, K/above right, E/below} {
+		\fill (\p) circle (1.4pt) node[\g] {$\p$};
+	}
+	\node[blue!70!black, right] at (d2) {$d$};
+\end{tikzpicture}
+\end{center}
+\begin{enumerate}[label=\alph*)]
+	\item \textit{Xác định giao tuyến của $(SAB)$ và $(SCD)$:}\\
+	Ta có $S \in (SAB) \cap (SCD)$.\\
+	Mặt khác $AB \subset (SAB)$, $CD \subset (SCD)$ và $AB \parallel CD$ (vì $ABCD$ là hình bình hành).\\
+	Do đó giao tuyến của $(SAB)$ và $(SCD)$ là đường thẳng $d$ đi qua $S$ và song song với $AB, CD$.\\
+	\textit{Xác định giao điểm $N$ của đường thẳng $SD$ và mặt phẳng $(MBC)$:}\\
+	Ta có $M \in (MBC) \cap (SAD)$, mà $BC \subset (MBC)$, $AD \subset (SAD)$ và $BC \parallel AD$.\\
+	Do đó giao tuyến của $(MBC)$ và $(SAD)$ là đường thẳng đi qua $M$ và song song với $AD$.\\
+	Trong mặt phẳng $(SAD)$, kẻ đường thẳng qua $M$ song song với $AD$ cắt $SD$ tại $N$.\\
+	Khi đó $N \in SD$ và $N \in MN \subset (MBC)$.\\
+	Vậy $N$ là giao điểm của đường thẳng $SD$ và mặt phẳng $(MBC)$.
+
+	\item Vì $O$ là tâm hình bình hành $ABCD$ nên $O$ là trung điểm của $AC$ và $BD$.\\
+	Vì $E$ là trọng tâm tam giác $ABC$ và $BO$ là đường trung tuyến nên $E \in BD$ và
+	\[BE = \dfrac{2}{3}BO = \dfrac{1}{3}BD \Rightarrow DE = \dfrac{2}{3}DB \Rightarrow \dfrac{DE}{DB} = \dfrac{2}{3}.\]
+	Theo giả thiết, $K \in SD$ và $KD = 2SK$ nên $\dfrac{DK}{DS} = \dfrac{2}{3}$.\\
+	Xét tam giác $SBD$ có $\dfrac{DE}{DB} = \dfrac{DK}{DS} = \dfrac{2}{3}$, theo định lí Thalès đảo suy ra $EK \parallel SB$.\\
+	Mà $SB \subset (SAB)$ và $EK \not\subset (SAB)$ nên $EK \parallel (SAB)$.
+
+	\item Ta có:
+	\begin{itemize}
+		\item $I \in BM$ mà $BM \subset (SAB)$ nên $I \in (SAB)$;
+		\item $I \in CN$ mà $CN \subset (SCD)$ nên $I \in (SCD)$.
+	\end{itemize}
+	Suy ra $I \in (SAB) \cap (SCD) = d$.\\
+	Theo câu a), $d$ là đường thẳng đi qua $S$ và song song với $AB$ nên $d$ là đường thẳng cố định.\\
+	Vậy khi $M$ thay đổi trên cạnh $SA$ thì $I$ luôn di động trên đường thẳng cố định $d$.
+\end{enumerate}
+}
+\end{ex}
+\Closesolutionfile{ans}

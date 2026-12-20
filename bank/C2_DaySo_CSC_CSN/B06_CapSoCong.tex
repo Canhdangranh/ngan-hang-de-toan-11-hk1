@@ -1,0 +1,1111 @@
+%=============================================================================
+% NGÂN HÀNG CÂU HỎI TOÁN 11 HK1 (KNTT) - Bài 6. Cấp số cộng
+% Tổng số câu: 69 (tự động cập nhật bởi scripts/bank_manager.py)
+%=============================================================================
+
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (38 câu) ----------
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
+	Dãy số nào sau đây \textbf{không} là một cấp số cộng?
+	\choice
+	{Dãy số $(a_n)$ với $a_n = \dfrac{n}{4} - 2$}
+	{\True Dãy số $(u_n)$ với $u_n = -3n^2 - 3$}
+	{Dãy số $(v_n)$ với $v_n = \dfrac{-n + 3}{2}$}
+	{Dãy số $(b_n)$ với $b_n = -3n + 1$}
+	\loigiai{
+		Một dãy số là cấp số cộng khi và chỉ khi hiệu hai số hạng liên tiếp là một hằng số không phụ thuộc vào $n$.\\
+		Xét dãy $(u_n)$ với $u_n = -3n^2 - 3$, ta có
+		$$u_{n+1} - u_n = \left[-3(n+1)^2 - 3\right] - (-3n^2 - 3) = -6n - 3$$
+		phụ thuộc vào $n$, nên $(u_n)$ không phải là cấp số cộng.\\
+		Các dãy $(a_n)$, $(v_n)$, $(b_n)$ đều có dạng $An + B$ nên đều là cấp số cộng.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
+Cho cấp số cộng $(u_n)$ biết $u_1 = 2$ và công sai $d = 4$. Số hạng tổng quát của cấp số cộng là
+\choice
+{$u_n = 4n + 2$}
+{$u_n = 2n + 4$}
+{$u_n = 2n - 4$}
+{\True $u_n = 4n - 2$}
+\loigiai{
+Số hạng tổng quát của cấp số cộng $(u_n)$ là
+\[u_n = u_1 + (n - 1)d = 2 + (n - 1)\cdot 4 = 4n - 2.\]
+}
+\end{ex}
+
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trung học Thực hành Sài Gòn (TP.HCM)]
+Cho cấp số cộng $(u_n)$ với $u_n = 1 - 2n$. Công sai $d$ của cấp số cộng trên có giá trị là
+\choice
+{\True $d = -2$}
+{$d = 2$}
+{$d = 1$}
+{$d = -1$}
+\loigiai{
+Ta có công sai của cấp số cộng $(u_n)$ là:
+$$d = u_{n+1} - u_n = \left[1 - 2(n + 1)\right] - (1 - 2n) = -2.$$
+}
+\end{ex}
+
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THCS-THPT Diên Hồng (TP.HCM)]
+	Dãy số nào sau đây là một cấp số cộng?
+	\choice
+	{$1, 4, 6, 10$}
+	{$5, 8, 13, 17$}
+	{$2, -1, -4, -9$}
+	{\True $-3, -6, -9, -12$}
+	\loigiai{
+		Xét dãy số $-3, -6, -9, -12$, ta có
+		$$(-6) - (-3) = (-9) - (-6) = (-12) - (-9) = -3.$$
+		Do đó dãy số $-3, -6, -9, -12$ là một cấp số cộng với công sai $d = -3$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Dương Văn Dương (TP.HCM)]
+	Cho cấp số cộng có $u_1 = 1$, $u_2 = 3$. Hãy tìm công sai $d$ của cấp số cộng đó.
+	\choice
+	{$d = -2$}
+	{$d = 4$}
+	{\True $d = 2$}
+	{$d = 3$}
+	\loigiai{
+		Công sai của cấp số cộng là $d = u_2 - u_1 = 3 - 1 = 2$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]
+	Cho cấp số cộng $(u_n)$ có $u_1 = -3$, $u_6 = 27$. Công sai của cấp số cộng đó là
+	\choice
+	{$8$}
+	{$5$}
+	{$7$}
+	{\True $6$}
+	\loigiai{
+		Ta có $u_6 = u_1 + 5d \Leftrightarrow 27 = -3 + 5d \Leftrightarrow 5d = 30 \Leftrightarrow d = 6$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Hồng Phong 1 (Đắk Lắk)]
+Cho cấp số cộng, biết $u_1 = -3$; $u_6 = 27$. Công sai của cấp số cộng đó là
+\choice
+{$d = 5$}
+{$d = 8$}
+{\True $d = 6$}
+{$d = 7$}
+\loigiai{
+Ta có $u_6 = u_1 + 5d \Leftrightarrow 27 = -3 + 5d \Leftrightarrow 5d = 30 \Leftrightarrow d = 6$.
+}
+\end{ex}
+
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Quý Đôn (Quảng Ngãi)]
+Cho cấp số cộng $(u_n)$ có $u_1 = -2$ và $u_2 = 2$. Công sai $d$ của cấp số cộng đã cho là
+\choice
+{\True $d = 4$}
+{$d = -4$}
+{$d = -1$}
+{$d = 3$}
+\loigiai{
+Vì $(u_n)$ là cấp số cộng nên công sai $d = u_2 - u_1 = 2 - (-2) = 4$.
+}
+\end{ex}
+
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]
+	Cho cấp số cộng $(u_n)$ có số hạng tổng quát là $u_n = 3n + 5$. Tìm công sai $d$ của cấp số cộng.
+	\choice
+	{$d = -2$}
+	{$d = 2$}
+	{\True $d = 3$}
+	{$d = -3$}
+	\loigiai{
+		Ta có công sai $d = u_{n+1} - u_n = [3(n+1) + 5] - (3n + 5) = 3$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lương Thế Vinh (TP.HCM)]
+	Cho cấp số cộng $(u_n)$ có số hạng đầu $u_1 = 5$ và công sai $d = -3$. Tính $u_{16}$.
+	\choice
+	{$u_{16} = -48$}
+	{$u_{16} = 40$}
+	{\True $u_{16} = -40$}
+	{$u_{16} = -43$}
+	\loigiai{
+		Ta có $u_{16} = u_1 + 15d = 5 + 15 \cdot (-3) = -40$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Marie Curie (TP.HCM)]
+Cho cấp số cộng $(u_n)$ với $u_1 = 5$ và $u_2 = 10$. Công sai của cấp số cộng đã cho bằng
+\choice
+{$10$}
+{\True $5$}
+{$2$}
+{$15$}
+\loigiai{
+Công sai của cấp số cộng $(u_n)$ là $d = u_2 - u_1 = 10 - 5 = 5$.
+}
+\end{ex}
+
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Ngô Gia Tự 1 (Đắk Lắk)]
+Cho ba số $2;\; x;\; 6$ theo thứ tự đó lập thành cấp số cộng. Giá trị của $x$ là
+\choice
+{$x = 5$}
+{$x = 10$}
+{$x = 3$}
+{\True $x = 4$}
+\loigiai{
+Vì $2;\; x;\; 6$ theo thứ tự lập thành cấp số cộng nên $2x = 2 + 6 = 8 \Leftrightarrow x = 4$.
+}
+\end{ex}
+
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Cho cấp số cộng $(u_n)$ thỏa $u_2 = 2$, $u_3 = 8$. Công sai của cấp số cộng đã cho bằng
+\choice
+{$4$}
+{$3$}
+{\True $6$}
+{$-6$}
+\loigiai{
+Công sai của cấp số cộng đã cho là
+\[
+d = u_3 - u_2 = 8 - 2 = 6.
+\]
+}
+\end{ex}
+
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Dãy số nào sau đây là cấp số cộng?
+\choice
+{$-3; 9; -27; 81$}
+{$0; 1; 2; 4$}
+{\True $3; 7; 11; 15$}
+{$1; 2; 3; 5$}
+\loigiai{
+Xét dãy số $3; 7; 11; 15$, ta có $7 - 3 = 11 - 7 = 15 - 11 = 4$.\\
+Vậy dãy số $3; 7; 11; 15$ là cấp số cộng với công sai $d = 4$.
+}
+\end{ex}
+
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Du (TP.HCM)]
+	Cho cấp số cộng $(u_n)$ có số hạng tổng quát là $u_n = -3n - 7$. Tìm công sai $d$.
+	\choice
+	{$d = -1$}
+	{\True $d = -3$}
+	{$d = -6$}
+	{$d = 3$}
+	\loigiai{
+		Công sai của cấp số cộng $(u_n)$ là
+		$$d = u_{n+1} - u_n = \left[-3(n+1) - 7\right] - (-3n - 7) = -3.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thái Bình (TP.HCM)]
+Cho cấp số cộng $(u_n)$ có $u_1 = 5$ và công sai $d = -2$. Số hạng thứ $9$ của cấp số cộng là
+\choice
+{$u_9 = -13$}
+{\True $u_9 = -11$}
+{$u_9 = 11$}
+{$u_9 = 13$}
+\loigiai{
+Ta có $u_9 = u_1 + 8d = 5 + 8 \cdot (-2) = -11$.
+}
+\end{ex}
+
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thị Minh Khai (Hà Tĩnh)]
+	Trong các dãy số sau, dãy số nào không phải cấp số cộng?
+	\choice
+	{\True $3;\, 1;\, -1;\, -2;\, -4$}
+	{$\dfrac{1}{2};\, \dfrac{3}{2};\, \dfrac{5}{2};\, \dfrac{7}{2};\, \dfrac{9}{2}$}
+	{$-8;\, -6;\, -4;\, -2;\, 0$}
+	{$1;\, 1;\, 1;\, 1;\, 1$}
+	\loigiai{
+		Xét hiệu hai số hạng liên tiếp của từng dãy số:
+		\begin{itemize}
+			\item Dãy $3;\, 1;\, -1;\, -2;\, -4$ có $1 - 3 = -2$, $-1 - 1 = -2$, nhưng $-2 - (-1) = -1 \ne -2$. Do đó dãy số này không phải là cấp số cộng.
+			\item Dãy $\dfrac{1}{2};\, \dfrac{3}{2};\, \dfrac{5}{2};\, \dfrac{7}{2};\, \dfrac{9}{2}$ là cấp số cộng với công sai $d = 1$.
+			\item Dãy $-8;\, -6;\, -4;\, -2;\, 0$ là cấp số cộng với công sai $d = 2$.
+			\item Dãy $1;\, 1;\, 1;\, 1;\, 1$ là cấp số cộng với công sai $d = 0$.
+		\end{itemize}
+	}
+\end{ex}
+
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Phú Lộc (Huế)]
+	Cho cấp số cộng $(u_n)$ với $u_n = 7n + 2$. Số hạng đầu của cấp số cộng đó bằng
+	\choice
+	{$2$}
+	{$5$}
+	{$7$}
+	{\True $9$}
+	\loigiai{
+		Số hạng đầu của cấp số cộng là $u_1 = 7\cdot 1 + 2 = 9$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quảng Trị (Quảng Trị)]
+	Cho cấp số cộng có $u_1 = -3$, $d = 4$. Chọn khẳng định đúng trong các khẳng định sau.
+	\choice
+	{$u_5 = 15$}
+	{$u_4 = 8$}
+	{\True $u_3 = 5$}
+	{$u_2 = 2$}
+	\loigiai{
+		Ta có công thức số hạng tổng quát $u_n = u_1 + (n-1)d = -3 + 4(n-1)$.\\
+		Do đó $u_2 = 1$, $u_3 = -3 + 2 \cdot 4 = 5$, $u_4 = 9$, $u_5 = 13$.\\
+		Vậy khẳng định đúng là $u_3 = 5$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Số 1 Lê Lợi (Quảng Trị)]
+	Cho cấp số cộng $(u_n)$ có các số hạng đầu lần lượt là $2; 7; 12; 17; \ldots$. Tìm số hạng tổng quát $u_n$ của cấp số cộng.
+	\choice
+	{\True $u_n = 5n - 3$}
+	{$u_n = 3n + 2$}
+	{$u_n = 3n - 1$}
+	{$u_n = 5n$}
+	\loigiai{
+		Cấp số cộng $(u_n)$ có số hạng đầu $u_1 = 2$ và công sai $d = 7 - 2 = 5$.\\
+		Số hạng tổng quát của cấp số cộng là $u_n = u_1 + (n - 1)d = 2 + 5(n - 1) = 5n - 3$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Thanh Miện (Hải Phòng)]
+	Công thức số hạng tổng quát $u_n$ của cấp số cộng có số hạng đầu $u_1$ và công sai $d$ là:
+	\choice
+	{$u_n = d + n\cdot u_1$ với $n \ge 2$}
+	{$u_n = d + (n-1)u_1$ với $n \ge 2$}
+	{\True $u_n = u_1 + (n-1)d$ với $n \ge 2$}
+	{$u_n = u_1 + n\cdot d$ với $n \ge 2$}
+	\loigiai{
+		Số hạng tổng quát của cấp số cộng có số hạng đầu $u_1$ và công sai $d$ là $u_n = u_1 + (n-1)d$ với $n \ge 2$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
+	Cho dãy số $-\dfrac{1}{2}; 0; \dfrac{1}{2}; \ldots$ là một cấp số cộng. Mệnh đề nào sau đây đúng?
+	\choice
+	{$\begin{cases} u_1 = -\dfrac{1}{2} \\ d = 1 \end{cases}$}
+	{$\begin{cases} u_1 = 1 \\ d = 0 \end{cases}$}
+	{\True $\begin{cases} u_1 = -\dfrac{1}{2} \\ d = \dfrac{1}{2} \end{cases}$}
+	{$\begin{cases} u_1 = \dfrac{1}{2} \\ d = 1 \end{cases}$}
+	\loigiai{
+		Cấp số cộng đã cho có số hạng đầu $u_1 = -\dfrac{1}{2}$ và công sai $d = u_2 - u_1 = 0 - \left(-\dfrac{1}{2}\right) = \dfrac{1}{2}$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trường Chinh (TP.HCM)]
+	Cho cấp số cộng $(u_n)$ có $u_1 = -5$ và $d = 3$. Mệnh đề nào sau đây đúng?
+	\choice
+	{$u_{15} = 34$}
+	{\True $u_{13} = 31$}
+	{$u_{15} = 45$}
+	{$u_{10} = 35$}
+	\loigiai{
+		Số hạng tổng quát của cấp số cộng $(u_n)$ là $u_n = u_1 + (n-1)d = -5 + 3(n-1) = 3n - 8$.\\
+		Ta tính được:
+		\begin{itemize}
+			\item $u_{15} = 3 \cdot 15 - 8 = 37$;
+			\item $u_{13} = 3 \cdot 13 - 8 = 31$;
+			\item $u_{10} = 3 \cdot 10 - 8 = 22$.
+		\end{itemize}
+		Vậy mệnh đề đúng là $u_{13} = 31$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	Cho $(u_n)$ là cấp số cộng có số hạng đầu $u_1 = 2$, công sai $d = -3$. Tính số hạng $u_{11}$ của cấp số cộng.
+	\choice
+	{$32$}
+	{$30$}
+	{$-31$}
+	{\True $-28$}
+	\loigiai{
+		Áp dụng công thức số hạng tổng quát của cấp số cộng: $u_n = u_1 + (n-1)d$.\\
+		Ta có $u_{11} = u_1 + 10d = 2 + 10 \cdot (-3) = -28$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	Cho cấp số cộng $(u_n)$ với $u_1 = 7$ và $u_2 = 4$. Công sai $d$ của cấp số cộng đã cho bằng
+	\choice
+	{$\dfrac{5}{2}$}
+	{$3$}
+	{$\dfrac{2}{5}$}
+	{\True $-3$}
+	\loigiai{
+		Công sai của cấp số cộng là $d = u_2 - u_1 = 4 - 7 = -3$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Việt Đức (Hà Nội)]
+	Cho cấp số cộng vô hạn $(u_n)$ với $n \ge 1$, biết số hạng thứ $k$ bằng $3$ và thứ $(k+1)$ bằng $-5$. Khi đó công sai $d$ của cấp số cộng bằng bao nhiêu?
+	\choice
+	{$d = 2$}
+	{$d = -2$}
+	{\True $d = -8$}
+	{$d = 8$}
+	\loigiai{
+		Công sai của cấp số cộng là $d = u_{k+1} - u_k = -5 - 3 = -8$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Sở GD&ĐT Hưng Yên]
+	Cho dãy số $(u_n)$, biết $\heva{&u_1 = -2 \\ &u_{n+1} = u_n + 3}$. Tính $u_{20}$.
+	\choice
+	{$u_{20} = 61$}
+	{$u_{20} = 58$}
+	{$u_{20} = 52$}
+	{\True $u_{20} = 55$}
+	\loigiai{
+		Từ giả thiết $u_{n+1} = u_n + 3$, suy ra $(u_n)$ là một cấp số cộng với số hạng đầu $u_1 = -2$ và công sai $d = 3$.\\
+		Vậy $u_{20} = u_1 + 19d = -2 + 19 \cdot 3 = 55$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Kiến An (Hải Phòng)]
+	Cho cấp số cộng $(u_n)$ có số hạng đầu $u_1 = -5$ và công sai $d = 3$. Số $100$ là số hạng thứ mấy của cấp số cộng?
+	\choice
+	{$15$}
+	{$35$}
+	{\True $36$}
+	{$20$}
+	\loigiai{
+		Số hạng tổng quát của cấp số cộng là $u_n = u_1 + (n - 1)d = -5 + 3(n - 1)$.\\
+		Theo đề bài:
+		$$u_n = 100 \Leftrightarrow -5 + 3(n - 1) = 100 \Leftrightarrow 3(n - 1) = 105 \Leftrightarrow n - 1 = 35 \Leftrightarrow n = 36.$$
+		Vậy số $100$ là số hạng thứ $36$ của cấp số cộng.
+	}
+\end{ex}
+
+\begin{ex}%[1D2H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Tây Thạnh (TP.HCM)]
+Cho dãy số $(u_n)$ được xác định bởi $\heva{&u_1 = 3\\ &u_{n+1} = u_n - 2}$ $(n \ge 1)$. Số hạng tổng quát của dãy số là
+\choice
+{$u_n = 2n - 5$}
+{$u_n = 2n + 1$}
+{$u_n = 3 - 2n$}
+{\True $u_n = 5 - 2n$}
+\loigiai{
+Vì $u_{n+1} = u_n - 2 \Leftrightarrow u_{n+1} - u_n = -2$ với mọi $n \ge 1$, nên $(u_n)$ là cấp số cộng có số hạng đầu $u_1 = 3$ và công sai $d = -2$.\\
+Số hạng tổng quát của dãy số là
+\[u_n = u_1 + (n-1)d = 3 + (n-1)(-2) = 5 - 2n.\]
+}
+\end{ex}
+
+\begin{ex}%[1D2N2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trung học Thực hành ĐHSP (TP.HCM)]
+Cho cấp số cộng $(u_n)$ có $u_1 = 4$ và $d = -5$. Tính tổng $100$ số hạng đầu tiên của cấp số cộng.
+\choice
+{$24350$}
+{\True $-24350$}
+{$-24600$}
+{$24600$}
+\loigiai{
+Tổng $100$ số hạng đầu tiên của cấp số cộng là:
+\[S_{100} = \dfrac{100}{2}\left[2u_1 + (100 - 1)d\right] = 50 \cdot \left[2 \cdot 4 + 99 \cdot (-5)\right] = 50 \cdot (-487) = -24350.\]
+}
+\end{ex}
+
+\begin{ex}%[1D2N2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Tây Thạnh (TP.HCM)]
+Cho cấp số cộng $(u_n)$ có $u_1 = 1$ và công sai $d = 4$. Tổng $10$ số hạng đầu của cấp số cộng là
+\choice
+{$180$}
+{\True $190$}
+{$200$}
+{$198$}
+\loigiai{
+Tổng $10$ số hạng đầu của cấp số cộng là
+\[S_{10} = \dfrac{10}{2}\left[2u_1 + (10 - 1)d\right] = 5(2 \cdot 1 + 9 \cdot 4) = 5 \cdot 38 = 190.\]
+}
+\end{ex}
+
+\begin{ex}%[1D2N2-2][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Marie Curie (TP.HCM)]
+	Cho cấp số cộng $(u_n)$ có $u_1 = 4$ và công sai $d = -2$. Tổng $10$ số hạng đầu tiên của cấp số cộng đó bằng
+	\choice
+	{$-40$}
+	{\True $-50$}
+	{$50$}
+	{$-14$}
+	\loigiai{
+		Tổng $10$ số hạng đầu tiên của cấp số cộng là:
+		\[S_{10} = \dfrac{10 \left[2u_1 + 9d\right]}{2} = 5 \cdot \left[2 \cdot 4 + 9 \cdot (-2)\right] = 5 \cdot (-10) = -50.\]
+	}
+\end{ex}
+
+\begin{ex}%[1D2N2-2][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Một cấp số cộng có $u_1 = -1$ và công sai $d = 3$. Tính tổng $S_{12}$ của $12$ số hạng đầu tiên.
+\choice
+{$198$}
+{\True $186$}
+{$180$}
+{$174$}
+\loigiai{
+Ta có $S_{12} = \dfrac{12\left(2u_1 + 11d\right)}{2} = 6\left[2\cdot(-1) + 11\cdot 3\right] = 6\cdot 31 = 186$.
+}
+\end{ex}
+
+\begin{ex}%[1D2H2-2][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	Cho cấp số cộng $(u_n)$, $n\in\mathbb{N}^*$ có số hạng tổng quát $u_n = 1 - 3n$. Tổng của $10$ số hạng đầu tiên của cấp số cộng bằng
+	\choice
+	{$-59049$}
+	{$-59048$}
+	{$-310$}
+	{\True $-155$}
+	\loigiai{
+		Ta có $u_1 = 1 - 3\cdot 1 = -2$ và $u_{10} = 1 - 3\cdot 10 = -29$.\\
+		Tổng của $10$ số hạng đầu tiên của cấp số cộng là
+		\[S_{10} = \dfrac{10(u_1 + u_{10})}{2} = 5\cdot(-2 - 29) = -155.\]
+	}
+\end{ex}
+
+\begin{ex}%[1D2H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lương Thế Vinh (TP.HCM)]
+	Một ruộng bậc thang có thửa thấp nhất (bậc thứ nhất) nằm ở độ cao $950\text{ m}$ và thửa cao nhất ở độ cao $1130\text{ m}$ so với mực nước biển, chênh lệch độ cao giữa các thửa ruộng liên tiếp trung bình là $1{,}5\text{ m}$. Hỏi ruộng bậc thang có bao nhiêu bậc?
+	\choice
+	{\True $121$ bậc}
+	{$122$ bậc}
+	{$120$ bậc}
+	{$119$ bậc}
+	\loigiai{
+		Độ cao của các bậc ruộng lập thành một cấp số cộng $(u_n)$ với số hạng đầu $u_1 = 950$ và công sai $d = 1{,}5$.\\
+		Giả sử ruộng bậc thang có $n$ bậc ($n \in \mathbb{N}^*$). Khi đó $u_n = 1130$, suy ra:
+		\[u_1 + (n - 1)d = 1130 \Leftrightarrow 950 + (n - 1) \cdot 1{,}5 = 1130 \Leftrightarrow (n - 1) \cdot 1{,}5 = 180 \Leftrightarrow n - 1 = 120 \Leftrightarrow n = 121.\]
+		Vậy ruộng bậc thang có $121$ bậc.
+	}
+\end{ex}
+
+\begin{ex}%[1D2H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Mạc Đĩnh Chi (TP.HCM)]
+Bạn An đang để dành tiền để mua một quyển sách với giá $400$ đồng. Trong tuần đầu tiên, bạn An để dành $40$ đồng. Từ tuần thứ hai trở đi, mỗi tuần bạn An để dành thêm $8$ đồng. Hỏi sau ít nhất bao nhiêu tuần thì bạn An có đủ tiền để mua quyển sách đó?
+\choice
+{$44$}
+{$45$}
+{\True $46$}
+{$47$}
+\loigiai{
+Gọi $u_n$ (đồng) là tổng số tiền bạn An để dành được sau $n$ tuần ($n \in \mathbb{N}^*$).\\
+Dãy số $(u_n)$ là một cấp số cộng với số hạng đầu $u_1 = 40$ và công sai $d = 8$.\\
+Số hạng tổng quát là $u_n = u_1 + (n-1)d = 40 + 8(n-1)$.\\
+Để bạn An có đủ tiền mua quyển sách thì
+$$u_n \ge 400 \Leftrightarrow 40 + 8(n-1) \ge 400 \Leftrightarrow 8(n-1) \ge 360 \Leftrightarrow n - 1 \ge 45 \Leftrightarrow n \ge 46.$$
+Vậy sau ít nhất $46$ tuần thì bạn An có đủ tiền mua quyển sách đó.
+}
+\end{ex}
+
+\begin{ex}%[1D2H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	Một rạp hát có $20$ hàng ghế xếp theo hình quạt. Hàng thứ nhất có $17$ ghế, hàng thứ hai có $20$ ghế, hàng thứ ba có $23$ ghế, $\ldots$ cứ thế tiếp tục cho đến hàng cuối cùng. Tính tổng số ghế có trong rạp.
+	\choice
+	{\True $910$}
+	{$900$}
+	{$930$}
+	{$920$}
+	\loigiai{
+		Số ghế ở mỗi hàng lập thành một cấp số cộng $(u_n)$ với $u_1 = 17$, công sai $d = 20 - 17 = 3$ và số số hạng $n = 20$.\\
+		Tổng số ghế có trong rạp là:
+		$$S_{20} = \dfrac{20}{2}\big[2u_1 + (20 - 1)d\big] = 10 \cdot (2 \cdot 17 + 19 \cdot 3) = 10 \cdot (34 + 57) = 910.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D2H2-3][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Tại một góc công viên, kiến trúc sư thiết kế một vườn hoa hình bán nguyệt gồm nhiều hàng hoa xếp theo các cung tròn đồng tâm. Hàng trong cùng trồng $10$ chậu hoa cúc. Để các chậu hoa phân bố đều khi vòng cung mở rộng ra phía ngoài, mỗi hàng sau được bố trí nhiều hơn hàng liền trước $4$ chậu hoa. Biết ban quản lý công viên sử dụng vừa hết $384$ chậu hoa để trồng hoàn chỉnh vườn hoa này. Hỏi vườn hoa được thiết kế gồm bao nhiêu hàng hoa?
+\choice
+{\True $12$}
+{$10$}
+{$11$}
+{$13$}
+\loigiai{
+Số chậu hoa ở mỗi hàng tính từ trong ra ngoài lập thành một cấp số cộng với $u_1 = 10$ và công sai $d = 4$.\\
+Gọi $n$ ($n \in \mathbb{N}^*$) là số hàng hoa của vườn hoa. Tổng số chậu hoa của $n$ hàng là
+\[S_n = \dfrac{n\left[2u_1 + (n-1)d\right]}{2} = \dfrac{n\left[20 + 4(n-1)\right]}{2} = 2n^2 + 8n.\]
+Theo giả thiết ta có
+\[2n^2 + 8n = 384 \Leftrightarrow n^2 + 4n - 192 = 0 \Leftrightarrow \hoac{&n = 12 \text{ (nhận)}\\&n = -16 \text{ (loại).}}\]
+Vậy vườn hoa được thiết kế gồm $12$ hàng hoa.
+}
+\end{ex}
+
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (13 câu) ----------
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trường Chinh (TP.HCM)]
+	Cho dãy số hữu hạn gồm các số hạng: $-1;\ 2;\ 5;\ 8;\ 11;\ 14;\ 17$. Khi đó:
+	\choiceTF
+	{Dãy số đã cho không phải cấp số cộng}
+	{\True Dãy số đã cho là cấp số cộng công sai $d = 3$}
+	{Dãy số đã cho là cấp số nhân}
+	{Dãy số đã cho là cấp số nhân có công thức số hạng tổng quát $u_n = 2^{n+1}$}
+	\loigiai{
+		Ta có hiệu hai số hạng liên tiếp bất kì trong dãy đều bằng $3$:
+		$$2 - (-1) = 5 - 2 = 8 - 5 = 11 - 8 = 14 - 11 = 17 - 14 = 3.$$
+		\begin{itemchoice}
+			\itemch \textbf{Sai.} Dãy số đã cho là một cấp số cộng với $u_1 = -1$ và $d = 3$.
+			\itemch \textbf{Đúng.} Dãy số đã cho là cấp số cộng có công sai $d = 3$.
+			\itemch \textbf{Sai.} Vì $\dfrac{2}{-1} = -2 \ne \dfrac{5}{2}$ nên dãy số đã cho không phải là cấp số nhân.
+			\itemch \textbf{Sai.} Dãy số đã cho không phải là cấp số nhân.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[1D2H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trung học Thực hành Sài Gòn (TP.HCM)]
+Cho cấp số cộng $(u_n)$ có $u_3 = 2$, $u_4 = 5$.
+\choiceTF
+{Công sai của cấp số cộng bằng $-3$}
+{\True Số hạng thứ bảy bằng $14$}
+{Số hạng tổng quát của $(u_n)$ là $u_n = -3n + 7$}
+{\True Biểu thức $A = \left(1 + \dfrac{1}{u_1}\right)\cdot\left(1 + \dfrac{1}{u_2}\right)\cdot\left(1 + \dfrac{1}{u_3}\right)\cdot \ldots \cdot \left(1 + \dfrac{1}{u_{2024}}\right)\cdot\left(1 + \dfrac{1}{u_{2025}}\right)$ có giá trị bằng $0$}
+\loigiai{
+\begin{itemchoice}
+\itemch \textbf{Sai.} Công sai của cấp số cộng là $d = u_4 - u_3 = 5 - 2 = 3$.
+\itemch \textbf{Đúng.} Ta có $u_7 = u_4 + 3d = 5 + 3 \cdot 3 = 14$.
+\itemch \textbf{Sai.} Ta có $u_1 = u_3 - 2d = 2 - 2 \cdot 3 = -4$.\\
+Số hạng tổng quát của $(u_n)$ là $u_n = u_1 + (n - 1)d = -4 + 3(n - 1) = 3n - 7$.
+\itemch \textbf{Đúng.} Với mọi $n \in \mathbb{N}^*$, ta có $u_n = 3n - 7 \ne 0$ nên biểu thức $A$ hoàn toàn xác định.\\
+Hơn nữa, $u_2 = 3 \cdot 2 - 7 = -1 \Rightarrow 1 + \dfrac{1}{u_2} = 1 + \dfrac{1}{-1} = 0$.\\
+Vì tích $A$ có một nhân tử bằng $0$ nên $A = 0$.
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[1D2H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thị Minh Khai (Hà Tĩnh)]
+	Cho dãy số hữu hạn gồm các số hạng: $8;\, 11;\, 14;\, 17;\, 20$. Khi đó các mệnh đề sau đúng hay sai?
+	\choiceTF
+	{Dãy số đã cho không phải cấp số cộng}
+	{\True Nếu dãy số đã cho là một cấp số cộng thì công sai của cấp số cộng là $d = 3$}
+	{Số hạng tổng quát của dãy số đã cho là $u_n = -4 + 3n$}
+	{\True Tổng tất cả số hạng của dãy số bằng $70$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Sai.} Ta có $11 - 8 = 14 - 11 = 17 - 14 = 20 - 17 = 3$. Vậy dãy số đã cho là một cấp số cộng với số hạng đầu $u_1 = 8$ và công sai $d = 3$.
+			\itemch \textbf{Đúng.} Công sai của cấp số cộng là $d = 11 - 8 = 3$.
+			\itemch \textbf{Sai.} Số hạng tổng quát của dãy số là $u_n = u_1 + (n - 1)d = 8 + 3(n - 1) = 5 + 3n \ne -4 + 3n$.
+			\itemch \textbf{Đúng.} Tổng tất cả các số hạng của dãy số là $S_5 = 8 + 11 + 14 + 17 + 20 = 70$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[1D2H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]
+	Cho cấp số cộng $(u_n)$ thoả mãn $\begin{cases} u_1 = -2 \\ u_{n+1} = u_n + 5 \end{cases}$ với $n \ge 1, n \in \mathbb{N}$. Khi đó:
+	\choiceTF
+	{\True Ba số hạng đầu tiên của cấp số cộng $(u_n)$ lần lượt là $-2; 3; 8$}
+	{$45$ là một số hạng của cấp số cộng đã cho}
+	{\True Tổng $20$ số hạng đầu của cấp số cộng $(u_n)$ bằng $910$}
+	{Công thức số hạng tổng quát của cấp số cộng $(u_n)$ là $u_n = 5n - 3$}
+	\loigiai{
+		Cấp số cộng $(u_n)$ có số hạng đầu $u_1 = -2$ và công sai $d = 5$.
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} Ta có $u_1 = -2$, $u_2 = u_1 + 5 = 3$, $u_3 = u_2 + 5 = 8$.
+			\itemch \textbf{Sai.} Số hạng tổng quát là $u_n = u_1 + (n-1)d = -2 + 5(n-1) = 5n - 7$.\\
+			Xét $5n - 7 = 45 \Leftrightarrow 5n = 52 \Leftrightarrow n = \dfrac{52}{5} \notin \mathbb{N}^*$. Vậy $45$ không phải là một số hạng của cấp số cộng đã cho.
+			\itemch \textbf{Đúng.} Tổng $20$ số hạng đầu của cấp số cộng là:
+			\[S_{20} = \dfrac{20}{2}\left(2u_1 + 19d\right) = 10\left(2\cdot(-2) + 19\cdot 5\right) = 10 \cdot 91 = 910.\]
+			\itemch \textbf{Sai.} Công thức số hạng tổng quát đúng là $u_n = 5n - 7 \ne 5n - 3$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[1D2H2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THCS-THPT Diên Hồng (TP.HCM)]
+	Cho cấp số cộng $(u_n)$ có $u_2 = -10$; $u_4 = -18$. Xét tính đúng sai của các khẳng định sau.
+	\choiceTF
+	{Số hạng đầu của cấp số cộng là $u_1 = -4$}
+	{Số hạng thứ $8$ của cấp số cộng là $u_8 = -38$}
+	{\True Số $-114$ là một số hạng của cấp số cộng}
+	{Tổng $8$ số hạng đầu của cấp số cộng là $S_8 = -156$}
+	\loigiai{
+		Gọi $d$ là công sai của cấp số cộng $(u_n)$. Theo giả thiết, ta có hệ phương trình
+		$$\begin{cases} u_2 = -10 \\ u_4 = -18 \end{cases} \Leftrightarrow \begin{cases} u_1 + d = -10 \\ u_1 + 3d = -18 \end{cases} \Leftrightarrow \begin{cases} 2d = -8 \\ u_1 + d = -10 \end{cases} \Leftrightarrow \begin{cases} d = -4 \\ u_1 = -6. \end{cases}$$
+		\begin{itemchoice}
+			\itemch \textbf{Sai.} Số hạng đầu của cấp số cộng là $u_1 = -6$.
+			\itemch \textbf{Sai.} Số hạng thứ $8$ của cấp số cộng là $u_8 = u_1 + 7d = -6 + 7(-4) = -34$.
+			\itemch \textbf{Đúng.} Xét $u_n = -114 \Leftrightarrow -6 + (n - 1)(-4) = -114 \Leftrightarrow -4(n - 1) = -108 \Leftrightarrow n - 1 = 27 \Leftrightarrow n = 28 \in \mathbb{N}^*$. Vậy $-114$ là số hạng thứ $28$ của cấp số cộng.
+			\itemch \textbf{Sai.} Tổng $8$ số hạng đầu của cấp số cộng là $S_8 = \dfrac{8(u_1 + u_8)}{2} = 4(-6 - 34) = -160$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[1D2H2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Dương Văn Dương (TP.HCM)]
+	Cho cấp số cộng $(u_n)$ có $u_1 = 5$, $u_6 = 15$. Khi đó:
+	\choiceTF
+	{\True $d = 2$}
+	{\True Tổng $n$ số hạng đầu tiên của cấp số cộng là $S_n = n^2 + 4n$}
+	{Có $49$ số hạng của $(u_n)$ bé hơn $100$}
+	{\True Số $209$ là số hạng của cấp số cộng}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Đúng}. Ta có $u_6 = u_1 + 5d \Leftrightarrow 15 = 5 + 5d \Leftrightarrow d = 2$.
+			\itemch \textbf{Đúng}. Tổng $n$ số hạng đầu tiên của cấp số cộng là
+			$$S_n = \dfrac{n\left[2u_1 + (n-1)d\right]}{2} = \dfrac{n\left[10 + 2(n-1)\right]}{2} = \dfrac{n(2n+8)}{2} = n^2 + 4n.$$
+			\itemch \textbf{Sai}. Số hạng tổng quát là $u_n = u_1 + (n-1)d = 5 + 2(n-1) = 2n + 3$.\\
+			Xét $u_n < 100 \Leftrightarrow 2n + 3 < 100 \Leftrightarrow 2n < 97 \Leftrightarrow n < 48{,}5$.\\
+			Vì $n \in \mathbb{N}^*$ nên $n \in \{1; 2; \dots; 48\}$, tức là chỉ có $48$ số hạng của $(u_n)$ bé hơn $100$.
+			\itemch \textbf{Đúng}. Xét $u_n = 209 \Leftrightarrow 2n + 3 = 209 \Leftrightarrow 2n = 206 \Leftrightarrow n = 103 \in \mathbb{N}^*$.\\
+			Vậy $209$ là số hạng thứ $103$ của cấp số cộng.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[1D2H2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Các mệnh đề sau đúng hay sai?
+\choiceTF
+{Cho cấp số cộng $(u_n)$ thỏa $u_1 = 5$, $u_3 = 19$. Khi đó: $u_{2025} = 14180$}
+{Cho cấp số cộng $(u_n)$ thỏa $u_3 + u_{28} = 56$. Tổng của $30$ số hạng đầu tiên của cấp số cộng đã cho bằng $812$}
+{$m$ là số thực thỏa mãn điều kiện: các số $m+2; 3m+1; 9m-7$ theo thứ tự lập thành cấp số nhân. Khi đó: $m \in (-1;2)$}
+{\True Cho cấp số nhân $(u_n)$ thỏa $\begin{cases} u_1 + u_3 = 15 \\ u_4 + u_6 = -120 \end{cases}$. Khi đó, công bội của cấp số nhân là $q = -2$}
+\loigiai{
+\begin{itemchoice}
+\itemch \textbf{Sai.} Ta có $u_3 = u_1 + 2d \Rightarrow 19 = 5 + 2d \Rightarrow d = 7$.\\
+Khi đó $u_{2025} = u_1 + 2024d = 5 + 2024 \cdot 7 = 14173 \ne 14180$.
+\itemch \textbf{Sai.} Ta có $u_3 + u_{28} = (u_1 + 2d) + (u_1 + 27d) = 2u_1 + 29d = u_1 + u_{30} = 56$.\\
+Tổng $30$ số hạng đầu tiên của cấp số cộng là
+\[
+S_{30} = \dfrac{30(u_1 + u_{30})}{2} = 15 \cdot 56 = 840 \ne 812.
+\]
+\itemch \textbf{Sai.} Ba số $m+2; 3m+1; 9m-7$ theo thứ tự lập thành cấp số nhân khi và chỉ khi
+\[
+(3m+1)^2 = (m+2)(9m-7) \Leftrightarrow 9m^2 + 6m + 1 = 9m^2 + 11m - 14 \Leftrightarrow 5m = 15 \Leftrightarrow m = 3.
+\]
+Vì $m = 3 \notin (-1;2)$ nên mệnh đề sai.
+\itemch \textbf{Đúng.} Gọi $q$ là công bội của cấp số nhân $(u_n)$. Ta có:
+\[
+\begin{cases} u_1 + u_3 = 15 \\ u_4 + u_6 = -120 \end{cases} \Leftrightarrow \begin{cases} u_1 + u_3 = 15 \\ q^3(u_1 + u_3) = -120 \end{cases} \Rightarrow 15q^3 = -120 \Leftrightarrow q^3 = -8 \Leftrightarrow q = -2.
+\]
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[1D2H2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Thanh Miện (Hải Phòng)]
+	Đọc các phát biểu sau đây về dãy số và cho biết mỗi phát biểu là đúng hay sai.
+	\choiceTF
+	{Dãy số $u_n = \dfrac{n+1}{n}$ có $u_5$ là một số nguyên}
+	{\True Dãy số $u_n = 2n-1$ là một dãy số tăng}
+	{\True Cho cấp số cộng có $u_1 = 5$ và $d = -2$. Tổng của $10$ số hạng đầu tiên là $S_{10} = -40$}
+	{\True Cho cấp số nhân có $u_1 = 2$ và $q = 3$. Nếu $u_k = 162$ thì $k = 5$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Sai.} Ta có $u_5 = \dfrac{5+1}{5} = \dfrac{6}{5} \notin \mathbb{Z}$.
+			\itemch \textbf{Đúng.} Xét hiệu $u_{n+1} - u_n = [2(n+1)-1] - (2n-1) = 2 > 0$ với mọi $n \in \mathbb{N}^*$, nên dãy số $(u_n)$ là dãy số tăng.
+			\itemch \textbf{Đúng.} Ta có $S_{10} = \dfrac{10}{2}\left[2u_1 + (10-1)d\right] = 5\left[2\cdot 5 + 9\cdot (-2)\right] = 5\cdot (-8) = -40$.
+			\itemch \textbf{Đúng.} Ta có $u_k = u_1 \cdot q^{k-1} \Leftrightarrow 162 = 2\cdot 3^{k-1} \Leftrightarrow 3^{k-1} = 81 = 3^4 \Leftrightarrow k - 1 = 4 \Leftrightarrow k = 5$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[1D2H2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
+	Cho dãy số $(u_n)$ với $u_n = 2(5 - 3n) - 2025, \; \forall n \in \mathbb{N}^*$ và $(v_n)$ là một cấp số nhân với $v_1 = 7$ và $v_4 = 875$.
+	\choiceTF
+	{\True Tổng $226$ số hạng đầu tiên của dãy số $(u_n)$ bằng $-609296$}
+	{$(u_n)$ là một cấp số cộng với công sai bằng $-3$}
+	{Số hạng thứ $6$ của cấp số nhân $(v_n)$ lớn hơn $50000$}
+	{\True Công bội của cấp số nhân $(v_n)$ là $q = 5$}
+	\loigiai{
+		Ta có $u_n = 2(5 - 3n) - 2025 = -6n - 2015$.\\
+		Suy ra $u_{n+1} - u_n = [-6(n+1) - 2015] - (-6n - 2015) = -6$ với mọi $n \in \mathbb{N}^*$.\\
+		Vậy $(u_n)$ là một cấp số cộng có số hạng đầu $u_1 = -6 \cdot 1 - 2015 = -2021$ và công sai $d = -6$.\\
+		Đối với cấp số nhân $(v_n)$, ta có $v_4 = v_1 q^3 \Leftrightarrow 875 = 7q^3 \Leftrightarrow q^3 = 125 \Leftrightarrow q = 5$.
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} Tổng $226$ số hạng đầu tiên của $(u_n)$ là
+			$$S_{226} = \dfrac{226}{2}\left[2u_1 + (226 - 1)d\right] = 113\left[2(-2021) + 225(-6)\right] = 113 \cdot (-5392) = -609296.$$
+			\itemch \textbf{Sai.} Công sai của cấp số cộng $(u_n)$ là $d = -6$.
+			\itemch \textbf{Sai.} Số hạng thứ $6$ của cấp số nhân $(v_n)$ là $v_6 = v_1 q^5 = 7 \cdot 5^5 = 7 \cdot 3125 = 21875 < 50000$.
+			\itemch \textbf{Đúng.} Công bội của cấp số nhân $(v_n)$ là $q = 5$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[1D2H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Chiểu (TP.HCM)]
+	Một chiếc tháp $15$ tầng được làm từ các thanh gỗ. Tầng trên cùng có $4$ thanh gỗ. Mỗi tầng dưới nhiều hơn tầng ngay bên trên $3$ thanh gỗ.
+	\choiceTF
+	{Số thanh gỗ của mỗi tầng là các số hạng của một cấp số cộng với số hạng đầu $u_1 = 3$ và công sai $d = 4$}
+	{\True Số thanh gỗ của tầng dưới cùng (tầng thứ $15$) là $46$}
+	{$30$ là số thanh gỗ của tầng thứ $8$}
+	{Tổng số thanh gỗ của $10$ tầng đầu tiên là $157$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Sai.} Gọi $u_n$ là số thanh gỗ của tầng thứ $n$ (tính từ trên xuống dưới). Theo giả thiết, $(u_n)$ là một cấp số cộng có số hạng đầu $u_1 = 4$ và công sai $d = 3$.
+			\itemch \textbf{Đúng.} Số thanh gỗ của tầng dưới cùng (tầng thứ $15$) là
+			$$u_{15} = u_1 + 14d = 4 + 14\cdot 3 = 46.$$
+			\itemch \textbf{Sai.} Số thanh gỗ của tầng thứ $8$ là
+			$$u_8 = u_1 + 7d = 4 + 7\cdot 3 = 25 \ne 30.$$
+			\itemch \textbf{Sai.} Tổng số thanh gỗ của $10$ tầng đầu tiên là
+			$$S_{10} = \dfrac{10(2u_1 + 9d)}{2} = 5(2\cdot 4 + 9\cdot 3) = 5\cdot 35 = 175 \ne 157.$$
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[1D2H2-3][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	Giá của một cái máy phục vụ sản xuất lúc mới mua là $922$ triệu đồng. Cứ sau mỗi năm sử dụng, giá của chiếc máy đó giảm $20$ triệu đồng. Gọi $u_n$ (triệu đồng) là giá của chiếc máy sau năm thứ $n$ sử dụng. Xét tính đúng sai của các mệnh đề sau.
+	\choiceTF
+	{\True $u_2 = 882$}
+	{\True Dãy số $(u_n)$ là một cấp số cộng có công sai $d = -20$}
+	{Sau ít nhất $25$ năm thì giá chiếc máy nhỏ hơn một nửa giá trị ban đầu}
+	{\True Giá chiếc máy sau $11$ năm sử dụng nhỏ hơn $720$ triệu đồng}
+	\loigiai{
+		Giá chiếc máy sau năm thứ nhất sử dụng là $u_1 = 922 - 20 = 902$ (triệu đồng).\\
+		Cứ sau mỗi năm giá giảm $20$ triệu đồng nên $u_{n+1} = u_n - 20$ với mọi $n \in \mathbb{N}^*$.\\
+		Do đó $(u_n)$ là cấp số cộng có $u_1 = 902$, công sai $d = -20$, và số hạng tổng quát $u_n = u_1 + (n-1)d = 902 - 20(n-1) = 922 - 20n$.
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} $u_2 = u_1 + d = 902 - 20 = 882$.
+			\itemch \textbf{Đúng.} Theo lập luận trên, $(u_n)$ là cấp số cộng có công sai $d = -20$.
+			\itemch \textbf{Sai.} Giá chiếc máy nhỏ hơn một nửa giá trị ban đầu khi
+			\[u_n < \dfrac{922}{2} = 461 \Leftrightarrow 922 - 20n < 461 \Leftrightarrow n > 23,05.\]
+			Vì $n \in \mathbb{N}^*$ nên chỉ cần sau ít nhất $24$ năm thì giá chiếc máy đã nhỏ hơn một nửa giá trị ban đầu.
+			\itemch \textbf{Đúng.} Ta có $u_{11} = 922 - 20\cdot 11 = 702 < 720$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[1D2V2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lương Thế Vinh (TP.HCM)]
+	Hai doanh nghiệp có phương án trả lương cho người lao động như sau:
+	\begin{itemize}
+		\item \textbf{Doanh nghiệp A:} Quý thứ nhất, tiền lương là $24$ triệu đồng. Kể từ quý thứ $2$ trở đi, mỗi quý tiền lương được tăng $1{,}8$ triệu đồng (biết $1$ quý có $3$ tháng).
+		\item \textbf{Doanh nghiệp B:} Năm thứ nhất, tiền lương là $150$ triệu. Kể từ năm thứ $2$ trở đi, mỗi năm tiền lương được tăng $18$ triệu.
+	\end{itemize}
+	Xét tính đúng sai của các mệnh đề sau:
+	\choiceTF
+	{Ở doanh nghiệp A, dãy số biểu thị tiền lương qua mỗi quý lập thành một cấp số nhân có $u_1 = 24$, công bội $q = 1{,}8$}
+	{\True Ở doanh nghiệp B, dãy số biểu thị tiền lương qua mỗi năm lập thành một cấp số cộng có $u_1 = 150$, công sai $d = 18$}
+	{Tổng số tiền doanh nghiệp B phải trả cho một người lao động trong $10$ năm làm việc là $2300$ triệu đồng}
+	{\True Một người lao động làm ở doanh nghiệp A trong $10$ năm thì tổng số tiền lương nhận được sẽ nhiều hơn khi làm ở doanh nghiệp B cũng trong $10$ năm}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Sai}. Ở doanh nghiệp A, kể từ quý thứ $2$ trở đi mỗi quý tiền lương tăng thêm một lượng không đổi là $1{,}8$ triệu đồng, nên dãy số biểu thị tiền lương qua mỗi quý lập thành một \textbf{cấp số cộng} có $u_1 = 24$ và công sai $d = 1{,}8$.
+			\itemch \textbf{Đúng}. Ở doanh nghiệp B, dãy số biểu thị tiền lương qua mỗi năm lập thành một cấp số cộng có $u_1 = 150$ và công sai $d = 18$.
+			\itemch \textbf{Sai}. Tổng số tiền doanh nghiệp B phải trả cho một người lao động trong $10$ năm là
+			\[S_B = \dfrac{10}{2}\big[2 \cdot 150 + (10 - 1) \cdot 18\big] = 5(300 + 162) = 2310 \text{ (triệu đồng)}.\]
+			\itemch \textbf{Đúng}. Trong $10$ năm có $10 \cdot 4 = 40$ quý. Tổng số tiền lương nhận được ở doanh nghiệp A trong $10$ năm là
+			\[S_A = \dfrac{40}{2}\big[2 \cdot 24 + (40 - 1) \cdot 1{,}8\big] = 20(48 + 70{,}2) = 2364 \text{ (triệu đồng)}.\]
+			Vì $2364 > 2310$ nên tổng số tiền lương nhận được ở doanh nghiệp A nhiều hơn ở doanh nghiệp B trong cùng $10$ năm.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[1D2V2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thị Minh Khai (TP.HCM)]
+	Do nhu cầu đi lại của gia đình, anh An quyết định thực hiện tích góp tiền để mua một chiếc ôtô điện Vinfast trị giá $1,259$ tỉ đồng. Anh An tích góp thành hai đợt như sau:
+	\begin{itemize}
+		\item \textbf{Đợt thứ nhất:} Biết rằng tháng thứ nhất anh An có một số tiền là $a$ triệu đồng, sau đó anh An tích góp theo nguyên tắc tháng sau tích góp nhiều hơn tháng ngay trước đó một số tiền là $2$ triệu đồng và cứ như thế đến tháng thứ $10$ thì số tiền anh An phải tích góp là $21$ triệu đồng. Hết đợt thứ nhất anh An tích góp được một số tiền là $624$ triệu đồng.
+		\item \textbf{Đợt thứ hai:} Do muốn rút ngắn thời gian mua xe thì số tiền còn lại anh An tiếp tục tích góp với tháng thứ nhất là $5$ triệu đồng và mỗi tháng tiếp theo số tiền tích góp gấp đôi tháng ngay trước nó.
+	\end{itemize}
+	\choiceTF
+	{Đợt thứ hai anh An tích góp tiền theo dãy số là một cấp số nhân có công bội $q = 2$ triệu đồng và số hạng đầu $v_1 = 5$ triệu đồng}
+	{\True Đợt thứ nhất anh An tích góp tiền theo dãy số là một cấp số cộng có công sai $d = 2$ triệu đồng và số hạng đầu $u_1 = 3$ triệu đồng}
+	{Anh An tích góp tiền hết đợt thứ nhất trong $25$ tháng}
+	{\True Để đủ tiền mua ôtô thì anh An tích góp ít nhất $31$ tháng}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Sai.} Ở đợt thứ hai, số tiền anh An tích góp mỗi tháng lập thành một cấp số nhân có số hạng đầu $v_1 = 5$ triệu đồng và công bội $q = 2$ (công bội là một tỉ số không có đơn vị ``triệu đồng'').
+			\itemch \textbf{Đúng.} Ở đợt thứ nhất, số tiền tích góp mỗi tháng lập thành một cấp số cộng $(u_n)$ có công sai $d = 2$ triệu đồng và $u_{10} = 21$ triệu đồng. Ta có:
+			$$u_{10} = u_1 + 9d \Leftrightarrow 21 = u_1 + 9 \cdot 2 \Leftrightarrow u_1 = 3 \text{ (triệu đồng)}.$$
+			\itemch \textbf{Sai.} Giả sử đợt thứ nhất kéo dài $n$ tháng ($n \in \mathbb{N}^*$). Tổng số tiền tích góp đợt thứ nhất là:
+			$$S_n = \dfrac{n\left[2u_1 + (n-1)d\right]}{2} = \dfrac{n\left[6 + 2(n-1)\right]}{2} = n(n+2).$$
+			Theo đề bài, $n(n+2) = 624 \Leftrightarrow n^2 + 2n - 624 = 0 \Leftrightarrow \left[\begin{array}{l} n = 24 \text{ (nhận)}\\ n = -26 \text{ (loại).} \end{array}\right.$\\
+			Vậy anh An tích góp tiền hết đợt thứ nhất trong $24$ tháng.
+			\itemch \textbf{Đúng.} Giá chiếc ôtô là $1,259$ tỉ đồng $= 1259$ triệu đồng. Số tiền còn lại cần tích góp ở đợt thứ hai là $1259 - 624 = 635$ triệu đồng.\\
+			Gọi $m$ là số tháng tích góp ở đợt thứ hai ($m \in \mathbb{N}^*$). Tổng số tiền tích góp ở đợt thứ hai là:
+			$$T_m = v_1 \cdot \dfrac{q^m - 1}{q - 1} = 5(2^m - 1).$$
+			Để đủ tiền mua ôtô thì $T_m \ge 635 \Leftrightarrow 5(2^m - 1) \ge 635 \Leftrightarrow 2^m - 1 \ge 127 \Leftrightarrow 2^m \ge 128 = 2^7 \Leftrightarrow m \ge 7$.\\
+			Vậy tổng số tháng ít nhất anh An cần tích góp là $24 + 7 = 31$ tháng.
+		\end{itemchoice}
+	}
+\end{ex}
+
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (13 câu) ----------
+\begin{ex}%[1D2H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
+	Gọi $S$ là tập hợp các giá trị của $x$ sao cho ba số $3x - 2$; $x^2 - 2x - 4$; $2 - x$ theo thứ tự tạo thành một cấp số cộng. Tổng tất cả các phần tử của $S$ bằng bao nhiêu?
+	\shortans{3}
+	\loigiai{
+		Ba số $3x - 2$; $x^2 - 2x - 4$; $2 - x$ theo thứ tự lập thành một cấp số cộng khi và chỉ khi
+		$$2(x^2 - 2x - 4) = (3x - 2) + (2 - x) \Leftrightarrow 2x^2 - 4x - 8 = 2x \Leftrightarrow 2x^2 - 6x - 8 = 0 \Leftrightarrow x^2 - 3x - 4 = 0.$$
+		Phương trình có hai nghiệm phân biệt $x = -1$ và $x = 4$, nên $S = \{-1; 4\}$.\\
+		Tổng tất cả các phần tử của $S$ bằng $-1 + 4 = 3$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2V2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Sở GD&ĐT Hưng Yên]
+	Tam giác $ABC$ có số đo một góc là $120^\circ$, độ dài ba cạnh của nó là ba số hạng liên tiếp của một cấp số cộng và diện tích tam giác $ABC$ bằng $\dfrac{5\sqrt{3}}{3}$. Tính bán kính đường tròn ngoại tiếp tam giác $ABC$ (kết quả làm tròn đến hàng phần trăm).
+	\shortans{2,69}
+	\loigiai{
+		Gọi độ dài ba cạnh của tam giác $ABC$ là $a - d$, $a$, $a + d$ với $d > 0$ và $a > d$ (nếu $d = 0$ thì tam giác đều, không thể có góc $120^\circ$).\\
+		Vì góc $120^\circ$ là góc lớn nhất trong tam giác nên cạnh đối diện với góc $120^\circ$ là cạnh lớn nhất $a + d$.\\
+		Áp dụng định lí côsin, ta có:
+		\begin{align*}
+			(a + d)^2 &= (a - d)^2 + a^2 - 2a(a - d)\cos 120^\circ \\
+			\Leftrightarrow a^2 + 2ad + d^2 &= a^2 - 2ad + d^2 + a^2 + a(a - d) \\
+			\Leftrightarrow 2a^2 - 5ad &= 0 \Leftrightarrow a = \dfrac{5}{2}d \quad (\text{do } a > 0).
+		\end{align*}
+		Suy ra độ dài ba cạnh là $\dfrac{3}{2}d$, $\dfrac{5}{2}d$, $\dfrac{7}{2}d$.\\
+		Diện tích tam giác $ABC$ là:
+		$$S = \dfrac{1}{2} \cdot \dfrac{3}{2}d \cdot \dfrac{5}{2}d \cdot \sin 120^\circ = \dfrac{15\sqrt{3}}{16}d^2.$$
+		Theo giả thiết $S = \dfrac{5\sqrt{3}}{3}$, ta có:
+		$$\dfrac{15\sqrt{3}}{16}d^2 = \dfrac{5\sqrt{3}}{3} \Leftrightarrow d^2 = \dfrac{16}{9} \Leftrightarrow d = \dfrac{4}{3} \quad (\text{do } d > 0).$$
+		Khi đó cạnh đối diện góc $120^\circ$ có độ dài là $c = \dfrac{7}{2}d = \dfrac{7}{2} \cdot \dfrac{4}{3} = \dfrac{14}{3}$.\\
+		Theo định lí sin, bán kính đường tròn ngoại tiếp tam giác $ABC$ là:
+		$$R = \dfrac{c}{2\sin 120^\circ} = \dfrac{\dfrac{14}{3}}{2 \cdot \dfrac{\sqrt{3}}{2}} = \dfrac{14\sqrt{3}}{9} \approx 2{,}69.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D2V2-2][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	Cho cấp số cộng $(u_n)$ có số hạng đầu bằng $1$ và tổng $100$ số hạng đầu bằng $14950$. Giá trị của tổng $\dfrac{1}{u_1 u_2} + \dfrac{1}{u_2 u_3} + \cdots + \dfrac{1}{u_{49} u_{50}}$ bằng $\dfrac{a}{b}$, với $\dfrac{a}{b}$ là phân số tối giản và $a, b \in \mathbb{N}^*$. Giá trị của $b - a$ bằng bao nhiêu?
+	\shortans{99}
+	\loigiai{
+		Gọi $d$ là công sai của cấp số cộng $(u_n)$. Ta có $u_1 = 1$ và
+		\[S_{100} = \dfrac{100(2u_1 + 99d)}{2} = 14950 \Leftrightarrow 50(2 + 99d) = 14950 \Leftrightarrow 2 + 99d = 299 \Leftrightarrow d = 3.\]
+		Khi đó $u_{50} = u_1 + 49d = 1 + 49\cdot 3 = 148$.\\
+		Với mọi $k \in \mathbb{N}^*$, ta có $\dfrac{1}{u_k u_{k+1}} = \dfrac{1}{d}\cdot\dfrac{u_{k+1} - u_k}{u_k u_{k+1}} = \dfrac{1}{3}\left(\dfrac{1}{u_k} - \dfrac{1}{u_{k+1}}\right)$.\\
+		Do đó
+		\[\dfrac{1}{u_1 u_2} + \dfrac{1}{u_2 u_3} + \cdots + \dfrac{1}{u_{49} u_{50}} = \dfrac{1}{3}\left(\dfrac{1}{u_1} - \dfrac{1}{u_{50}}\right) = \dfrac{1}{3}\left(1 - \dfrac{1}{148}\right) = \dfrac{49}{148}.\]
+		Vì $\dfrac{49}{148}$ là phân số tối giản nên $a = 49$, $b = 148$. Vậy $b - a = 148 - 49 = 99$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THCS-THPT Diên Hồng (TP.HCM)]
+	Giá của một chiếc xe ô tô lúc mới mua là $870$ triệu đồng. Cứ sau mỗi năm sử dụng, giá của chiếc xe ô tô giảm $40$ triệu đồng. Tính giá trị còn lại của chiếc xe sau $4$ năm sử dụng. (Kết quả tính theo đơn vị triệu đồng và làm tròn đến hàng đơn vị)
+	\shortans{710}
+	\loigiai{
+		Giá trị của chiếc xe qua từng năm lập thành một cấp số cộng với giá ban đầu là $870$ triệu đồng và công sai $d = -40$ triệu đồng.\\
+		Sau $4$ năm sử dụng, giá trị còn lại của chiếc xe là
+		$$870 - 4 \cdot 40 = 710 \text{ (triệu đồng)}.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D2H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Kiến An (Hải Phòng)]
+	Một người xếp chồng những khúc gỗ có kích thước như nhau thành $12$ hàng. Sau khi xếp xong người đó nhận thấy mỗi hàng nằm liền phía trên thì ít hơn hàng dưới $1$ khúc gỗ và hàng trên cùng có $1$ khúc gỗ. Hỏi người đó có tổng cộng bao nhiêu khúc gỗ?
+	\shortans{78}
+	\loigiai{
+		Gọi $u_n$ là số khúc gỗ ở hàng thứ $n$ tính từ trên xuống ($1 \le n \le 12$).\\
+		Theo giả thiết, $(u_n)$ là một cấp số cộng có số hạng đầu $u_1 = 1$, công sai $d = 1$ và gồm $12$ số hạng.\\
+		Tổng số khúc gỗ là:
+		$$S_{12} = \dfrac{12\left[2u_1 + (12 - 1)d\right]}{2} = 6(2 \cdot 1 + 11 \cdot 1) = 78.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D2H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Marie Curie (TP.HCM)]
+Minh để các quả óc chó vào $20$ cái giỏ theo quy luật: \textit{Số quả ở giỏ sau luôn hơn số quả của giỏ ngay trước nó một lượng quả không đổi}. Minh nhận thấy tổng số quả ở hai giỏ thứ $4$ và thứ $17$ là $42$ quả. Hỏi Minh đã bỏ tất cả bao nhiêu quả óc chó vào các giỏ?
+\shortans{420}
+\loigiai{
+Gọi $u_n$ là số quả óc chó ở giỏ thứ $n$ ($1 \le n \le 20$). Theo quy luật đã cho, dãy số $(u_n)$ là một cấp số cộng với công sai $d$.\\
+Theo đề bài, ta có:
+\[
+u_4 + u_{17} = 42 \Leftrightarrow (u_1 + 3d) + (u_1 + 16d) = 42 \Leftrightarrow 2u_1 + 19d = 42.
+\]
+Tổng số quả óc chó mà Minh đã bỏ vào $20$ cái giỏ là:
+\[
+S_{20} = \dfrac{20}{2}\left(2u_1 + 19d\right) = 10 \cdot 42 = 420 \text{ (quả)}.
+\]
+}
+\end{ex}
+
+\begin{ex}%[1D2H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quế Sơn (Đà Nẵng)]
+	Anh Nam được nhận vào làm việc ở một công ty về công nghệ với mức lương khởi điểm là $13\,000\,000$ đồng một tháng. Công ty sẽ tăng thêm lương cho anh Nam mỗi tháng là $100\,000$ đồng. Tính số tiền lương mà anh Nam nhận được ở tháng thứ $25$ làm việc cho công ty đó (đơn vị triệu đồng và kết quả làm tròn đến hàng phần chục).
+	\shortans{15,4}
+	\loigiai{
+		Gọi $u_n$ (triệu đồng) là tiền lương anh Nam nhận được ở tháng thứ $n$ ($n \in \mathbb{N}^*$).\\
+		Theo đề bài, dãy số $(u_n)$ là một cấp số cộng với số hạng đầu $u_1 = 13$ và công sai $d = 0{,}1$.\\
+		Tiền lương anh Nam nhận được ở tháng thứ $25$ là:
+		\[u_{25} = u_1 + 24d = 13 + 24 \cdot 0{,}1 = 15{,}4 \text{ (triệu đồng)}.\]
+	}
+\end{ex}
+
+\begin{ex}%[1D2H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trường Chinh (TP.HCM)]
+	Một học sinh bắt đầu thực hiện kế hoạch tiết kiệm tiền để mua một món đồ công nghệ. Trong tuần đầu tiên, học sinh đó tiết kiệm được $20$ nghìn đồng. Kể từ tuần thứ hai trở đi, mỗi tuần học sinh đó tiết kiệm được số tiền nhiều hơn $15$ nghìn đồng so với tuần liền trước đó. Hỏi sau $16$ tuần thực hiện kế hoạch tiết kiệm, học sinh đó sẽ tích lũy được tổng cộng bao nhiêu tiền (tính bằng đơn vị nghìn đồng)?
+	\shortans{2120}
+	\loigiai{
+		Số tiền tiết kiệm được ở mỗi tuần lập thành một cấp số cộng $(u_n)$ với số hạng đầu $u_1 = 20$ (nghìn đồng) và công sai $d = 15$ (nghìn đồng).\\
+		Tổng số tiền học sinh đó tích lũy được sau $16$ tuần là
+		$$S_{16} = \dfrac{16}{2}\left[2u_1 + (16 - 1)d\right] = 8 \cdot (2 \cdot 20 + 15 \cdot 15) = 8 \cdot 265 = 2120 \text{ (nghìn đồng)}.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D2V2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THCS-THPT Diên Hồng (TP.HCM)]
+	Một cơ sở khoan giếng đưa ra định mức giá như sau: Giá từ mét khoan đầu tiên là $200000$ đồng và kể từ mét khoan thứ hai, giá mỗi mét tăng thêm $30000$ đồng so với giá của mét khoan ngay trước đó. Một người muốn kí hợp đồng với cơ sở khoan giếng này để khoan giếng sâu $20$ mét lấy nước dùng cho sinh hoạt gia đình. Hỏi sau khi hoàn thành việc khoan giếng, gia đình đó phải thanh toán cho cơ sở khoan giếng số tiền (đơn vị: triệu đồng) bằng bao nhiêu (làm tròn kết quả đến hàng phần chục)?
+	\shortans{9,7}
+	\loigiai{
+		Gọi $u_n$ (triệu đồng) là giá tiền của mét khoan thứ $n$ ($1 \le n \le 20$).\\
+		Khi đó $(u_n)$ là một cấp số cộng có số hạng đầu $u_1 = 0{,}2$ (triệu đồng) và công sai $d = 0{,}03$ (triệu đồng).\\
+		Tổng số tiền gia đình đó phải thanh toán khi khoan giếng sâu $20$ mét là
+		$$S_{20} = \dfrac{20}{2}\left(2u_1 + 19d\right) = 10\left(2 \cdot 0{,}2 + 19 \cdot 0{,}03\right) = 10 \cdot 0{,}97 = 9{,}7 \text{ (triệu đồng)}.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D2V2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Một sân vận động lớn đang xây dựng khu vực khán đài chính theo dạng bậc thang để tối ưu hóa tầm nhìn cho khán giả. Khán đài này được thiết kế với tổng cộng $3900$ chỗ ngồi. Theo thiết kế, hàng ghế đầu tiên có $60$ chỗ ngồi và có độ cao là $0,8\text{ m}$ so với mặt sân. Số lượng ghế được bố trí theo quy luật: mỗi hàng ghế sau có số lượng ghế tăng thêm $8$ ghế so với hàng ghế ngay trước đó, và độ cao của hàng ghế cũng tăng thêm $0,15\text{ m}$ so với hàng ghế ngay trước đó. Hỏi hàng ghế cuối cùng của khu vực khán đài đó sẽ cao bao nhiêu mét so với mặt sân?
+\shortans{4,4}
+\loigiai{
+Số ghế ở mỗi hàng lập thành một cấp số cộng $(u_n)$ với số hạng đầu $u_1 = 60$ và công sai $d = 8$.\\
+Giả sử khán đài có $n$ hàng ghế ($n \in \mathbb{N}^*$). Khi đó tổng số chỗ ngồi là:
+\[
+S_n = \dfrac{n}{2}\left[2u_1 + (n-1)d\right] = 3900 \Leftrightarrow \dfrac{n}{2}\left[120 + 8(n-1)\right] = 3900
+\]
+\[
+\Leftrightarrow 4n^2 + 56n - 3900 = 0 \Leftrightarrow n^2 + 14n - 975 = 0 \Leftrightarrow \left[\begin{array}{l} n = 25 \text{ (nhận)} \\ n = -39 \text{ (loại).} \end{array}\right.
+\]
+Vậy khán đài có $25$ hàng ghế.\\
+Độ cao của các hàng ghế so với mặt sân lập thành một cấp số cộng $(h_n)$ với $h_1 = 0,8\text{ m}$ và công sai $d_h = 0,15\text{ m}$.\\
+Độ cao của hàng ghế cuối cùng (hàng thứ $25$) so với mặt sân là:
+\[
+h_{25} = h_1 + 24d_h = 0,8 + 24 \cdot 0,15 = 4,4\text{ (m)}.
+\]
+}
+\end{ex}
+
+\begin{ex}%[1D2V2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
+	Một rạp hát có $18$ hàng ghế cho khán giả được xếp theo hình quạt. Hàng thứ nhất có $16$ ghế, hàng thứ hai có $20$ ghế, hàng thứ ba có $24$ ghế,... cứ thế cho đến hàng cuối cùng. Trong một buổi hoà nhạc, ban tổ chức đã bán hết sạch vé và số tiền thu được chỉ từ việc bán vé là $126$ triệu đồng. Hỏi giá tiền mỗi tấm vé là bao nhiêu nghìn đồng, biết rằng các tấm vé đồng giá và số vé bán ra bằng số ghế trong rạp hát.
+	\shortans{140}
+	\loigiai{
+		Số ghế ở mỗi hàng lập thành một cấp số cộng $(u_n)$ gồm $n = 18$ số hạng với số hạng đầu $u_1 = 16$ và công sai $d = 20 - 16 = 4$.\\
+		Tổng số ghế trong rạp hát là
+		$$S_{18} = \dfrac{18}{2}\left[2u_1 + (18 - 1)d\right] = 9 \cdot (2 \cdot 16 + 17 \cdot 4) = 9 \cdot 100 = 900 \text{ (ghế)}.$$
+		Tổng số tiền bán vé là $126$ triệu đồng $= 126\,000$ nghìn đồng.\\
+		Giá tiền mỗi tấm vé là $\dfrac{126\,000}{900} = 140$ (nghìn đồng).
+	}
+\end{ex}
+
+\begin{ex}%[1D2V2-3][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Marie Curie (TP.HCM)]
+	\immini{
+		Bảng hình chữ H gồm $13$ ô vuông như hình bên: hai cột dọc, mỗi cột $5$ ô, và hàng ngang ở giữa gồm $5$ ô (kể cả hai ô chung với hai cột). Người ta điền vào mỗi ô một số thực sao cho các số trên mỗi cột (đọc từ trên xuống) và các số trên hàng ngang ở giữa (đọc từ trái sang phải) đều lập thành cấp số cộng. Một số ô đã được điền sẵn như hình. Tìm $x$.
+	}{
+		\begin{tikzpicture}[scale=0.58, font=\footnotesize]
+			% Left column (5 cells)
+			\foreach \y in {0,1,2,3,4}{
+				\draw (0,\y) rectangle (1,\y+1);
+			}
+			% Right column (5 cells)
+			\foreach \y in {0,1,2,3,4}{
+				\draw (4,\y) rectangle (5,\y+1);
+			}
+			% Middle horizontal cells (x=1,2,3, y=2)
+			\foreach \x in {1,2,3}{
+				\draw (\x,2) rectangle (\x+1,3);
+			}
+			\node at (0.5,4.5) {$2$};
+			\node at (0.5,1.5) {$17$};
+			\node at (1.5,2.5) {$16$};
+			\node at (4.5,4.5) {$46$};
+			\node at (4.5,0.5) {$x$};
+		\end{tikzpicture}
+	}
+	\shortans{10}
+	\loigiai{
+		Cột trái là một cấp số cộng có số hạng thứ nhất là $2$ và số hạng thứ tư là $17$ nên công sai là
+		\[d_1 = \dfrac{17 - 2}{3} = 5.\]
+		Do đó các số trên cột trái từ trên xuống là $2$; $7$; $12$; $17$; $22$. Suy ra ô đầu tiên của hàng ngang ở giữa là $12$.\\
+		Hàng ngang ở giữa là một cấp số cộng có hai số hạng đầu là $12$ và $16$ nên công sai là $d_2 = 16 - 12 = 4$.\\
+		Do đó các số trên hàng ngang từ trái sang phải là $12$; $16$; $20$; $24$; $28$. Suy ra ô thứ ba của cột phải là $28$.\\
+		Cột phải là một cấp số cộng có số hạng thứ nhất là $46$ và số hạng thứ ba là $28$ nên công sai là
+		\[d_3 = \dfrac{28 - 46}{2} = -9.\]
+		Các số trên cột phải từ trên xuống là $46$; $37$; $28$; $19$; $10$.\\
+		Vậy $x = 10$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2V2-3][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Một tòa nhà thiết kế phần mái nghiêng dạng hình thang cân để lắp đặt hệ thống pin năng lượng mặt trời xếp thành các hàng ngang song song. Hàng trên cùng sát đỉnh mái lắp được $6$ tấm pin, mỗi hàng bên dưới lắp nhiều hơn hàng liền trên $2$ tấm pin và hàng dưới cùng lắp được $20$ tấm pin. Biết công suất định mức của mỗi tấm pin là $400\text{ W}$. Hỏi tổng công suất thiết kế của toàn bộ hệ thống pin mặt trời trên mái nhà đó là bao nhiêu $\text{kW}$?
+\begin{center}
+\begin{tikzpicture}[scale=0.85, font=\footnotesize]
+	% Mái nhà hình thang cân
+	\fill[gray!35] (-3.2,0) -- (3.2,0) -- (1.4,2.4) -- (-1.4,2.4) -- cycle;
+	\draw[thick] (-3.2,0) -- (3.2,0) -- (1.4,2.4) -- (-1.4,2.4) -- cycle;
+	\draw[thick] (-3.35,-0.12) rectangle (3.35,0);
+	% Thân nhà
+	\draw (-2.3,-0.12) rectangle (2.3,-1.25);
+	\draw (-3.5,-1.25) -- (3.5,-1.25);
+	\draw (-0.5,-1.25) rectangle (0.5,-0.45);
+	\draw (0,-1.25) -- (0,-0.45);
+	\draw (-1.9,-1.05) rectangle (-1.55,-0.35);
+	\draw (1.35,-1.05) rectangle (1.95,-0.45);
+	\draw (1.65,-1.05) -- (1.65,-0.45);
+	% Hàng trên cùng (6 tấm)
+	\foreach \i in {0,...,5} {
+		\fill[gray!80, draw=black] (-0.9 + \i*0.3, 2.02) rectangle (-0.63 + \i*0.3, 2.25);
+	}
+	% Hàng thứ hai (8 tấm)
+	\foreach \i in {0,...,7} {
+		\fill[gray!80, draw=black] (-1.2 + \i*0.3, 1.72) rectangle (-0.93 + \i*0.3, 1.95);
+	}
+	% Dấu chấm dọc
+	\node at (0,1.22) {$\vdots$};
+	% Hàng dưới cùng (mô phỏng trái + ... + phải)
+	\foreach \i in {0,...,4} {
+		\fill[gray!80, draw=black] (-2.75 + \i*0.32, 0.25) rectangle (-2.46 + \i*0.32, 0.48);
+	}
+	\node at (0,0.36) {$\cdots$};
+	\foreach \i in {0,...,4} {
+		\fill[gray!80, draw=black] (1.15 + \i*0.32, 0.25) rectangle (1.44 + \i*0.32, 0.48);
+	}
+	% Chú thích
+	\node[draw, align=center, font=\scriptsize] (L1) at (-3.8,2.1) {Mái nghiêng\\hình thang cân};
+	\draw[-{Stealth[length=2mm]}] (L1.east) -- (-1.65,2.1);
+	\node[draw, align=center, font=\scriptsize] (R1) at (3.6,2.15) {Hàng trên cùng\\$6$ tấm pin};
+	\draw[-{Stealth[length=2mm]}] (R1.west) -- (0.95,2.13);
+	\node[draw, align=center, font=\scriptsize] (R2) at (3.6,1.35) {$+2$ tấm mỗi hàng};
+	\draw[-{Stealth[length=2mm]}] (R2.west) -- (1.25,1.82);
+	\node[draw, align=center, font=\scriptsize] (R3) at (3.6,-0.45) {Hàng dưới cùng\\$20$ tấm pin};
+	\draw[-{Stealth[length=2mm]}] (R3.north) -- (2.55,0.22);
+\end{tikzpicture}
+\end{center}
+\shortans{41,6}
+\loigiai{
+Số tấm pin ở các hàng từ trên xuống lập thành một cấp số cộng có số hạng đầu $u_1 = 6$ và công sai $d = 2$.\\
+Gọi $n$ ($n \in \mathbb{N}^*$) là số hàng pin. Vì hàng dưới cùng có $20$ tấm pin nên
+\[u_n = 20 \Leftrightarrow u_1 + (n-1)d = 20 \Leftrightarrow 6 + 2(n-1) = 20 \Leftrightarrow n = 8.\]
+Tổng số tấm pin lắp đặt trên mái nhà là
+\[S_8 = \dfrac{8(u_1 + u_8)}{2} = 4(6 + 20) = 104\text{ (tấm)}.\]
+Tổng công suất thiết kế của toàn bộ hệ thống pin mặt trời là
+\[104 \cdot 400 = 41600\text{ (W)} = 41{,}6\text{ (kW)}.\]
+}
+\end{ex}
+
+%---------- PHẦN IV. Tự luận. (5 câu) ----------
+\begin{ex}%[1D2H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trung học Thực hành ĐHSP (TP.HCM)]
+(0,4 điểm) Cho cấp số cộng $-2; 1; 4; 7 \ldots$ Số $325$ là số hạng thứ mấy của cấp số cộng này? Tại sao?
+\loigiai{
+Cấp số cộng đã cho có số hạng đầu $u_1 = -2$ và công sai $d = 1 - (-2) = 3$.\\
+Số hạng tổng quát của cấp số cộng là:
+\[u_n = u_1 + (n - 1)d = -2 + 3(n - 1) = 3n - 5.\]
+Giả sử $325$ là số hạng thứ $n$ ($n \in \mathbb{N}^*$) của cấp số cộng, ta có:
+\[3n - 5 = 325 \Leftrightarrow 3n = 330 \Leftrightarrow n = 110 \in \mathbb{N}^*.\]
+Vậy $325$ là số hạng thứ $110$ của cấp số cộng này vì $u_{110} = -2 + 109 \cdot 3 = 325$.
+}
+\end{ex}
+
+\begin{ex}%[1D2H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thái Bình (TP.HCM)]
+Trong sân vận động có tất cả $30$ dãy ghế, dãy đầu tiên có $15$ ghế, các dãy liền sau nhiều hơn dãy trước $4$ ghế, hỏi sân vận động đó có tất cả bao nhiêu ghế?
+\loigiai{
+Số ghế ở mỗi dãy lập thành một cấp số cộng $(u_n)$ gồm $n = 30$ số hạng, với số hạng đầu $u_1 = 15$ và công sai $d = 4$.\\
+Tổng số ghế trong sân vận động là tổng $30$ số hạng đầu của cấp số cộng đó:
+$$S_{30} = \dfrac{30}{2}\left[2u_1 + (30 - 1)d\right] = 15 \cdot (2 \cdot 15 + 29 \cdot 4) = 15 \cdot 146 = 2190 \text{ (ghế)}.$$
+Vậy sân vận động đó có tất cả $2190$ ghế.
+}
+\end{ex}
+
+\begin{ex}%[1D2H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	\textbf{(1,0 điểm)} Một rạp hát có hàng ghế xếp theo hình quạt. Hàng thứ nhất có $20$ ghế, hàng thứ hai có $22$ ghế, hàng thứ ba có $24$ ghế, $\ldots$ cứ thế cho đến hàng cuối cùng.
+	\begin{enumerate}
+		\item[a)] Hỏi hàng ghế thứ $15$ có bao nhiêu ghế?
+		\item[b)] Biết rạp hát có tất cả $20$ hàng ghế. Tính tổng số ghế của rạp hát đó.
+	\end{enumerate}
+	\loigiai{
+		Gọi $u_n$ là số ghế ở hàng thứ $n$ ($n \in \mathbb{N}^*$).\\
+		Theo đề bài, dãy số $(u_n)$ là một cấp số cộng với số hạng đầu $u_1 = 20$ và công sai $d = 22 - 20 = 2$.
+		\begin{enumerate}
+			\item[a)] Số ghế ở hàng thứ $15$ là:
+			$$u_{15} = u_1 + 14d = 20 + 14 \cdot 2 = 48\text{ (ghế).}$$
+			\item[b)] Tổng số ghế của rạp hát gồm $20$ hàng ghế là:
+			$$S_{20} = \dfrac{20}{2}\big[2u_1 + (20 - 1)d\big] = 10 \cdot (2 \cdot 20 + 19 \cdot 2) = 10 \cdot 78 = 780\text{ (ghế).}$$
+		\end{enumerate}
+	}
+\end{ex}
+
+\begin{ex}%[1D2V2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]
+	Chu vi của một đa giác là $45\text{ cm}$, số đo các cạnh của nó lập thành một cấp số cộng với công sai $d = 3\text{ cm}$. Biết cạnh lớn nhất là $15\text{ cm}$, tính số cạnh của đa giác đó.
+	\loigiai{
+		Gọi số cạnh của đa giác là $n$ ($n \in \mathbb{N}^*$, $n \ge 3$) và độ dài cạnh nhỏ nhất của đa giác là $u_1$ ($u_1 > 0$, đơn vị: $\text{cm}$).\\
+		Vì độ dài các cạnh lập thành một cấp số cộng có công sai $d = 3$ và cạnh lớn nhất là $u_n = 15$ nên
+		$$u_n = u_1 + (n - 1)d \Leftrightarrow 15 = u_1 + 3(n - 1) \Leftrightarrow u_1 = 18 - 3n.$$
+		Do $u_1 > 0$ nên $18 - 3n > 0 \Leftrightarrow n < 6$.\\
+		Chu vi của đa giác là $45\text{ cm}$ nên tổng độ dài $n$ cạnh là
+		$$S_n = \dfrac{n(u_1 + u_n)}{2} = 45 \Leftrightarrow \dfrac{n(18 - 3n + 15)}{2} = 45 \Leftrightarrow n(33 - 3n) = 90 \Leftrightarrow 3n^2 - 33n + 90 = 0 \Leftrightarrow \left[\begin{aligned} &n = 5 \\ &n = 6. \end{aligned}\right.$$
+		Kết hợp với điều kiện $n \in \mathbb{N}^*$, $3 \le n < 6$, ta nhận $n = 5$.\\
+		Vậy đa giác đó có $5$ cạnh.
+	}
+\end{ex}
+
+\begin{ex}%[1D2V2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thị Minh Khai (Hà Tĩnh)]
+	Bạn Quang đang tiết kiệm tiền để mua một chiếc máy tính cầm tay Casio FX-880BTG có giá $700$ nghìn đồng. Trong tháng đầu tiên, bạn Quang để dành được $100$ nghìn đồng. Mỗi tháng tiếp theo bạn Quang để dành được $50$ nghìn đồng và đưa vào số tiền tiết kiệm của mình. Hỏi ít nhất vào tháng thứ bao nhiêu thì bạn Quang mới có đủ tiền để mua chiếc máy tính đó?
+	\loigiai{
+		Tổng số tiền bạn Quang tiết kiệm được vào mỗi tháng lập thành một cấp số cộng $(u_n)$ với số hạng đầu $u_1 = 100$ (nghìn đồng) và công sai $d = 50$ (nghìn đồng).\\
+		Tổng số tiền bạn Quang tiết kiệm được vào tháng thứ $n$ là:
+		\[u_n = u_1 + (n - 1)d = 100 + (n - 1) \cdot 50 = 50n + 50 \text{ (nghìn đồng).}\]
+		Bạn Quang có đủ tiền mua chiếc máy tính khi và chỉ khi:
+		\[u_n \ge 700 \Leftrightarrow 50n + 50 \ge 700 \Leftrightarrow 50n \ge 650 \Leftrightarrow n \ge 13.\]
+		Vậy ít nhất vào tháng thứ $13$ thì bạn Quang mới có đủ tiền để mua chiếc máy tính đó.
+	}
+\end{ex}

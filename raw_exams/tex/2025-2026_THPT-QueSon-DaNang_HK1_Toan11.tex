@@ -1,0 +1,448 @@
+\begin{center}
+	\textbf{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn (3,0 điểm)}
+\end{center}
+\Opensolutionfile{ans}[ans/2025-2026_THPT-QueSon-DaNang_HK1_Toan11_P1]
+
+% Câu 1
+\begin{ex}%[1D1N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quế Sơn (Đà Nẵng)]
+	Cho góc $\widehat{MON} = 60^\circ$. Xác định số đo của góc lượng giác $(OM, ON)$ được biểu diễn trong hình vẽ dưới đây:
+	\begin{center}
+		\begin{tikzpicture}[scale=1,>=stealth]
+			\coordinate (O) at (0,0);
+			\coordinate (M) at (2.4,0);
+			\coordinate (N) at (60:2.4);
+			\draw[thick] (O) -- (M) node[below] {$M$};
+			\draw[thick] (O) -- (N) node[above left] {$N$};
+			\node[below left] at (O) {$O$};
+			\draw (0.45,0) arc (0:60:0.45);
+			\node at (30:0.75) {\scriptsize $60^\circ$};
+			\draw[thick, red, ->] (0.9,0) arc (0:-300:0.9);
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$120^\circ$}
+	{$60^\circ$}
+	{\True $-300^\circ$}
+	{$300^\circ$}
+	\loigiai{
+		Quan sát hình vẽ, tia đầu là $OM$, tia cuối là $ON$ và chiều quay là chiều âm (chiều kim đồng hồ).\\
+		Vì $\widehat{MON} = 60^\circ$ nên số đo của góc lượng giác $(OM, ON)$ được biểu diễn là
+		\[-(360^\circ - 60^\circ) = -300^\circ.\]
+	}
+\end{ex}
+
+% Câu 2
+\begin{ex}%[1D1N1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quế Sơn (Đà Nẵng)]
+	\immini{Giả sử $M(x; y)$ là điểm biểu diễn cho góc lượng giác có số đo $\alpha$ như hình vẽ bên. Khẳng định nào sau đây đúng?}{
+		\begin{tikzpicture}[scale=1,>=stealth]
+			\draw[->] (-1.8,0) -- (2.1,0) node[above] {$x$};
+			\draw[->] (0,-1.8) -- (0,2.1) node[right] {$y$};
+			\draw[thick, orange!80!black] (0,0) circle (1.4);
+			\coordinate (O) at (0,0);
+			\coordinate (M) at (42:1.4);
+			\draw[thick, red!80!black] (O) -- (M);
+			\draw[dashed] (M) -- ({1.4*cos(42)},0);
+			\draw[dashed] (M) -- (0,{1.4*sin(42)});
+			\draw[->] (0.45,0) arc (0:42:0.45);
+			\node at (21:0.7) {\scriptsize $\alpha$};
+			\fill (M) circle (1.5pt) node[above right] {$M(x; y)$};
+			\node[below left] at (O) {$O$};
+		\end{tikzpicture}
+	}
+	\choice
+	{$\sin\alpha = x$}
+	{\True $\sin\alpha = y$}
+	{$\sin\alpha = \dfrac{x}{y}$}
+	{$\sin\alpha = \dfrac{y}{x}$}
+	\loigiai{
+		Trên đường tròn lượng giác, nếu $M(x; y)$ là điểm biểu diễn góc lượng giác có số đo $\alpha$ thì theo định nghĩa giá trị lượng giác ta có $\cos\alpha = x$ và $\sin\alpha = y$.
+	}
+\end{ex}
+
+% Câu 3
+\begin{ex}%[1D1N3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quế Sơn (Đà Nẵng)]
+	Trong các hàm số sau, hàm số nào là hàm số chẵn?
+	\choice
+	{$y = \cot x + x$}
+	{$y = \sin^3 x$}
+	{$y = \tan x$}
+	{\True $y = \cos x$}
+	\loigiai{
+		Hàm số $y = \cos x$ có tập xác định $D = \mathbb{R}$ (tập đối xứng) và với mọi $x \in \mathbb{R}$ ta có $\cos(-x) = \cos x$.\\
+		Vậy $y = \cos x$ là hàm số chẵn. Các hàm số còn lại đều là hàm số lẻ.
+	}
+\end{ex}
+
+% Câu 4
+\begin{ex}%[1D1N4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quế Sơn (Đà Nẵng)]
+	Nghiệm của phương trình $\cos x = 1$ là
+	\choice
+	{\True $x = k2\pi, k \in \mathbb{Z}$}
+	{$x = \pi + k2\pi, k \in \mathbb{Z}$}
+	{$x = k\pi, k \in \mathbb{Z}$}
+	{$x = \dfrac{\pi}{2} + k2\pi, k \in \mathbb{Z}$}
+	\loigiai{
+		Ta có $\cos x = 1 \Leftrightarrow x = k2\pi$ ($k \in \mathbb{Z}$).
+	}
+\end{ex}
+
+% Câu 5
+\begin{ex}%[1D2N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quế Sơn (Đà Nẵng)]
+	Trong các dãy số $(u_n)$ cho bởi công thức của số hạng tổng quát $u_n$ dưới đây, dãy số nào là dãy số tăng?
+	\choice
+	{\True $u_n = \dfrac{n-2}{n+1}$}
+	{$u_n = -2n + 5$}
+	{$u_n = \dfrac{1}{n}$}
+	{$u_n = -n^2$}
+	\loigiai{
+		Xét dãy số $u_n = \dfrac{n-2}{n+1} = 1 - \dfrac{3}{n+1}$ với mọi $n \in \mathbb{N}^*$.\\
+		Ta có:
+		\[u_{n+1} - u_n = \left(1 - \dfrac{3}{n+2}\right) - \left(1 - \dfrac{3}{n+1}\right) = \dfrac{3}{n+1} - \dfrac{3}{n+2} = \dfrac{3}{(n+1)(n+2)} > 0, \quad \forall n \in \mathbb{N}^*.\]
+		Do đó dãy số $u_n = \dfrac{n-2}{n+1}$ là dãy số tăng.\\
+		Các dãy số $u_n = -2n+5$, $u_n = \dfrac{1}{n}$ và $u_n = -n^2$ đều là dãy số giảm.
+	}
+\end{ex}
+
+% Câu 6
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quế Sơn (Đà Nẵng)]
+	Trong các dãy số cho bởi công thức của số hạng tổng quát $u_n$ dưới đây, dãy số nào là một cấp số nhân?
+	\choice
+	{$u_n = n^2$}
+	{\True $u_n = 5^n$}
+	{$u_n = 3n + 1$}
+	{$u_n = \dfrac{1}{n}$}
+	\loigiai{
+		Xét dãy số $u_n = 5^n$. Với mọi $n \in \mathbb{N}^*$, ta có $\dfrac{u_{n+1}}{u_n} = \dfrac{5^{n+1}}{5^n} = 5$ (không đổi).\\
+		Vậy dãy số $u_n = 5^n$ là một cấp số nhân với số hạng đầu $u_1 = 5$ và công bội $q = 5$.
+	}
+\end{ex}
+
+% Câu 7
+\begin{ex}%[1H4N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quế Sơn (Đà Nẵng)]
+	Số cạnh và số mặt của một hình tứ diện theo thứ tự là
+	\choice
+	{$4$; $6$}
+	{\True $6$; $4$}
+	{$4$; $4$}
+	{$6$; $6$}
+	\loigiai{
+		Một hình tứ diện có $4$ đỉnh, $6$ cạnh và $4$ mặt (đều là các tam giác).\\
+		Vậy số cạnh và số mặt theo thứ tự là $6$; $4$.
+	}
+\end{ex}
+
+% Câu 8
+\begin{ex}%[1H4N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quế Sơn (Đà Nẵng)]
+	Cho tứ diện $ABCD$. Gọi $M, N$ lần lượt là trung điểm của $AB, AC$ như hình vẽ. Khẳng định nào sau đây đúng về vị trí tương đối giữa hai đường thẳng $MN$ và $CD$?
+	\begin{center}
+		\begin{tikzpicture}[scale=1]
+			\coordinate (B) at (0,0);
+			\coordinate (C) at (1.1,-1.1);
+			\coordinate (D) at (3.6,0);
+			\coordinate (A) at (1.5,2.4);
+			\coordinate (M) at ($(A)!0.5!(B)$);
+			\coordinate (N) at ($(A)!0.5!(C)$);
+			\draw[dashed] (B) -- (D);
+			\draw (A) -- (B) -- (C) -- (D) -- cycle;
+			\draw (A) -- (C);
+			\draw[thick] (M) -- (N);
+			\foreach \p/\pos in {A/above, B/left, C/below, D/right, M/left, N/right}
+				\fill (\p) circle (1.5pt) node[\pos] {$\p$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$MN$ và $CD$ song song với nhau}
+	{\True $MN$ và $CD$ chéo nhau}
+	{$MN$ và $CD$ cắt nhau}
+	{$MN$ và $CD$ đồng phẳng}
+	\loigiai{
+		Giả sử $MN$ và $CD$ đồng phẳng, tức là bốn điểm $M, N, C, D$ cùng thuộc một mặt phẳng.\\
+		Khi đó đường thẳng $NC$ (chính là đường thẳng $AC$) nằm trong mặt phẳng $(MCD)$, suy ra $A \in (MCD)$.\\
+		Vì $M \in AB$ và $A, M \in (MCD)$ nên $B \in (MCD)$.\\
+		Do đó bốn điểm $A, B, C, D$ đồng phẳng (vô lí vì $ABCD$ là tứ diện).\\
+		Vậy hai đường thẳng $MN$ và $CD$ chéo nhau.
+	}
+\end{ex}
+
+% Câu 9
+\begin{ex}%[1H4N4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quế Sơn (Đà Nẵng)]
+	Cho hình hộp $ABCD.A'B'C'D'$ (hình vẽ bên dưới). Mặt phẳng $(AB'D')$ song song với mặt phẳng nào sau đây?
+	\begin{center}
+		\begin{tikzpicture}[scale=0.9]
+			\coordinate (A') at (0,0);
+			\coordinate (D') at (2.8,0);
+			\coordinate (B') at (0.8,0.9);
+			\coordinate (C') at (3.6,0.9);
+			\coordinate (A) at (-0.4,2.4);
+			\coordinate (D) at (2.4,2.4);
+			\coordinate (B) at (0.4,3.3);
+			\coordinate (C) at (3.2,3.3);
+			\draw[dashed] (A') -- (B') -- (C') (B') -- (B);
+			\draw (A) -- (B) -- (C) -- (D) -- cycle;
+			\draw (A) -- (A') -- (D') -- (D);
+			\draw (D') -- (C') -- (C);
+			\foreach \p/\pos in {A/left, B/above, C/above, D/above left, A'/below left, B'/below right, C'/right, D'/below}
+				\node[\pos] at (\p) {$\p$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$(A'BD)$}
+	{$(D'BD)$}
+	{\True $(C'BD)$}
+	{$(B'BD)$}
+	\loigiai{
+		Trong hình hộp $ABCD.A'B'C'D'$, ta có:
+		\begin{itemize}
+			\item $BB' \parallel DD'$ và $BB' = DD'$ nên $BB'D'D$ là hình bình hành, suy ra $B'D' \parallel BD$.
+			\item $AD \parallel B'C'$ và $AD = B'C'$ nên $AB'C'D$ là hình bình hành, suy ra $AB' \parallel DC'$.
+		\end{itemize}
+		Ta có $B'D', AB' \subset (AB'D')$ cắt nhau tại $B'$; $BD, DC' \subset (C'BD)$ và $B'D' \parallel BD$, $AB' \parallel DC'$.\\
+		Suy ra $(AB'D') \parallel (C'BD)$.
+	}
+\end{ex}
+
+% Câu 10
+\begin{ex}%[1H4N5-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quế Sơn (Đà Nẵng)]
+	Chọn phát biểu đúng?
+	\choice
+	{Phép chiếu song song biến $2$ đường thẳng song song thành $2$ đường thẳng có thể cắt nhau}
+	{Phép chiếu song song biến $2$ đường thẳng song song thành $2$ đường thẳng có thể chéo nhau}
+	{\True Phép chiếu song song biến $2$ đường thẳng song song thành $2$ đường thẳng có thể trùng nhau}
+	{Phép chiếu song song giữ nguyên tỉ số độ dài của hai đoạn thẳng bất kỳ}
+	\loigiai{
+		Theo tính chất của phép chiếu song song:
+		\begin{itemize}
+			\item Phép chiếu song song biến hai đường thẳng song song thành hai đường thẳng song song hoặc trùng nhau (trùng nhau khi mặt phẳng chứa hai đường thẳng đó song song hoặc chứa phương chiếu). Do đó phát biểu C đúng, A và B sai.
+			\item Phép chiếu song song chỉ giữ nguyên tỉ số độ dài của hai đoạn thẳng nằm trên cùng một đường thẳng hoặc trên hai đường thẳng song song (không đúng với hai đoạn thẳng bất kỳ). Do đó D sai.
+		\end{itemize}
+	}
+\end{ex}
+
+% Câu 11
+\begin{ex}%[1D5N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quế Sơn (Đà Nẵng)]
+	Hàm số $y = \dfrac{1}{x-2}$ gián đoạn tại điểm nào dưới đây?
+	\choice
+	{$x = -2$}
+	{$x = 1$}
+	{$x = 0$}
+	{\True $x = 2$}
+	\loigiai{
+		Hàm số phân thức hữu tỉ $y = \dfrac{1}{x-2}$ xác định khi $x - 2 \ne 0 \Leftrightarrow x \ne 2$.\\
+		Vì hàm số không xác định tại $x = 2$ nên hàm số gián đoạn tại $x = 2$.
+	}
+\end{ex}
+
+% Câu 12
+\begin{ex}%[1D5N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quế Sơn (Đà Nẵng)]
+	Hàm số nào sau đây liên tục trên $\mathbb{R}$?
+	\choice
+	{$y = \tan x$}
+	{\True $y = \sin x$}
+	{$y = \sqrt{x-1}$}
+	{$y = \dfrac{x-1}{x-3}$}
+	\loigiai{
+		Hàm số $y = \sin x$ có tập xác định là $\mathbb{R}$ và liên tục trên $\mathbb{R}$.\\
+		Các hàm số $y = \tan x$ (không xác định tại $x = \dfrac{\pi}{2} + k\pi$), $y = \sqrt{x-1}$ (tập xác định $[1; +\infty)$) và $y = \dfrac{x-1}{x-3}$ (không xác định tại $x = 3$) đều không liên tục trên $\mathbb{R}$.
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN II. Câu trắc nghiệm đúng sai (2,0 điểm)}
+\end{center}
+\Opensolutionfile{ans}[ans/2025-2026_THPT-QueSon-DaNang_HK1_Toan11_P2]
+
+% Câu 1
+\begin{ex}%[1H4H4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quế Sơn (Đà Nẵng)]
+	Trong không gian xét các đường thẳng $a, b, c$ và $2$ mặt phẳng $(P), (Q)$.
+	\choiceTF
+	{\True Nếu $a$ và $b$ song song thì $a$ và $b$ không có điểm chung}
+	{Nếu $a$ và $b$ cùng song song với $c$ thì $a$ và $b$ song song với nhau}
+	{Nếu $a \parallel b$ và $b$ nằm trong $(P)$ thì $a$ song song với $(P)$}
+	{Nếu $(P)$ chứa $a, b$ và $a \parallel (Q)$, $b \parallel (Q)$ thì $(P) \parallel (Q)$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Đúng}. Theo định nghĩa, hai đường thẳng song song trong không gian là hai đường thẳng đồng phẳng và không có điểm chung.
+			\itemch \textbf{Sai}. Nếu $a$ và $b$ cùng song song với $c$ thì $a$ và $b$ có thể song song hoặc trùng nhau.
+			\itemch \textbf{Sai}. Nếu $a \parallel b$ và $b \subset (P)$ thì $a$ có thể nằm trong $(P)$ (thiếu điều kiện $a \not\subset (P)$).
+			\itemch \textbf{Sai}. Thiếu điều kiện hai đường thẳng $a$ và $b$ cắt nhau; nếu $a \parallel b$ thì mặt phẳng $(P)$ có thể cắt mặt phẳng $(Q)$ theo giao tuyến song song với $a$ và $b$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+% Câu 2
+\begin{ex}%[1H4N5-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quế Sơn (Đà Nẵng)]
+	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M$ là trung điểm của $SB$.
+	\choiceTF
+	{\True Điểm $M$ thuộc mặt phẳng $(SBD)$}
+	{Hai đường thẳng $BM$ và $SO$ chéo nhau}
+	{Hai mặt phẳng $(SAD)$ và $(SBC)$ song song}
+	{\True Hình chiếu của điểm $A$ trên mặt phẳng $(SBC)$ theo phương chiếu $CD$ là điểm $B$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Đúng}. Vì $M \in SB$ mà $SB \subset (SBD)$ nên $M \in (SBD)$.
+			\itemch \textbf{Sai}. Vì $M$ là trung điểm của $SB$ nên đường thẳng $BM$ chính là đường thẳng $SB$. Hai đường thẳng $SB$ và $SO$ cắt nhau tại $S$ nên chúng không chéo nhau.
+			\itemch \textbf{Sai}. Hai mặt phẳng $(SAD)$ và $(SBC)$ có điểm chung là $S$ nên chúng cắt nhau (theo giao tuyến qua $S$ và song song với $AD, BC$).
+			\itemch \textbf{Đúng}. Vì $ABCD$ là hình bình hành nên $AB \parallel CD$. Do đó đường thẳng đi qua $A$ song song với phương chiếu $CD$ là đường thẳng $AB$, cắt mặt phẳng $(SBC)$ tại điểm $B$. Vậy hình chiếu của $A$ trên $(SBC)$ theo phương $CD$ là điểm $B$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN III. Câu trắc nghiệm trả lời ngắn (2,0 điểm)}
+\end{center}
+\Opensolutionfile{ans}[ans/2025-2026_THPT-QueSon-DaNang_HK1_Toan11_P3]
+
+% Câu 1
+\begin{ex}%[1D3V2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quế Sơn (Đà Nẵng)]
+	Khảo sát thời gian chơi thể thao trong một ngày của một số học sinh khối $11$, thu được mẫu số liệu ghép nhóm sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[0; 20)$ & $[20; 40)$ & $[40; 60)$ & $[60; 80)$ & $[80; 100)$ \\
+			\hline
+			Số học sinh & $9$ & $5$ & $12$ & $6$ & $10$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tính thời gian chơi thể thao trung bình trong một ngày của các học sinh này (làm tròn kết quả đến hàng phần chục).
+	\shortans{51,4}
+	\loigiai{
+		Cỡ mẫu của mẫu số liệu là:
+		\[n = 9 + 5 + 12 + 6 + 10 = 42.\]
+		Giá trị đại diện của các nhóm $[0; 20)$, $[20; 40)$, $[40; 60)$, $[60; 80)$, $[80; 100)$ lần lượt là $10$; $30$; $50$; $70$; $90$.\\
+		Thời gian chơi thể thao trung bình trong một ngày của các học sinh là:
+		\[\overline{x} = \dfrac{9 \cdot 10 + 5 \cdot 30 + 12 \cdot 50 + 6 \cdot 70 + 10 \cdot 90}{42} = \dfrac{2160}{42} = \dfrac{360}{7} \approx 51{,}4 \text{ (phút)}.\]
+	}
+\end{ex}
+
+% Câu 2
+\begin{ex}%[1D2H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quế Sơn (Đà Nẵng)]
+	Anh Nam được nhận vào làm việc ở một công ty về công nghệ với mức lương khởi điểm là $13\,000\,000$ đồng một tháng. Công ty sẽ tăng thêm lương cho anh Nam mỗi tháng là $100\,000$ đồng. Tính số tiền lương mà anh Nam nhận được ở tháng thứ $25$ làm việc cho công ty đó (đơn vị triệu đồng và kết quả làm tròn đến hàng phần chục).
+	\shortans{15,4}
+	\loigiai{
+		Gọi $u_n$ (triệu đồng) là tiền lương anh Nam nhận được ở tháng thứ $n$ ($n \in \mathbb{N}^*$).\\
+		Theo đề bài, dãy số $(u_n)$ là một cấp số cộng với số hạng đầu $u_1 = 13$ và công sai $d = 0{,}1$.\\
+		Tiền lương anh Nam nhận được ở tháng thứ $25$ là:
+		\[u_{25} = u_1 + 24d = 13 + 24 \cdot 0{,}1 = 15{,}4 \text{ (triệu đồng)}.\]
+	}
+\end{ex}
+
+% Câu 3
+\begin{ex}%[1D5V2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quế Sơn (Đà Nẵng)]
+	Biết $\lim\limits_{x \to +\infty}\left(\sqrt{x^2 - ax + 2025} - x\right) = 3$. Giá trị $a$ bằng bao nhiêu?
+	\shortans{-6}
+	\loigiai{
+		Ta có:
+		\begin{align*}
+			\lim_{x \to +\infty}\left(\sqrt{x^2 - ax + 2025} - x\right)
+			&= \lim_{x \to +\infty}\dfrac{(x^2 - ax + 2025) - x^2}{\sqrt{x^2 - ax + 2025} + x} \\
+			&= \lim_{x \to +\infty}\dfrac{-ax + 2025}{\sqrt{x^2 - ax + 2025} + x} \\
+			&= \lim_{x \to +\infty}\dfrac{-a + \dfrac{2025}{x}}{\sqrt{1 - \dfrac{a}{x} + \dfrac{2025}{x^2}} + 1} = \dfrac{-a}{2}.
+		\end{align*}
+		Theo giả thiết, $\dfrac{-a}{2} = 3 \Leftrightarrow a = -6$.
+	}
+\end{ex}
+
+% Câu 4
+\begin{ex}%[1D1H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quế Sơn (Đà Nẵng)]
+	Cho $\cos x = -\dfrac{4}{5}$ $\left(\pi < x < \dfrac{3\pi}{2}\right)$. Biết giá trị $\sin\left(x + \dfrac{\pi}{6}\right) = \dfrac{a\sqrt{3} + b}{10}$ ($a, b \in \mathbb{Z}$). Tính $T = 3a - 2b$.
+	\shortans{-1}
+	\loigiai{
+		Vì $\pi < x < \dfrac{3\pi}{2}$ nên $\sin x < 0$.\\
+		Ta có $\sin^2 x + \cos^2 x = 1 \Rightarrow \sin x = -\sqrt{1 - \cos^2 x} = -\sqrt{1 - \left(-\dfrac{4}{5}\right)^2} = -\dfrac{3}{5}$.\\
+		Áp dụng công thức cộng, ta được:
+		\[\sin\left(x + \dfrac{\pi}{6}\right) = \sin x\cos\dfrac{\pi}{6} + \cos x\sin\dfrac{\pi}{6} = \left(-\dfrac{3}{5}\right)\cdot\dfrac{\sqrt{3}}{2} + \left(-\dfrac{4}{5}\right)\cdot\dfrac{1}{2} = \dfrac{-3\sqrt{3} - 4}{10}.\]
+		Suy ra $a = -3$ và $b = -4$.\\
+		Vậy $T = 3a - 2b = 3\cdot(-3) - 2\cdot(-4) = -9 + 8 = -1$.
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN IV. Câu hỏi tự luận (3,0 điểm)}
+\end{center}
+\Opensolutionfile{ans}[ans/2025-2026_THPT-QueSon-DaNang_HK1_Toan11_P4]
+
+% Câu 1
+\begin{ex}%[1D5V2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quế Sơn (Đà Nẵng)]
+	Tính các giới hạn sau:
+	\[A = \lim_{n \to +\infty}\dfrac{2n + 3}{5 - n}; \qquad B = \lim_{x \to 3}\dfrac{\sqrt{x + 1} - 2}{x^2 - 9}.\]
+	\loigiai{
+		\begin{itemize}
+			\item Tính $A$:
+			\[A = \lim_{n \to +\infty}\dfrac{2n + 3}{5 - n} = \lim_{n \to +\infty}\dfrac{2 + \dfrac{3}{n}}{\dfrac{5}{n} - 1} = \dfrac{2 + 0}{0 - 1} = -2.\]
+			\item Tính $B$:
+			\begin{align*}
+				B &= \lim_{x \to 3}\dfrac{\sqrt{x + 1} - 2}{x^2 - 9}
+				= \lim_{x \to 3}\dfrac{(\sqrt{x + 1} - 2)(\sqrt{x + 1} + 2)}{(x^2 - 9)(\sqrt{x + 1} + 2)} \\
+				&= \lim_{x \to 3}\dfrac{(x + 1) - 4}{(x - 3)(x + 3)(\sqrt{x + 1} + 2)} \\
+				&= \lim_{x \to 3}\dfrac{x - 3}{(x - 3)(x + 3)(\sqrt{x + 1} + 2)} \\
+				&= \lim_{x \to 3}\dfrac{1}{(x + 3)(\sqrt{x + 1} + 2)}
+				= \dfrac{1}{(3 + 3)(\sqrt{3 + 1} + 2)} = \dfrac{1}{24}.
+			\end{align*}
+		\end{itemize}
+	}
+\end{ex}
+
+% Câu 2
+\begin{ex}%[1H4H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quế Sơn (Đà Nẵng)]
+	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành.
+	\begin{enumerate}[label=\alph*)]
+		\item Tìm giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$.
+		\item Gọi $M, N$ lần lượt là trung điểm của $SA$ và $SB$. Chứng minh $MN \parallel (SCD)$.
+	\end{enumerate}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=1]
+				\coordinate (B) at (0,0);
+				\coordinate (C) at (3.2,0);
+				\coordinate (A) at (1.1,1.1);
+				\coordinate (D) at (4.3,1.1);
+				\coordinate (S) at (1.3,3.8);
+				\coordinate (M) at ($(S)!0.5!(A)$);
+				\coordinate (N) at ($(S)!0.5!(B)$);
+				\draw[dashed] (B) -- (A) -- (D) (S) -- (A) (M) -- (N);
+				\draw (B) -- (C) -- (D) -- (S) -- (B) (S) -- (C);
+				\draw[thick] ($(S)-0.8*(A)+0.8*(B)$) -- ($(S)+0.8*(A)-0.8*(B)$) node[above left] {$d$};
+				\foreach \p/\pos in {S/above, A/above left, B/below left, C/below right, D/right, M/right, N/left}
+					\fill (\p) circle (1.5pt) node[\pos] {$\p$};
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumerate}[label=\alph*)]
+			\item Ta có:
+			\begin{itemize}
+				\item $S$ là điểm chung của hai mặt phẳng $(SAB)$ và $(SCD)$ \quad $(1)$.
+				\item $\begin{cases} AB \subset (SAB) \\ CD \subset (SCD) \\ AB \parallel CD \text{ (vì } ABCD \text{ là hình bình hành)} \end{cases}$ \quad $(2)$.
+			\end{itemize}
+			Từ $(1)$ và $(2)$ suy ra $(SAB) \cap (SCD) = d$, với $d$ là đường thẳng đi qua $S$ và $d \parallel AB \parallel CD$.
+			\item Trong tam giác $SAB$, $M$ và $N$ lần lượt là trung điểm của $SA$ và $SB$ nên $MN$ là đường trung bình của tam giác $SAB$, suy ra $MN \parallel AB$.\\
+			Mà $AB \parallel CD$ nên $MN \parallel CD$.\\
+			Ta có:
+			\[\begin{cases} MN \parallel CD \\ MN \not\subset (SCD) \\ CD \subset (SCD) \end{cases} \Rightarrow MN \parallel (SCD).\]
+		\end{enumerate}
+	}
+\end{ex}
+
+% Câu 3
+\begin{ex}%[1D5V1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quế Sơn (Đà Nẵng)]
+	Bạn An thả một quả bóng cao su theo phương thẳng đứng từ độ cao $9\,\text{m}$ so với mặt đất, mỗi lần chạm đất bóng nảy lên độ cao bằng $\dfrac{2}{3}$ so với độ cao lần rơi trước. Biết quả bóng luôn chuyển động vuông góc với mặt đất. Tính tổng độ dài hành trình quả bóng di chuyển từ lúc được An thả ra đến khi nằm yên trên mặt đất.
+	\loigiai{
+		Tổng độ dài hành trình quả bóng di chuyển bằng tổng quãng đường bóng nảy lên và tổng quãng đường bóng rơi xuống.\\
+		Vì mỗi lần chạm đất bóng nảy lên bằng $\dfrac{2}{3}$ độ cao lần rơi trước nên tổng quãng đường bóng nảy lên là:
+		\[S_1 = 9\cdot\dfrac{2}{3} + 9\cdot\left(\dfrac{2}{3}\right)^2 + 9\cdot\left(\dfrac{2}{3}\right)^3 + \dots + 9\cdot\left(\dfrac{2}{3}\right)^n + \dots\]
+		Đây là tổng của một cấp số nhân lùi vô hạn có số hạng đầu $u_1 = 9\cdot\dfrac{2}{3} = 6$ và công bội $q = \dfrac{2}{3}$ (thỏa mãn $|q| < 1$).\\
+		Suy ra:
+		\[S_1 = \dfrac{u_1}{1 - q} = \dfrac{6}{1 - \dfrac{2}{3}} = 18 \text{ (m)}.\]
+		Tổng quãng đường bóng rơi xuống bằng độ cao ban đầu cộng với tổng quãng đường bóng nảy lên:
+		\[S_2 = 9 + S_1 = 9 + 18 = 27 \text{ (m)}.\]
+		Vậy tổng độ dài hành trình quả bóng di chuyển từ lúc thả ra đến khi nằm yên trên mặt đất là:
+		\[S = S_1 + S_2 = 18 + 27 = 45 \text{ (m)}.\]
+	}
+\end{ex}
+
+\Closesolutionfile{ans}

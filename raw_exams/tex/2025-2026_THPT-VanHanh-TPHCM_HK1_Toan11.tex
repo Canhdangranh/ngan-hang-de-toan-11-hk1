@@ -1,0 +1,508 @@
+%==============================================================================
+% ĐỀ KIỂM TRA HỌC KÌ I NĂM HỌC 2025 - 2026
+% Trường TH - THCS - THPT Vạn Hạnh (TP. Hồ Chí Minh) - Mã đề: 0265
+% Môn: Toán 11 (SGK Kết nối tri thức với cuộc sống)
+% Thời gian làm bài: 90 phút (không kể thời gian phát đề)
+%==============================================================================
+
+\begin{center}
+	\textbf{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn (4,0 điểm).}\\
+	\textit{Thí sinh trả lời từ câu 1 đến câu 20. Mỗi câu hỏi thí sinh chỉ chọn một phương án.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-VanHanh-TPHCM-2526-P1]
+
+% Câu 1
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	Cho $(u_n)$ là cấp số cộng có số hạng đầu $u_1 = 2$, công sai $d = -3$. Tính số hạng $u_{11}$ của cấp số cộng.
+	\choice
+	{$32$}
+	{$30$}
+	{$-31$}
+	{\True $-28$}
+	\loigiai{
+		Áp dụng công thức số hạng tổng quát của cấp số cộng: $u_n = u_1 + (n-1)d$.\\
+		Ta có $u_{11} = u_1 + 10d = 2 + 10 \cdot (-3) = -28$.
+	}
+\end{ex}
+
+% Câu 2
+\begin{ex}%[1D2N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	Dãy số nào dưới đây là dãy số tăng?
+	\choice
+	{$2; 2; 2; 2; 2$}
+	{$1; \dfrac{1}{2}; \dfrac{1}{3}; \dfrac{1}{4}; \dfrac{1}{5}$}
+	{$1; 3; -5; 7; -9$}
+	{\True $-5; -4; -3; -2; -1$}
+	\loigiai{
+		Dãy số $-5; -4; -3; -2; -1$ có $-5 < -4 < -3 < -2 < -1$, tức là $u_{n+1} > u_n$ với mọi $n \in \{1; 2; 3; 4\}$, nên đây là dãy số tăng.
+	}
+\end{ex}
+
+% Câu 3
+\begin{ex}%[1D2N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	Cho dãy số $(u_n)$ xác định bởi $u_n = \dfrac{n-1}{2n+3}$. Giá trị $u_{21}$ là
+	\choice
+	{\True $\dfrac{4}{9}$}
+	{$\dfrac{1}{3}$}
+	{$\dfrac{-1}{3}$}
+	{$\dfrac{-1}{2}$}
+	\loigiai{
+		Thay $n = 21$ vào công thức tổng quát của dãy số, ta được:
+		$$u_{21} = \dfrac{21 - 1}{2 \cdot 21 + 3} = \dfrac{20}{45} = \dfrac{4}{9}.$$
+	}
+\end{ex}
+
+% Câu 4
+\begin{ex}%[1D2H3-3][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	Người ta thiết kế một cái tháp gồm $11$ tầng. Diện tích bề mặt trên của mỗi tầng bằng nửa diện tích của mặt trên của tầng ngay bên dưới và diện tích mặt trên của tầng $1$ bằng nửa diện tích của đế tháp (có diện tích là $12288\,\text{m}^2$). Tính diện tích mặt trên cùng.
+	\choice
+	{\True $6\,\text{m}^2$}
+	{$8\,\text{m}^2$}
+	{$12\,\text{m}^2$}
+	{$10\,\text{m}^2$}
+	\loigiai{
+		Gọi $u_n$ là diện tích bề mặt trên của tầng thứ $n$ ($1 \le n \le 11$).\\
+		Theo đề bài, dãy số $(u_n)$ là một cấp số nhân có số hạng đầu $u_1 = \dfrac{1}{2} \cdot 12288 = 6144$ và công bội $q = \dfrac{1}{2}$.\\
+		Diện tích mặt trên cùng (tầng thứ $11$) là:
+		$$u_{11} = u_1 \cdot q^{10} = 6144 \cdot \left(\dfrac{1}{2}\right)^{10} = \dfrac{6144}{1024} = 6\,(\text{m}^2).$$
+	}
+\end{ex}
+
+% Câu 5
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	Mệnh đề nào sau đây là ĐÚNG?
+	\choice
+	{$\lim n^2 = 0$}
+	{$\lim \dfrac{1}{n^2} = +\infty$}
+	{\True $\lim \dfrac{1}{n^2} = 0$}
+	{$\lim n^2 = -\infty$}
+	\loigiai{
+		Theo các giới hạn cơ bản của dãy số, ta có $\lim \dfrac{1}{n^k} = 0$ với mọi số nguyên dương $k$, do đó $\lim \dfrac{1}{n^2} = 0$ là mệnh đề đúng.
+	}
+\end{ex}
+
+% Câu 6
+\begin{ex}%[1H4N3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	Cho hình chóp tứ giác $S.ABCD$. Gọi $M, N$ lần lượt là trung điểm của $SA$ và $SC$.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, line join=round, line cap=round]
+			\coordinate (A) at (0,0);
+			\coordinate (B) at (3.6,0);
+			\coordinate (D) at (1.1,-1.1);
+			\coordinate (C) at (2.7,-0.9);
+			\coordinate (S) at (1.5,2.2);
+			\coordinate (M) at ($(S)!0.5!(A)$);
+			\coordinate (N) at ($(S)!0.5!(C)$);
+			\draw[dashed] (A) -- (B) (M) -- (N);
+			\draw (S) -- (A) -- (D) -- (C) -- (B) -- (S) -- (D) (S) -- (C);
+			\foreach \p/\pos in {S/above, A/left, B/right, C/below right, D/below, M/above left, N/above right}
+				\fill (\p) circle (1.2pt) node[\pos] {$\p$};
+		\end{tikzpicture}
+	\end{center}
+	Mệnh đề nào sau đây đúng?
+	\choice
+	{\True $MN \parallel (ABCD)$}
+	{$MN \parallel (SAB)$}
+	{$MN \parallel (SBD)$}
+	{$MN \parallel (SBC)$}
+	\loigiai{
+		Trong tam giác $SAC$, vì $M$ và $N$ lần lượt là trung điểm của $SA$ và $SC$ nên $MN$ là đường trung bình của $\triangle SAC$, suy ra $MN \parallel AC$.\\
+		Ta có $MN \not\subset (ABCD)$, $AC \subset (ABCD)$ và $MN \parallel AC$ nên $MN \parallel (ABCD)$.
+	}
+\end{ex}
+
+% Câu 7
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	Cho cấp số nhân $(u_n)$ có số hạng đầu $u_1 = -2$ và công bội $q = \dfrac{1}{2}$. Tính số hạng $u_{10}$ của cấp số nhân.
+	\choice
+	{\True $-\dfrac{1}{256}$}
+	{$\dfrac{1}{512}$}
+	{$\dfrac{1}{256}$}
+	{$-\dfrac{1}{512}$}
+	\loigiai{
+		Áp dụng công thức số hạng tổng quát của cấp số nhân $u_n = u_1 \cdot q^{n-1}$, ta có:
+		$$u_{10} = u_1 \cdot q^9 = (-2) \cdot \left(\dfrac{1}{2}\right)^9 = -\dfrac{2}{512} = -\dfrac{1}{256}.$$
+	}
+\end{ex}
+
+% Câu 8
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	Cho cấp số cộng $(u_n)$ với $u_1 = 7$ và $u_2 = 4$. Công sai $d$ của cấp số cộng đã cho bằng
+	\choice
+	{$\dfrac{5}{2}$}
+	{$3$}
+	{$\dfrac{2}{5}$}
+	{\True $-3$}
+	\loigiai{
+		Công sai của cấp số cộng là $d = u_2 - u_1 = 4 - 7 = -3$.
+	}
+\end{ex}
+
+% Câu 9
+\begin{ex}%[1D5H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	Tìm tham số thực $m$ để hàm số $y = f(x) = \begin{cases} \dfrac{x^2 - 4}{x - 2} & \text{khi } x \ne 2 \\ m & \text{khi } x = 2 \end{cases}$ liên tục tại điểm $x_0 = 2$.
+	\choice
+	{\True $m = 4$}
+	{$m = 2$}
+	{$m = -2$}
+	{$m = 0$}
+	\loigiai{
+		Ta có $f(2) = m$ và:
+		$$\lim_{x \to 2} f(x) = \lim_{x \to 2} \dfrac{x^2 - 4}{x - 2} = \lim_{x \to 2} \dfrac{(x - 2)(x + 2)}{x - 2} = \lim_{x \to 2} (x + 2) = 4.$$
+		Để hàm số liên tục tại điểm $x_0 = 2$ thì $\lim\limits_{x \to 2} f(x) = f(2) \Leftrightarrow m = 4$.
+	}
+\end{ex}
+
+% Câu 10
+\begin{ex}%[1H4H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$, gọi $M$ là trung điểm $SA$. Khẳng định nào sau đây là \textbf{đúng}?
+	\begin{center}
+		\begin{tikzpicture}[scale=0.8, line join=round, line cap=round]
+			\coordinate (A) at (0,0);
+			\coordinate (D) at (3.2,0);
+			\coordinate (B) at (-1.3,-1.2);
+			\coordinate (C) at ($(B)+(D)-(A)$);
+			\coordinate (S) at (0,2.5);
+			\draw[dashed] (S) -- (A) -- (B) (A) -- (D);
+			\draw (S) -- (B) -- (C) -- (D) -- (S) -- (C);
+			\foreach \p/\pos in {S/above, A/above left, B/below left, C/below right, D/right}
+				\fill (\p) circle (1.2pt) node[\pos] {$\p$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$OM \parallel (SBD)$}
+	{$OM \parallel (SAD)$}
+	{$OM \parallel (SAB)$}
+	{\True $OM \parallel (SCD)$}
+	\loigiai{
+		Vì $ABCD$ là hình bình hành tâm $O$ nên $O$ là trung điểm của $AC$.\\
+		Xét $\triangle SAC$ có $O$ là trung điểm của $AC$ và $M$ là trung điểm của $SA$ nên $OM$ là đường trung bình của $\triangle SAC$, suy ra $OM \parallel SC$.\\
+		Mà $SC \subset (SCD)$ và $OM \not\subset (SCD)$ nên $OM \parallel (SCD)$.
+	}
+\end{ex}
+
+% Câu 11
+\begin{ex}%[1D2H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	Một rạp hát có $20$ hàng ghế xếp theo hình quạt. Hàng thứ nhất có $17$ ghế, hàng thứ hai có $20$ ghế, hàng thứ ba có $23$ ghế, $\ldots$ cứ thế tiếp tục cho đến hàng cuối cùng. Tính tổng số ghế có trong rạp.
+	\choice
+	{\True $910$}
+	{$900$}
+	{$930$}
+	{$920$}
+	\loigiai{
+		Số ghế ở mỗi hàng lập thành một cấp số cộng $(u_n)$ với $u_1 = 17$, công sai $d = 20 - 17 = 3$ và số số hạng $n = 20$.\\
+		Tổng số ghế có trong rạp là:
+		$$S_{20} = \dfrac{20}{2}\big[2u_1 + (20 - 1)d\big] = 10 \cdot (2 \cdot 17 + 19 \cdot 3) = 10 \cdot (34 + 57) = 910.$$
+	}
+\end{ex}
+
+% Câu 12
+\begin{ex}%[1D5N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	Cho đồ thị hàm số $y = f(x)$ như hình vẽ. Hàm số gián đoạn tại điểm nào?
+	\begin{center}
+		\begin{tikzpicture}[scale=0.8, >=Stealth]
+			\draw[->] (-2,0) -- (5,0) node[right] {$x$};
+			\draw[->] (0,-1.2) -- (0,3.2) node[above] {$y$};
+			\node[below left] at (0,0) {$O$};
+			\draw[thick] (-1.5,3) -- (1,0.75);
+			\draw[thick] (1,-0.5) -- (4,1);
+			\draw[dashed] (0,0.75) node[left] {$1$} -- (1,0.75) -- (1,0) node[above right] {$1$};
+			\draw[dashed] (1,0) -- (1,-0.5);
+			\node[below] at (2,0) {$2$};
+			\fill (2,0) circle (1pt);
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{\True $x = 1$}
+	{$y = 1$}
+	{$y = 2$}
+	{$x = 2$}
+	\loigiai{
+		Quan sát đồ thị hàm số, tại điểm $x = 1$ đồ thị bị đứt gãy (giới hạn bên trái và giới hạn bên phải khác nhau), do đó hàm số gián đoạn tại điểm $x = 1$.
+	}
+\end{ex}
+
+% Câu 13
+\begin{ex}%[1H4N3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Đường thẳng $AB$ song song với mặt phẳng nào dưới đây?
+	\begin{center}
+		\begin{tikzpicture}[scale=0.8, line join=round, line cap=round]
+			\coordinate (A) at (0,0);
+			\coordinate (B) at (3.0,0);
+			\coordinate (D) at (-1.2,-1.1);
+			\coordinate (C) at ($(D)+(B)-(A)$);
+			\coordinate (S) at (0,2.4);
+			\draw[dashed] (S) -- (A) -- (B) (A) -- (D);
+			\draw (S) -- (D) -- (C) -- (B) -- (S) -- (C);
+			\foreach \p/\pos in {S/above, A/below right, B/right, C/below right, D/below left}
+				\fill (\p) circle (1.2pt) node[\pos] {$\p$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$(SAC)$}
+	{\True $(SDC)$}
+	{$(SBC)$}
+	{$(SAC)$}
+	\loigiai{
+		Vì $ABCD$ là hình bình hành nên $AB \parallel CD$.\\
+		Mà $CD \subset (SDC)$ và $AB \not\subset (SDC)$ nên $AB \parallel (SDC)$.
+	}
+\end{ex}
+
+% Câu 14
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	$\lim\limits_{x \to 2} \dfrac{\sqrt{x + 7} - 3}{x - 2}$ bằng
+	\choice
+	{$-3$}
+	{\True $\dfrac{1}{6}$}
+	{$-\dfrac{1}{6}$}
+	{$3$}
+	\loigiai{
+		Nhân cả tử và mẫu với biểu thức liên hợp $\sqrt{x + 7} + 3$, ta được:
+		$$\lim_{x \to 2} \dfrac{\sqrt{x + 7} - 3}{x - 2} = \lim_{x \to 2} \dfrac{(x + 7) - 9}{(x - 2)\left(\sqrt{x + 7} + 3\right)} = \lim_{x \to 2} \dfrac{1}{\sqrt{x + 7} + 3} = \dfrac{1}{\sqrt{9} + 3} = \dfrac{1}{6}.$$
+	}
+\end{ex}
+
+% Câu 15
+\begin{ex}%[1H4N4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	Cho hình hộp $ABCD.A'B'C'D'$. Mặt phẳng nào sau đây song song với $(AA'B'B)$?
+	\begin{center}
+		\begin{tikzpicture}[scale=0.8, line join=round, line cap=round]
+			\coordinate (A) at (0,0);
+			\coordinate (D) at (3,0);
+			\coordinate (B) at (1.1,1.0);
+			\coordinate (C) at ($(B)+(D)-(A)$);
+			\coordinate (A') at (0.4,2.6);
+			\coordinate (D') at ($(D)+(A')-(A)$);
+			\coordinate (B') at ($(B)+(A')-(A)$);
+			\coordinate (C') at ($(C)+(A')-(A)$);
+			\draw[dashed] (B) -- (A) (B) -- (C) (B) -- (B');
+			\draw (A) -- (D) -- (C) -- (C') -- (D') -- (A') -- (B') -- (C') (A) -- (A') (D) -- (D');
+			\foreach \p/\pos in {A/below left, D/below right, C/right, B/left, A'/left, B'/above, C'/above right, D'/below right}
+				\fill (\p) circle (1.2pt) node[\pos] {$\p$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{\True $(CC'D'D)$}
+	{$(BB'D'D)$}
+	{$(BB'C'C)$}
+	{$(AA'C'C)$}
+	\loigiai{
+		Trong hình hộp $ABCD.A'B'C'D'$, ta có $AB \parallel CD$ và $AA' \parallel DD'$, nên hai mặt đối diện $(AA'B'B)$ và $(CC'D'D)$ song song với nhau.
+	}
+\end{ex}
+
+% Câu 16
+\begin{ex}%[1D3H2-4][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	Một công ty xây dựng khảo sát khách hàng xem họ có nhu cầu mua nhà ở mức giá nào. Kết quả khảo sát được ghi lại ở bảng sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Mức giá (Triệu đồng/$\text{m}^2$) & $[10; 14)$ & $[14; 18)$ & $[18; 22)$ & $[22; 26)$ & $[26; 30)$ \\
+			\hline
+			Số khách hàng & $54$ & $78$ & $120$ & $45$ & $12$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Mốt của mẫu số liệu ghép nhóm trên gần bằng giá trị nào sau đây?
+	\choice
+	{$18,4$}
+	{$21,4$}
+	{\True $19,4$}
+	{$20,4$}
+	\loigiai{
+		Nhóm chứa mốt là nhóm có tần số lớn nhất: $[18; 22)$ với $n_m = 120$.\\
+		Ta có $u_m = 18$, $u_{m+1} - u_m = 4$, $n_{m-1} = 78$, $n_{m+1} = 45$.\\
+		Mốt của mẫu số liệu ghép nhóm là:
+		$$M_o = u_m + \dfrac{n_m - n_{m-1}}{(n_m - n_{m-1}) + (n_m - n_{m+1})} \cdot (u_{m+1} - u_m) = 18 + \dfrac{120 - 78}{(120 - 78) + (120 - 45)} \cdot 4 = 18 + \dfrac{168}{117} \approx 19,44.$$
+		Vậy mốt của mẫu số liệu ghép nhóm gần bằng $19,4$.
+	}
+\end{ex}
+
+% Câu 17
+\begin{ex}%[1D5N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	Giá trị của $\lim\limits_{x \to 2} (x^3 + 1)$ bằng:
+	\choice
+	{$1$}
+	{\True $9$}
+	{$+\infty$}
+	{$-\infty$}
+	\loigiai{
+		Ta có $\lim\limits_{x \to 2} (x^3 + 1) = 2^3 + 1 = 9$.
+	}
+\end{ex}
+
+% Câu 18
+\begin{ex}%[1H4H4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M, N$ lần lượt là trung điểm của $SA, SD$. Mặt phẳng $(OMN)$ song song với mặt phẳng nào sau đây?
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, line join=round, line cap=round]
+			\coordinate (A) at (0,0);
+			\coordinate (D) at (3.6,0);
+			\coordinate (B) at (-1.4,-1.3);
+			\coordinate (C) at ($(B)+(D)-(A)$);
+			\coordinate (O) at ($(A)!0.5!(C)$);
+			\coordinate (S) at (0,2.8);
+			\coordinate (M) at ($(S)!0.5!(A)$);
+			\coordinate (N) at ($(S)!0.5!(D)$);
+			\draw[dashed] (S) -- (A) -- (B) (A) -- (D) (A) -- (C) (B) -- (D) (M) -- (N) -- (O) -- (M);
+			\draw (S) -- (B) -- (C) -- (D) -- (S) -- (C);
+			\foreach \p/\pos in {S/above left, A/left, B/below left, C/below right, D/right, O/below, M/left, N/above right}
+				\fill (\p) circle (1.2pt) node[\pos] {$\p$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$(SCD)$}
+	{\True $(SBC)$}
+	{$(ABCD)$}
+	{$(SAB)$}
+	\loigiai{
+		Vì $ABCD$ là hình bình hành tâm $O$ nên $O$ là trung điểm của $AC$ và $BD$.\\
+		\begin{itemize}
+			\item Trong $\triangle SAC$, $O$ là trung điểm $AC$ và $M$ là trung điểm $SA$ nên $OM$ là đường trung bình $\Rightarrow OM \parallel SC \Rightarrow OM \parallel (SBC)$.
+			\item Trong $\triangle SBD$, $O$ là trung điểm $BD$ và $N$ là trung điểm $SD$ nên $ON$ là đường trung bình $\Rightarrow ON \parallel SB \Rightarrow ON \parallel (SBC)$.
+		\end{itemize}
+		Vì $OM, ON \subset (OMN)$ cắt nhau tại $O$ và cùng song song với $(SBC)$ nên $(OMN) \parallel (SBC)$.
+	}
+\end{ex}
+
+% Câu 19
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	Cho cấp số nhân $(u_n)$ có $u_1 = 2$, $u_2 = 8$. Công bội $q$ bằng
+	\choice
+	{$6$}
+	{$-4$}
+	{$\dfrac{1}{4}$}
+	{\True $4$}
+	\loigiai{
+		Công bội của cấp số nhân là $q = \dfrac{u_2}{u_1} = \dfrac{8}{2} = 4$.
+	}
+\end{ex}
+
+% Câu 20
+\begin{ex}%[1D3H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	Một công ty cung cấp nước sạch thống kê lượng nước các hộ gia đình trong một khu vực tiêu thụ trong một tháng ở bảng sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Lượng nước tiêu thụ ($\text{m}^3$) & $[3; 6)$ & $[6; 9)$ & $[9; 12)$ & $[12; 15)$ & $[15; 18)$ \\
+			\hline
+			Số gia đình & $24$ & $57$ & $42$ & $29$ & $8$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Trung bình của mẫu số liệu ghép nhóm trên là:
+	\choice
+	{\True $9,375$}
+	{$8,0625$}
+	{$11,79$}
+	{$8,95$}
+	\loigiai{
+		Cỡ mẫu là $n = 24 + 57 + 42 + 29 + 8 = 160$.\\
+		Giá trị đại diện của các nhóm lần lượt là $4,5;\; 7,5;\; 10,5;\; 13,5;\; 16,5$.\\
+		Số trung bình cộng của mẫu số liệu ghép nhóm trên là:
+		$$\overline{x} = \dfrac{24 \cdot 4,5 + 57 \cdot 7,5 + 42 \cdot 10,5 + 29 \cdot 13,5 + 8 \cdot 16,5}{160} = \dfrac{1500}{160} = 9,375.$$
+	}
+\end{ex}
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN II. Tự luận (6,0 điểm).}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-VanHanh-TPHCM-2526-P2]
+
+% Bài 1
+\begin{ex}%[1D5H1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	\textbf{(1,0 điểm)} Tính giới hạn của dãy số $\lim \dfrac{4n^2 - 3n + 1}{2n^2 + 5}$.
+	\loigiai{
+		Chia cả tử và mẫu cho $n^2$, ta có:
+		$$\lim \dfrac{4n^2 - 3n + 1}{2n^2 + 5} = \lim \dfrac{4 - \dfrac{3}{n} + \dfrac{1}{n^2}}{2 + \dfrac{5}{n^2}} = \dfrac{4 - 0 + 0}{2 + 0} = 2.$$
+	}
+\end{ex}
+
+% Bài 2
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	\textbf{(1,0 điểm)} Tính giới hạn của hàm số $\lim\limits_{x \to 2} \left(\dfrac{3x^2 - x - 10}{x^2 - 4}\right)$.
+	\loigiai{
+		Ta phân tích tử thức và mẫu thức thành nhân tử để khử dạng vô định $\dfrac{0}{0}$:
+		$$\lim_{x \to 2} \left(\dfrac{3x^2 - x - 10}{x^2 - 4}\right) = \lim_{x \to 2} \dfrac{(x - 2)(3x + 5)}{(x - 2)(x + 2)} = \lim_{x \to 2} \dfrac{3x + 5}{x + 2} = \dfrac{3 \cdot 2 + 5}{2 + 2} = \dfrac{11}{4}.$$
+	}
+\end{ex}
+
+% Bài 3
+\begin{ex}%[1D5H3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	\textbf{(1,0 điểm)} Cho hàm số $y = f(x) = \begin{cases} \dfrac{\sqrt{x + 15} - 4}{x^2 - 1} & \text{khi } x \ne 1 \\ \dfrac{1}{16} & \text{khi } x = 1. \end{cases}$\\
+	Xét tính liên tục của hàm số $y = f(x)$ tại điểm $x_0 = 1$.
+	\loigiai{
+		Hàm số xác định trên $D = [-15; +\infty)$ chứa điểm $x_0 = 1$.\\
+		Ta có $f(1) = \dfrac{1}{16}$.\\
+		Tính giới hạn của hàm số khi $x \to 1$:
+		\begin{align*}
+			\lim_{x \to 1} f(x) &= \lim_{x \to 1} \dfrac{\sqrt{x + 15} - 4}{x^2 - 1} \\
+			&= \lim_{x \to 1} \dfrac{(x + 15) - 16}{(x - 1)(x + 1)\left(\sqrt{x + 15} + 4\right)} \\
+			&= \lim_{x \to 1} \dfrac{1}{(x + 1)\left(\sqrt{x + 15} + 4\right)} \\
+			&= \dfrac{1}{(1 + 1)\left(\sqrt{16} + 4\right)} = \dfrac{1}{2 \cdot 8} = \dfrac{1}{16}.
+		\end{align*}
+		Vì $\lim\limits_{x \to 1} f(x) = f(1) = \dfrac{1}{16}$ nên hàm số $y = f(x)$ liên tục tại điểm $x_0 = 1$.
+	}
+\end{ex}
+
+% Bài 4
+\begin{ex}%[1H4V4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	\textbf{(2,0 điểm)} Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M$ là trung điểm của cạnh $SC$ và $N$ là trung điểm của cạnh $SD$.
+	\begin{enumerate}
+		\item[a)] Chứng minh rằng $MN \parallel (ABCD)$.
+		\item[b)] Chứng minh rằng mặt phẳng $(OMN)$ song song với mặt phẳng $(SAB)$.
+	\end{enumerate}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=0.85, line join=round, line cap=round]
+				\coordinate (A) at (0,0);
+				\coordinate (D) at (3.8,0);
+				\coordinate (B) at (-1.5,-1.4);
+				\coordinate (C) at ($(B)+(D)-(A)$);
+				\coordinate (O) at ($(A)!0.5!(C)$);
+				\coordinate (S) at (0.3,3.0);
+				\coordinate (M) at ($(S)!0.5!(C)$);
+				\coordinate (N) at ($(S)!0.5!(D)$);
+				\draw[dashed] (S) -- (A) -- (B) (A) -- (D) (A) -- (C) (B) -- (D) (O) -- (M) (O) -- (N);
+				\draw (S) -- (B) -- (C) -- (D) -- (S) -- (C) (M) -- (N);
+				\foreach \p/\pos in {S/above, A/above left, B/below left, C/below right, D/right, O/below, M/left, N/above right}
+					\fill (\p) circle (1.2pt) node[\pos] {$\p$};
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumerate}
+			\item[a)] Trong $\triangle SCD$, ta có $M$ là trung điểm của $SC$ và $N$ là trung điểm của $SD$ nên $MN$ là đường trung bình của $\triangle SCD$.\\
+			Suy ra $MN \parallel CD$.\\
+			Mà $CD \subset (ABCD)$ và $MN \not\subset (ABCD)$ nên $MN \parallel (ABCD)$.
+			\item[b)] Vì $ABCD$ là hình bình hành tâm $O$ nên $O$ là trung điểm của $AC$ và $BD$.
+			\begin{itemize}
+				\item Trong $\triangle SAC$, có $O$ là trung điểm của $AC$ và $M$ là trung điểm của $SC$ nên $OM$ là đường trung bình của $\triangle SAC \Rightarrow OM \parallel SA$.\\
+				Mà $SA \subset (SAB)$ và $OM \not\subset (SAB)$ nên $OM \parallel (SAB)$. \hfill (1)
+				\item Trong $\triangle SBD$, có $O$ là trung điểm của $BD$ và $N$ là trung điểm của $SD$ nên $ON$ là đường trung bình của $\triangle SBD \Rightarrow ON \parallel SB$.\\
+				Mà $SB \subset (SAB)$ và $ON \not\subset (SAB)$ nên $ON \parallel (SAB)$. \hfill (2)
+			\end{itemize}
+			Từ (1) và (2), do hai đường thẳng $OM, ON$ cắt nhau tại $O$ và cùng nằm trong mặt phẳng $(OMN)$ nên $(OMN) \parallel (SAB)$.
+		\end{enumerate}
+	}
+\end{ex}
+
+% Bài 5
+\begin{ex}%[1D2H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	\textbf{(1,0 điểm)} Một rạp hát có hàng ghế xếp theo hình quạt. Hàng thứ nhất có $20$ ghế, hàng thứ hai có $22$ ghế, hàng thứ ba có $24$ ghế, $\ldots$ cứ thế cho đến hàng cuối cùng.
+	\begin{enumerate}
+		\item[a)] Hỏi hàng ghế thứ $15$ có bao nhiêu ghế?
+		\item[b)] Biết rạp hát có tất cả $20$ hàng ghế. Tính tổng số ghế của rạp hát đó.
+	\end{enumerate}
+	\loigiai{
+		Gọi $u_n$ là số ghế ở hàng thứ $n$ ($n \in \mathbb{N}^*$).\\
+		Theo đề bài, dãy số $(u_n)$ là một cấp số cộng với số hạng đầu $u_1 = 20$ và công sai $d = 22 - 20 = 2$.
+		\begin{enumerate}
+			\item[a)] Số ghế ở hàng thứ $15$ là:
+			$$u_{15} = u_1 + 14d = 20 + 14 \cdot 2 = 48\text{ (ghế).}$$
+			\item[b)] Tổng số ghế của rạp hát gồm $20$ hàng ghế là:
+			$$S_{20} = \dfrac{20}{2}\big[2u_1 + (20 - 1)d\big] = 10 \cdot (2 \cdot 20 + 19 \cdot 2) = 10 \cdot 78 = 780\text{ (ghế).}$$
+		\end{enumerate}
+	}
+\end{ex}
+\Closesolutionfile{ans}

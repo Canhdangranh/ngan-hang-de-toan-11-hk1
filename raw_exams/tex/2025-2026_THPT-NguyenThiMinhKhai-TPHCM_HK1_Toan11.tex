@@ -1,0 +1,312 @@
+\begin{center}
+	\textbf{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-2025-2026_THPT-NguyenThiMinhKhai-TPHCM_HK1_Toan11-P1]
+
+\begin{ex}%[1D5N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thị Minh Khai (TP.HCM)]
+	Trong các khẳng định về giới hạn của dãy số sau, khẳng định nào là đúng?
+	\choice
+	{$\lim\limits_{n\to+\infty} 1^n = 0$}
+	{$\lim\limits_{n\to+\infty} \dfrac{1}{n} = 1$}
+	{$\lim\limits_{n\to+\infty} q^n = 0$, với $q > 1$}
+	{\True $\lim\limits_{n\to+\infty} q^n = 0$, với $|q| < 1$}
+	\loigiai{
+		Theo các giới hạn cơ bản của dãy số:
+		\begin{itemize}
+			\item $\lim\limits_{n\to+\infty} 1^n = \lim\limits_{n\to+\infty} 1 = 1$.
+			\item $\lim\limits_{n\to+\infty} \dfrac{1}{n} = 0$.
+			\item $\lim\limits_{n\to+\infty} q^n = +\infty$ với $q > 1$.
+			\item $\lim\limits_{n\to+\infty} q^n = 0$ với $|q| < 1$.
+		\end{itemize}
+		Vậy khẳng định đúng là $\lim\limits_{n\to+\infty} q^n = 0$, với $|q| < 1$.
+	}
+\end{ex}
+
+\begin{ex}%[1D1N1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thị Minh Khai (TP.HCM)]
+	Cho góc lượng giác $\alpha$ thoả $90^\circ < \alpha < 180^\circ$. Trong các khẳng định sau, khẳng định nào là đúng?
+	\choice
+	{\True $\tan\alpha < 0$}
+	{$\cos\alpha > 0$}
+	{$\sin\alpha < 0$}
+	{$\cot\alpha > 0$}
+	\loigiai{
+		Vì $90^\circ < \alpha < 180^\circ$ nên điểm biểu diễn góc lượng giác $\alpha$ trên đường tròn lượng giác thuộc góc phần tư thứ II. Do đó:
+		$$\sin\alpha > 0,\quad \cos\alpha < 0,\quad \tan\alpha < 0,\quad \cot\alpha < 0.$$
+		Vậy khẳng định đúng là $\tan\alpha < 0$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thị Minh Khai (TP.HCM)]
+	Cho cấp số nhân $(u_n)$ có $u_1 = 1$ và $q = 2$. Hỏi số $1024$ là số hạng thứ mấy?
+	\choice
+	{\True $11$}
+	{$9$}
+	{$10$}
+	{$8$}
+	\loigiai{
+		Số hạng tổng quát của cấp số nhân $(u_n)$ là $u_n = u_1 \cdot q^{n-1} = 1 \cdot 2^{n-1} = 2^{n-1}$.\\
+		Ta có $u_n = 1024 \Leftrightarrow 2^{n-1} = 2^{10} \Leftrightarrow n - 1 = 10 \Leftrightarrow n = 11$.\\
+		Vậy số $1024$ là số hạng thứ $11$ của cấp số nhân.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thị Minh Khai (TP.HCM)]
+	Hàm số nào sau đây \textbf{không} liên tục trên $\mathbb{R}$?
+	\choice
+	{$y = x^2 - 3x + 2$}
+	{\True $y = \dfrac{3x}{x+2}$}
+	{$y = \cos x$}
+	{$y = \dfrac{2x}{x^2+1}$}
+	\loigiai{
+		\begin{itemize}
+			\item Hàm đa thức $y = x^2 - 3x + 2$ và hàm lượng giác $y = \cos x$ liên tục trên $\mathbb{R}$.
+			\item Hàm phân thức hữu tỉ $y = \dfrac{2x}{x^2+1}$ có tập xác định là $\mathbb{R}$ (vì $x^2+1 > 0$ với mọi $x\in\mathbb{R}$) nên liên tục trên $\mathbb{R}$.
+			\item Hàm phân thức $y = \dfrac{3x}{x+2}$ có tập xác định $\mathcal{D} = \mathbb{R}\setminus\{-2\}$, không xác định tại $x = -2$ nên không liên tục trên $\mathbb{R}$.
+		\end{itemize}
+	}
+\end{ex}
+
+\begin{ex}%[1D5H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thị Minh Khai (TP.HCM)]
+	Tìm tham số $m$ để hàm số $f(x) = \begin{cases} \dfrac{x^2-4}{x+2} & \text{khi } x \ne -2 \\ m & \text{khi } x = -2 \end{cases}$ liên tục tại $x_0 = -2$.
+	\choice
+	{$m = 4$}
+	{$m = 0$}
+	{$m = 2$}
+	{\True $m = -4$}
+	\loigiai{
+		Ta có $f(-2) = m$ và
+		$$\lim\limits_{x\to -2} f(x) = \lim\limits_{x\to -2} \dfrac{x^2-4}{x+2} = \lim\limits_{x\to -2} \dfrac{(x-2)(x+2)}{x+2} = \lim\limits_{x\to -2} (x-2) = -4.$$
+		Để hàm số $f(x)$ liên tục tại $x_0 = -2$ thì $\lim\limits_{x\to -2} f(x) = f(-2) \Leftrightarrow m = -4$.
+	}
+\end{ex}
+
+\begin{ex}%[1D1N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thị Minh Khai (TP.HCM)]
+	Biểu thức $(\sin x\cos y - \cos x\sin y)$ bằng
+	\choice
+	{$\sin(y-x)$}
+	{$\cos(x-y)$}
+	{\True $\sin(x-y)$}
+	{$\cos(x+y)$}
+	\loigiai{
+		Theo công thức cộng lượng giác, ta có $\sin(x-y) = \sin x\cos y - \cos x\sin y$.
+	}
+\end{ex}
+
+\begin{ex}%[1D3H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thị Minh Khai (TP.HCM)]
+	Thời gian (đơn vị: giờ) tập thể dục thể thao của học sinh lớp 11T trong một tuần được cho ở bảng sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			\textbf{Thời gian (giờ)} & $[0;2)$ & $[2;4)$ & $[4;6)$ & $[6;8)$ & $[8;10)$ \\
+			\hline
+			\textbf{Số học sinh} & $4$ & $6$ & $8$ & $5$ & $2$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Nhóm chứa tứ phân vị thứ nhất của mẫu số liệu ghép nhóm trên là
+	\choice
+	{$[0;2)$}
+	{\True $[2;4)$}
+	{$[6;8)$}
+	{$[4;6)$}
+	\loigiai{
+		Cỡ mẫu của bảng số liệu là $n = 4 + 6 + 8 + 5 + 2 = 25$.\\
+		Ta có $\dfrac{n}{4} = \dfrac{25}{4} = 6,25$.\\
+		Tần số tích luỹ của nhóm $[0;2)$ là $4 < 6,25$.\\
+		Tần số tích luỹ của nhóm $[2;4)$ là $4 + 6 = 10 > 6,25$.\\
+		Vậy nhóm chứa tứ phân vị thứ nhất $Q_1$ là $[2;4)$.
+	}
+\end{ex}
+
+\begin{ex}%[1D1N4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thị Minh Khai (TP.HCM)]
+	Phương trình $\sin\left(x - \dfrac{\pi}{3}\right) = 0$ có các nghiệm là
+	\choice
+	{$x = \dfrac{\pi}{3} + k2\pi, k\in\mathbb{Z}$}
+	{$x = \dfrac{5\pi}{6} + k\pi, k\in\mathbb{Z}$}
+	{\True $x = \dfrac{\pi}{3} + k\pi, k\in\mathbb{Z}$}
+	{$x = k\pi, k\in\mathbb{Z}$}
+	\loigiai{
+		Ta có $\sin\left(x - \dfrac{\pi}{3}\right) = 0 \Leftrightarrow x - \dfrac{\pi}{3} = k\pi \Leftrightarrow x = \dfrac{\pi}{3} + k\pi$ ($k\in\mathbb{Z}$).
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN II. Câu trắc nghiệm đúng sai.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-2025-2026_THPT-NguyenThiMinhKhai-TPHCM_HK1_Toan11-P2]
+
+\begin{ex}%[1D2V2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thị Minh Khai (TP.HCM)]
+	Do nhu cầu đi lại của gia đình, anh An quyết định thực hiện tích góp tiền để mua một chiếc ôtô điện Vinfast trị giá $1,259$ tỉ đồng. Anh An tích góp thành hai đợt như sau:
+	\begin{itemize}
+		\item \textbf{Đợt thứ nhất:} Biết rằng tháng thứ nhất anh An có một số tiền là $a$ triệu đồng, sau đó anh An tích góp theo nguyên tắc tháng sau tích góp nhiều hơn tháng ngay trước đó một số tiền là $2$ triệu đồng và cứ như thế đến tháng thứ $10$ thì số tiền anh An phải tích góp là $21$ triệu đồng. Hết đợt thứ nhất anh An tích góp được một số tiền là $624$ triệu đồng.
+		\item \textbf{Đợt thứ hai:} Do muốn rút ngắn thời gian mua xe thì số tiền còn lại anh An tiếp tục tích góp với tháng thứ nhất là $5$ triệu đồng và mỗi tháng tiếp theo số tiền tích góp gấp đôi tháng ngay trước nó.
+	\end{itemize}
+	\choiceTF
+	{Đợt thứ hai anh An tích góp tiền theo dãy số là một cấp số nhân có công bội $q = 2$ triệu đồng và số hạng đầu $v_1 = 5$ triệu đồng}
+	{\True Đợt thứ nhất anh An tích góp tiền theo dãy số là một cấp số cộng có công sai $d = 2$ triệu đồng và số hạng đầu $u_1 = 3$ triệu đồng}
+	{Anh An tích góp tiền hết đợt thứ nhất trong $25$ tháng}
+	{\True Để đủ tiền mua ôtô thì anh An tích góp ít nhất $31$ tháng}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Sai.} Ở đợt thứ hai, số tiền anh An tích góp mỗi tháng lập thành một cấp số nhân có số hạng đầu $v_1 = 5$ triệu đồng và công bội $q = 2$ (công bội là một tỉ số không có đơn vị ``triệu đồng'').
+			\itemch \textbf{Đúng.} Ở đợt thứ nhất, số tiền tích góp mỗi tháng lập thành một cấp số cộng $(u_n)$ có công sai $d = 2$ triệu đồng và $u_{10} = 21$ triệu đồng. Ta có:
+			$$u_{10} = u_1 + 9d \Leftrightarrow 21 = u_1 + 9 \cdot 2 \Leftrightarrow u_1 = 3 \text{ (triệu đồng)}.$$
+			\itemch \textbf{Sai.} Giả sử đợt thứ nhất kéo dài $n$ tháng ($n \in \mathbb{N}^*$). Tổng số tiền tích góp đợt thứ nhất là:
+			$$S_n = \dfrac{n\left[2u_1 + (n-1)d\right]}{2} = \dfrac{n\left[6 + 2(n-1)\right]}{2} = n(n+2).$$
+			Theo đề bài, $n(n+2) = 624 \Leftrightarrow n^2 + 2n - 624 = 0 \Leftrightarrow \left[\begin{array}{l} n = 24 \text{ (nhận)}\\ n = -26 \text{ (loại).} \end{array}\right.$\\
+			Vậy anh An tích góp tiền hết đợt thứ nhất trong $24$ tháng.
+			\itemch \textbf{Đúng.} Giá chiếc ôtô là $1,259$ tỉ đồng $= 1259$ triệu đồng. Số tiền còn lại cần tích góp ở đợt thứ hai là $1259 - 624 = 635$ triệu đồng.\\
+			Gọi $m$ là số tháng tích góp ở đợt thứ hai ($m \in \mathbb{N}^*$). Tổng số tiền tích góp ở đợt thứ hai là:
+			$$T_m = v_1 \cdot \dfrac{q^m - 1}{q - 1} = 5(2^m - 1).$$
+			Để đủ tiền mua ôtô thì $T_m \ge 635 \Leftrightarrow 5(2^m - 1) \ge 635 \Leftrightarrow 2^m - 1 \ge 127 \Leftrightarrow 2^m \ge 128 = 2^7 \Leftrightarrow m \ge 7$.\\
+			Vậy tổng số tháng ít nhất anh An cần tích góp là $24 + 7 = 31$ tháng.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[1D3H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thị Minh Khai (TP.HCM)]
+	Phỏng vấn $100$ học sinh khối 12 về thời gian (đơn vị: giờ) sử dụng mạng xã hội trong một ngày. Kết quả phỏng vấn được cho ở bảng sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|c|c|c|}
+			\hline
+			\textbf{Thời gian sử dụng (giờ)} & $[0;1)$ & $[1;2)$ & $[2;3)$ & $[3;4)$ & $[4;5)$ & $[5;6)$ & $[6;7)$ & $[7;8)$ \\
+			\hline
+			\textbf{Số học sinh} & $3$ & $9$ & $18$ & $36$ & $21$ & $6$ & $4$ & $3$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	\choiceTF
+	{Ước lượng thời gian trung bình học sinh sử dụng mạng xã hội trong một ngày là $3,36$ giờ}
+	{Có $36$ học sinh sử dụng mạng xã hội ít hơn $4$ giờ một ngày}
+	{\True Ước lượng thời gian học sinh sử dụng mạng xã hội nhiều nhất trong một ngày là $3,55$ giờ (\textit{kết quả làm tròn đến hàng phần trăm})}
+	{\True Ước lượng có khoảng $75\%$ học sinh khối 12 sử dụng mạng xã hội trong một ngày không quá $4,43$ giờ (\textit{kết quả làm tròn đến hàng phần trăm})}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Sai.} Giá trị đại diện của các nhóm lần lượt là $0,5;\ 1,5;\ 2,5;\ 3,5;\ 4,5;\ 5,5;\ 6,5;\ 7,5$.\\
+			Thời gian trung bình học sinh sử dụng mạng xã hội trong một ngày là:
+			$$\overline{x} = \dfrac{3\cdot 0,5 + 9\cdot 1,5 + 18\cdot 2,5 + 36\cdot 3,5 + 21\cdot 4,5 + 6\cdot 5,5 + 4\cdot 6,5 + 3\cdot 7,5}{100} = \dfrac{362}{100} = 3,62 \text{ (giờ)}.$$
+			\itemch \textbf{Sai.} Số học sinh sử dụng mạng xã hội ít hơn $4$ giờ một ngày là tổng số học sinh của $4$ nhóm đầu tiên:
+			$$3 + 9 + 18 + 36 = 66 \text{ (học sinh)}.$$
+			\itemch \textbf{Đúng.} Nhóm chứa mốt là $[3;4)$ (có tần số lớn nhất $n_m = 36$). Ta có $u_m = 3$, $h = 1$, $n_{m-1} = 18$, $n_{m+1} = 21$.\\
+			Mốt của mẫu số liệu ghép nhóm là:
+			$$M_o = u_m + \dfrac{n_m - n_{m-1}}{(n_m - n_{m-1}) + (n_m - n_{m+1})} \cdot h = 3 + \dfrac{36 - 18}{(36 - 18) + (36 - 21)} \cdot 1 = 3 + \dfrac{18}{33} = \dfrac{39}{11} \approx 3,55 \text{ (giờ)}.$$
+			\itemch \textbf{Đúng.} Thời gian mà khoảng $75\%$ học sinh sử dụng không vượt quá chính là tứ phân vị thứ ba $Q_3$.\\
+			Ta có $\dfrac{3n}{4} = \dfrac{3\cdot 100}{4} = 75$.\\
+			Tần số tích luỹ đến nhóm $[3;4)$ là $3 + 9 + 18 + 36 = 66 < 75$; đến nhóm $[4;5)$ là $66 + 21 = 87 \ge 75$.\\
+			Do đó nhóm chứa $Q_3$ là $[4;5)$ với $u_m = 4$, $C = 66$, $n_m = 21$, $h = 1$. Ta có:
+			$$Q_3 = u_m + \dfrac{\dfrac{3n}{4} - C}{n_m} \cdot h = 4 + \dfrac{75 - 66}{21} \cdot 1 = 4 + \dfrac{9}{21} = \dfrac{31}{7} \approx 4,43 \text{ (giờ)}.$$
+		\end{itemchoice}
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN III. Tự luận.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-2025-2026_THPT-NguyenThiMinhKhai-TPHCM_HK1_Toan11-P3]
+
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thị Minh Khai (TP.HCM)]
+	Tính các giới hạn sau:
+	\begin{enumerate}[label=\textbf{\alph*)}]
+		\item $\lim\limits_{x\to 1} \dfrac{3 - \sqrt{8x+1}}{x-1}$.
+		\item $\lim\limits_{x\to (-3)^-} \dfrac{x^3 + 27}{|x^2 + 5x + 6|}$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}[label=\textbf{\alph*)}]
+			\item Nhân liên hợp ở tử số, ta có:
+			$$\lim\limits_{x\to 1} \dfrac{3 - \sqrt{8x+1}}{x-1} = \lim\limits_{x\to 1} \dfrac{9 - (8x+1)}{(x-1)\left(3 + \sqrt{8x+1}\right)} = \lim\limits_{x\to 1} \dfrac{-8(x-1)}{(x-1)\left(3 + \sqrt{8x+1}\right)} = \lim\limits_{x\to 1} \dfrac{-8}{3 + \sqrt{8x+1}} = \dfrac{-8}{3+3} = -\dfrac{4}{3}.$$
+			\item Khi $x \to (-3)^-$ thì $x < -3$, suy ra $x + 3 < 0$ nên $|x+3| = -(x+3)$. Ta có:
+			\begin{align*}
+				\lim\limits_{x\to (-3)^-} \dfrac{x^3 + 27}{|x^2 + 5x + 6|}
+				&= \lim\limits_{x\to (-3)^-} \dfrac{(x+3)(x^2 - 3x + 9)}{|(x+2)(x+3)|} \\
+				&= \lim\limits_{x\to (-3)^-} \dfrac{(x+3)(x^2 - 3x + 9)}{-|x+2|(x+3)} \\
+				&= \lim\limits_{x\to (-3)^-} \dfrac{x^2 - 3x + 9}{-|x+2|} = \dfrac{(-3)^2 - 3(-3) + 9}{-|-3+2|} = \dfrac{27}{-1} = -27.
+			\end{align*}
+		\end{enumerate}
+	}
+\end{ex}
+
+\begin{ex}%[1H4V3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thị Minh Khai (TP.HCM)]
+	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang với $AB \parallel CD$ và $AB = 2DC$. Gọi $M$ là điểm thuộc cạnh $AB$ sao cho $AM = 2MB$.
+	\begin{enumerate}[label=\textbf{\alph*)}]
+		\item Tìm giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$.
+		\item Gọi $O$ là giao điểm của $AC$ và $BD$. Chứng minh $OM \parallel (SBC)$.
+		\item Gọi $G$ là trọng tâm tam giác $SAC$. Gọi $K$ là giao điểm của đường thẳng $MG$ với mặt phẳng $(SBD)$. Chứng minh diện tích của tam giác $OMG$ bằng diện tích của tam giác $OKG$.
+	\end{enumerate}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=1, line join=round, line cap=round, >=stealth]
+				\coordinate (A) at (0,0);
+				\coordinate (B) at (6,0);
+				\coordinate (D) at (1.5,-2.4);
+				\coordinate (C) at (4.5,-2.4);
+				\coordinate (S) at (1.2,4.2);
+				\coordinate (O) at (3,-1.6);
+				\coordinate (M) at (4,0);
+				\coordinate (N) at (2.85,0.9);
+				\coordinate (G) at (1.9,0.6);
+				\coordinate (F) at (0.8,2.8);
+				\coordinate (K) at (-0.2,1.2);
+				\coordinate (d1) at (-0.8,4.2);
+				\coordinate (d2) at (4.0,4.2);
+
+				% Line d
+				\draw (d1) -- (d2);
+				\node[above] at (-0.4,4.2) {$d$};
+
+				% Dashed lines (hidden)
+				\draw[dashed] (A) -- (B) (S) -- (A) (A) -- (C) (B) -- (D);
+				\draw[dashed] (O) -- (M) (A) -- (N) (F) -- (O) (F) -- (M) (G) -- (M);
+
+				% Solid lines (visible)
+				\draw (S) -- (D) -- (C) -- (B) -- (S) (S) -- (C) (A) -- (D);
+				\draw (K) -- (F) (K) -- (G) (K) -- (O);
+
+				% Points and labels
+				\foreach \p/\pos in {S/above, A/left, B/right, C/below right, D/below left, O/below, M/above right, N/right, G/above, F/left, K/left}{
+					\fill (\p) circle (1.3pt);
+					\node[\pos] at (\p) {$\p$};
+				}
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumerate}[label=\textbf{\alph*)}]
+			\item Xét hai mặt phẳng $(SAB)$ và $(SCD)$ có:
+			\begin{itemize}
+				\item $S \in (SAB) \cap (SCD)$;
+				\item $AB \subset (SAB)$, $CD \subset (SCD)$ và $AB \parallel CD$.
+			\end{itemize}
+			Suy ra giao tuyến của $(SAB)$ và $(SCD)$ là đường thẳng $d$ đi qua $S$ và $d \parallel AB \parallel CD$.
+			\item Trong hình thang $ABCD$ có $AB \parallel CD$ và $O = AC \cap BD$, theo định lí Thales ta có:
+			$$\dfrac{AO}{OC} = \dfrac{AB}{DC} = 2.$$
+			Mặt khác, theo giả thiết $AM = 2MB$ nên $\dfrac{AM}{MB} = 2$.\\
+			Suy ra $\dfrac{AO}{OC} = \dfrac{AM}{MB}$. Theo định lí Thales đảo trong tam giác $ABC$, ta có $OM \parallel BC$.\\
+			Vì $BC \subset (SBC)$ và $OM \not\subset (SBC)$ nên $OM \parallel (SBC)$.
+			\item Gọi $N$ là trung điểm của $SC$ và $F$ là giao điểm của $OG$ với $SA$ (trong mặt phẳng $(SAC)$).\\
+			Vì $G$ là trọng tâm tam giác $SAC$ nên $G \in AN$ và $\dfrac{AG}{GN} = 2$.\\
+			Lại có $\dfrac{AO}{OC} = 2$ nên $\dfrac{AG}{GN} = \dfrac{AO}{OC} = 2$. Theo định lí Thales đảo trong tam giác $ANC$, ta suy ra $OG \parallel SC$, hay $OF \parallel SC$.\\
+			Trong tam giác $SAC$ có $OF \parallel SC$, áp dụng định lí Thales ta được:
+			$$\dfrac{AF}{FS} = \dfrac{AO}{OC} = 2.$$
+			Kết hợp với $\dfrac{AM}{MB} = 2$, suy ra $\dfrac{AF}{FS} = \dfrac{AM}{MB}$, do đó $MF \parallel SB$ (theo định lí Thales đảo trong tam giác $SAB$).\\
+			Xét hai mặt phẳng $(SBD)$ và $(OMG)$ có:
+			\begin{itemize}
+				\item $O \in BD \subset (SBD)$ và $O \in (OMG)$, suy ra $O \in (SBD) \cap (OMG)$;
+				\item $K = MG \cap (SBD)$ nên $K \in (SBD) \cap (OMG)$.
+			\end{itemize}
+			Suy ra $(SBD) \cap (OMG) = OK$.\\
+			Mặt khác, $F \in OG \subset (OMG)$ nên $MF \subset (OMG)$, còn $SB \subset (SBD)$ và $MF \parallel SB$. Do đó giao tuyến $OK$ phải song song với $SB$ và $MF$:
+			$$OK \parallel SB \parallel MF.$$
+			Trong mặt phẳng $(OMG)$, vì $OK \parallel MF$ và $K \in MG$, áp dụng định lí Thales ta có:
+			$$\dfrac{MG}{GK} = \dfrac{FG}{GO}.$$
+			Mà trong tam giác $SAC$, đường thẳng $OF \parallel SC$ cắt trung tuyến $AN$ tại $G$ và $N$ là trung điểm của $SC$ nên:
+			$$\dfrac{FG}{GO} = \dfrac{SN}{NC} = 1.$$
+			Suy ra $\dfrac{MG}{GK} = 1$.\\
+			Vì hai tam giác $OMG$ và $OKG$ có chung đường cao hạ từ $O$ đến đường thẳng $MK$ nên:
+			$$\dfrac{S_{OMG}}{S_{OKG}} = \dfrac{MG}{GK} = 1 \Rightarrow S_{OMG} = S_{OKG} \quad (\text{đpcm}).$$
+		\end{enumerate}
+	}
+\end{ex}
+
+\Closesolutionfile{ans}

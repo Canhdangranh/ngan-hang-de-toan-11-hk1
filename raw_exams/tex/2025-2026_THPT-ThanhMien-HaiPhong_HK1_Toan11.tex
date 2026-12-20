@@ -1,0 +1,509 @@
+\begin{center}
+	\textbf{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn}
+\end{center}
+\Opensolutionfile{ans}[ans/2025-2026_THPT-ThanhMien-HaiPhong_HK1_Toan11_P1]
+
+% Câu 1
+\begin{ex}%[1D1N4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Thanh Miện (Hải Phòng)]
+	Phương trình $\sin x = 0$ có họ các nghiệm là:
+	\choice
+	{$x = \dfrac{\pi}{2} + k\pi\ (k \in \mathbb{Z})$}
+	{$x = k2\pi\ (k \in \mathbb{Z})$}
+	{$x = \dfrac{\pi}{4} + k2\pi\ (k \in \mathbb{Z})$}
+	{\True $x = k\pi\ (k \in \mathbb{Z})$}
+	\loigiai{
+		Phương trình $\sin x = 0$ có họ các nghiệm là $x = k\pi\ (k \in \mathbb{Z})$.
+	}
+\end{ex}
+
+% Câu 2
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Thanh Miện (Hải Phòng)]
+	Cho cấp số nhân $(u_n)$: $u_1 = -3$ và công bội $q = \dfrac{2}{3}$. Số hạng thứ $5$ của $(u_n)$ là:
+	\choice
+	{$u_5 = -\dfrac{27}{16}$}
+	{$u_5 = \dfrac{16}{27}$}
+	{$u_5 = \dfrac{27}{16}$}
+	{\True $u_5 = -\dfrac{16}{27}$}
+	\loigiai{
+		Ta có $u_5 = u_1 \cdot q^4 = -3 \cdot \left(\dfrac{2}{3}\right)^4 = -3 \cdot \dfrac{16}{81} = -\dfrac{16}{27}$.
+	}
+\end{ex}
+
+% Câu 3
+\begin{ex}%[1H4H5-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Thanh Miện (Hải Phòng)]
+	\immini{
+		Cho hình lăng trụ $ABC.A'B'C'$, gọi $I, I'$ lần lượt là trung điểm của $AB, A'B'$. Qua phép chiếu song song theo phương $AI'$ lên mặt phẳng $(A'B'C')$, điểm $I$ biến thành điểm nào sau đây?
+		\choice
+		{$I'$}
+		{$C'$}
+		{$A'$}
+		{\True $B'$}
+	}{
+		\begin{tikzpicture}[scale=0.8, line join=round, line cap=round]
+			\coordinate (A') at (0,0);
+			\coordinate (B') at (3.2,0);
+			\coordinate (C') at (1.1,-0.9);
+			\coordinate (A) at (0,2.7);
+			\coordinate (B) at (3.2,2.7);
+			\coordinate (C) at (1.1,1.8);
+			\coordinate (I) at (1.6,2.7);
+			\coordinate (I') at (1.6,0);
+			\draw (A)--(B)--(C)--cycle;
+			\draw (A)--(A')--(C')--(B')--(B) (C)--(C');
+			\draw[dashed] (A')--(B') (A)--(I');
+			\foreach \p/\pos in {A/above left, B/above right, C/below right, A'/left, B'/right, C'/below, I/above, I'/below}
+				\fill (\p) circle (1.2pt) node[\pos] {$\p$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Vì $ABC.A'B'C'$ là hình lăng trụ nên $AB \parallel A'B'$ và $AB = A'B'$.\\
+		Do $I, I'$ lần lượt là trung điểm của $AB, A'B'$ nên $AI \parallel I'B'$ và $AI = I'B' = \dfrac{1}{2}AB$.\\
+		Suy ra tứ giác $AIB'I'$ là hình bình hành, do đó $IB' \parallel AI'$.\\
+		Mà $B' \in (A'B'C')$ nên qua phép chiếu song song theo phương $AI'$ lên mặt phẳng $(A'B'C')$, điểm $I$ biến thành điểm $B'$.
+	}
+\end{ex}
+
+% Câu 4
+\begin{ex}%[1D5N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Thanh Miện (Hải Phòng)]
+	Nếu $\lim\limits_{x\to 3} f(x) = 2$ thì $\lim\limits_{x\to 3} \left[4x - 3f(x)\right]$ bằng:
+	\choice
+	{$3$}
+	{$-1$}
+	{\True $6$}
+	{$2$}
+	\loigiai{
+		Ta có $\lim\limits_{x\to 3} \left[4x - 3f(x)\right] = 4\cdot 3 - 3\cdot \lim\limits_{x\to 3} f(x) = 12 - 3\cdot 2 = 6$.
+	}
+\end{ex}
+
+% Câu 5
+\begin{ex}%[1H4N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Thanh Miện (Hải Phòng)]
+	Trong các mệnh đề sau, mệnh đề nào đúng?
+	\choice
+	{\True Hai đường thẳng chéo nhau thì không có điểm chung}
+	{Hai đường thẳng không có điểm chung thì chéo nhau}
+	{Hai đường thẳng lần lượt nằm trên hai mặt phẳng phân biệt thì chéo nhau}
+	{Hai đường thẳng phân biệt không song song thì chéo nhau}
+	\loigiai{
+		Hai đường thẳng chéo nhau là hai đường thẳng không đồng phẳng, do đó chúng không có điểm chung.\\
+		Các phương án còn lại sai vì: hai đường thẳng không có điểm chung có thể song song; hai đường thẳng nằm trên hai mặt phẳng phân biệt có thể cắt nhau hoặc song song; hai đường thẳng phân biệt không song song có thể cắt nhau.
+	}
+\end{ex}
+
+% Câu 6
+\begin{ex}%[1H4H4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Thanh Miện (Hải Phòng)]
+	\immini{
+		Cho hình chóp $S.ABCD$ có đáy là hình bình hành tâm $O$, gọi $M, N$ lần lượt là trung điểm $SA, SD$. Mặt phẳng $(MNO)$ song song với mặt phẳng nào sau đây?
+		\choice
+		{\True $(SBC)$}
+		{$(SCD)$}
+		{$(SAB)$}
+		{$(SAD)$}
+	}{
+		\begin{tikzpicture}[scale=0.8, line join=round, line cap=round]
+			\coordinate (A) at (1.5,1);
+			\coordinate (B) at (4.3,1);
+			\coordinate (D) at (0,0);
+			\coordinate (C) at (2.8,0);
+			\coordinate (O) at (2.15,0.5);
+			\coordinate (S) at (1.6,3.3);
+			\coordinate (M) at (1.55,2.15);
+			\coordinate (N) at (0.8,1.65);
+			\draw (S)--(D)--(C)--(B)--(S)--(C);
+			\draw[dashed] (S)--(A)--(B) (A)--(D) (A)--(C) (B)--(D) (M)--(N)--(O)--cycle;
+			\foreach \p/\pos in {S/above, A/above left, B/right, C/below right, D/below left, O/below, M/right, N/above left}
+				\fill (\p) circle (1.2pt) node[\pos] {$\p$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Vì $M, O$ lần lượt là trung điểm của $SA, AC$ nên $MO$ là đường trung bình của $\triangle SAC$, suy ra $MO \parallel SC$. Mà $SC \subset (SBC)$ nên $MO \parallel (SBC)$.\\
+		Tương tự, $N, O$ lần lượt là trung điểm của $SD, BD$ nên $NO$ là đường trung bình của $\triangle SBD$, suy ra $NO \parallel SB$. Mà $SB \subset (SBC)$ nên $NO \parallel (SBC)$.\\
+		Trong mặt phẳng $(MNO)$ có hai đường thẳng cắt nhau $MO, NO$ cùng song song với $(SBC)$, suy ra $(MNO) \parallel (SBC)$.
+	}
+\end{ex}
+
+% Câu 7
+\begin{ex}%[1D5N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Thanh Miện (Hải Phòng)]
+	Hàm số $f(x)$ có đồ thị như hình bên dưới. Hàm số $f(x)$ \textbf{không} liên tục tại điểm nào dưới đây?
+	\begin{center}
+		\begin{tikzpicture}[scale=0.65, >=stealth]
+			\draw[->] (-2.5,0) -- (4.8,0) node[below] {$x$};
+			\draw[->] (0,-1.6) -- (0,4.2) node[left] {$y$};
+			\draw[thick, domain=-1.85:2, samples=60] plot (\x, {0.75*(\x*\x - 1)});
+			\draw[thick] (2,1.5) -- (4.2,1.5);
+			\draw[dashed] (0,2.25) -- (2,2.25) -- (2,0);
+			\node[below left] at (0,0) {$O$};
+			\node[below] at (-1,0) {$-1$};
+			\node[below] at (2,0) {$2$};
+			\node[above right] at (0,2.25) {$3$};
+			\fill (-1,0) circle (1.5pt) (2,0) circle (1.5pt) (0,2.25) circle (1.5pt);
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$x = 3$}
+	{\True $x = 2$}
+	{$x = -1$}
+	{$x = 0$}
+	\loigiai{
+		Quan sát đồ thị hàm số, ta thấy tại $x = 2$ đồ thị bị đứt gãy (giới hạn trái và giới hạn phải tại $x = 2$ không bằng nhau). Do đó hàm số $f(x)$ không liên tục tại $x = 2$.
+	}
+\end{ex}
+
+% Câu 8
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Thanh Miện (Hải Phòng)]
+	Công thức số hạng tổng quát $u_n$ của cấp số cộng có số hạng đầu $u_1$ và công sai $d$ là:
+	\choice
+	{$u_n = d + n\cdot u_1$ với $n \ge 2$}
+	{$u_n = d + (n-1)u_1$ với $n \ge 2$}
+	{\True $u_n = u_1 + (n-1)d$ với $n \ge 2$}
+	{$u_n = u_1 + n\cdot d$ với $n \ge 2$}
+	\loigiai{
+		Số hạng tổng quát của cấp số cộng có số hạng đầu $u_1$ và công sai $d$ là $u_n = u_1 + (n-1)d$ với $n \ge 2$.
+	}
+\end{ex}
+
+% Câu 9
+\begin{ex}%[1D1N1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Thanh Miện (Hải Phòng)]
+	Giá trị của $\tan\dfrac{\pi}{6}$ là:
+	\choice
+	{\True $\dfrac{\sqrt{3}}{3}$}
+	{$\sqrt{3}$}
+	{$-\sqrt{3}$}
+	{$-\dfrac{\sqrt{3}}{3}$}
+	\loigiai{
+		Ta có $\tan\dfrac{\pi}{6} = \dfrac{\sqrt{3}}{3}$.
+	}
+\end{ex}
+
+% Câu 10
+\begin{ex}%[1H4N4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Thanh Miện (Hải Phòng)]
+	Tính chất nào \textbf{không đúng} về hình lăng trụ:
+	\choice
+	{Mặt bên là các hình bình hành}
+	{Các cạnh bên song song và bằng nhau}
+	{Đáy là hai đa giác bằng nhau}
+	{\True Các cạnh bên đồng quy tại một điểm}
+	\loigiai{
+		Trong hình lăng trụ, các cạnh bên đôi một song song và bằng nhau nên không thể đồng quy tại một điểm.
+	}
+\end{ex}
+
+% Câu 11
+\begin{ex}%[1H4N3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Thanh Miện (Hải Phòng)]
+	Cho hai mặt phẳng $(\alpha), (\beta)$ cắt nhau và cùng song song với đường thẳng $d$. Khẳng định nào sau đây là đúng?
+	\choice
+	{Giao tuyến của $(\alpha), (\beta)$ cắt $d$}
+	{Giao tuyến của $(\alpha), (\beta)$ trùng với $d$}
+	{Giao tuyến của $(\alpha), (\beta)$ song song hoặc trùng với $d$}
+	{\True Giao tuyến của $(\alpha), (\beta)$ song song với $d$}
+	\loigiai{
+		Theo định lí về giao tuyến của hai mặt phẳng cùng song song với một đường thẳng: Nếu hai mặt phẳng phân biệt cắt nhau và cùng song song với một đường thẳng $d$ thì giao tuyến của chúng song song với $d$.
+	}
+\end{ex}
+
+% Câu 12
+\begin{ex}%[1H4N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Thanh Miện (Hải Phòng)]
+	Hình vẽ nào sau đây không phải là hình biểu diễn của hình chóp tứ giác $S.ABCD$?
+	\choice
+	{\begin{tikzpicture}[scale=0.55, baseline=(current bounding box.center)]
+		\coordinate (A) at (0,1.8);
+		\coordinate (D) at (3.2,1.8);
+		\coordinate (B) at (0.6,0.5);
+		\coordinate (C) at (1.9,0);
+		\coordinate (S) at (1.3,1.2);
+		\draw (A)--(B)--(C)--(D)--cycle;
+		\draw (S)--(A) (S)--(B) (S)--(C) (S)--(D);
+		\node[left] at (A) {$A$};
+		\node[right] at (D) {$D$};
+		\node[below left] at (B) {$B$};
+		\node[below] at (C) {$C$};
+		\node[above] at (S) {$S$};
+	\end{tikzpicture}}
+	{\begin{tikzpicture}[scale=0.55, baseline=(current bounding box.center)]
+		\coordinate (A) at (0,1.8);
+		\coordinate (D) at (3.2,1.8);
+		\coordinate (B) at (0.6,0.5);
+		\coordinate (C) at (1.9,0);
+		\coordinate (S) at (1.3,1.2);
+		\draw (A)--(B)--(C)--(D)--cycle;
+		\draw[dashed] (S)--(A) (S)--(B) (S)--(C) (S)--(D);
+		\node[left] at (A) {$A$};
+		\node[right] at (D) {$D$};
+		\node[below left] at (B) {$B$};
+		\node[below] at (C) {$C$};
+		\node[above] at (S) {$S$};
+	\end{tikzpicture}}
+	{\True \begin{tikzpicture}[scale=0.55, baseline=(current bounding box.center)]
+		\coordinate (A) at (0,1);
+		\coordinate (D) at (2.8,1);
+		\coordinate (C) at (1.7,1);
+		\coordinate (B) at (0.6,0);
+		\coordinate (S) at (0.6,2.8);
+		\draw (S)--(A)--(B)--(D)--(S) (S)--(B);
+		\draw[dashed] (A)--(D) (B)--(C) (S)--(C);
+		\node[left] at (A) {$A$};
+		\node[right] at (D) {$D$};
+		\node[below] at (B) {$B$};
+		\node[below] at (C) {$C$};
+		\node[above] at (S) {$S$};
+	\end{tikzpicture}}
+	{\begin{tikzpicture}[scale=0.55, baseline=(current bounding box.center)]
+		\coordinate (A) at (0,1.2);
+		\coordinate (D) at (2.8,1.2);
+		\coordinate (B) at (0.6,0.4);
+		\coordinate (C) at (1.7,0);
+		\coordinate (S) at (0.6,2.8);
+		\draw (S)--(A)--(B)--(C)--(D)--(S) (S)--(B) (S)--(C);
+		\draw[dashed] (A)--(D);
+		\node[left] at (A) {$A$};
+		\node[right] at (D) {$D$};
+		\node[below left] at (B) {$B$};
+		\node[below] at (C) {$C$};
+		\node[above] at (S) {$S$};
+	\end{tikzpicture}}
+	\loigiai{
+		Ở phương án C, ba điểm $A, C, D$ thẳng hàng nên $ABCD$ không tạo thành một tứ giác (mà chỉ là tam giác $ABD$). Vì vậy hình ở phương án C không phải là hình biểu diễn của hình chóp tứ giác $S.ABCD$.
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN II. Câu trắc nghiệm đúng sai}
+\end{center}
+\Opensolutionfile{ans}[ans/2025-2026_THPT-ThanhMien-HaiPhong_HK1_Toan11_P2]
+
+% Câu 1
+\begin{ex}%[1D5H1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Thanh Miện (Hải Phòng)]
+	Cho dãy số $u_n = \dfrac{2n^2+1}{n^2+n-2025}$; $v_n = \left(\dfrac{1}{2}\right)^n$ có $\lim u_n = a$; $\lim v_n = b$. Xét tính đúng sai của các mệnh đề sau:
+	\choiceTF
+	{Giới hạn $\lim\limits_{x\to -\infty} \dfrac{\sqrt{4x^2+1}}{x-1} = a$}
+	{\True $a = 2$}
+	{\True $b < a$}
+	{\True Hàm số $f(x) = \dfrac{3x+2}{x^2-5x+6}$ liên tục tại $x = b$}
+	\loigiai{
+		Ta tính $a$ và $b$:
+		$$a = \lim u_n = \lim \dfrac{2n^2+1}{n^2+n-2025} = \lim \dfrac{2 + \dfrac{1}{n^2}}{1 + \dfrac{1}{n} - \dfrac{2025}{n^2}} = 2.$$
+		$$b = \lim v_n = \lim \left(\dfrac{1}{2}\right)^n = 0.$$
+		\begin{itemchoice}
+			\itemch \textbf{Sai.} Khi $x \to -\infty$ thì $x < 0$ nên $\sqrt{4x^2+1} = -x\sqrt{4 + \dfrac{1}{x^2}}$. Do đó:
+			$$\lim\limits_{x\to -\infty} \dfrac{\sqrt{4x^2+1}}{x-1} = \lim\limits_{x\to -\infty} \dfrac{-x\sqrt{4+\dfrac{1}{x^2}}}{x\left(1-\dfrac{1}{x}\right)} = \lim\limits_{x\to -\infty} \dfrac{-\sqrt{4+\dfrac{1}{x^2}}}{1-\dfrac{1}{x}} = -2 \ne a.$$
+			\itemch \textbf{Đúng.} Theo tính toán ở trên, $a = 2$.
+			\itemch \textbf{Đúng.} Vì $b = 0 < 2 = a$ nên $b < a$.
+			\itemch \textbf{Đúng.} Tập xác định của hàm phân thức hữu tỉ $f(x) = \dfrac{3x+2}{x^2-5x+6}$ là $\mathcal{D} = \mathbb{R}\setminus\{2;3\}$. Vì $b = 0 \in \mathcal{D}$ nên hàm số $f(x)$ liên tục tại $x = b$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+% Câu 2
+\begin{ex}%[1D2H2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Thanh Miện (Hải Phòng)]
+	Đọc các phát biểu sau đây về dãy số và cho biết mỗi phát biểu là đúng hay sai.
+	\choiceTF
+	{Dãy số $u_n = \dfrac{n+1}{n}$ có $u_5$ là một số nguyên}
+	{\True Dãy số $u_n = 2n-1$ là một dãy số tăng}
+	{\True Cho cấp số cộng có $u_1 = 5$ và $d = -2$. Tổng của $10$ số hạng đầu tiên là $S_{10} = -40$}
+	{\True Cho cấp số nhân có $u_1 = 2$ và $q = 3$. Nếu $u_k = 162$ thì $k = 5$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Sai.} Ta có $u_5 = \dfrac{5+1}{5} = \dfrac{6}{5} \notin \mathbb{Z}$.
+			\itemch \textbf{Đúng.} Xét hiệu $u_{n+1} - u_n = [2(n+1)-1] - (2n-1) = 2 > 0$ với mọi $n \in \mathbb{N}^*$, nên dãy số $(u_n)$ là dãy số tăng.
+			\itemch \textbf{Đúng.} Ta có $S_{10} = \dfrac{10}{2}\left[2u_1 + (10-1)d\right] = 5\left[2\cdot 5 + 9\cdot (-2)\right] = 5\cdot (-8) = -40$.
+			\itemch \textbf{Đúng.} Ta có $u_k = u_1 \cdot q^{k-1} \Leftrightarrow 162 = 2\cdot 3^{k-1} \Leftrightarrow 3^{k-1} = 81 = 3^4 \Leftrightarrow k - 1 = 4 \Leftrightarrow k = 5$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN III. Câu trắc nghiệm trả lời ngắn}
+\end{center}
+\Opensolutionfile{ans}[ans/2025-2026_THPT-ThanhMien-HaiPhong_HK1_Toan11_P3]
+
+% Câu 1
+\begin{ex}%[1H4V4-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Thanh Miện (Hải Phòng)]
+	Cho hình hộp $ABCD.A'B'C'D'$. Gọi $G_1, G_2$ là trọng tâm của các tam giác $A'BD, B'D'C$. Tỉ số $\dfrac{G_1G_2}{AC'} = \dfrac{a}{b}$, với $\dfrac{a}{b}$ là phân số tối giản. Tính $a+b$.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, line join=round, line cap=round]
+			\coordinate (D') at (0,0);
+			\coordinate (C') at (3,0);
+			\coordinate (A') at (1,0.9);
+			\coordinate (B') at (4,0.9);
+			\coordinate (D) at (0,2.3);
+			\coordinate (C) at (3,2.3);
+			\coordinate (A) at (1,3.2);
+			\coordinate (B) at (4,3.2);
+			\draw (D)--(C)--(B)--(A)--cycle;
+			\draw (D)--(D')--(C')--(B')--(B) (C)--(C');
+			\draw (D)--(B) (C)--(B') (C)--(D');
+			\draw[dashed] (A)--(A')--(D') (A')--(B') (A')--(D) (A')--(B) (B')--(D');
+			\foreach \p/\pos in {A/above, B/above right, C/below right, D/left, A'/left, B'/right, C'/below right, D'/below left}
+				\fill (\p) circle (1.2pt) node[\pos] {$\p$};
+		\end{tikzpicture}
+	\end{center}
+	\shortans{4}
+	\loigiai{
+		Gọi $O, O'$ lần lượt là tâm của các hình bình hành $ABCD$ và $A'B'C'D'$.\\
+		Trong mặt phẳng $(ACC'A')$, tứ giác $AA'C'C$ là hình bình hành có $O, O'$ lần lượt là trung điểm của $AC, A'C'$.\\
+		Gọi $G_1' = AC' \cap A'O$ và $G_2' = AC' \cap CO'$.\\
+		Vì $AO \parallel A'C'$ nên theo định lí Thales ta có:
+		$$\dfrac{G_1'O}{G_1'A'} = \dfrac{G_1'A}{G_1'C'} = \dfrac{AO}{A'C'} = \dfrac{1}{2}.$$
+		Từ $\dfrac{G_1'O}{G_1'A'} = \dfrac{1}{2}$ suy ra $A'G_1' = \dfrac{2}{3}A'O$. Mà $A'O$ là đường trung tuyến của $\triangle A'BD$ nên $G_1' \equiv G_1$ là trọng tâm $\triangle A'BD$, đồng thời $AG_1 = \dfrac{1}{3}AC'$.\\
+		Tương tự, vì $O'C' \parallel AC$ và $\dfrac{O'C'}{AC} = \dfrac{1}{2}$ nên $CG_2' = \dfrac{2}{3}CO'$, suy ra $G_2' \equiv G_2$ là trọng tâm $\triangle B'D'C$ và $C'G_2 = \dfrac{1}{3}AC'$.\\
+		Do $G_1, G_2$ cùng nằm trên đoạn thẳng $AC'$ và $AG_1 = C'G_2 = \dfrac{1}{3}AC'$ nên:
+		$$G_1G_2 = AC' - AG_1 - C'G_2 = \dfrac{1}{3}AC' \Rightarrow \dfrac{G_1G_2}{AC'} = \dfrac{1}{3}.$$
+		Vậy $a = 1, b = 3$ và $a + b = 1 + 3 = 4$.
+	}
+\end{ex}
+
+% Câu 2
+\begin{ex}%[1D2V3-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Thanh Miện (Hải Phòng)]
+	Vào năm 2020, dân số của một quốc gia là $97$ triệu người và tốc độ tăng trưởng dân số là $0{,}91\%$. Giả sử tốc độ tăng trưởng dân số này được giữ nguyên hàng năm, hãy tính dân số của quốc gia đó vào năm 2030 (đơn vị: triệu người, kết quả làm tròn đến hàng phần mười).
+	\shortans{106,2}
+	\loigiai{
+		Dân số của quốc gia đó qua các năm lập thành một cấp số nhân với số hạng ban đầu $P_0 = 97$ (triệu người) ứng với năm 2020 và công bội $q = 1 + 0{,}91\% = 1{,}0091$.\\
+		Từ năm 2020 đến năm 2030 là $10$ năm, nên dân số của quốc gia đó vào năm 2030 là:
+		$$P_{10} = P_0 \cdot q^{10} = 97 \cdot (1{,}0091)^{10} \approx 106{,}197 \approx 106{,}2 \text{ (triệu người)}.$$
+		(Lưu ý: nếu làm tròn đến hàng đơn vị thì kết quả là $106$ triệu người.)
+	}
+\end{ex}
+
+% Câu 3
+\begin{ex}%[1D5H1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Thanh Miện (Hải Phòng)]
+	Biết $\lim \dfrac{\sqrt{3n^2+1}+n}{2n+1} = \dfrac{\sqrt{a}+1}{b}$, với $a, b \in \mathbb{N}^*$. Tìm $a+b$.
+	\shortans{5}
+	\loigiai{
+		Ta có:
+		$$\lim \dfrac{\sqrt{3n^2+1}+n}{2n+1} = \lim \dfrac{n\left(\sqrt{3+\dfrac{1}{n^2}}+1\right)}{n\left(2+\dfrac{1}{n}\right)} = \lim \dfrac{\sqrt{3+\dfrac{1}{n^2}}+1}{2+\dfrac{1}{n}} = \dfrac{\sqrt{3}+1}{2}.$$
+		Do đó $a = 3$, $b = 2$. Vậy $a + b = 3 + 2 = 5$.
+	}
+\end{ex}
+
+% Câu 4
+\begin{ex}%[1H4V4-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Thanh Miện (Hải Phòng)]
+	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông tâm $O$, cạnh bằng $\sqrt{2}$. Mặt phẳng $(\alpha)$ song song với $(SBD)$ và qua trung điểm $I$ của $SA$. Mặt phẳng $(\alpha)$ cắt $AB, AD$ lần lượt tại $M, N$. Tính độ dài đoạn $MN$?
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, line join=round, line cap=round]
+			\coordinate (A) at (1.5,1);
+			\coordinate (D) at (4.3,1);
+			\coordinate (B) at (0,0);
+			\coordinate (C) at (2.8,0);
+			\coordinate (O) at (2.15,0.5);
+			\coordinate (S) at (1.5,3.2);
+			\coordinate (I) at (1.5,2.1);
+			\draw (S)--(B)--(C)--(D)--(S)--(C);
+			\draw[dashed] (S)--(A)--(B) (A)--(D) (A)--(C) (B)--(D);
+			\foreach \p/\pos in {S/above, A/left, B/below left, C/below right, D/right, O/below, I/left}
+				\fill (\p) circle (1.2pt) node[\pos] {$\p$};
+		\end{tikzpicture}
+	\end{center}
+	\shortans{1}
+	\loigiai{
+		Vì $(\alpha) \parallel (SBD)$ nên giao tuyến của $(\alpha)$ với mặt phẳng $(SAB)$ song song với giao tuyến của $(SBD)$ với $(SAB)$.\\
+		Ta có $(\alpha) \cap (SAB) = IM$ và $(SBD) \cap (SAB) = SB$, suy ra $IM \parallel SB$.\\
+		Trong $\triangle SAB$, vì $I$ là trung điểm của $SA$ và $IM \parallel SB$ nên $M$ là trung điểm của $AB$.\\
+		Tương tự, $(\alpha) \cap (SAD) = IN$ và $(SBD) \cap (SAD) = SD$, suy ra $IN \parallel SD$. Do $I$ là trung điểm của $SA$ nên $N$ là trung điểm của $AD$.\\
+		Khi đó $MN$ là đường trung bình của $\triangle ABD$, suy ra $MN = \dfrac{1}{2}BD$.\\
+		Vì $ABCD$ là hình vuông cạnh bằng $\sqrt{2}$ nên độ dài đường chéo $BD = \sqrt{2}\cdot \sqrt{2} = 2$.\\
+		Vậy $MN = \dfrac{1}{2}\cdot 2 = 1$.
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN IV. Tự luận}
+\end{center}
+\Opensolutionfile{ans}[ans/2025-2026_THPT-ThanhMien-HaiPhong_HK1_Toan11_P4]
+
+% Câu 1
+\begin{ex}%[1H4V3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Thanh Miện (Hải Phòng)]
+	Cho lăng trụ tam giác $ABC.A'B'C'$. Gọi $I, J, K$ lần lượt là trọng tâm $\triangle ABC$, $\triangle A'B'C'$, $\triangle ACC'$. Gọi $M, N, H$ lần lượt là trung điểm $BC, B'C', AC$.
+	\begin{enumerate}
+		\item[a)] Chứng minh $AIJA'$ là hình bình hành.
+		\item[b)] Chứng minh $IK$ song song với mặt phẳng $(BB'C'C)$.
+	\end{enumerate}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=0.85, line join=round, line cap=round]
+				\coordinate (A') at (0,0);
+				\coordinate (C') at (4,0);
+				\coordinate (B') at (1.3,-1.2);
+				\coordinate (A) at (0,3.2);
+				\coordinate (C) at (4,3.2);
+				\coordinate (B) at (1.3,2);
+				\coordinate (M) at (2.65,2.6);
+				\coordinate (N) at (2.65,-0.6);
+				\coordinate (H) at (2,3.2);
+				\coordinate (I) at (1.7667,2.8);
+				\coordinate (J) at (1.7667,-0.4);
+				\coordinate (K) at (2.6667,2.1333);
+				\draw (A)--(B)--(C)--cycle;
+				\draw (A)--(A')--(B')--(C')--(C) (B)--(B');
+				\draw (A)--(M) (B)--(H);
+				\draw[dashed] (A')--(C') (A')--(N) (M)--(N) (I)--(J) (H)--(C') (B)--(C') (I)--(K);
+				\foreach \p/\pos in {A/above left, B/left, C/above right, A'/left, B'/below, C'/right, M/above right, N/below right, H/above, I/above, J/below, K/right}
+					\fill (\p) circle (1.2pt) node[\pos] {$\p$};
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumerate}
+			\item[a)] Vì $BCC'B'$ là hình bình hành và $M, N$ lần lượt là trung điểm của $BC, B'C'$ nên $MN \parallel BB'$ và $MN = BB'$.\\
+			Mà $AA' \parallel BB'$ và $AA' = BB'$ nên $MN \parallel AA'$ và $MN = AA'$.\\
+			Suy ra tứ giác $AMNA'$ là hình bình hành, do đó $AM \parallel A'N$ và $AM = A'N$.\\
+			Vì $I, J$ lần lượt là trọng tâm của $\triangle ABC$ và $\triangle A'B'C'$ nên $I \in AM$, $J \in A'N$ và:
+			$$AI = \dfrac{2}{3}AM, \quad A'J = \dfrac{2}{3}A'N.$$
+			Suy ra $AI \parallel A'J$ và $AI = A'J$. Vậy tứ giác $AIJA'$ là hình bình hành.
+			\item[b)] Ta có $H$ là trung điểm của $AC$.\\
+			Trong $\triangle ABC$, vì $I$ là trọng tâm nên $I$ nằm trên trung tuyến $BH$ và $\dfrac{HI}{HB} = \dfrac{1}{3}$.\\
+			Trong $\triangle ACC'$, vì $K$ là trọng tâm nên $K$ nằm trên trung tuyến $C'H$ và $\dfrac{HK}{HC'} = \dfrac{1}{3}$.\\
+			Xét $\triangle HBC'$, ta có $\dfrac{HI}{HB} = \dfrac{HK}{HC'} = \dfrac{1}{3}$, nên theo định lí Thales đảo ta được $IK \parallel BC'$.\\
+			Mà $BC' \subset (BB'C'C)$ và $IK \not\subset (BB'C'C)$ nên $IK \parallel (BB'C'C)$.
+		\end{enumerate}
+	}
+\end{ex}
+
+% Câu 2
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Thanh Miện (Hải Phòng)]
+	Tính các giới hạn sau:
+	\begin{enumerate}
+		\item[a)] $\lim\left(\dfrac{3^n - 4^n + 1}{2\cdot 5^n - 6}\right)$.
+		\item[b)] $\lim\limits_{x\to 2}\dfrac{2x-4}{x^2+x-6}$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item[a)] Chia cả tử và mẫu của biểu thức cho $5^n$, ta được:
+			$$\lim\left(\dfrac{3^n - 4^n + 1}{2\cdot 5^n - 6}\right) = \lim\dfrac{\left(\dfrac{3}{5}\right)^n - \left(\dfrac{4}{5}\right)^n + \left(\dfrac{1}{5}\right)^n}{2 - 6\cdot \left(\dfrac{1}{5}\right)^n} = \dfrac{0 - 0 + 0}{2 - 6\cdot 0} = 0.$$
+			\item[b)] Ta có:
+			$$\lim\limits_{x\to 2}\dfrac{2x-4}{x^2+x-6} = \lim\limits_{x\to 2}\dfrac{2(x-2)}{(x-2)(x+3)} = \lim\limits_{x\to 2}\dfrac{2}{x+3} = \dfrac{2}{5}.$$
+		\end{enumerate}
+	}
+\end{ex}
+
+% Câu 3
+\begin{ex}%[1D2V3-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Thanh Miện (Hải Phòng)]
+	\begin{enumerate}
+		\item[a)] Một du khách vào trường đua ngựa xem đua ngựa và đặt cược chọn con thắng cuộc. Nếu chọn đúng con thắng cuộc thì sẽ nhận được số tiền gấp đôi số tiền đặt cược, còn nếu chọn sai thì sẽ mất số tiền đặt cược. Người du khách đó lần đầu tiên đặt $10$ USD, mỗi lần sau tiền đặt gấp đôi tiền đặt lần trước. Người đó chơi tất cả $10$ ván, thắng ở lần thứ $5$ và thứ $10$, thua ở tất cả các lần còn lại. Sau $10$ lần chơi, du khách đó đã lãi hay lỗ và số tiền là bao nhiêu USD?
+		\item[b)] Cho cấp số cộng $(u_n)$ thỏa mãn $\begin{cases} u_2 + u_5 - u_3 = 10 \\ u_4 + u_6 = 26 \end{cases}$. Tìm số hạng đầu và công sai của cấp số cộng đã cho.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item[a)] Số tiền người du khách đặt cược qua từng ván lập thành một cấp số nhân $(u_n)$ có số hạng đầu $u_1 = 10$ (USD) và công bội $q = 2$.\\
+			Tổng số tiền người chơi đặt cược sau $10$ ván là:
+			$$S_{10} = u_1 \cdot \dfrac{1 - q^{10}}{1 - q} = 10 \cdot \dfrac{1 - 2^{10}}{1 - 2} = 10 \cdot (1024 - 1) = 10230 \text{ (USD)}.$$
+			Tổng số tiền người chơi nhận được khi thắng ở ván thứ $5$ và ván thứ $10$ là:
+			$$T = 2(u_5 + u_{10}) = 2\cdot 10\cdot \left(2^4 + 2^9\right) = 20\cdot (16 + 512) = 10560 \text{ (USD)}.$$
+			Vì $T - S_{10} = 10560 - 10230 = 330 > 0$ nên sau $10$ lần chơi, du khách đó đã lãi số tiền là $330$ USD.
+			\item[b)] Gọi $u_1$ là số hạng đầu và $d$ là công sai của cấp số cộng $(u_n)$. Ta có:
+			\begin{align*}
+				\begin{cases} u_2 + u_5 - u_3 = 10 \\ u_4 + u_6 = 26 \end{cases}
+				&\Leftrightarrow \begin{cases} (u_1 + d) + (u_1 + 4d) - (u_1 + 2d) = 10 \\ (u_1 + 3d) + (u_1 + 5d) = 26 \end{cases} \\
+				&\Leftrightarrow \begin{cases} u_1 + 3d = 10 \\ 2u_1 + 8d = 26 \end{cases}
+				\Leftrightarrow \begin{cases} u_1 + 3d = 10 \\ u_1 + 4d = 13 \end{cases}
+				\Leftrightarrow \begin{cases} d = 3 \\ u_1 = 1. \end{cases}
+			\end{align*}
+			Vậy cấp số cộng đã cho có số hạng đầu $u_1 = 1$ và công sai $d = 3$.
+		\end{enumerate}
+	}
+\end{ex}
+
+\Closesolutionfile{ans}

@@ -1,0 +1,496 @@
+% ====================================================================
+% ĐỀ KIỂM TRA HỌC KÌ I TOÁN 11 - NĂM HỌC 2025 - 2026
+% TRƯỜNG THPT KIẾN AN - SỞ GD&ĐT TP. HẢI PHÒNG (Mã đề 101)
+% ====================================================================
+
+\begin{center}
+	\textbf{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn.} \textit{Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-PHAN1-KienAn2025]
+
+% Câu 1
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Kiến An (Hải Phòng)]
+	Cho hai dãy số $(u_n)$ và $(v_n)$ với $u_n = 2n + 1$, $v_n = \dfrac{1}{1 - n}$. Khi đó $\lim\limits_{n \to +\infty} (u_n v_n)$ bằng
+	\choice
+	{$+\infty$}
+	{\True $-2$}
+	{$0$}
+	{$2$}
+	\loigiai{
+		Ta có:
+		$$\lim_{n \to +\infty} (u_n v_n) = \lim_{n \to +\infty} \dfrac{2n + 1}{1 - n} = \lim_{n \to +\infty} \dfrac{2 + \dfrac{1}{n}}{\dfrac{1}{n} - 1} = \dfrac{2 + 0}{0 - 1} = -2.$$
+	}
+\end{ex}
+
+% Câu 2
+\begin{ex}%[1D1N4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Kiến An (Hải Phòng)]
+	Nghiệm của phương trình $\tan x = 1$ là
+	\choice
+	{$x = \pm \dfrac{5\pi}{6} + k2\pi\ (k \in \mathbb{Z})$}
+	{$x = \dfrac{\pi}{3} + k2\pi\ (k \in \mathbb{Z})$}
+	{$x = \dfrac{\pi}{4} + k2\pi\ (k \in \mathbb{Z})$}
+	{\True $x = \dfrac{\pi}{4} + k\pi\ (k \in \mathbb{Z})$}
+	\loigiai{
+		Ta có $\tan x = 1 \Leftrightarrow \tan x = \tan \dfrac{\pi}{4} \Leftrightarrow x = \dfrac{\pi}{4} + k\pi\ (k \in \mathbb{Z})$.
+	}
+\end{ex}
+
+% Câu 3
+\begin{ex}%[1D3H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Kiến An (Hải Phòng)]
+	Điều tra về số tiền mua đồ dùng học tập trong một tháng của $40$ học sinh, ta có mẫu số liệu như sau (đơn vị: nghìn đồng):
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|c|c|}
+			\hline
+			Giá trị $(x)$ & $[10; 15)$ & $[15; 20)$ & $[20; 25)$ & $[25; 30)$ & $[30; 35)$ & $[35; 40)$ & Cộng \\
+			\hline
+			Tần số $(n)$ & $2$ & $5$ & $15$ & $8$ & $9$ & $1$ & $N = 40$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tứ phân vị thứ hai của mẫu số liệu là
+	\choice
+	{\True $\dfrac{73}{3}$}
+	{$22$}
+	{$\dfrac{70}{3}$}
+	{$21$}
+	\loigiai{
+		Cỡ mẫu $N = 40$. Ta có $\dfrac{N}{2} = 20$.\\
+		Tần số tích lũy của các nhóm lần lượt là $2;\ 7;\ 22;\ 30;\ 39;\ 40$.\\
+		Vì $7 < 20 \le 22$ nên nhóm chứa tứ phân vị thứ hai $Q_2$ là nhóm $[20; 25)$ với $u_m = 20$, $n_m = 15$, $C = 2 + 5 = 7$ và độ dài nhóm $h = 25 - 20 = 5$.\\
+		Do đó:
+		$$Q_2 = 20 + \dfrac{20 - 7}{15} \cdot 5 = 20 + \dfrac{13}{3} = \dfrac{73}{3}.$$
+	}
+\end{ex}
+
+% Câu 4
+\begin{ex}%[1D3H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Kiến An (Hải Phòng)]
+	Điều tra về số tiền mua đồ dùng học tập trong một tháng của $40$ học sinh, ta có mẫu số liệu như sau (đơn vị: nghìn đồng):
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|c|c|}
+			\hline
+			Giá trị $(x)$ & $[10; 15)$ & $[15; 20)$ & $[20; 25)$ & $[25; 30)$ & $[30; 35)$ & $[35; 40)$ & Cộng \\
+			\hline
+			Tần số $(n)$ & $2$ & $5$ & $15$ & $8$ & $9$ & $1$ & $N = 40$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Số trung bình của mẫu số liệu là
+	\choice
+	{$25{,}5$}
+	{\True $25$}
+	{$22{,}5$}
+	{$27$}
+	\loigiai{
+		Giá trị đại diện của các nhóm lần lượt là: $12{,}5;\ 17{,}5;\ 22{,}5;\ 27{,}5;\ 32{,}5;\ 37{,}5$.\\
+		Số trung bình của mẫu số liệu ghép nhóm là:
+		$$\overline{x} = \dfrac{2 \cdot 12{,}5 + 5 \cdot 17{,}5 + 15 \cdot 22{,}5 + 8 \cdot 27{,}5 + 9 \cdot 32{,}5 + 1 \cdot 37{,}5}{40} = \dfrac{1000}{40} = 25.$$
+	}
+\end{ex}
+
+% Câu 5
+\begin{ex}%[1D5H2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Kiến An (Hải Phòng)]
+	Tìm giới hạn $\lim\limits_{x \to (-3)^+} \dfrac{3 + 2x}{x + 3}$.
+	\choice
+	{\True $-\infty$}
+	{$\dfrac{7}{4}$}
+	{$-\dfrac{1}{4}$}
+	{$+\infty$}
+	\loigiai{
+		Ta có:
+		\begin{itemize}
+			\item $\lim\limits_{x \to (-3)^+} (3 + 2x) = 3 + 2(-3) = -3 < 0$.
+			\item $\lim\limits_{x \to (-3)^+} (x + 3) = 0$ và $x + 3 > 0$ khi $x > -3$.
+		\end{itemize}
+		Do đó $\lim\limits_{x \to (-3)^+} \dfrac{3 + 2x}{x + 3} = -\infty$.
+	}
+\end{ex}
+
+% Câu 6
+\begin{ex}%[1D1N4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Kiến An (Hải Phòng)]
+	Giải phương trình $2\cos x = -1$ được tập nghiệm là
+	\choice
+	{\True $\left\{\pm \dfrac{2\pi}{3} + k2\pi, k \in \mathbb{Z}\right\}$}
+	{$\left\{\dfrac{\pi}{3} + \dfrac{k\pi}{2}, k \in \mathbb{Z}\right\}$}
+	{$\left\{-\dfrac{\pi}{3} + \dfrac{k\pi}{3}, k \in \mathbb{Z}\right\}$}
+	{$\left\{\dfrac{\pi}{3} + k\pi, k \in \mathbb{Z}\right\}$}
+	\loigiai{
+		Ta có $2\cos x = -1 \Leftrightarrow \cos x = -\dfrac{1}{2} = \cos \dfrac{2\pi}{3} \Leftrightarrow x = \pm \dfrac{2\pi}{3} + k2\pi\ (k \in \mathbb{Z})$.\\
+		Vậy tập nghiệm của phương trình là $S = \left\{\pm \dfrac{2\pi}{3} + k2\pi, k \in \mathbb{Z}\right\}$.
+	}
+\end{ex}
+
+% Câu 7
+\begin{ex}%[1D5N1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Kiến An (Hải Phòng)]
+	Tổng $S = 1 + \dfrac{1}{2} + \dfrac{1}{4} + \dfrac{1}{8} + \cdots$ bằng
+	\choice
+	{$1$}
+	{$\dfrac{2}{3}$}
+	{\True $2$}
+	{$\dfrac{3}{2}$}
+	\loigiai{
+		Dãy số $1,\ \dfrac{1}{2},\ \dfrac{1}{4},\ \dfrac{1}{8},\ \ldots$ là một cấp số nhân lùi vô hạn có số hạng đầu $u_1 = 1$ và công bội $q = \dfrac{1}{2}$ (với $|q| < 1$).\\
+		Do đó $S = \dfrac{u_1}{1 - q} = \dfrac{1}{1 - \dfrac{1}{2}} = 2$.
+	}
+\end{ex}
+
+% Câu 8
+\begin{ex}%[1D3H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Kiến An (Hải Phòng)]
+	Điều tra về số tiền mua đồ dùng học tập trong một tháng của $40$ học sinh, ta có mẫu số liệu như sau (đơn vị: nghìn đồng):
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|c|c|}
+			\hline
+			Giá trị $(x)$ & $[10; 15)$ & $[15; 20)$ & $[20; 25)$ & $[25; 30)$ & $[30; 35)$ & $[35; 40)$ & Cộng \\
+			\hline
+			Tần số $(n)$ & $2$ & $5$ & $15$ & $8$ & $9$ & $1$ & $N = 40$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tứ phân vị thứ nhất của mẫu số liệu là
+	\choice
+	{$22$}
+	{$\dfrac{73}{3}$}
+	{$\dfrac{70}{3}$}
+	{\True $21$}
+	\loigiai{
+		Cỡ mẫu $N = 40$. Ta có $\dfrac{N}{4} = 10$.\\
+		Tần số tích lũy của các nhóm lần lượt là $2;\ 7;\ 22;\ 30;\ 39;\ 40$.\\
+		Vì $7 < 10 \le 22$ nên nhóm chứa tứ phân vị thứ nhất $Q_1$ là nhóm $[20; 25)$ với $u_m = 20$, $n_m = 15$, $C = 2 + 5 = 7$ và độ dài nhóm $h = 5$.\\
+		Do đó:
+		$$Q_1 = 20 + \dfrac{10 - 7}{15} \cdot 5 = 20 + 1 = 21.$$
+	}
+\end{ex}
+
+% Câu 9
+\begin{ex}%[1D2H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Kiến An (Hải Phòng)]
+	Cho cấp số cộng $(u_n)$ có số hạng đầu $u_1 = -5$ và công sai $d = 3$. Số $100$ là số hạng thứ mấy của cấp số cộng?
+	\choice
+	{$15$}
+	{$35$}
+	{\True $36$}
+	{$20$}
+	\loigiai{
+		Số hạng tổng quát của cấp số cộng là $u_n = u_1 + (n - 1)d = -5 + 3(n - 1)$.\\
+		Theo đề bài:
+		$$u_n = 100 \Leftrightarrow -5 + 3(n - 1) = 100 \Leftrightarrow 3(n - 1) = 105 \Leftrightarrow n - 1 = 35 \Leftrightarrow n = 36.$$
+		Vậy số $100$ là số hạng thứ $36$ của cấp số cộng.
+	}
+\end{ex}
+
+% Câu 10
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Kiến An (Hải Phòng)]
+	Cấp số nhân $(u_n)$ có số hạng tổng quát là $u_n = \dfrac{3}{5} \cdot 2^{n-1},\ n \in \mathbb{N}^*$. Số hạng đầu tiên và công bội của cấp số nhân đó là
+	\choice
+	{$u_1 = \dfrac{3}{5},\ q = -2$}
+	{$u_1 = \dfrac{6}{5},\ q = 2$}
+	{$u_1 = \dfrac{6}{5},\ q = -2$}
+	{\True $u_1 = \dfrac{3}{5},\ q = 2$}
+	\loigiai{
+		So sánh $u_n = \dfrac{3}{5} \cdot 2^{n-1}$ với công thức số hạng tổng quát của cấp số nhân $u_n = u_1 \cdot q^{n-1}$, ta có $u_1 = \dfrac{3}{5}$ và $q = 2$.
+	}
+\end{ex}
+
+% Câu 11
+\begin{ex}%[1H4N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Kiến An (Hải Phòng)]
+	Trong không gian cho hai đường thẳng song song $a$ và $b$. Có bao nhiêu mặt phẳng chứa $a$ và song song với $b$?
+	\choice
+	{Hai mặt phẳng}
+	{Một mặt phẳng}
+	{\True Vô số mặt phẳng}
+	{Không có mặt phẳng nào}
+	\loigiai{
+		Mọi mặt phẳng chứa đường thẳng $a$ và không chứa đường thẳng $b$ đều song song với $b$. Vì có vô số mặt phẳng chứa $a$ và chỉ có duy nhất một mặt phẳng chứa cả $a$ và $b$, nên có vô số mặt phẳng chứa $a$ và song song với $b$.
+	}
+\end{ex}
+
+% Câu 12
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Kiến An (Hải Phòng)]
+	Cho dãy số $(u_n)$ là một cấp số nhân có số hạng đầu $u_1$ và công bội $q$. Đẳng thức nào sau đây đúng?
+	\choice
+	{$u_n = q \cdot (u_1)^{n-1},\ (n \ge 2)$}
+	{$u_n = u_1 + (n - 1)q,\ (n \ge 2)$}
+	{$u_n = \dfrac{u_1}{q^{n-1}},\ (n \ge 2)$}
+	{\True $u_n = u_1 q^{n-1},\ (n \ge 2)$}
+	\loigiai{
+		Theo định lí về số hạng tổng quát của cấp số nhân, với mọi $n \ge 2$ ta có $u_n = u_1 q^{n-1}$.
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN II. Câu trắc nghiệm đúng sai.} \textit{Thí sinh trả lời từ câu 1 đến câu 2. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-PHAN2-KienAn2025]
+
+% Câu 1 (Phần II)
+\begin{ex}%[1H4V4-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Kiến An (Hải Phòng)]
+	Để làm một khung lồng đèn kéo quân hình lăng trụ lục giác đều $ABCDEF.A'B'C'D'E'F'$ có cạnh đáy bằng $20$, cạnh bên bằng $60$, Hòa gắn hai thanh tre $A_1D_1,\ F_1C_1$ song song với mặt phẳng đáy và cắt nhau tại $O_1$ (như hình vẽ). Biết $A'A_1 = 4AA_1$.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, line join=round, line cap=round, font=\footnotesize]
+			% Đáy dưới
+			\coordinate (A) at (0,0);
+			\coordinate (B) at (1.1,-0.8);
+			\coordinate (C) at (3.2,-0.8);
+			\coordinate (D) at (4.3,0);
+			\coordinate (E) at (3.2,0.8);
+			\coordinate (F) at (1.1,0.8);
+			% Đáy trên (cao 4.2)
+			\coordinate (A') at (0,4.2);
+			\coordinate (B') at (1.1,3.4);
+			\coordinate (C') at (3.2,3.4);
+			\coordinate (D') at (4.3,4.2);
+			\coordinate (E') at (3.2,5.0);
+			\coordinate (F') at (1.1,5.0);
+			% Các điểm ở độ cao 1/5 cạnh bên (y + 0.84)
+			\coordinate (A1) at (0,0.84);
+			\coordinate (B1) at (1.1,0.04);
+			\coordinate (C1) at (3.2,0.04);
+			\coordinate (D1) at (4.3,0.84);
+			\coordinate (E1) at (3.2,1.64);
+			\coordinate (F1) at (1.1,1.64);
+			\coordinate (O1) at (2.15,0.84);
+			% Cạnh khuất
+			\draw[dashed] (A)--(F)--(E)--(D) (F)--(F') (E)--(E');
+			\draw[dashed, thick] (A1)--(D1) (F1)--(C1);
+			% Cạnh thấy
+			\draw[thick] (A)--(B)--(C)--(D) (A')--(B')--(C')--(D')--(E')--(F')--cycle;
+			\draw[thick] (A)--(A') (B)--(B') (C)--(C') (D)--(D');
+			% Chấm điểm và nhãn
+			\foreach \p/\pos in {A/left, B/below, C/below, D/right, E/right, F/below left, A'/left, B'/below left, C'/below right, D'/right, E'/above right, F'/above left, A1/left, C1/below right, D1/right, F1/above right, O1/above} {
+				\fill (\p) circle (1.3pt);
+			}
+			\node[left] at (A) {$A$};
+			\node[below] at (B) {$B$};
+			\node[below] at (C) {$C$};
+			\node[right] at (D) {$D$};
+			\node[right] at (E) {$E$};
+			\node[below left] at (F) {$F$};
+			\node[left] at (A') {$A'$};
+			\node[below left] at (B') {$B'$};
+			\node[below right] at (C') {$C'$};
+			\node[right] at (D') {$D'$};
+			\node[above right] at (E') {$E'$};
+			\node[above left] at (F') {$F'$};
+			\node[left] at (A1) {$A_1$};
+			\node[below right] at (C1) {$C_1$};
+			\node[right] at (D1) {$D_1$};
+			\node[above right] at (F1) {$F_1$};
+			\node[above] at (O1) {$O_1$};
+		\end{tikzpicture}
+	\end{center}
+	\choiceTF
+	{Tính được $C_1C = 10$}
+	{Diện tích của thiết diện cắt bởi mặt phẳng $(A_1C_1D_1F_1)$ với hình lăng trụ là $700\sqrt{3}$}
+	{Thiết diện của mặt phẳng $(A_1C_1D_1F_1)$ với hình lăng trụ là một hình tứ giác}
+	{\True Thiết diện của mặt phẳng $(A_1C_1D_1F_1)$ với hình lăng trụ là một hình lục giác}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Sai.} Vì $A'A_1 = 4AA_1$ và $A'A_1 + AA_1 = AA' = 60$ nên $5AA_1 = 60 \Rightarrow AA_1 = 12$.\\
+			Hai đường thẳng cắt nhau $A_1D_1$ và $F_1C_1$ cùng song song với mặt phẳng đáy $(ABCDEF)$ nên mặt phẳng $(A_1C_1D_1F_1) \parallel (ABCDEF)$.\\
+			Do các cạnh bên của hình lăng trụ song song và bằng nhau, ta suy ra $C_1C = A_1A = 12 \ne 10$.
+			\itemch \textbf{Sai.} Mặt phẳng $(A_1C_1D_1F_1)$ song song với đáy $(ABCDEF)$ nên cắt hình lăng trụ theo thiết diện là lục giác đều $A_1B_1C_1D_1E_1F_1$ bằng lục giác đều đáy $ABCDEF$ có cạnh $a = 20$.\\
+			Diện tích thiết diện là:
+			$$S = 6 \cdot \dfrac{a^2\sqrt{3}}{4} = 6 \cdot \dfrac{20^2\sqrt{3}}{4} = 600\sqrt{3} \ne 700\sqrt{3}.$$
+			\itemch \textbf{Sai.} Thiết diện là hình lục giác đều $A_1B_1C_1D_1E_1F_1$, không phải hình tứ giác.
+			\itemch \textbf{Đúng.} Mặt phẳng $(A_1C_1D_1F_1)$ song song với đáy nên cắt tất cả $6$ mặt bên của hình lăng trụ lục giác, tạo thành thiết diện là hình lục giác đều $A_1B_1C_1D_1E_1F_1$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+% Câu 2 (Phần II)
+\begin{ex}%[1D1H4-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Kiến An (Hải Phòng)]
+	Cho phương trình lượng giác $\cot 3x = \dfrac{1}{\sqrt{3}}\ (*)$. Khi đó
+	\choiceTF
+	{\True Phương trình $(*)$ có nghiệm $x = \dfrac{\pi}{9} + k\dfrac{\pi}{3}\ (k \in \mathbb{Z})$}
+	{\True Tổng các nghiệm của phương trình $(*)$ trong khoảng $\left(-\dfrac{\pi}{2}; 0\right)$ bằng $\dfrac{-2\pi}{9}$}
+	{\True Phương trình $(*)$ có nghiệm âm lớn nhất trong khoảng $\left(-\dfrac{\pi}{2}; 0\right)$ bằng $-\dfrac{2\pi}{9}$}
+	{Phương trình $(*)$ tương đương $\cot 3x = \cot \left(\dfrac{\pi}{6}\right)$}
+	\loigiai{
+		Ta có:
+		$$\cot 3x = \dfrac{1}{\sqrt{3}} \Leftrightarrow \cot 3x = \cot \dfrac{\pi}{3} \Leftrightarrow 3x = \dfrac{\pi}{3} + k\pi \Leftrightarrow x = \dfrac{\pi}{9} + k\dfrac{\pi}{3}\ (k \in \mathbb{Z}).$$
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} Nghiệm của phương trình $(*)$ là $x = \dfrac{\pi}{9} + k\dfrac{\pi}{3}\ (k \in \mathbb{Z})$.
+			\itemch \textbf{Đúng.} Xét $x \in \left(-\dfrac{\pi}{2}; 0\right)$:
+			$$-\dfrac{\pi}{2} < \dfrac{\pi}{9} + k\dfrac{\pi}{3} < 0 \Leftrightarrow -\dfrac{11}{18} < \dfrac{k}{3} < -\dfrac{1}{9} \Leftrightarrow -\dfrac{11}{6} < k < -\dfrac{1}{3}.$$
+			Vì $k \in \mathbb{Z}$ nên $k = -1$ là giá trị duy nhất, ứng với nghiệm $x = \dfrac{\pi}{9} - \dfrac{\pi}{3} = -\dfrac{2\pi}{9}$.\\
+			Do đó tổng các nghiệm của $(*)$ trong khoảng $\left(-\dfrac{\pi}{2}; 0\right)$ bằng $\dfrac{-2\pi}{9}$.
+			\itemch \textbf{Đúng.} Trong khoảng $\left(-\dfrac{\pi}{2}; 0\right)$ phương trình chỉ có một nghiệm là $x = -\dfrac{2\pi}{9}$, đây cũng là nghiệm âm lớn nhất của phương trình.
+			\itemch \textbf{Sai.} Vì $\cot \dfrac{\pi}{6} = \sqrt{3} \ne \dfrac{1}{\sqrt{3}}$, phương trình $(*)$ tương đương $\cot 3x = \cot \dfrac{\pi}{3}$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN III. Câu trắc nghiệm yêu cầu trả lời ngắn.} \textit{Thí sinh trả lời từ câu 1 đến câu 4.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-PHAN3-KienAn2025]
+
+% Câu 1 (Phần III)
+\begin{ex}%[1H4V4-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Kiến An (Hải Phòng)]
+	Cho hình hộp chữ nhật $ABCD.A'B'C'D'$ có $M,\ N,\ P$ lần lượt là các điểm nằm trên ba cạnh $AA',\ BB',\ CC'$ sao cho $AM = \dfrac{1}{2}AA'$, $BN = \dfrac{1}{3}BB'$, $C'P = \dfrac{3}{4}CC'$. Gọi $Q$ là giao điểm của mặt phẳng $(MNP)$ với đường thẳng $DD'$. Khi đó tỉ số $\dfrac{D'Q}{DD'}$ bằng bao nhiêu (làm tròn đến hàng phần trăm)?
+	\shortans{0,58}
+	\loigiai{
+		Vì hai mặt phẳng $(ABB'A')$ và $(DCC'D')$ song song với nhau nên mặt phẳng $(MNP)$ cắt chúng theo hai giao tuyến song song $MN \parallel QP$.\\
+		Tương tự, $(ADD'A') \parallel (BCC'B')$ nên $MQ \parallel NP$.\\
+		Suy ra tứ giác $MNPQ$ là hình bình hành, do đó $\overrightarrow{MN} = \overrightarrow{QP}$.\\
+		Chiếu hệ thức này theo phương các cạnh bên (với $AA' = BB' = CC' = DD' = h$), ta thu được:
+		$$AM + CP = BN + DQ.$$
+		Ta có: $AM = \dfrac{1}{2}h$, $BN = \dfrac{1}{3}h$, và $CP = CC' - C'P = h - \dfrac{3}{4}h = \dfrac{1}{4}h$.\\
+		Suy ra:
+		$$DQ = AM + CP - BN = \left(\dfrac{1}{2} + \dfrac{1}{4} - \dfrac{1}{3}\right)h = \dfrac{5}{12}h.$$
+		Do đó $D'Q = DD' - DQ = h - \dfrac{5}{12}h = \dfrac{7}{12}h$.\\
+		Vậy $\dfrac{D'Q}{DD'} = \dfrac{7}{12} \approx 0{,}58$.
+	}
+\end{ex}
+
+% Câu 2 (Phần III)
+\begin{ex}%[1D5V2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Kiến An (Hải Phòng)]
+	Tại một cơ sở sản xuất nước tinh khiết, nhân viên phụ trách sản xuất cho biết, nếu mỗi ngày cơ sở này sản xuất $x\ (\text{m}^3)$ nước tinh khiết thì phải chi phí các khoản sau: $3{,}5$ triệu đồng chi phí cố định; $0{,}2$ triệu đồng chi phí bảo dưỡng máy móc cho mỗi mét khối sản phẩm. Gọi $C(x)$ là chi phí sản xuất $x\ (\text{m}^3)$ sản phẩm mỗi ngày và $\overline{C}(x)$ là chi phí trung bình mỗi mét khối sản phẩm. Khi đó tính $\lim\limits_{x \to +\infty} \overline{C}(x)$ (nghìn đồng).
+	\shortans{200}
+	\loigiai{
+		Đổi đơn vị: $3{,}5\text{ triệu đồng} = 3500\text{ nghìn đồng}$ và $0{,}2\text{ triệu đồng} = 200\text{ nghìn đồng}$.\\
+		Chi phí sản xuất $x\ (\text{m}^3)$ sản phẩm mỗi ngày (tính theo nghìn đồng) là:
+		$$C(x) = 3500 + 200x.$$
+		Chi phí trung bình mỗi mét khối sản phẩm là:
+		$$\overline{C}(x) = \dfrac{C(x)}{x} = \dfrac{3500 + 200x}{x} = \dfrac{3500}{x} + 200.$$
+		Khi đó:
+		$$\lim_{x \to +\infty} \overline{C}(x) = \lim_{x \to +\infty} \left(\dfrac{3500}{x} + 200\right) = 0 + 200 = 200\ (\text{nghìn đồng}).$$
+	}
+\end{ex}
+
+% Câu 3 (Phần III)
+\begin{ex}%[1H4V4-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Kiến An (Hải Phòng)]
+	Cho tứ diện $ABCD$, biết tam giác $BCD$ có diện tích bằng $27$, điểm $M$ trên cạnh $AB$ thỏa mãn $MB = 2MA$. Mặt phẳng $(P)$ đi qua điểm $M$ và song song với mặt phẳng $(BCD)$ cắt tứ diện theo một thiết diện có diện tích bằng bao nhiêu?
+	\shortans{3}
+	\loigiai{
+		Vì $M$ nằm trên cạnh $AB$ và $MB = 2MA$ nên $\dfrac{AM}{AB} = \dfrac{1}{3}$.\\
+		Mặt phẳng $(P)$ đi qua $M$ và song song với $(BCD)$ lần lượt cắt các cạnh $AC,\ AD$ tại $N,\ P$ sao cho $MN \parallel BC$, $MP \parallel BD$ và $NP \parallel CD$.\\
+		Thiết diện của $(P)$ với tứ diện $ABCD$ là tam giác $MNP$.\\
+		Theo định lí Thales, ta có:
+		$$\dfrac{MN}{BC} = \dfrac{MP}{BD} = \dfrac{NP}{CD} = \dfrac{AM}{AB} = \dfrac{1}{3}.$$
+		Suy ra $\triangle MNP \backsim \triangle BCD$ theo tỉ số đồng dạng $k = \dfrac{1}{3}$.\\
+		Vậy diện tích thiết diện là:
+		$$S_{\triangle MNP} = k^2 \cdot S_{\triangle BCD} = \left(\dfrac{1}{3}\right)^2 \cdot 27 = 3.$$
+	}
+\end{ex}
+
+% Câu 4 (Phần III)
+\begin{ex}%[1D2H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Kiến An (Hải Phòng)]
+	Một người xếp chồng những khúc gỗ có kích thước như nhau thành $12$ hàng. Sau khi xếp xong người đó nhận thấy mỗi hàng nằm liền phía trên thì ít hơn hàng dưới $1$ khúc gỗ và hàng trên cùng có $1$ khúc gỗ. Hỏi người đó có tổng cộng bao nhiêu khúc gỗ?
+	\shortans{78}
+	\loigiai{
+		Gọi $u_n$ là số khúc gỗ ở hàng thứ $n$ tính từ trên xuống ($1 \le n \le 12$).\\
+		Theo giả thiết, $(u_n)$ là một cấp số cộng có số hạng đầu $u_1 = 1$, công sai $d = 1$ và gồm $12$ số hạng.\\
+		Tổng số khúc gỗ là:
+		$$S_{12} = \dfrac{12\left[2u_1 + (12 - 1)d\right]}{2} = 6(2 \cdot 1 + 11 \cdot 1) = 78.$$
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN IV. Tự luận.} \textit{Thí sinh trình bày lời giải chi tiết từ câu 1 đến câu 3.}
+\end{center}
+
+% Câu 19 (Phần IV - Câu 1)
+\begin{ex}%[1D1H4-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Kiến An (Hải Phòng)]
+	Giải phương trình: $2\sin^2 3x - 3\sin 3x + 1 = 0$.
+	\loigiai{
+		Phương trình đã cho tương đương với:
+		$$(2\sin 3x - 1)(\sin 3x - 1) = 0 \Leftrightarrow \left[\begin{aligned} &\sin 3x = 1 \\ &\sin 3x = \dfrac{1}{2}. \end{aligned}\right.$$
+		\begin{itemize}
+			\item Với $\sin 3x = 1 \Leftrightarrow 3x = \dfrac{\pi}{2} + k2\pi \Leftrightarrow x = \dfrac{\pi}{6} + k\dfrac{2\pi}{3}\ (k \in \mathbb{Z})$.
+			\item Với $\sin 3x = \dfrac{1}{2} \Leftrightarrow \left[\begin{aligned} &3x = \dfrac{\pi}{6} + k2\pi \\ &3x = \dfrac{5\pi}{6} + k2\pi \end{aligned}\right. \Leftrightarrow \left[\begin{aligned} &x = \dfrac{\pi}{18} + k\dfrac{2\pi}{3} \\ &x = \dfrac{5\pi}{18} + k\dfrac{2\pi}{3} \end{aligned}\right.\ (k \in \mathbb{Z})$.
+		\end{itemize}
+		Vậy phương trình đã cho có các họ nghiệm là $x = \dfrac{\pi}{6} + k\dfrac{2\pi}{3}$, $x = \dfrac{\pi}{18} + k\dfrac{2\pi}{3}$ và $x = \dfrac{5\pi}{18} + k\dfrac{2\pi}{3}\ (k \in \mathbb{Z})$.
+	}
+\end{ex}
+
+% Câu 20 (Phần IV - Câu 2)
+\begin{ex}%[1D5V3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Kiến An (Hải Phòng)]
+	Tại một xưởng sản xuất bột đá thạch anh, giá bán (tính theo nghìn đồng) của $x\ (\text{kg})$ bột đá thạch anh được tính theo công thức sau:
+	$$P(x) = \begin{cases} 5x & \text{khi } 0 < x \le 600 \\ 4{,}5x + a & \text{khi } x > 600 \end{cases} \quad (a \text{ là một hằng số}).$$
+	\begin{enumerate}
+		\item[a)] Khi khách mua nửa tấn đá thạch anh thì giá mỗi kg đá là bao nhiêu?
+		\item[b)] Với giá trị nào của $a$ thì hàm số $P(x)$ liên tục trên $(0; +\infty)$? Khi đó, mua một tấn đá thạch anh thì giá mỗi kg đá là bao nhiêu?
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item[a)] Đổi: nửa tấn $= 500\text{ kg}$.\\
+			Vì $0 < 500 \le 600$ nên giá bán $500\text{ kg}$ bột đá là $P(500) = 5 \cdot 500 = 2500$ (nghìn đồng).\\
+			Vậy giá mỗi kg đá là $\dfrac{P(500)}{500} = 5$ (nghìn đồng).
+			\item[b)] Trên mỗi khoảng $(0; 600)$ và $(600; +\infty)$, hàm số $P(x)$ là các hàm đa thức nên liên tục.\\
+			Để hàm số $P(x)$ liên tục trên $(0; +\infty)$ thì hàm số phải liên tục tại $x_0 = 600$.\\
+			Ta có:
+			\begin{itemize}
+				\item $P(600) = 5 \cdot 600 = 3000$.
+				\item $\lim\limits_{x \to 600^-} P(x) = \lim\limits_{x \to 600^-} 5x = 3000$.
+				\item $\lim\limits_{x \to 600^+} P(x) = \lim\limits_{x \to 600^+} (4{,}5x + a) = 4{,}5 \cdot 600 + a = 2700 + a$.
+			\end{itemize}
+			Hàm số liên tục tại $x_0 = 600 \Leftrightarrow \lim\limits_{x \to 600^+} P(x) = \lim\limits_{x \to 600^-} P(x) = P(600) \Leftrightarrow 2700 + a = 3000 \Leftrightarrow a = 300$.\\
+			Khi $a = 300$, khách mua một tấn $= 1000\text{ kg}$ ($x = 1000 > 600$) thì giá bán là:
+			$$P(1000) = 4{,}5 \cdot 1000 + 300 = 4800\ (\text{nghìn đồng}).$$
+			Vậy giá mỗi kg đá thạch anh khi mua một tấn là $\dfrac{4800}{1000} = 4{,}8$ (nghìn đồng).
+		\end{enumerate}
+	}
+\end{ex}
+
+% Câu 21 (Phần IV - Câu 3)
+\begin{ex}%[1H4V4-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Kiến An (Hải Phòng)]
+	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang; $AB = 2CD$, $AB \parallel CD$. $M$ là trung điểm của cạnh $AD$; mặt phẳng $(\alpha)$ qua $M$ và song song với mặt phẳng $(SAB)$.
+	\begin{enumerate}
+		\item[a)] Hãy xác định thiết diện của mặt phẳng $(\alpha)$ với hình chóp $S.ABCD$.
+		\item[b)] Tính diện tích của thiết diện biết tam giác $SAB$ đều cạnh bằng $6$.
+	\end{enumerate}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=0.85, line join=round, line cap=round, font=\footnotesize]
+				\coordinate (A) at (0,0);
+				\coordinate (B) at (5,0);
+				\coordinate (D) at (1.5,-1.8);
+				\coordinate (C) at (4,-1.8);
+				\coordinate (S) at (1.8,3.6);
+				\coordinate (M) at ($(A)!0.5!(D)$);
+				\coordinate (N) at ($(S)!0.5!(D)$);
+				\coordinate (P) at ($(S)!0.5!(C)$);
+				\coordinate (Q) at ($(B)!0.5!(C)$);
+				% Nét khuất
+				\draw[dashed] (A)--(B) (M)--(Q);
+				% Nét thấy
+				\draw[thick] (S)--(A)--(D)--(C)--(B)--(S) (S)--(D) (S)--(C);
+				\draw[thick, blue!70!black] (M)--(N)--(P)--(Q);
+				\draw[dashed, thick, blue!70!black] (M)--(Q);
+				% Điểm và nhãn
+				\foreach \p/\pos in {S/above, A/left, B/right, C/below right, D/below left, M/below left, N/left, P/right, Q/right} {
+					\fill (\p) circle (1.3pt);
+					\node[\pos] at (\p) {$\p$};
+				}
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumerate}
+			\item[a)] Vì mặt phẳng $(\alpha)$ đi qua $M$ và song song với $(SAB)$ nên:
+			\begin{itemize}
+				\item $(\alpha)$ cắt mặt phẳng $(ABCD)$ theo giao tuyến qua $M$ và song song với $AB$, cắt $BC$ tại $Q$. Do $M$ là trung điểm $AD$ và $MQ \parallel AB \parallel CD$ nên $Q$ là trung điểm của $BC$.
+				\item $(\alpha)$ cắt mặt phẳng $(SAD)$ theo giao tuyến qua $M$ và song song với $SA$, cắt $SD$ tại $N$. Do $M$ là trung điểm $AD$ và $MN \parallel SA$ nên $N$ là trung điểm của $SD$.
+				\item $(\alpha)$ cắt mặt phẳng $(SBC)$ theo giao tuyến qua $Q$ và song song với $SB$, cắt $SC$ tại $P$. Do $Q$ là trung điểm $BC$ và $QP \parallel SB$ nên $P$ là trung điểm của $SC$.
+				\item $(\alpha)$ cắt mặt phẳng $(SCD)$ theo giao tuyến $NP$. Vì $N,\ P$ lần lượt là trung điểm của $SD,\ SC$ nên $NP \parallel CD \parallel AB \parallel MQ$.
+			\end{itemize}
+			Vậy thiết diện của mặt phẳng $(\alpha)$ với hình chóp $S.ABCD$ là hình thang $MNPQ$.
+			\item[b)] Vì $\triangle SAB$ đều cạnh bằng $6$ nên $SA = SB = AB = 6$, suy ra $CD = \dfrac{AB}{2} = 3$.\\
+			Ta có:
+			\begin{itemize}
+				\item $MQ$ là đường trung bình của hình thang $ABCD$ nên $MQ = \dfrac{AB + CD}{2} = \dfrac{6 + 3}{2} = \dfrac{9}{2}$.
+				\item $NP$ là đường trung bình của $\triangle SCD$ nên $NP = \dfrac{CD}{2} = \dfrac{3}{2}$.
+				\item $MN$ là đường trung bình của $\triangle SAD$ nên $MN = \dfrac{SA}{2} = 3$.
+				\item $QP$ là đường trung bình của $\triangle SBC$ nên $QP = \dfrac{SB}{2} = 3$.
+			\end{itemize}
+			Do đó thiết diện $MNPQ$ là hình thang cân có hai đáy $MQ = \dfrac{9}{2}$, $NP = \dfrac{3}{2}$ và hai cạnh bên $MN = QP = 3$.\\
+			Chiều cao của hình thang cân $MNPQ$ là:
+			$$h = \sqrt{MN^2 - \left(\dfrac{MQ - NP}{2}\right)^2} = \sqrt{3^2 - \left(\dfrac{\dfrac{9}{2} - \dfrac{3}{2}}{2}\right)^2} = \sqrt{9 - \dfrac{9}{4}} = \dfrac{3\sqrt{3}}{2}.$$
+			Vậy diện tích thiết diện là:
+			$$S_{MNPQ} = \dfrac{(MQ + NP) \cdot h}{2} = \dfrac{\left(\dfrac{9}{2} + \dfrac{3}{2}\right) \cdot \dfrac{3\sqrt{3}}{2}}{2} = \dfrac{9\sqrt{3}}{2}\ (\text{đvdt}).$$
+		\end{enumerate}
+	}
+\end{ex}

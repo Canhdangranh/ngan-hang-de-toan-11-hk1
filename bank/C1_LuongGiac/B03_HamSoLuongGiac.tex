@@ -1,0 +1,552 @@
+%=============================================================================
+% NGÂN HÀNG CÂU HỎI TOÁN 11 HK1 (KNTT) - Bài 3. Hàm số lượng giác
+% Tổng số câu: 28 (tự động cập nhật bởi scripts/bank_manager.py)
+%=============================================================================
+
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (19 câu) ----------
+\begin{ex}%[1D1N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THCS-THPT Diên Hồng (TP.HCM)]
+	Tìm tập xác định $\mathcal{D}$ của hàm số $y = \dfrac{2023}{\sin x}$.
+	\choice
+	{$\mathcal{D} = \mathbb{R} \setminus \{0\}$}
+	{\True $\mathcal{D} = \mathbb{R} \setminus \{k\pi, k \in \mathbb{Z}\}$}
+	{$\mathcal{D} = \mathbb{R}$}
+	{$\mathcal{D} = \mathbb{R} \setminus \left\{\dfrac{\pi}{2} + k\pi, k \in \mathbb{Z}\right\}$}
+	\loigiai{
+		Điều kiện xác định của hàm số là $\sin x \ne 0 \Leftrightarrow x \ne k\pi$ ($k \in \mathbb{Z}$).\\
+		Vậy tập xác định là $\mathcal{D} = \mathbb{R} \setminus \{k\pi, k \in \mathbb{Z}\}$.
+	}
+\end{ex}
+
+\begin{ex}%[1D1N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]
+	Tìm tập xác định $D$ của hàm số $y = \tan\left(2x - \dfrac{\pi}{4}\right)$.
+	\choice
+	{$D = \mathbb{R} \setminus \left\{\dfrac{\pi}{2} + k\pi, k \in \mathbb{Z}\right\}$}
+	{$D = \mathbb{R} \setminus \left\{\dfrac{3\pi}{4} + k\pi, k \in \mathbb{Z}\right\}$}
+	{$D = \mathbb{R} \setminus \left\{\dfrac{3\pi}{4} + \dfrac{k\pi}{2}, k \in \mathbb{Z}\right\}$}
+	{\True $D = \mathbb{R} \setminus \left\{\dfrac{3\pi}{8} + \dfrac{k\pi}{2}, k \in \mathbb{Z}\right\}$}
+	\loigiai{
+		Hàm số xác định khi và chỉ khi
+		$$\cos\left(2x - \dfrac{\pi}{4}\right) \ne 0 \Leftrightarrow 2x - \dfrac{\pi}{4} \ne \dfrac{\pi}{2} + k\pi \Leftrightarrow 2x \ne \dfrac{3\pi}{4} + k\pi \Leftrightarrow x \ne \dfrac{3\pi}{8} + \dfrac{k\pi}{2} \quad (k \in \mathbb{Z}).$$
+		Vậy tập xác định là $D = \mathbb{R} \setminus \left\{\dfrac{3\pi}{8} + \dfrac{k\pi}{2}, k \in \mathbb{Z}\right\}$.
+	}
+\end{ex}
+
+\begin{ex}%[1D1H3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thái Bình (TP.HCM)]
+Tìm tập xác định $\mathcal{D}$ của hàm số $y = \dfrac{\sin x + 1}{\cos x - 1}$.
+\choice
+{$\mathcal{D} = \mathbb{R} \setminus \left\{\dfrac{\pi}{2} + k\pi, k \in \mathbb{Z}\right\}$}
+{$\mathcal{D} = \mathbb{R}$}
+{$\mathcal{D} = \mathbb{R} \setminus \{k\pi, k \in \mathbb{Z}\}$}
+{\True $\mathcal{D} = \mathbb{R} \setminus \{k2\pi, k \in \mathbb{Z}\}$}
+\loigiai{
+Hàm số xác định khi và chỉ khi:
+$$\cos x - 1 \ne 0 \Leftrightarrow \cos x \ne 1 \Leftrightarrow x \ne k2\pi \quad (k \in \mathbb{Z}).$$
+Vậy tập xác định của hàm số là $\mathcal{D} = \mathbb{R} \setminus \{k2\pi, k \in \mathbb{Z}\}$.
+}
+\end{ex}
+
+\begin{ex}%[1D1N3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THCS-THPT Diên Hồng (TP.HCM)]
+	Có bao nhiêu hàm số lẻ trong các hàm số $y = \sin x$; $y = \cos x$; $y = \tan x$ và $y = \cot x$.
+	\choice
+	{$5$}
+	{$2$}
+	{\True $3$}
+	{$4$}
+	\loigiai{
+		Trong bốn hàm số đã cho, các hàm số lẻ là $y = \sin x$, $y = \tan x$ và $y = \cot x$ (còn $y = \cos x$ là hàm số chẵn).\\
+		Vậy có $3$ hàm số lẻ.
+	}
+\end{ex}
+
+\begin{ex}%[1D1N3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Hồng Phong 1 (Đắk Lắk)]
+Trong các hàm số $y=\sin x$, $y=\cos x$, $y=\tan x$, $y=\cot x$ có bao nhiêu hàm số có chu kì là $2\pi$?
+\choice
+{$1$}
+{\True $2$}
+{$0$}
+{$3$}
+\loigiai{
+Các hàm số $y=\sin x$ và $y=\cos x$ tuần hoàn với chu kì $2\pi$. Các hàm số $y=\tan x$ và $y=\cot x$ tuần hoàn với chu kì $\pi$.\\
+Vậy có $2$ hàm số có chu kì là $2\pi$.
+}
+\end{ex}
+
+\begin{ex}%[1D1N3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Du (TP.HCM)]
+	Hàm số $y = 4\tan x$ có chu kỳ tuần hoàn là
+	\choice
+	{$4\pi$}
+	{\True $\pi$}
+	{$\dfrac{\pi}{4}$}
+	{$2\pi$}
+	\loigiai{
+		Hàm số $y = \tan x$ tuần hoàn với chu kỳ $T = \pi$, do đó hàm số $y = 4\tan x$ cũng tuần hoàn với chu kỳ $T = \pi$.
+	}
+\end{ex}
+
+\begin{ex}%[1D1N3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thái Bình (TP.HCM)]
+Trong các hàm số sau, hàm số nào là hàm số lẻ?
+\choice
+{$y = \sin^2 x$}
+{$y = 2\cos x$}
+{\True $y = \tan x - \sin 2x$}
+{$y = |\cot x|$}
+\loigiai{
+Xét hàm số $f(x) = \tan x - \sin 2x$:
+\begin{itemize}
+	\item Tập xác định $\mathcal{D} = \mathbb{R} \setminus \left\{\dfrac{\pi}{2} + k\pi, k \in \mathbb{Z}\right\}$ là tập đối xứng (với mọi $x \in \mathcal{D}$ thì $-x \in \mathcal{D}$).
+	\item Với mọi $x \in \mathcal{D}$, ta có:
+	$$f(-x) = \tan(-x) - \sin(-2x) = -\tan x + \sin 2x = -(\tan x - \sin 2x) = -f(x).$$
+\end{itemize}
+Vậy $y = \tan x - \sin 2x$ là hàm số lẻ. Các hàm số còn lại đều là hàm số chẵn.
+}
+\end{ex}
+
+\begin{ex}%[1D1N3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Phú Lộc (Huế)]
+	Trong các hàm số sau, hàm số nào là hàm số chẵn?
+	\choice
+	{$y = \sin x$}
+	{$y = \cot x$}
+	{$y = \tan x$}
+	{\True $y = \cos x$}
+	\loigiai{
+		Hàm số $y = \cos x$ có tập xác định $\mathbb{R}$ là tập đối xứng và $\cos(-x) = \cos x$ với mọi $x \in \mathbb{R}$, nên là hàm số chẵn. Các hàm số $y = \sin x$, $y = \tan x$, $y = \cot x$ đều là hàm số lẻ.
+	}
+\end{ex}
+
+\begin{ex}%[1D1N3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quảng Trị (Quảng Trị)]
+	Trong các hàm số sau, hàm số nào là hàm số chẵn?
+	\choice
+	{\True $y = x \cdot \sin x$}
+	{$y = \tan x$}
+	{$y = 1 - \sin x$}
+	{$y = \cos x \cdot \sin x$}
+	\loigiai{
+		Xét hàm số $f(x) = x \cdot \sin x$ có tập xác định $\mathcal{D} = \mathbb{R}$.\\
+		Với mọi $x \in \mathbb{R}$, ta có $-x \in \mathbb{R}$ và
+		$$f(-x) = (-x)\cdot \sin(-x) = (-x)\cdot (-\sin x) = x \cdot \sin x = f(x).$$
+		Vậy $y = x \cdot \sin x$ là hàm số chẵn.\\
+		Các hàm số $y = \tan x$ và $y = \cos x \cdot \sin x = \dfrac{1}{2}\sin 2x$ là hàm số lẻ; hàm số $y = 1 - \sin x$ không chẵn không lẻ.
+	}
+\end{ex}
+
+\begin{ex}%[1D1N3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quế Sơn (Đà Nẵng)]
+	Trong các hàm số sau, hàm số nào là hàm số chẵn?
+	\choice
+	{$y = \cot x + x$}
+	{$y = \sin^3 x$}
+	{$y = \tan x$}
+	{\True $y = \cos x$}
+	\loigiai{
+		Hàm số $y = \cos x$ có tập xác định $D = \mathbb{R}$ (tập đối xứng) và với mọi $x \in \mathbb{R}$ ta có $\cos(-x) = \cos x$.\\
+		Vậy $y = \cos x$ là hàm số chẵn. Các hàm số còn lại đều là hàm số lẻ.
+	}
+\end{ex}
+
+\begin{ex}%[1D1N3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Số 1 Lê Lợi (Quảng Trị)]
+	Khẳng định nào dưới đây \textbf{đúng}?
+	\choice
+	{\True Hàm số $y = \cos x$ tuần hoàn với chu kì $2\pi$}
+	{Hàm số $y = \sin x$ tuần hoàn với chu kì $\pi$}
+	{Hàm số $y = \cot x$ tuần hoàn với chu kì $2\pi$}
+	{Hàm số $y = \tan x$ tuần hoàn với chu kì $2\pi$}
+	\loigiai{
+		Hàm số $y = \sin x$ và $y = \cos x$ tuần hoàn với chu kì $2\pi$; còn hàm số $y = \tan x$ và $y = \cot x$ tuần hoàn với chu kì $\pi$. Vậy khẳng định đúng là hàm số $y = \cos x$ tuần hoàn với chu kì $2\pi$.
+	}
+\end{ex}
+
+\begin{ex}%[1D1N3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Tây Thạnh (TP.HCM)]
+Hàm số nào sau đây là hàm số lẻ?
+\choice
+{$f(x) = -\cos x + 1$}
+{\True $f(x) = \sin x \cdot \cos x$}
+{$f(x) = x + \cos x$}
+{$f(x) = \tan^2 x$}
+\loigiai{
+Xét hàm số $f(x) = \sin x \cdot \cos x$ có tập xác định $\mathcal{D} = \mathbb{R}$.\\
+Với mọi $x \in \mathbb{R}$, ta có $-x \in \mathbb{R}$ và
+\[f(-x) = \sin(-x)\cdot\cos(-x) = (-\sin x)\cdot\cos x = -\sin x\cdot\cos x = -f(x).\]
+Vậy $f(x) = \sin x \cdot \cos x$ là hàm số lẻ.
+}
+\end{ex}
+
+\begin{ex}%[1D1N3-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
+	Tìm giá trị lớn nhất của hàm số $y = \cos 5x + 3$.
+	\choice
+	{$2$}
+	{\True $4$}
+	{$1$}
+	{$3$}
+	\loigiai{
+		Với mọi $x \in \mathbb{R}$, ta có $-1 \le \cos 5x \le 1 \Rightarrow 2 \le \cos 5x + 3 \le 4$.\\
+		Dấu đẳng thức $\cos 5x + 3 = 4$ xảy ra khi $\cos 5x = 1$ (chẳng hạn tại $x = 0$).\\
+		Vậy giá trị lớn nhất của hàm số là $4$.
+	}
+\end{ex}
+
+\begin{ex}%[1D1N3-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THCS-THPT Diên Hồng (TP.HCM)]
+	Tìm giá trị lớn nhất của hàm số $y = 10\cos 2x + 2$.
+	\choice
+	{\True $12$}
+	{$14$}
+	{$15$}
+	{$10$}
+	\loigiai{
+		Với mọi $x \in \mathbb{R}$, ta có $-1 \le \cos 2x \le 1 \Rightarrow -10 \le 10\cos 2x \le 10 \Rightarrow -8 \le 10\cos 2x + 2 \le 12$.\\
+		Dấu bằng xảy ra khi $\cos 2x = 1 \Leftrightarrow x = k\pi$ ($k \in \mathbb{Z}$).\\
+		Vậy giá trị lớn nhất của hàm số là $12$.
+	}
+\end{ex}
+
+\begin{ex}%[1D1N3-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Quý Đôn (Quảng Ngãi)]
+Tập giá trị của hàm số $y = \sin x$ là
+\choice
+{$(-1; 1)$}
+{$\mathbb{R}$}
+{\True $[-1; 1]$}
+{$\mathbb{R} \setminus \{-1; 1\}$}
+\loigiai{
+Vì $-1 \le \sin x \le 1$ với mọi $x \in \mathbb{R}$ nên tập giá trị của hàm số $y = \sin x$ là $[-1; 1]$.
+}
+\end{ex}
+
+\begin{ex}%[1D1N3-4][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Marie Curie (TP.HCM)]
+Cho hàm số $y = f(x)$ có đồ thị như hình vẽ.
+\begin{center}
+\begin{tikzpicture}[scale=0.68,>=Stealth]
+\draw[->] (-6.5,0) -- (6.7,0) node[below] {$x$};
+\draw[->] (0,-1.5) -- (0,1.7) node[right] {$y$};
+\draw[dashed] (-6.3,1) -- (6.3,1);
+\draw[dashed] (-6.3,-1) -- (6.3,-1);
+\draw[thick,domain=-6.283:6.283,samples=160] plot (\x,{sin(\x*90)});
+\node[below right] at (0,0) {\footnotesize $O$};
+\node[above left] at (0,1) {\footnotesize $1$};
+\node[below left] at (0,-1) {\footnotesize $-1$};
+\draw[dashed] (1,0) -- (1,1);
+\draw[dashed] (3,0) -- (3,-1);
+\draw[dashed] (5,0) -- (5,1);
+\draw[dashed] (-1,0) -- (-1,-1);
+\draw[dashed] (-3,0) -- (-3,1);
+\draw[dashed] (-5,0) -- (-5,-1);
+\node[below] at (1,0) {\footnotesize $\frac{\pi}{2}$};
+\node[below] at (2,0) {\footnotesize $\pi$};
+\node[above] at (3,0) {\footnotesize $\frac{3\pi}{2}$};
+\node[below] at (4,0) {\footnotesize $2\pi$};
+\node[below] at (5,0) {\footnotesize $\frac{5\pi}{2}$};
+\node[below] at (6,0) {\footnotesize $3\pi$};
+\node[above] at (-1,0) {\footnotesize $-\frac{\pi}{2}$};
+\node[below] at (-2,0) {\footnotesize $-\pi$};
+\node[below] at (-3,0) {\footnotesize $-\frac{3\pi}{2}$};
+\node[below] at (-4,0) {\footnotesize $-2\pi$};
+\node[above] at (-5,0) {\footnotesize $-\frac{5\pi}{2}$};
+\node[below] at (-6,0) {\footnotesize $-3\pi$};
+\end{tikzpicture}
+\end{center}
+Đồ thị hàm số $y = f(x)$ là đồ thị của hàm số nào dưới đây?
+\choice
+{\True $y = \sin x$}
+{$y = \tan x$}
+{$y = \cos x$}
+{$y = \cot x$}
+\loigiai{
+Quan sát đồ thị ta thấy đồ thị hàm số bị chặn trong đoạn $[-1;1]$, đi qua gốc tọa độ $O(0;0)$ và đi qua điểm $\left(\dfrac{\pi}{2};1\right)$, đồng thời có chu kì tuần hoàn là $2\pi$.\\
+Vậy đây là đồ thị của hàm số $y = \sin x$.
+}
+\end{ex}
+
+\begin{ex}%[1D1N3-4][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]
+	Đồ thị sau đây là đồ thị của hàm số nào?
+	\begin{center}
+		\begin{tikzpicture}[scale=0.8, >=stealth]
+			\draw[->] (-4.6,0) -- (6.8,0) node[below] {$x$};
+			\draw[->] (0,-1.6) -- (0,1.6) node[right] {$y$};
+			\node[below left] at (0,0) {$O$};
+			\draw[thick, smooth, samples=120, domain=-4.3:6.5] plot (\x, {cos(\x r)});
+			\draw[dashed] (-3.1416,0) node[above] {$-\pi$} -- (-3.1416,-1) -- (0,-1) node[left] {$-1$};
+			\draw[dashed] (3.1416,0) node[above] {$\pi$} -- (3.1416,-1) -- (0,-1);
+			\draw[dashed] (6.2832,0) node[below] {$2\pi$} -- (6.2832,1) -- (0,1) node[above left] {$1$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$y = \cot x$}
+	{$y = \sin x$}
+	{$y = \tan x$}
+	{\True $y = \cos x$}
+	\loigiai{
+		Quan sát đồ thị, ta thấy đồ thị hàm số đối xứng qua trục $Oy$ (hàm số chẵn), đi qua các điểm $(0; 1)$, $(\pi; -1)$, $(2\pi; 1)$, $(-\pi; -1)$ và có tập giá trị là $[-1; 1]$.\\
+		Vậy đây là đồ thị của hàm số $y = \cos x$.
+	}
+\end{ex}
+
+\begin{ex}%[1D1N3-4][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
+	Cho đồ thị hàm số $f(x)$ như hình vẽ là đồ thị của hàm số nào dưới đây?
+	\begin{center}
+		\begin{tikzpicture}[scale=0.8, font=\footnotesize]
+			\draw[thin, gray!60] (-4.5,-2) -- (4.5,-2) (-4.5,-1) -- (4.5,-1) (-4.5,1) -- (4.5,1) (-4.5,2) -- (4.5,2);
+			\draw[thin, gray!60] (-3.14,-2.2) -- (-3.14,2.5) (3.14,-2.2) -- (3.14,2.5);
+			\draw[->, thick] (-4.7,0) -- (4.9,0) node[above left] {$x$};
+			\draw[->, thick] (0,-2.3) -- (0,2.7) node[below right] {$y$};
+			\draw[thick, smooth, samples=100, domain=-4.6:4.6] plot (\x, {cos(\x r)});
+			\node[below left] at (0,0) {$0$};
+			\node[left] at (0,1) {$1$};
+			\node[left] at (0,2) {$2$};
+			\node[left] at (0,-1) {$-1$};
+			\node[above right] at (1.57,0) {$\dfrac{\pi}{2}$};
+			\node[below] at (3.14,0) {$\pi$};
+			\node[above] at (4.71,0) {$\dfrac{3\pi}{2}$};
+			\node[above left] at (-1.57,0) {$-\dfrac{\pi}{2}$};
+			\node[below] at (-3.14,0) {$-\pi$};
+			\node[above] at (-4.3,0) {$-\dfrac{3\pi}{2}$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{\True $y = \cos x$}
+	{$y = \sin x$}
+	{$y = \cot x$}
+	{$y = \tan x$}
+	\loigiai{
+		Quan sát đồ thị, ta thấy đồ thị nhận trục tung $Oy$ làm trục đối xứng (hàm số chẵn), tập giá trị là $[-1; 1]$ và đi qua các điểm $(0; 1)$, $\left(\dfrac{\pi}{2}; 0\right)$, $(\pi; -1)$. Do đó đây là đồ thị của hàm số $y = \cos x$.
+	}
+\end{ex}
+
+\begin{ex}%[1D1N3-4][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Marie Curie (TP.HCM)]
+	Đường cong trong hình dưới đây là đồ thị của hàm số nào?
+	\begin{center}
+		\begin{tikzpicture}[scale=0.65, font=\footnotesize]
+			\draw[->, >=stealth] (-4.8,0) -- (4.8,0) node[below]{$x$};
+			\draw[->, >=stealth] (0,-2.3) -- (0,2.3) node[left]{$y$};
+			\node[below right] at (0,0) {$O$};
+			\foreach \x in {-4.2, -1.4, 1.4, 4.2}{
+				\draw[dashed] (\x,-2.2) -- (\x,2.2);
+			}
+			\node[below] at (-2.8,0) {$-\pi$};
+			\node[above left] at (-1.4,0) {$-\frac{\pi}{2}$};
+			\node[below left] at (1.4,0) {$\frac{\pi}{2}$};
+			\node[below] at (2.8,0) {$\pi$};
+			\begin{scope}
+				\clip (-4.6,-2.1) rectangle (4.6,2.1);
+				\draw[thick, smooth, domain=-1.2:1.2, samples=60] plot (\x, {0.55*tan(\x*90/1.4)});
+				\draw[thick, smooth, domain=1.6:4.0, samples=60] plot (\x, {0.55*tan((\x-2.8)*90/1.4)});
+				\draw[thick, smooth, domain=-4.0:-1.6, samples=60] plot (\x, {0.55*tan((\x+2.8)*90/1.4)});
+			\end{scope}
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$y = \cot x$}
+	{\True $y = \tan x$}
+	{$y = \sin x$}
+	{$y = \cos x$}
+	\loigiai{
+		Đồ thị đi qua gốc tọa độ $O$ và nhận các đường thẳng $x = \pm \dfrac{\pi}{2}$ làm đường tiệm cận đứng nên loại $y = \sin x$, $y = \cos x$ (xác định trên $\mathbb{R}$) và $y = \cot x$ (không xác định tại $x = 0$).\\
+		Hơn nữa, hàm số đồng biến trên mỗi khoảng $\left(-\dfrac{\pi}{2} + k\pi; \dfrac{\pi}{2} + k\pi\right)$ nên đây là đồ thị của hàm số $y = \tan x$.
+	}
+\end{ex}
+
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (6 câu) ----------
+\begin{ex}%[1D1H3-3][Nguồn: Đề HK1 Toán 11 2025-2026 - Sở GD&ĐT Hưng Yên]
+	Cho hàm số $f(x) = 2\sin x - 1$.
+	\choiceTF
+	{\True Giá trị của hàm số khi $x = \dfrac{\pi}{2}$ bằng $1$}
+	{\True Hàm số $f(x)$ tuần hoàn với chu kì $2\pi$}
+	{Phương trình $f(x) = 0$ có tất cả $4$ nghiệm thuộc nửa khoảng $\left[0; \dfrac{9\pi}{2}\right)$}
+	{Hàm số $f(x)$ có giá trị nhỏ nhất bằng $-2$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} Khi $x = \dfrac{\pi}{2}$, ta có $f\left(\dfrac{\pi}{2}\right) = 2\sin\dfrac{\pi}{2} - 1 = 2\cdot 1 - 1 = 1$.
+			\itemch \textbf{Đúng.} Vì hàm số $y = \sin x$ tuần hoàn với chu kì $2\pi$ nên hàm số $f(x) = 2\sin x - 1$ cũng tuần hoàn với chu kì $2\pi$.
+			\itemch \textbf{Sai.} Xét phương trình $f(x) = 0 \Leftrightarrow \sin x = \dfrac{1}{2} \Leftrightarrow \hoac{&x = \dfrac{\pi}{6} + k2\pi \\ &x = \dfrac{5\pi}{6} + k2\pi} \, (k\in\mathbb{Z})$.\\
+			Với $x \in \left[0; \dfrac{9\pi}{2}\right)$:
+			\begin{itemize}
+				\item Từ $0 \le \dfrac{\pi}{6} + k2\pi < \dfrac{9\pi}{2} \Leftrightarrow -\dfrac{1}{12} \le k < \dfrac{13}{6} \Rightarrow k \in \{0; 1; 2\}$ (có $3$ nghiệm là $\dfrac{\pi}{6}; \dfrac{13\pi}{6}; \dfrac{25\pi}{6}$).
+				\item Từ $0 \le \dfrac{5\pi}{6} + k2\pi < \dfrac{9\pi}{2} \Leftrightarrow -\dfrac{5}{12} \le k < \dfrac{11}{6} \Rightarrow k \in \{0; 1\}$ (có $2$ nghiệm là $\dfrac{5\pi}{6}; \dfrac{17\pi}{6}$).
+			\end{itemize}
+			Vậy phương trình có tất cả $5$ nghiệm thuộc nửa khoảng $\left[0; \dfrac{9\pi}{2}\right)$.
+			\itemch \textbf{Sai.} Vì $-1 \le \sin x \le 1$ với mọi $x \in \mathbb{R}$ nên $-3 \le 2\sin x - 1 \le 1$. Do đó giá trị nhỏ nhất của $f(x)$ bằng $-3$ (đạt được khi $\sin x = -1$).
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[1D1H3-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Dương Văn Dương (TP.HCM)]
+	Cho hàm số $f(x) = 3\sin x + 2$. Xét tính đúng, sai của các phát biểu sau:
+	\choiceTF
+	{\True Phương trình $f(x) = -1$ có nghiệm âm lớn nhất bằng $-\dfrac{\pi}{2}$}
+	{\True Hàm số $f(x)$ có tập xác định $D = \mathbb{R}$}
+	{\True Giá trị của hàm số khi $x = \pi$ bằng $2$}
+	{Hàm số $f(x)$ có giá trị nhỏ nhất bằng $2$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Đúng}. Ta có $f(x) = -1 \Leftrightarrow 3\sin x + 2 = -1 \Leftrightarrow \sin x = -1 \Leftrightarrow x = -\dfrac{\pi}{2} + k2\pi$ ($k \in \mathbb{Z}$).\\
+			Để $x < 0$ ta cần $-\dfrac{\pi}{2} + k2\pi < 0 \Leftrightarrow k < \dfrac{1}{4}$. Vì $k \in \mathbb{Z}$ nên giá trị $k$ lớn nhất là $k = 0$, ứng với nghiệm âm lớn nhất $x = -\dfrac{\pi}{2}$.
+			\itemch \textbf{Đúng}. Hàm số $f(x) = 3\sin x + 2$ xác định với mọi $x \in \mathbb{R}$, nên tập xác định là $D = \mathbb{R}$.
+			\itemch \textbf{Đúng}. Khi $x = \pi$, ta có $f(\pi) = 3\sin\pi + 2 = 3 \cdot 0 + 2 = 2$.
+			\itemch \textbf{Sai}. Vì $-1 \le \sin x \le 1$ với mọi $x \in \mathbb{R}$ nên $-1 \le 3\sin x + 2 \le 5$. Do đó giá trị nhỏ nhất của hàm số $f(x)$ là $-1$ (đạt được khi $\sin x = -1$).
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[1D1H3-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Mạc Đĩnh Chi (TP.HCM)]
+Cho hàm số $f(x) = 2\sin\left(2x - \dfrac{\pi}{6}\right) + 3$.
+\choiceTF
+{\True Tập xác định của hàm số $f(x)$ là $\mathbb{R}$}
+{Hàm số $f(x)$ là hàm số tuần hoàn chu kỳ $T = 2\pi$}
+{\True Tập giá trị của hàm số $f(x)$ là $[1; 5]$}
+{\True Hàm số $f(x)$ đồng biến trên khoảng $\left(-\dfrac{\pi}{6}; \dfrac{\pi}{3}\right)$}
+\loigiai{
+\begin{itemchoice}
+\itemch \textbf{Đúng.} Biểu thức $2\sin\left(2x - \dfrac{\pi}{6}\right) + 3$ xác định với mọi $x \in \mathbb{R}$ nên tập xác định là $\mathbb{R}$.
+\itemch \textbf{Sai.} Hàm số $f(x) = 2\sin\left(2x - \dfrac{\pi}{6}\right) + 3$ tuần hoàn với chu kì $T = \dfrac{2\pi}{2} = \pi$.
+\itemch \textbf{Đúng.} Với mọi $x \in \mathbb{R}$, ta có $-1 \le \sin\left(2x - \dfrac{\pi}{6}\right) \le 1 \Leftrightarrow 1 \le 2\sin\left(2x - \dfrac{\pi}{6}\right) + 3 \le 5$. Do đó tập giá trị của hàm số là $[1; 5]$.
+\itemch \textbf{Đúng.} Với $x \in \left(-\dfrac{\pi}{6}; \dfrac{\pi}{3}\right)$, ta có $u = 2x - \dfrac{\pi}{6} \in \left(-\dfrac{\pi}{2}; \dfrac{\pi}{2}\right)$. Vì $u = 2x - \dfrac{\pi}{6}$ đồng biến trên $\left(-\dfrac{\pi}{6}; \dfrac{\pi}{3}\right)$ và hàm số $y = \sin u$ đồng biến trên $\left(-\dfrac{\pi}{2}; \dfrac{\pi}{2}\right)$ nên hàm số $f(x) = 2\sin\left(2x - \dfrac{\pi}{6}\right) + 3$ đồng biến trên $\left(-\dfrac{\pi}{6}; \dfrac{\pi}{3}\right)$.
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[1D1H3-4][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Marie Curie (TP.HCM)]
+Cho hàm số $y = f(x) = \tan x$.
+\choiceTF
+{\True Tập xác định của hàm số $f(x)$ là $\mathcal{D} = \mathbb{R} \setminus \left\{\dfrac{\pi}{2} + k\pi \mid k \in \mathbb{Z}\right\}$ và tập giá trị là $\mathbb{R}$}
+{Với mọi $x \in \mathcal{D}$, ta có $f(-x) = f(x)$}
+{\True \begin{minipage}[t]{0.92\linewidth}
+Đồ thị của hàm số $f(x)$ có dạng như sau:\\[4pt]
+\centering
+\begin{tikzpicture}[scale=0.68,>=Stealth]
+\draw[->] (-5.2,0) -- (5.4,0) node[below] {$x$};
+\draw[->] (0,-2.6) -- (0,2.8) node[right] {$y$};
+\foreach \x in {-3,-1,1,3} {
+  \draw[thin] (\x,-2.4) -- (\x,2.5);
+}
+\draw[thick,domain=-0.76:0.76,samples=60] plot (\x,{tan(\x*90)*0.8});
+\draw[thick,domain=1.24:2.76,samples=60] plot (\x,{tan((\x-2)*90)*0.8});
+\draw[thick,domain=-2.76:-1.24,samples=60] plot (\x,{tan((\x+2)*90)*0.8});
+\draw[thick,domain=3.24:4.5,samples=45] plot (\x,{tan((\x-4)*90)*0.8});
+\draw[thick,domain=-4.5:-3.24,samples=45] plot (\x,{tan((\x+4)*90)*0.8});
+\node[below right] at (0,0) {\footnotesize $O$};
+\node[below left] at (1,0) {\footnotesize $\frac{\pi}{2}$};
+\node[above left] at (2,0) {\footnotesize $\pi$};
+\node[below left] at (3,0) {\footnotesize $\frac{3\pi}{2}$};
+\node[below right] at (4,0) {\footnotesize $2\pi$};
+\node[below left] at (-1,0) {\footnotesize $-\frac{\pi}{2}$};
+\node[above left] at (-2,0) {\footnotesize $-\pi$};
+\node[below left] at (-3,0) {\footnotesize $-\frac{3\pi}{2}$};
+\node[above left] at (-4,0) {\footnotesize $-2\pi$};
+\end{tikzpicture}
+\end{minipage}}
+{Phương trình $f(x) = 0$ có đúng $3$ nghiệm thuộc khoảng $\left(-\pi; \dfrac{3\pi}{2}\right)$}
+\loigiai{
+\begin{itemchoice}
+\itemch \textbf{Đúng.} Hàm số $y = \tan x = \dfrac{\sin x}{\cos x}$ xác định khi $\cos x \ne 0 \Leftrightarrow x \ne \dfrac{\pi}{2} + k\pi\ (k \in \mathbb{Z})$, nên $\mathcal{D} = \mathbb{R} \setminus \left\{\dfrac{\pi}{2} + k\pi \mid k \in \mathbb{Z}\right\}$ và tập giá trị của hàm số là $\mathbb{R}$.
+\itemch \textbf{Sai.} Với mọi $x \in \mathcal{D}$, ta có $-x \in \mathcal{D}$ và $f(-x) = \tan(-x) = -\tan x = -f(x)$ (hàm số lẻ), không phải $f(-x) = f(x)$.
+\itemch \textbf{Đúng.} Đồ thị hàm số $y = \tan x$ nhận gốc tọa độ $O$ làm tâm đối xứng, cắt trục hoành tại các điểm $(k\pi;0)$, đồng biến trên từng khoảng $\left(-\dfrac{\pi}{2}+k\pi;\dfrac{\pi}{2}+k\pi\right)$ và nhận các đường thẳng $x = \dfrac{\pi}{2}+k\pi$ làm tiệm cận đứng, đúng như hình vẽ.
+\itemch \textbf{Sai.} Ta có $f(x) = 0 \Leftrightarrow \tan x = 0 \Leftrightarrow x = k\pi\ (k \in \mathbb{Z})$.\\
+Vì $x \in \left(-\pi;\dfrac{3\pi}{2}\right)$ nên $-\pi < k\pi < \dfrac{3\pi}{2} \Leftrightarrow -1 < k < \dfrac{3}{2}$.\\
+Do $k \in \mathbb{Z}$ nên $k \in \{0;1\}$, tương ứng có đúng $2$ nghiệm là $x = 0$ và $x = \pi$.
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[1D1H3-4][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Du (TP.HCM)]
+	Hằng ngày, mực nước của con kênh lên xuống theo thủy triều. Độ sâu $h$ (m) của mực nước trong kênh tại thời điểm $t$ (h) ($0 \le t \le 24$) được cho bởi công thức $h = 3\cos\left(\dfrac{\pi t}{6} + \dfrac{\pi}{3}\right) + 12$.
+	\choiceTF
+	{\True Độ sâu của mực nước trong kênh nhỏ nhất bằng $9$ (m)}
+	{Độ sâu của mực nước trong kênh lớn nhất bằng $16$ (m)}
+	{\True Trong $1$ ngày có đúng $2$ thời điểm mà độ sâu của mực nước trong kênh đạt giá trị lớn nhất}
+	{\True Độ sâu của mực nước trong kênh tại thời điểm $12$ (h) bằng $13{,}5$ (m)}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} Ta có $-1 \le \cos\left(\dfrac{\pi t}{6} + \dfrac{\pi}{3}\right) \le 1 \Rightarrow 9 \le h \le 15$. Giá trị nhỏ nhất $h_{\min} = 9$ (m) đạt được khi $\cos\left(\dfrac{\pi t}{6} + \dfrac{\pi}{3}\right) = -1 \Leftrightarrow t = 4 + 12k$ ($k \in \mathbb{Z}$), ví dụ $t = 4$ (h) hoặc $t = 16$ (h).
+			\itemch \textbf{Sai.} Độ sâu lớn nhất của mực nước là $h_{\max} = 3 \cdot 1 + 12 = 15$ (m) $\ne 16$ (m).
+			\itemch \textbf{Đúng.} Mực nước đạt độ sâu lớn nhất bằng $15$ (m) khi và chỉ khi
+			$$\cos\left(\dfrac{\pi t}{6} + \dfrac{\pi}{3}\right) = 1 \Leftrightarrow \dfrac{\pi t}{6} + \dfrac{\pi}{3} = k2\pi \Leftrightarrow t = -2 + 12k \quad (k \in \mathbb{Z}).$$
+			Vì $0 \le t \le 24$ nên $0 \le -2 + 12k \le 24 \Leftrightarrow \dfrac{1}{6} \le k \le \dfrac{13}{6} \Rightarrow k \in \{1; 2\}$, ứng với hai thời điểm $t = 10$ (h) và $t = 22$ (h).
+			\itemch \textbf{Đúng.} Tại $t = 12$ (h), độ sâu của mực nước là
+			$$h(12) = 3\cos\left(2\pi + \dfrac{\pi}{3}\right) + 12 = 3 \cdot \dfrac{1}{2} + 12 = 13{,}5 \text{ (m)}.$$
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[1D1H3-4][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Marie Curie (TP.HCM)]
+	Cho hàm số $y = \sin x$ ($x \in \mathbb{R}$) có đồ thị trên đoạn $[-\pi; 2\pi]$ như hình dưới đây.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, font=\footnotesize]
+			\draw[->, >=stealth] (-3.2,0) -- (5.8,0) node[below]{$x$};
+			\draw[->, >=stealth] (0,-1.5) -- (0,1.5) node[right]{$y$};
+			\node[below right] at (0,0) {$O$};
+			\draw[dashed] (-1.2,0)--(-1.2,-1)--(3.6,-1)--(3.6,0);
+			\draw[dashed] (0,1)--(1.2,1)--(1.2,0);
+			\node[left] at (0,1) {$1$};
+			\node[below left] at (0,-1) {$-1$};
+			\node[above left] at (-2.4,0) {$-\pi$};
+			\node[above] at (-1.2,0) {$-\frac{\pi}{2}$};
+			\node[below] at (1.2,0) {$\frac{\pi}{2}$};
+			\node[above right] at (2.4,0) {$\pi$};
+			\node[above] at (3.6,0) {$\frac{3\pi}{2}$};
+			\node[above right] at (4.8,0) {$2\pi$};
+			\draw[thick, smooth, domain=-2.4:4.8, samples=100] plot (\x, {sin(\x*75)});
+		\end{tikzpicture}
+	\end{center}
+	\choiceTF
+	{\True Tập giá trị của hàm số $y = \sin x$ là $[-1; 1]$}
+	{Hàm số $y = \sin x$ đồng biến trên khoảng $\left(\dfrac{\pi}{2}; \dfrac{3\pi}{2}\right)$}
+	{\True Hàm số $y = \sin x$ là hàm số lẻ}
+	{Phương trình $\sin x = -\dfrac{2}{3}$ có đúng $3$ nghiệm thuộc đoạn $[-\pi; 2\pi]$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} Với mọi $x \in \mathbb{R}$ ta có $-1 \le \sin x \le 1$, nên tập giá trị của hàm số $y = \sin x$ là $[-1; 1]$.
+			\itemch \textbf{Sai.} Từ đồ thị, trên khoảng $\left(\dfrac{\pi}{2}; \dfrac{3\pi}{2}\right)$ đồ thị đi xuống từ trái sang phải nên hàm số $y = \sin x$ nghịch biến trên khoảng này.
+			\itemch \textbf{Đúng.} Hàm số có tập xác định $D = \mathbb{R}$ đối xứng; với mọi $x \in \mathbb{R}$ ta có $-x \in \mathbb{R}$ và $\sin(-x) = -\sin x$ nên hàm số $y = \sin x$ là hàm số lẻ.
+			\itemch \textbf{Sai.} Số nghiệm của phương trình $\sin x = -\dfrac{2}{3}$ trên đoạn $[-\pi; 2\pi]$ bằng số giao điểm của đồ thị hàm số $y = \sin x$ trên $[-\pi; 2\pi]$ và đường thẳng $y = -\dfrac{2}{3}$.\\
+			Vì $-1 < -\dfrac{2}{3} < 0$ nên đường thẳng $y = -\dfrac{2}{3}$ cắt đồ thị tại $2$ điểm thuộc khoảng $(-\pi; 0)$ và $2$ điểm thuộc khoảng $(\pi; 2\pi)$. Vậy phương trình có $4$ nghiệm thuộc đoạn $[-\pi; 2\pi]$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (3 câu) ----------
+\begin{ex}%[1D1H3-4][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thái Bình (TP.HCM)]
+Mực nước của một con sông hàng ngày lên xuống theo thủy triều. Độ sâu $h$ (m) của mực nước con sông tại thời điểm $t$ (giờ) trong một ngày ($0 \le t \le 24$) được tính theo công thức
+$$h = -4\sin\left(\dfrac{\pi t}{6} + \dfrac{\pi}{3}\right) + 5.$$
+Tính độ sâu của mực nước con sông tại thời điểm $9$ giờ sáng?
+\shortans{7}
+\loigiai{
+Tại thời điểm $9$ giờ sáng, ta có $t = 9$. Thay $t = 9$ vào công thức độ sâu, ta được:
+$$h = -4\sin\left(\dfrac{9\pi}{6} + \dfrac{\pi}{3}\right) + 5 = -4\sin\left(\dfrac{11\pi}{6}\right) + 5 = -4 \cdot \left(-\dfrac{1}{2}\right) + 5 = 2 + 5 = 7 \text{ (m)}.$$
+Vậy độ sâu của mực nước con sông tại thời điểm $9$ giờ sáng là $7$ m.
+}
+\end{ex}
+
+\begin{ex}%[1D1V3-4][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
+	Mặt cắt của một cây cầu bắt qua con kênh là một phần của đồ thị hàm số $y = \dfrac{39}{10}\sin\left(\dfrac{x}{8}\right)$ (như hình vẽ). Biết đơn vị trên hệ trục là mét, tính khoảng cách $OA$ giữa hai chân cầu? (Kết quả làm tròn đến hàng phần chục).
+	\begin{center}
+		\begin{tikzpicture}[scale=0.9, font=\footnotesize]
+			\draw[->] (-0.6,0)--(4.6,0) node[above left]{$x$};
+			\draw[->] (0,-0.5)--(0,1.5) node[left]{$y$};
+			\draw[thick, domain=0:3.8, samples=80] plot (\x, {0.9*sin(deg(\x*pi/3.8))});
+			\node[below right] at (0,0) {$O$};
+			\node[below] at (3.8,0) {$A$};
+			\fill (3.8,0) circle (1.2pt);
+		\end{tikzpicture}
+	\end{center}
+	\shortans{25,1}
+	\loigiai{
+		Hai chân cầu $O$ và $A$ nằm trên trục hoành nên hoành độ của chúng là nghiệm của phương trình
+		$$\dfrac{39}{10}\sin\left(\dfrac{x}{8}\right) = 0 \Leftrightarrow \sin\left(\dfrac{x}{8}\right) = 0 \Leftrightarrow \dfrac{x}{8} = k\pi \Leftrightarrow x = 8k\pi \; (k \in \mathbb{Z}).$$
+		Dựa vào đồ thị, chân cầu $O$ ứng với $k = 0$ ($x_O = 0$) và chân cầu $A$ là giao điểm dương đầu tiên ứng với $k = 1$, tức là $x_A = 8\pi$.\\
+		Vậy khoảng cách giữa hai chân cầu là $OA = 8\pi \approx 25{,}1$ (m).
+	}
+\end{ex}
+
+\begin{ex}%[1D1V3-4][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
+	Trong dịp Tết Nguyên Đán, nhu cầu sử dụng Internet (dữ liệu di động) của người dân tại một thành phố lớn thường xuyên thay đổi trong ngày. Lượng dữ liệu sử dụng $D$ (MegaBytes/phút) được tính tại thời điểm $t$ (giờ) trong một ngày (tính từ $0$ giờ) bởi công thức:
+	$$D(t) = 4\sin\left(\dfrac{\pi}{12}(t - 10) + \dfrac{\pi}{6}\right) + 20 \quad (\text{với } 0 \le t < 24).$$
+	Lượng dữ liệu sử dụng đạt mức cao nhất vào thời điểm nào trong ngày?
+	\shortans{14}
+	\loigiai{
+		Vì $\sin\left(\dfrac{\pi}{12}(t - 10) + \dfrac{\pi}{6}\right) \le 1$ với mọi $t \in [0; 24)$ nên $D(t) \le 4 \cdot 1 + 20 = 24$.\\
+		Lượng dữ liệu sử dụng đạt mức cao nhất khi và chỉ khi:
+		\begin{align*}
+			\sin\left(\dfrac{\pi}{12}(t - 10) + \dfrac{\pi}{6}\right) = 1 &\Leftrightarrow \dfrac{\pi}{12}(t - 10) + \dfrac{\pi}{6} = \dfrac{\pi}{2} + k2\pi \quad (k \in \mathbb{Z}) \\
+			&\Leftrightarrow \dfrac{\pi}{12}(t - 10) = \dfrac{\pi}{3} + k2\pi \\
+			&\Leftrightarrow t - 10 = 4 + 24k \\
+			&\Leftrightarrow t = 14 + 24k \quad (k \in \mathbb{Z}).
+		\end{align*}
+		Do $0 \le t < 24$ nên $k = 0$, suy ra $t = 14$ (tức $14$ giờ).
+	}
+\end{ex}

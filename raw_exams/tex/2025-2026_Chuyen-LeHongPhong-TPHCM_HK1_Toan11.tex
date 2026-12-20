@@ -1,0 +1,443 @@
+%=============================================================================
+% ĐỀ KIỂM TRA CUỐI HỌC KÌ I NĂM HỌC 2025 - 2026
+% TRƯỜNG THPT CHUYÊN LÊ HỒNG PHONG - TP. HỒ CHÍ MINH (Mã đề 1117)
+% Môn: TOÁN - Lớp 11 (SGK Kết nối tri thức với cuộc sống)
+%=============================================================================
+
+\begin{center}
+	\textbf{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn.} \textit{Học sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-LHP-TPHCM-MC]
+
+% Câu 1
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
+	Cho cấp số nhân $(u_n)$ có số hạng đầu $u_1 = -2$ và $u_9 = -13122$. Tính công bội $q$ biết $q$ có giá trị âm.
+	\choice
+	{\True $-3$}
+	{$-5$}
+	{$-2$}
+	{$-1$}
+	\loigiai{
+		Theo công thức số hạng tổng quát của cấp số nhân, ta có
+		$$u_9 = u_1 \cdot q^8 \Rightarrow q^8 = \dfrac{u_9}{u_1} = \dfrac{-13122}{-2} = 6561 = 3^8.$$
+		Suy ra $q = 3$ hoặc $q = -3$. Vì $q < 0$ nên $q = -3$.
+	}
+\end{ex}
+
+% Câu 2
+\begin{ex}%[1D3H2-4][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
+	An tìm hiểu hàm lượng chất béo (đơn vị: g) có trong $100\text{ g}$ mỗi loại thực phẩm. Sau khi thu thập dữ liệu về $60$ loại thực phẩm, An lập được bảng thống kê. Tìm mốt của mẫu số liệu.
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|c|}
+			\hline
+			\textbf{Hàm lượng chất béo (g)} & $[2; 6)$ & $[6; 10)$ & $[10; 14)$ & $[14; 18)$ & $[18; 22)$ & $[22; 26)$ \\
+			\hline
+			\textbf{Tần số} & $2$ & $6$ & $10$ & $13$ & $16$ & $13$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	\choice
+	{$10$}
+	{$97$}
+	{\True $20$}
+	{$95$}
+	\loigiai{
+		Nhóm có tần số lớn nhất là nhóm $[18; 22)$ với tần số $n_m = 16$, đầu mút trái $u_m = 18$, độ dài nhóm $h = 22 - 18 = 4$.\\
+		Tần số của hai nhóm liền kề là $n_{m-1} = 13$ và $n_{m+1} = 13$.\\
+		Mốt của mẫu số liệu ghép nhóm là
+		$$M_o = u_m + \dfrac{n_m - n_{m-1}}{(n_m - n_{m-1}) + (n_m - n_{m+1})} \cdot h = 18 + \dfrac{16 - 13}{(16 - 13) + (16 - 13)} \cdot 4 = 18 + \dfrac{3}{6} \cdot 4 = 20.$$
+	}
+\end{ex}
+
+% Câu 3
+\begin{ex}%[1H4N3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
+	Cho hình chóp $S.ABCD$, có đáy $ABCD$ là hình bình hành. $CD$ song song với mặt phẳng
+	\choice
+	{$(SAC)$}
+	{$(ABC)$}
+	{$(SBC)$}
+	{\True $(SAB)$}
+	\loigiai{
+		Vì $ABCD$ là hình bình hành nên $CD \parallel AB$.\\
+		Mặt khác $AB \subset (SAB)$ và $CD \not\subset (SAB)$, suy ra $CD \parallel (SAB)$.
+	}
+\end{ex}
+
+% Câu 4
+\begin{ex}%[1D2N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
+	Cho dãy số $(u_n)$ có $u_n = \dfrac{3}{n+2}$. Tính $u_{20}$?
+	\choice
+	{\True $\dfrac{3}{22}$}
+	{$\dfrac{1}{11}$}
+	{$0$}
+	{$\dfrac{2}{11}$}
+	\loigiai{
+		Thay $n = 20$ vào công thức $u_n = \dfrac{3}{n+2}$, ta được $u_{20} = \dfrac{3}{20+2} = \dfrac{3}{22}$.
+	}
+\end{ex}
+
+% Câu 5
+\begin{ex}%[1D1N3-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
+	Tìm giá trị lớn nhất của hàm số $y = \cos 5x + 3$.
+	\choice
+	{$2$}
+	{\True $4$}
+	{$1$}
+	{$3$}
+	\loigiai{
+		Với mọi $x \in \mathbb{R}$, ta có $-1 \le \cos 5x \le 1 \Rightarrow 2 \le \cos 5x + 3 \le 4$.\\
+		Dấu đẳng thức $\cos 5x + 3 = 4$ xảy ra khi $\cos 5x = 1$ (chẳng hạn tại $x = 0$).\\
+		Vậy giá trị lớn nhất của hàm số là $4$.
+	}
+\end{ex}
+
+% Câu 6
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
+	Tính $\lim\limits_{x \to -2} \dfrac{-2x^2 - 6x - 4}{5x + 10}$.
+	\choice
+	{$1$}
+	{$-\dfrac{1}{5}$}
+	{$\dfrac{3}{5}$}
+	{\True $\dfrac{2}{5}$}
+	\loigiai{
+		Ta có
+		$$\lim\limits_{x \to -2} \dfrac{-2x^2 - 6x - 4}{5x + 10} = \lim\limits_{x \to -2} \dfrac{-2(x+1)(x+2)}{5(x+2)} = \lim\limits_{x \to -2} \dfrac{-2(x+1)}{5} = \dfrac{-2(-2+1)}{5} = \dfrac{2}{5}.$$
+	}
+\end{ex}
+
+% Câu 7
+\begin{ex}%[1D3H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
+	Kết quả khảo sát cân nặng của $25$ quả cam ở lô hàng $A$ được cho ở bảng sau
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			\textbf{Cân nặng (g)} & $[150; 155)$ & $[155; 160)$ & $[160; 165)$ & $[165; 170)$ & $[170; 175)$ \\
+			\hline
+			\textbf{Số quả cam ở lô hàng A} & $1$ & $3$ & $7$ & $10$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Cân nặng trung bình của mỗi quả cam ở lô hàng $A$ xấp xỉ bằng
+	\choice
+	{\True $165{,}1$}
+	{$164{,}7$}
+	{$162{,}7$}
+	{$163{,}7$}
+	\loigiai{
+		Giá trị đại diện của các nhóm lần lượt là $152{,}5$; $157{,}5$; $162{,}5$; $167{,}5$; $172{,}5$.\\
+		Cân nặng trung bình của mỗi quả cam ở lô hàng $A$ là
+		$$\overline{x} = \dfrac{1 \cdot 152{,}5 + 3 \cdot 157{,}5 + 7 \cdot 162{,}5 + 10 \cdot 167{,}5 + 4 \cdot 172{,}5}{25} = \dfrac{4127{,}5}{25} = 165{,}1\text{ (g)}.$$
+	}
+\end{ex}
+
+% Câu 8
+\begin{ex}%[1H4H4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
+	\immini{
+		Cho hình hộp $ABCD.A'B'C'D'$. Mặt phẳng $(B'AC)$ song song với mặt phẳng nào trong các mặt phẳng sau?
+		\choice
+		{$(A'CD)$}
+		{$(BA'C')$}
+		{\True $(A'C'D)$}
+		{$(BDD')$}
+	}{
+		\begin{tikzpicture}[scale=0.62, line join=round, line cap=round, font=\footnotesize]
+			\coordinate (A) at (0,0);
+			\coordinate (D) at (3.2,0);
+			\coordinate (B) at (1.1,1.1);
+			\coordinate (C) at (4.3,1.1);
+			\coordinate (A') at (0.5,3.2);
+			\coordinate (D') at (3.7,3.2);
+			\coordinate (B') at (1.6,4.3);
+			\coordinate (C') at (4.8,4.3);
+			\draw[dashed] (A)--(B)--(C) (B)--(B');
+			\draw (A)--(D)--(C) (A')--(B')--(C')--(D')--cycle (A)--(A') (D)--(D') (C)--(C');
+			\node[below left] at (A) {$A$};
+			\node[below right] at (D) {$D$};
+			\node[right] at (C) {$C$};
+			\node[left] at (B) {$B$};
+			\node[left] at (A') {$A'$};
+			\node[below right] at (D') {$D'$};
+			\node[above right] at (C') {$C'$};
+			\node[above left] at (B') {$B'$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Vì $ABCD.A'B'C'D'$ là hình hộp nên $AA'C'C$ và $AB'C'D$ là các hình bình hành.\\
+		Suy ra $AC \parallel A'C'$ và $AB' \parallel DC'$.\\
+		Trong mặt phẳng $(B'AC)$ có hai đường thẳng cắt nhau $AC, AB'$ lần lượt song song với hai đường thẳng cắt nhau $A'C', DC'$ nằm trong mặt phẳng $(A'C'D)$.\\
+		Do đó $(B'AC) \parallel (A'C'D)$.
+	}
+\end{ex}
+
+% Câu 9
+\begin{ex}%[1D1N1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
+	Khẳng định nào sau đây đúng?
+	\choice
+	{$\sin(90^\circ + \alpha) = -\cos \alpha$}
+	{$\tan(90^\circ + \alpha) = \cot \alpha$}
+	{\True $\cos(90^\circ + \alpha) = -\sin \alpha$}
+	{$\cot(90^\circ + \alpha) = \tan \alpha$}
+	\loigiai{
+		Theo công thức cung liên kết (hơn kém nhau $90^\circ$), ta có:
+		$$\sin(90^\circ + \alpha) = \cos\alpha;\quad \cos(90^\circ + \alpha) = -\sin\alpha;\quad \tan(90^\circ + \alpha) = -\cot\alpha;\quad \cot(90^\circ + \alpha) = -\tan\alpha.$$
+		Vậy khẳng định đúng là $\cos(90^\circ + \alpha) = -\sin\alpha$.
+	}
+\end{ex}
+
+% Câu 10
+\begin{ex}%[1D1N4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
+	Tìm tất cả các nghiệm của phương trình $\cos(2x) = 1$.
+	\choice
+	{$x = \dfrac{\pi}{4} + k\pi,\; k \in \mathbb{Z}$}
+	{$x = -\dfrac{\pi}{2} + k\pi,\; k \in \mathbb{Z}$}
+	{\True $x = k\pi,\; k \in \mathbb{Z}$}
+	{$x = \dfrac{\pi}{4} + k\pi,\; k \in \mathbb{Z}$}
+	\loigiai{
+		Ta có $\cos(2x) = 1 \Leftrightarrow 2x = k2\pi \Leftrightarrow x = k\pi$ ($k \in \mathbb{Z}$).
+	}
+\end{ex}
+
+% Câu 11
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
+	Dãy số nào sau đây \textbf{không} là một cấp số cộng?
+	\choice
+	{Dãy số $(a_n)$ với $a_n = \dfrac{n}{4} - 2$}
+	{\True Dãy số $(u_n)$ với $u_n = -3n^2 - 3$}
+	{Dãy số $(v_n)$ với $v_n = \dfrac{-n + 3}{2}$}
+	{Dãy số $(b_n)$ với $b_n = -3n + 1$}
+	\loigiai{
+		Một dãy số là cấp số cộng khi và chỉ khi hiệu hai số hạng liên tiếp là một hằng số không phụ thuộc vào $n$.\\
+		Xét dãy $(u_n)$ với $u_n = -3n^2 - 3$, ta có
+		$$u_{n+1} - u_n = \left[-3(n+1)^2 - 3\right] - (-3n^2 - 3) = -6n - 3$$
+		phụ thuộc vào $n$, nên $(u_n)$ không phải là cấp số cộng.\\
+		Các dãy $(a_n)$, $(v_n)$, $(b_n)$ đều có dạng $An + B$ nên đều là cấp số cộng.
+	}
+\end{ex}
+
+% Câu 12
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
+	Tính giới hạn $\lim \dfrac{-5n + 5}{n + 2}$.
+	\choice
+	{$-2$}
+	{$-8$}
+	{\True $-5$}
+	{$-7$}
+	\loigiai{
+		Chia cả tử và mẫu cho $n$, ta được
+		$$\lim \dfrac{-5n + 5}{n + 2} = \lim \dfrac{-5 + \dfrac{5}{n}}{1 + \dfrac{2}{n}} = \dfrac{-5 + 0}{1 + 0} = -5.$$
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN II. Câu trắc nghiệm đúng sai.} \textit{Học sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu hỏi, thí sinh chọn Đúng hoặc Sai.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-LHP-TPHCM-TF]
+
+% Câu 1 TF
+\begin{ex}%[1D5V3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
+	Cho hàm số $f(x) = \heva{&\dfrac{2x^2 - 5x - 3}{x^2 - 7x + 12} &&\text{khi } x < 3 \\ &mx + 3 &&\text{khi } x \ge 3.}$
+	\choiceTF
+	{\True Hàm số $f(x)$ liên tục trên $(-\infty; 3)$ với mọi $m$.}
+	{\True Hàm số $f(x)$ liên tục trên $[3; +\infty)$ với mọi $m$.}
+	{Hàm số $f(x)$ liên tục tại mọi $x_0 \in [3; +\infty)$ với mọi $m$.}
+	{Hàm số $f(x)$ liên tục trên $\mathbb{R}$ khi và chỉ khi $m = 7$.}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} Với $x < 3$, mẫu thức $x^2 - 7x + 12 = (x-3)(x-4) \ne 0$ nên $f(x)$ là hàm phân thức hữu tỉ xác định trên $(-\infty; 3)$, do đó $f(x)$ liên tục trên $(-\infty; 3)$ với mọi $m$.
+			\itemch \textbf{Đúng.} Với $x > 3$, $f(x) = mx + 3$ là hàm đa thức nên liên tục trên $(3; +\infty)$. Tại $x = 3$, ta có
+			$$\lim\limits_{x \to 3^+} f(x) = \lim\limits_{x \to 3^+} (mx + 3) = 3m + 3 = f(3).$$
+			Suy ra $f(x)$ liên tục trên nửa khoảng $[3; +\infty)$ với mọi $m$.
+			\itemch \textbf{Sai.} Để $f(x)$ liên tục tại điểm $x_0 = 3 \in [3; +\infty)$, cần có $\lim\limits_{x \to 3^-} f(x) = \lim\limits_{x \to 3^+} f(x) = f(3)$.\\
+			Ta tính giới hạn trái tại $x = 3$:
+			$$\lim\limits_{x \to 3^-} f(x) = \lim\limits_{x \to 3^-} \dfrac{2x^2 - 5x - 3}{x^2 - 7x + 12} = \lim\limits_{x \to 3^-} \dfrac{(x-3)(2x+1)}{(x-3)(x-4)} = \lim\limits_{x \to 3^-} \dfrac{2x+1}{x-4} = \dfrac{7}{-1} = -7.$$
+			Khi $3m + 3 \ne -7 \Leftrightarrow m \ne -\dfrac{10}{3}$ thì $f(x)$ gián đoạn tại $x_0 = 3$. Vậy khẳng định sai.
+			\itemch \textbf{Sai.} Hàm số liên tục trên $\mathbb{R}$ khi và chỉ khi nó liên tục tại $x = 3$, tức là
+			$$3m + 3 = -7 \Leftrightarrow m = -\dfrac{10}{3} \ne 7.$$
+		\end{itemchoice}
+	}
+\end{ex}
+
+% Câu 2 TF
+\begin{ex}%[1D1H4-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
+	Cho phương trình $2\sin^2 x - 5\sin x + 2 = 0$. Xét tính đúng sai của các khẳng định sau.
+	\choiceTF
+	{\True Đặt $t = \sin x$ thì phương trình trở thành $2t^2 - 5t + 2 = 0$.}
+	{\True Phương trình có nghiệm $x = \dfrac{\pi}{6}$.}
+	{Tập nghiệm của phương trình là $\hoac{&x = \dfrac{\pi}{6} + k2\pi \\ &x = -\dfrac{\pi}{6} + k2\pi}\;(k \in \mathbb{Z})$.}
+	{Phương trình có $5$ nghiệm thuộc khoảng $(-2\pi; 2\pi)$.}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} Đặt $t = \sin x$ ($t \in [-1; 1]$), phương trình đã cho trở thành $2t^2 - 5t + 2 = 0$.
+			\itemch \textbf{Đúng.} Giải phương trình $2t^2 - 5t + 2 = 0 \Leftrightarrow \hoac{&t = 2 \text{ (loại)} \\ &t = \dfrac{1}{2} \text{ (nhận)}.}$\\
+			Với $\sin x = \dfrac{1}{2} \Leftrightarrow \hoac{&x = \dfrac{\pi}{6} + k2\pi \\ &x = \dfrac{5\pi}{6} + k2\pi}\;(k \in \mathbb{Z})$. Chọn $k = 0$ ở họ thứ nhất, ta có nghiệm $x = \dfrac{\pi}{6}$.
+			\itemch \textbf{Sai.} Họ nghiệm thứ hai là $x = \dfrac{5\pi}{6} + k2\pi$ chứ không phải $x = -\dfrac{\pi}{6} + k2\pi$ (vì $\sin\left(-\dfrac{\pi}{6}\right) = -\dfrac{1}{2}$).
+			\itemch \textbf{Sai.} Xét các nghiệm thuộc khoảng $(-2\pi; 2\pi)$:
+			\begin{itemize}
+				\item Với $x = \dfrac{\pi}{6} + k2\pi$: $-2\pi < \dfrac{\pi}{6} + k2\pi < 2\pi \Leftrightarrow -\dfrac{13}{12} < k < \dfrac{11}{12} \Rightarrow k \in \{-1; 0\}$ (có $2$ nghiệm: $-\dfrac{11\pi}{6}$ và $\dfrac{\pi}{6}$).
+				\item Với $x = \dfrac{5\pi}{6} + k2\pi$: $-2\pi < \dfrac{5\pi}{6} + k2\pi < 2\pi \Leftrightarrow -\dfrac{17}{12} < k < \dfrac{7}{12} \Rightarrow k \in \{-1; 0\}$ (có $2$ nghiệm: $-\dfrac{7\pi}{6}$ và $\dfrac{5\pi}{6}$).
+			\end{itemize}
+			Vậy phương trình có tất cả $4$ nghiệm thuộc khoảng $(-2\pi; 2\pi)$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+% Câu 3 TF
+\begin{ex}%[1H4V4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
+	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang đáy lớn $AB$, biết $AB = 2CD$. Gọi $O$ là giao điểm của hai đường chéo $AC$ và $BD$. Gọi $E$, $F$ lần lượt là trung điểm của $SA$ và $SB$.
+	\choiceTF
+	{\True Giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$ là đường thẳng qua $S$ và song song $AB$, $CD$.}
+	{\True Đường thẳng $EF$ song song với mặt phẳng $(SCD)$.}
+	{Gọi $G$ và $H$ lần lượt là trọng tâm tam giác $SBC$ và $BCD$, khi đó $\dfrac{GH}{SD} = \dfrac{1}{2}$.}
+	{\True $(GHO) \parallel (SCD)$.}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} Hai mặt phẳng $(SAB)$ và $(SCD)$ có điểm chung $S$ và lần lượt chứa hai đường thẳng song song $AB \subset (SAB)$, $CD \subset (SCD)$. Do đó giao tuyến của chúng là đường thẳng qua $S$ và song song với $AB$, $CD$.
+			\itemch \textbf{Đúng.} Vì $E$, $F$ lần lượt là trung điểm của $SA$, $SB$ nên $EF$ là đường trung bình của $\triangle SAB \Rightarrow EF \parallel AB$. Mà $AB \parallel CD$ nên $EF \parallel CD$. Lại có $CD \subset (SCD)$ và $EF \not\subset (SCD)$ nên $EF \parallel (SCD)$.
+			\itemch \textbf{Sai.} Gọi $M$ là trung điểm của $BC$. Vì $G$, $H$ lần lượt là trọng tâm của $\triangle SBC$ và $\triangle BCD$ nên $G \in SM$, $H \in DM$ và $\dfrac{MG}{MS} = \dfrac{MH}{MD} = \dfrac{1}{3}$.\\
+			Theo định lí Ta-lét trong $\triangle MSD$, ta có $GH \parallel SD$ và $\dfrac{GH}{SD} = \dfrac{1}{3} \ne \dfrac{1}{2}$.
+			\itemch \textbf{Đúng.} Vì $AB \parallel CD$ và $AB = 2CD$ nên theo định lí Ta-lét, ta có
+			$$\dfrac{OD}{OB} = \dfrac{CD}{AB} = \dfrac{1}{2} \Rightarrow \dfrac{DO}{DB} = \dfrac{1}{3} \Rightarrow \overrightarrow{DO} = \dfrac{1}{3}\overrightarrow{DB}.$$
+			Mặt khác, $H$ là trọng tâm $\triangle BCD$ nên $\overrightarrow{DH} = \dfrac{1}{3}\left(\overrightarrow{DB} + \overrightarrow{DC}\right)$.\\
+			Suy ra $\overrightarrow{OH} = \overrightarrow{DH} - \overrightarrow{DO} = \dfrac{1}{3}\overrightarrow{DC}$, do đó $OH \parallel CD$.\\
+			Trong mặt phẳng $(GHO)$ có hai đường thẳng cắt nhau $GH, OH$ lần lượt song song với hai đường thẳng cắt nhau $SD, CD$ nằm trong $(SCD)$. Vậy $(GHO) \parallel (SCD)$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+% Câu 4 TF
+\begin{ex}%[1D2H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
+	Cho cấp số nhân $(u_n)$ có tổng $n$ số hạng đầu tiên là $S_n = 5^n - 1$ với $n = 1, 2, \ldots$
+	\choiceTF
+	{Công bội của cấp số nhân đã cho là $q = 6$.}
+	{\True Số hạng đầu của cấp số nhân đã cho là $u_1 = 4$.}
+	{\True Tổng $5$ số hạng đầu của cấp số nhân là $3124$.}
+	{Số hạng thứ $5$ của cấp số nhân là $2600$.}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Sai.} Ta có $u_1 = S_1 = 5^1 - 1 = 4$ và $S_2 = 5^2 - 1 = 24$, suy ra $u_2 = S_2 - S_1 = 24 - 4 = 20$.\\
+			Do đó công bội của cấp số nhân là $q = \dfrac{u_2}{u_1} = \dfrac{20}{4} = 5 \ne 6$.
+			\itemch \textbf{Đúng.} $u_1 = S_1 = 5^1 - 1 = 4$.
+			\itemch \textbf{Đúng.} Tổng $5$ số hạng đầu là $S_5 = 5^5 - 1 = 3125 - 1 = 3124$.
+			\itemch \textbf{Sai.} Số hạng thứ $5$ là $u_5 = u_1 \cdot q^4 = 4 \cdot 5^4 = 4 \cdot 625 = 2500 \ne 2600$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN III. Câu trắc nghiệm trả lời ngắn.} \textit{Học sinh trả lời từ câu 1 đến câu 6.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-LHP-TPHCM-SA]
+
+% Câu 1 SA
+\begin{ex}%[1D3H2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
+	Trong một hội thao, thời gian chạy $200\text{ m}$ của một nhóm các vận động viên được ghi lại ở bảng sau
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			\textbf{Thời gian (giây)} & $[60; 65)$ & $[65; 70)$ & $[70; 75)$ & $[75; 80)$ & $[85; 90)$ \\
+			\hline
+			\textbf{Số vận động viên} & $5$ & $12$ & $32$ & $45$ & $30$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Dựa vào bảng số liệu trên, ban tổ chức muốn chọn ra khoảng $50\%$ số vận động viên chạy nhanh nhất để tiếp tục thi vòng $2$. Ban tổ chức nên chọn các vận động viên có thời gian chạy không quá bao nhiêu giây (kết quả làm tròn đến hàng phần chục)?
+	\shortans{76,4}
+	\loigiai{
+		Cỡ mẫu là $n = 5 + 12 + 32 + 45 + 30 = 124$.\\
+		Vận động viên chạy càng nhanh thì thời gian chạy càng nhỏ. Để chọn ra khoảng $50\%$ số vận động viên chạy nhanh nhất, ta tìm trung vị $M_e$ của mẫu số liệu ghép nhóm.\\
+		Ta có $\dfrac{n}{2} = 62$. Tần số tích lũy đến hết nhóm $[70; 75)$ là $5 + 12 + 32 = 49 < 62$, và đến hết nhóm $[75; 80)$ là $49 + 45 = 94 \ge 62$.\\
+		Suy ra nhóm chứa trung vị là $[75; 80)$ với $u_m = 75$, $h = 5$, $n_m = 45$ và $C = 49$.\\
+		Trung vị của mẫu số liệu là
+		$$M_e = 75 + \dfrac{62 - 49}{45} \cdot 5 = 75 + \dfrac{13}{9} \approx 76{,}4\text{ (giây)}.$$
+		Vậy ban tổ chức nên chọn các vận động viên có thời gian chạy không quá $76{,}4$ giây.
+	}
+\end{ex}
+
+% Câu 2 SA
+\begin{ex}%[1D2H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
+	Gọi $S$ là tập hợp các giá trị của $x$ sao cho ba số $3x - 2$; $x^2 - 2x - 4$; $2 - x$ theo thứ tự tạo thành một cấp số cộng. Tổng tất cả các phần tử của $S$ bằng bao nhiêu?
+	\shortans{3}
+	\loigiai{
+		Ba số $3x - 2$; $x^2 - 2x - 4$; $2 - x$ theo thứ tự lập thành một cấp số cộng khi và chỉ khi
+		$$2(x^2 - 2x - 4) = (3x - 2) + (2 - x) \Leftrightarrow 2x^2 - 4x - 8 = 2x \Leftrightarrow 2x^2 - 6x - 8 = 0 \Leftrightarrow x^2 - 3x - 4 = 0.$$
+		Phương trình có hai nghiệm phân biệt $x = -1$ và $x = 4$, nên $S = \{-1; 4\}$.\\
+		Tổng tất cả các phần tử của $S$ bằng $-1 + 4 = 3$.
+	}
+\end{ex}
+
+% Câu 3 SA
+\begin{ex}%[1H4H2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
+	Cho hình chóp $S.ABCD$ có đáy là hình thang $ABCD$ với $AB \parallel CD$. Gọi $M$ là điểm trên cạnh $SD$ thoả mãn $SM = \dfrac{4}{5}SD$. Mặt phẳng $(ABM)$ cắt cạnh bên $SC$ tại điểm $N$. Tính tỉ số $\dfrac{SN}{SC}$.
+	\shortans{0,8}
+	\loigiai{
+		Xét hai mặt phẳng $(ABM)$ và $(SCD)$: chúng có điểm chung $M$, đồng thời lần lượt chứa hai đường thẳng song song $AB \subset (ABM)$ và $CD \subset (SCD)$.\\
+		Do đó giao tuyến của $(ABM)$ và $(SCD)$ là đường thẳng đi qua $M$ và song song với $CD$.\\
+		Vì $N = (ABM) \cap SC$ nên $N$ nằm trên giao tuyến này, suy ra $MN \parallel CD$.\\
+		Áp dụng định lí Ta-lét trong $\triangle SCD$ có $MN \parallel CD$, ta được
+		$$\dfrac{SN}{SC} = \dfrac{SM}{SD} = \dfrac{4}{5} = 0{,}8.$$
+	}
+\end{ex}
+
+% Câu 4 SA
+\begin{ex}%[1D1V4-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
+	Phương trình $\sin 2x = \sin\left(x - \dfrac{\pi}{6}\right)$ có bao nhiêu nghiệm thuộc $(0; 2025)$?
+	\shortans{1289}
+	\loigiai{
+		Ta có
+		$$\sin 2x = \sin\left(x - \dfrac{\pi}{6}\right) \Leftrightarrow \hoac{&2x = x - \dfrac{\pi}{6} + k2\pi \\ &2x = \pi - \left(x - \dfrac{\pi}{6}\right) + k2\pi} \Leftrightarrow \hoac{&x = -\dfrac{\pi}{6} + k2\pi \\ &x = \dfrac{7\pi}{18} + \dfrac{k2\pi}{3}}\quad (k \in \mathbb{Z}).$$
+		Hai họ nghiệm này không có nghiệm chung vì nếu $-\dfrac{\pi}{6} + k2\pi = \dfrac{7\pi}{18} + \dfrac{m2\pi}{3}$ thì $36k - 12m = 10$, vô nghiệm nguyên (vế trái chia hết cho $12$, vế phải không chia hết cho $12$).\\
+		Xét các nghiệm thuộc khoảng $(0; 2025)$:
+		\begin{itemize}
+			\item Với $x = -\dfrac{\pi}{6} + k2\pi$:
+			$$0 < -\dfrac{\pi}{6} + k2\pi < 2025 \Leftrightarrow \dfrac{1}{12} < k < \dfrac{2025}{2\pi} + \dfrac{1}{12} \approx 322{,}37.$$
+			Vì $k \in \mathbb{Z}$ nên $k \in \{1; 2; \ldots; 322\}$, có $322$ nghiệm.
+			\item Với $x = \dfrac{7\pi}{18} + \dfrac{k2\pi}{3}$:
+			$$0 < \dfrac{7\pi}{18} + \dfrac{k2\pi}{3} < 2025 \Leftrightarrow -\dfrac{7}{12} < k < \dfrac{3 \cdot 2025}{2\pi} - \dfrac{7}{12} \approx 966{,}28.$$
+			Vì $k \in \mathbb{Z}$ nên $k \in \{0; 1; \ldots; 966\}$, có $967$ nghiệm.
+		\end{itemize}
+		Vậy phương trình có tất cả $322 + 967 = 1289$ nghiệm thuộc khoảng $(0; 2025)$.
+	}
+\end{ex}
+
+% Câu 5 SA
+\begin{ex}%[1D5V2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
+	Ta có $\lim\limits_{x \to -\infty} \left(\sqrt{17x^2 + 12x + 2025} + ax + b\right) = 0$. Tính $a + b$ (kết quả làm tròn đến hàng phần trăm).
+	\shortans{5,58}
+	\loigiai{
+		Với $x < 0$, ta có $\sqrt{x^2} = -x$, do đó
+		$$\sqrt{17x^2 + 12x + 2025} + ax + b = x\left(a - \sqrt{17 + \dfrac{12}{x} + \dfrac{2025}{x^2}}\right) + b.$$
+		Để giới hạn khi $x \to -\infty$ hữu hạn (bằng $0$), điều kiện cần là $a - \sqrt{17} = 0 \Leftrightarrow a = \sqrt{17}$.\\
+		Thay $a = \sqrt{17}$, ta nhân lượng liên hợp:
+		\begin{align*}
+			\lim\limits_{x \to -\infty} \left(\sqrt{17x^2 + 12x + 2025} + \sqrt{17}x + b\right)
+			&= \lim\limits_{x \to -\infty} \dfrac{12x + 2025}{\sqrt{17x^2 + 12x + 2025} - \sqrt{17}x} + b \\
+			&= \lim\limits_{x \to -\infty} \dfrac{12 + \dfrac{2025}{x}}{-\sqrt{17 + \dfrac{12}{x} + \dfrac{2025}{x^2}} - \sqrt{17}} + b \\
+			&= \dfrac{12}{-2\sqrt{17}} + b = -\dfrac{6}{\sqrt{17}} + b.
+		\end{align*}
+		Theo giả thiết giới hạn bằng $0$, suy ra $b = \dfrac{6}{\sqrt{17}}$.\\
+		Do đó $a + b = \sqrt{17} + \dfrac{6}{\sqrt{17}} = \dfrac{23}{\sqrt{17}} \approx 5{,}58$.
+	}
+\end{ex}
+
+% Câu 6 SA
+\begin{ex}%[1H4V3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
+	Cho hình chóp $S.ABC$. Gọi $M$ là điểm trên cạnh $AB$ thoả $MB = 2MA$, $N$, $P$ lần lượt là trung điểm của $BC$, $CA$. Mặt phẳng $(\alpha)$ qua $M$, $N$ và song song với $SP$ cắt $SC$ tại điểm $E$. Tính tỉ số $\dfrac{SE}{SC}$.
+	\shortans{3}
+	\loigiai{
+		Trong mặt phẳng $(ABC)$, gọi $Q = MN \cap AC$.\\
+		Áp dụng định lí Menelaus cho $\triangle ABC$ với ba điểm thẳng hàng $M \in AB$, $N \in BC$, $Q \in AC$, ta có
+		$$\dfrac{MA}{MB} \cdot \dfrac{NB}{NC} \cdot \dfrac{QC}{QA} = 1 \Rightarrow \dfrac{1}{2} \cdot 1 \cdot \dfrac{QC}{QA} = 1 \Rightarrow QC = 2QA.$$
+		Vì $M$ nằm trong đoạn $AB$ và $N$ nằm trong đoạn $BC$ nên $Q$ nằm ngoài đoạn $AC$, về phía $A$, thỏa mãn $QA = AC$, do đó $CQ = 2CA$.\\
+		Mặt khác $P$ là trung điểm của $CA$ nên $CP = \dfrac{1}{2}CA$. Suy ra $P$ nằm giữa $C$ và $Q$ với $\dfrac{CP}{CQ} = \dfrac{1}{4}$.\\
+		Xét hai mặt phẳng $(\alpha)$ và $(SAC)$: chúng có điểm chung $Q$, đồng thời $(\alpha) \parallel SP$ với $SP \subset (SAC)$. Do đó giao tuyến của $(\alpha)$ và $(SAC)$ là đường thẳng đi qua $Q$ và song song với $SP$, cắt đường thẳng $SC$ tại $E$.\\
+		Trong $\triangle CEQ$, vì $SP \parallel QE$ và $P$ thuộc đoạn $CQ$ nên $S$ thuộc đoạn $CE$ và theo định lí Ta-lét:
+		$$\dfrac{CS}{CE} = \dfrac{CP}{CQ} = \dfrac{1}{4} \Rightarrow CE = 4CS \Rightarrow SE = CE - CS = 3CS = 3SC.$$
+		Vậy $\dfrac{SE}{SC} = 3$.
+	}
+\end{ex}
+
+\Closesolutionfile{ans}

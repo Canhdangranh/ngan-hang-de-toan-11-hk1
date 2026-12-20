@@ -1,0 +1,556 @@
+%=============================================================================
+% ĐỀ KIỂM TRA CUỐI HỌC KÌ I NĂM HỌC 2025 - 2026
+% TRƯỜNG THPT BÌNH HƯNG HÒA - TP. HỒ CHÍ MINH (Mã đề 1)
+% Môn: TOÁN - Lớp 11 (SGK Kết nối tri thức với cuộc sống)
+%=============================================================================
+
+\begin{center}
+	\textbf{PHẦN I. (4,0 điểm) Câu trắc nghiệm nhiều phương án lựa chọn.} \textit{Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-BHH-TPHCM-MC]
+
+% Câu 1
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Hưng Hòa (TP.HCM)]
+	$\lim\left(\dfrac{1}{n}+2\right)$ bằng
+	\choice
+	{$1$}
+	{$0$}
+	{\True $2$}
+	{$+\infty$}
+	\loigiai{
+		Ta có $\lim \dfrac{1}{n} = 0$ và $\lim 2 = 2$, suy ra
+		$$\lim\left(\dfrac{1}{n}+2\right) = 0 + 2 = 2.$$
+	}
+\end{ex}
+
+% Câu 2
+\begin{ex}%[1D5N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Hưng Hòa (TP.HCM)]
+	Cho $\lim\limits_{x\to 3} f(x) = -2$. Tính $\lim\limits_{x\to 3} 2f(x)$.
+	\choice
+	{$-6$}
+	{\True $-4$}
+	{$4$}
+	{$6$}
+	\loigiai{
+		Ta có $\lim\limits_{x\to 3} 2f(x) = 2\lim\limits_{x\to 3} f(x) = 2\cdot(-2) = -4$.
+	}
+\end{ex}
+
+% Câu 3
+\begin{ex}%[1D5N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Hưng Hòa (TP.HCM)]
+	Cho hàm số $y = f(x)$ xác định trên $\mathbb{R}$ có đồ thị như hình bên dưới.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, >=stealth]
+			\draw[->] (-3.2,0) -- (4.2,0) node[below] {$x$};
+			\draw[->] (0,-0.9) -- (0,2.6) node[left] {$y$};
+			\draw[thick] (-3,2.0) -- (-1,1);
+			\draw[thick, smooth, samples=60, domain=-1:3] plot (\x, {0.35*(\x)^3 - 1.05*(\x)^2 + 1});
+			\draw[thick] (3,1) -- (4.0,1);
+			\draw[dashed] (-1,0) node[below left] {$-1$} -- (-1,1) -- (3,1) -- (3,0) node[below] {$3$};
+			\node[below left] at (0,0) {$O$};
+			\node[above right] at (0,1) {$1$};
+		\end{tikzpicture}
+	\end{center}
+	Hàm số đã cho gián đoạn tại điểm nào dưới đây?
+	\choice
+	{$x_0 = 3$}
+	{$x_0 = 1$}
+	{$x_0 = 0$}
+	{\True $x_0 = -1$}
+	\loigiai{
+		Quan sát đồ thị hàm số, tại điểm $x_0 = -1$ đồ thị bị đứt đoạn (giới hạn bên trái $\lim\limits_{x\to -1^-} f(x) = 1$ khác với giới hạn bên phải $\lim\limits_{x\to -1^+} f(x) < 0$).\\
+		Do đó hàm số đã cho gián đoạn tại điểm $x_0 = -1$.
+	}
+\end{ex}
+
+% Câu 4
+\begin{ex}%[1D3N2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Hưng Hòa (TP.HCM)]
+	Đo chiều dài của $64$ lá cải già, ta thu được kết quả trong mẫu số liệu sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|}
+			\hline
+			Chiều dài (cm) & $[10;20)$ & $[20;30)$ & $[30;40)$ & $[40;50)$ \\
+			\hline
+			Số lá & $9$ & $19$ & $25$ & $11$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tứ phân vị thứ nhất $Q_1$ của mẫu số liệu ghép nhóm thuộc nhóm nào sau đây?
+	\choice
+	{\True $[20;30)$}
+	{$[10;20)$}
+	{$[40;50)$}
+	{$[30;40)$}
+	\loigiai{
+		Cỡ mẫu $n = 64$. Ta có $\dfrac{n}{4} = \dfrac{64}{4} = 16$.\\
+		Tần số tích lũy của nhóm $[10;20)$ là $9 < 16$.\\
+		Tần số tích lũy đến nhóm $[20;30)$ là $9 + 19 = 28 \ge 16$.\\
+		Do đó tứ phân vị thứ nhất $Q_1$ của mẫu số liệu ghép nhóm thuộc nhóm $[20;30)$.
+	}
+\end{ex}
+
+% Câu 5
+\begin{ex}%[1D3N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Hưng Hòa (TP.HCM)]
+	Kết quả khảo sát cân nặng của $20$ quả chanh (đơn vị: gam) được cho bởi bảng sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Cân nặng (gam) & $[100;110)$ & $[110;120)$ & $[120;130)$ & $[130;140)$ & $[140;150)$ \\
+			\hline
+			Số quả chanh & $1$ & $4$ & $5$ & $4$ & $6$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Giá trị đại diện của nhóm $[120;130)$ bằng
+	\choice
+	{\True $125$}
+	{$120$}
+	{$130$}
+	{$10$}
+	\loigiai{
+		Giá trị đại diện của nhóm $[120;130)$ là $\dfrac{120 + 130}{2} = 125$.
+	}
+\end{ex}
+
+% Câu 6
+\begin{ex}%[1D3N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Hưng Hòa (TP.HCM)]
+	Thời gian đọc sách trong ngày của một số học sinh khối $11$ được ghi lại trong mẫu số liệu sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[0;30)$ & $[30;60)$ & $[60;90)$ & $[90;120)$ & $[120;150)$ \\
+			\hline
+			Số học sinh & $2$ & $5$ & $12$ & $15$ & $6$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Độ dài mỗi nhóm trong mẫu số liệu đã cho bằng
+	\choice
+	{$150$}
+	{$40$}
+	{$15$}
+	{\True $30$}
+	\loigiai{
+		Độ dài mỗi nhóm trong mẫu số liệu đã cho là $30 - 0 = 30$.
+	}
+\end{ex}
+
+% Câu 7
+\begin{ex}%[1H4N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Hưng Hòa (TP.HCM)]
+	Cho hình chóp $S.ABCD$ với đáy $ABCD$ là một tứ giác lồi có các cặp cạnh đối không song song (xem hình vẽ sau). Cặp đường thẳng nào sau đây chéo nhau?
+	\begin{center}
+		\begin{tikzpicture}[scale=0.8]
+			\coordinate (A) at (0,0);
+			\coordinate (B) at (1.1,-1.4);
+			\coordinate (C) at (3.2,-1.0);
+			\coordinate (D) at (4.4,0);
+			\coordinate (S) at (1.2,2.4);
+			\draw[dashed] (A) -- (D);
+			\draw (A) -- (B) -- (C) -- (D) -- (S) -- (A) (S) -- (B) (S) -- (C);
+			\node[left] at (A) {$A$};
+			\node[below] at (B) {$B$};
+			\node[below right] at (C) {$C$};
+			\node[right] at (D) {$D$};
+			\node[above] at (S) {$S$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{\True $AD$ và $SB$}
+	{$AD$ và $SA$}
+	{$AD$ và $BC$}
+	{$AD$ và $CD$}
+	\loigiai{
+		Ta xét từng cặp đường thẳng:
+		\begin{itemize}
+			\item $AD$ và $SA$ cắt nhau tại $A$.
+			\item $AD$ và $CD$ cắt nhau tại $D$.
+			\item $AD$ và $BC$ cùng nằm trong mặt phẳng $(ABCD)$ và không song song nên cắt nhau.
+			\item $AD \subset (ABCD)$ và đường thẳng $SB$ cắt mặt phẳng $(ABCD)$ tại $B \notin AD$, do đó $AD$ và $SB$ chéo nhau.
+		\end{itemize}
+	}
+\end{ex}
+
+% Câu 8
+\begin{ex}%[1H4N4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Hưng Hòa (TP.HCM)]
+	Cho tứ diện $ABCD$ có $M, N, P$ lần lượt là trung điểm của các cạnh $BD, CD, AD$ (xem hình vẽ sau).
+	\begin{center}
+		\begin{tikzpicture}[scale=0.8]
+			\coordinate (B) at (0,0);
+			\coordinate (C) at (1.5,-1.2);
+			\coordinate (D) at (4.2,0);
+			\coordinate (A) at (1.5,2.2);
+			\coordinate (M) at ($(B)!0.5!(D)$);
+			\coordinate (N) at ($(C)!0.5!(D)$);
+			\coordinate (P) at ($(A)!0.5!(D)$);
+			\draw[dashed] (B) -- (D) (M) -- (N) (M) -- (P);
+			\draw (A) -- (B) -- (C) -- (D) -- (A) -- (C) (N) -- (P);
+			\node[above] at (A) {$A$};
+			\node[left] at (B) {$B$};
+			\node[below] at (C) {$C$};
+			\node[right] at (D) {$D$};
+			\node[above left] at (M) {$M$};
+			\node[below right] at (N) {$N$};
+			\node[above right] at (P) {$P$};
+		\end{tikzpicture}
+	\end{center}
+	Mặt phẳng $(MNP)$ song song với mặt phẳng nào dưới đây?
+	\choice
+	{$(BCD)$}
+	{$(ABD)$}
+	{\True $(ABC)$}
+	{$(ACD)$}
+	\loigiai{
+		Trong $\triangle ABD$, $M, P$ lần lượt là trung điểm của $BD, AD$ nên $MP$ là đường trung bình, suy ra $MP \parallel AB$.\\
+		Trong $\triangle BCD$, $M, N$ lần lượt là trung điểm của $BD, CD$ nên $MN$ là đường trung bình, suy ra $MN \parallel BC$.\\
+		Ta có $MP, MN \subset (MNP)$, $MP \cap MN = M$, đồng thời $MP \parallel AB \subset (ABC)$ và $MN \parallel BC \subset (ABC)$.\\
+		Do đó $(MNP) \parallel (ABC)$.
+	}
+\end{ex}
+
+% Câu 9
+\begin{ex}%[1H4H2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Hưng Hòa (TP.HCM)]
+	Cho hình lăng trụ tam giác $ABC.A'B'C'$ (xem hình vẽ sau).
+	\begin{center}
+		\begin{tikzpicture}[scale=0.8]
+			\coordinate (A) at (0,0);
+			\coordinate (B) at (0.8,-1.2);
+			\coordinate (C) at (3.2,0);
+			\coordinate (A') at (0.6,2.8);
+			\coordinate (B') at (1.4,1.6);
+			\coordinate (C') at (3.8,2.8);
+			\draw[dashed] (A) -- (C) (A) -- (C');
+			\draw (A) -- (B) -- (C) -- (C') -- (B') -- (A') -- (A) (B) -- (B') (A') -- (C') (B) -- (C');
+			\node[left] at (A) {$A$};
+			\node[below] at (B) {$B$};
+			\node[right] at (C) {$C$};
+			\node[left] at (A') {$A'$};
+			\node[right] at (B') {$B'$};
+			\node[right] at (C') {$C'$};
+		\end{tikzpicture}
+	\end{center}
+	Giao tuyến của hai mặt phẳng $(ABC')$ và $(A'B'C')$ là một đường thẳng song song với đường thẳng nào sau đây?
+	\choice
+	{$AB'$}
+	{\True $AB$}
+	{$A'C'$}
+	{$A'B$}
+	\loigiai{
+		Hai mặt phẳng $(ABC')$ và $(A'B'C')$ có điểm chung là $C'$, đồng thời lần lượt chứa hai đường thẳng song song là $AB$ và $A'B'$ (vì $ABB'A'$ là hình bình hành).\\
+		Do đó giao tuyến của hai mặt phẳng $(ABC')$ và $(A'B'C')$ là đường thẳng đi qua $C'$ và song song với $AB$ (và $A'B'$).
+	}
+\end{ex}
+
+% Câu 10
+\begin{ex}%[1H4H4-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Hưng Hòa (TP.HCM)]
+	\immini{
+		Một chiếc bình nước hình trụ được đặt trên bàn, lượng nước trong bình bằng đúng một phần ba dung tích của bình. An đặt một chiếc ống hút dài $21\text{ cm}$ vào trong bình. Khi đó một đầu của ống hút chạm vào đáy bình, đầu còn lại chạm vào miệng bình. Hỏi độ dài của phần ống hút bị ướt bằng bao nhiêu?
+	}{
+		\begin{tikzpicture}[scale=0.65]
+			\draw (0,0) ellipse (1.2 and 0.35);
+			\draw (-1.2,0) -- (-1.2,-3.6);
+			\draw (1.2,0) -- (1.2,-3.6);
+			\draw (-1.2,-3.6) arc (180:360:1.2 and 0.35);
+			\draw[dashed] (1.2,-3.6) arc (0:180:1.2 and 0.35);
+			\draw (-1.2,-2.4) arc (180:360:1.2 and 0.35);
+			\draw[dashed] (1.2,-2.4) arc (0:180:1.2 and 0.35);
+			\draw[thick] (-0.85,-3.65) -- (0.55,-0.32);
+			\draw[thick] (-0.70,-3.65) -- (0.70,-0.30);
+		\end{tikzpicture}
+	}
+	\choice
+	{$10{,}5\text{ cm}$}
+	{$21\text{ cm}$}
+	{$14\text{ cm}$}
+	{\True $7\text{ cm}$}
+	\loigiai{
+		Mặt đáy bình, mặt thoáng của nước và mặt phẳng miệng bình là ba mặt phẳng song song với nhau.\\
+		Vì bình hình trụ đặt thẳng đứng và lượng nước bằng $\dfrac{1}{3}$ dung tích của bình nên chiều cao mực nước bằng $\dfrac{1}{3}$ chiều cao của bình.\\
+		Theo định lí Thales trong không gian, ba mặt phẳng song song nói trên chắn trên chiếc ống hút và trục thẳng đứng của bình những đoạn thẳng tương ứng tỉ lệ.\\
+		Do đó độ dài phần ống hút bị ướt là $\dfrac{1}{3} \cdot 21 = 7\text{ cm}$.
+	}
+\end{ex}
+
+% Câu 11
+\begin{ex}%[1D5H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Hưng Hòa (TP.HCM)]
+	Sự phân hủy của rác thải hữu cơ có trong nước sẽ làm tiêu hao lượng oxygen hòa tan trong nước. Sau khi một lượng rác thải hữu cơ được xả vào một hồ nước thì nồng độ oxygen ($\text{mg/l}$) trong hồ sau $t$ giờ ($t \ge 0$) được biểu diễn bởi hàm số $f(t) = 5 - \dfrac{15t}{9t^2+1}$. Tính $\lim\limits_{t\to +\infty} f(t)$.\\
+	\textit{(Theo: ResearchGate, Microrespirometric characterization of activated sludge inhibition by copper and zinc).}
+	\choice
+	{\True $5$}
+	{$+\infty$}
+	{$\dfrac{5}{3}$}
+	{$\dfrac{10}{3}$}
+	\loigiai{
+		Ta có
+		$$\lim\limits_{t\to +\infty} f(t) = \lim\limits_{t\to +\infty}\left(5 - \dfrac{15t}{9t^2+1}\right) = \lim\limits_{t\to +\infty}\left(5 - \dfrac{\dfrac{15}{t}}{9 + \dfrac{1}{t^2}}\right) = 5 - \dfrac{0}{9 + 0} = 5.$$
+	}
+\end{ex}
+
+% Câu 12
+\begin{ex}%[1D3H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Hưng Hòa (TP.HCM)]
+	Kết quả thống kê số lượng người đi xem một bộ phim mới theo độ tuổi tại một rạp chiếu phim (sau $1$ giờ đầu tiên phim được công chiếu) được ghi lại trong bảng số liệu ghép nhóm sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Độ tuổi & $[10;20)$ & $[20;30)$ & $[30;40)$ & $[40;50)$ & $[50;60)$ \\
+			\hline
+			Số người & $6$ & $12$ & $16$ & $x$ & $2$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Biết rằng số trung bình của mẫu số liệu ghép nhóm trên là $31$. Hỏi có bao nhiêu người từ $40$ tuổi trở lên đi xem bộ phim mới đó?
+	\choice
+	{$2$}
+	{$4$}
+	{\True $6$}
+	{$1$}
+	\loigiai{
+		Giá trị đại diện của các nhóm lần lượt là $15; 25; 35; 45; 55$.\\
+		Cỡ mẫu là $n = 6 + 12 + 16 + x + 2 = 36 + x$.\\
+		Vì số trung bình của mẫu số liệu ghép nhóm bằng $31$ nên ta có
+		$$\dfrac{6\cdot 15 + 12\cdot 25 + 16\cdot 35 + 45x + 2\cdot 55}{36 + x} = 31 \Leftrightarrow \dfrac{1060 + 45x}{36 + x} = 31.$$
+		Giải phương trình trên:
+		$$1060 + 45x = 1116 + 31x \Leftrightarrow 14x = 56 \Leftrightarrow x = 4.$$
+		Số người từ $40$ tuổi trở lên đi xem bộ phim là số người thuộc hai nhóm $[40;50)$ và $[50;60)$, bằng $x + 2 = 4 + 2 = 6$ (người).
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN II. (3,0 điểm) Câu trắc nghiệm đúng sai.} \textit{Thí sinh trả lời từ câu 1 đến câu 3. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-BHH-TPHCM-TF]
+
+% Câu 1 TF
+\begin{ex}%[1D3H2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Hưng Hòa (TP.HCM)]
+	Kết quả kiểm tra giữa học kì I môn Toán của lớp $11\text{B}$ được biểu diễn trong biểu đồ dưới đây:
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, >=stealth]
+			\node[font=\bfseries] at (4.5,4.9) {Kết quả kiểm tra giữa kì I môn Toán lớp 11B};
+			\draw[->] (0,0) -- (8.8,0) node[below] {(Điểm)};
+			\draw[->] (0,0) -- (0,4.5) node[left] {(Số học sinh)};
+			\foreach \y/\lab in {0/0, 1/5, 2/10, 3/15, 4/20}{
+				\draw (-0.08,\y) -- (0.08,\y);
+				\node[left] at (-0.1,\y) {\small \lab};
+			}
+			\foreach \x/\h/\val/\lbl in {
+				0.5/0.2/1/{[4;5)},
+				1.7/0.2/1/{[5;6)},
+				2.9/1.4/7/{[6;7)},
+				4.1/3.2/16/{[7;8)},
+				5.3/2.6/13/{[8;9)},
+				6.5/1.0/5/{[9;10)}
+			}{
+				\draw[fill=gray!35] (\x,0) rectangle (\x+1.2,\h);
+				\node[above] at (\x+0.6,\h) {\small \val};
+				\node[below] at (\x+0.6,-0.08) {\small $\lbl$};
+			}
+		\end{tikzpicture}
+	\end{center}
+	\choiceTF
+	{\True Mẫu số liệu đã cho có cỡ mẫu bằng $43$}
+	{Khoảng biến thiên của mẫu số liệu trên bằng $1$}
+	{\True Trung vị của mẫu số liệu đã cho thuộc nhóm $[7;8)$}
+	{\True Mốt của mẫu số liệu đã cho bằng $7{,}75$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} Cỡ mẫu của mẫu số liệu là $n = 1 + 1 + 7 + 16 + 13 + 5 = 43$.
+			\itemch \textbf{Sai.} Khoảng biến thiên của mẫu số liệu ghép nhóm là hiệu giữa đầu mút phải của nhóm cuối cùng và đầu mút trái của nhóm đầu tiên: $R = 10 - 4 = 6$ (giá trị $1$ là độ dài mỗi nhóm).
+			\itemch \textbf{Đúng.} Ta có $\dfrac{n}{2} = \dfrac{43}{2} = 21{,}5$.\\
+			Tần số tích lũy đến nhóm $[6;7)$ là $1 + 1 + 7 = 9 < 21{,}5$.\\
+			Tần số tích lũy đến nhóm $[7;8)$ là $9 + 16 = 25 \ge 21{,}5$.\\
+			Do đó trung vị của mẫu số liệu thuộc nhóm $[7;8)$.
+			\itemch \textbf{Đúng.} Nhóm chứa mốt là nhóm có tần số lớn nhất $[7;8)$ với $u_m = 7$, $n_m = 16$, $n_{m-1} = 7$, $n_{m+1} = 13$ và độ dài nhóm $h = 1$.\\
+			Mốt của mẫu số liệu ghép nhóm là
+			$$M_o = u_m + \dfrac{n_m - n_{m-1}}{(n_m - n_{m-1}) + (n_m - n_{m+1})}\cdot h = 7 + \dfrac{16 - 7}{(16 - 7) + (16 - 13)}\cdot 1 = 7 + \dfrac{9}{12} = 7{,}75.$$
+		\end{itemchoice}
+	}
+\end{ex}
+
+% Câu 2 TF
+\begin{ex}%[1D5H3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Hưng Hòa (TP.HCM)]
+	Trong một phòng thí nghiệm, nhiệt độ trong tủ sấy được điều khiển tăng từ $20^\circ\text{C}$, mỗi phút tăng $3^\circ\text{C}$ trong $70$ phút, sau đó giảm mỗi phút $2^\circ\text{C}$ trong $50$ phút. Hàm số biểu thị nhiệt độ (tính theo $^\circ\text{C}$) trong tủ theo thời gian $t$ (phút) có dạng:
+	$$T(t) = \begin{cases} 20 + 3t & \text{khi } 0 \le t \le 70 \\ 370 - 2t & \text{khi } 70 < t \le 120. \end{cases}$$
+	\choiceTF
+	{\True $T(1) = 23$}
+	{$\lim\limits_{t\to 70^+} T(t) = 210$}
+	{Hàm số $T(t)$ không liên tục tại $t = 70$}
+	{\True Trong thời gian đã cho, có hai thời điểm nhiệt độ trong tủ sấy bằng $170^\circ\text{C}$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} Với $t = 1 \in [0;70]$, ta có $T(1) = 20 + 3\cdot 1 = 23$.
+			\itemch \textbf{Sai.} Ta có $\lim\limits_{t\to 70^+} T(t) = \lim\limits_{t\to 70^+} (370 - 2t) = 370 - 2\cdot 70 = 230 \ne 210$.
+			\itemch \textbf{Sai.} Ta có $T(70) = 20 + 3\cdot 70 = 230$, $\lim\limits_{t\to 70^-} T(t) = \lim\limits_{t\to 70^-} (20 + 3t) = 230$ và $\lim\limits_{t\to 70^+} T(t) = 230$.\\
+			Vì $\lim\limits_{t\to 70^-} T(t) = \lim\limits_{t\to 70^+} T(t) = T(70) = 230$ nên hàm số $T(t)$ liên tục tại $t = 70$.
+			\itemch \textbf{Đúng.} Xét phương trình $T(t) = 170$:
+			\begin{itemize}
+				\item Khi $0 \le t \le 70$: $20 + 3t = 170 \Leftrightarrow t = 50$ (thỏa mãn).
+				\item Khi $70 < t \le 120$: $370 - 2t = 170 \Leftrightarrow t = 100$ (thỏa mãn).
+			\end{itemize}
+			Vậy trong thời gian đã cho có hai thời điểm ($t = 50$ phút và $t = 100$ phút) nhiệt độ trong tủ sấy bằng $170^\circ\text{C}$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+% Câu 3 TF
+\begin{ex}%[1H4V4-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Hưng Hòa (TP.HCM)]
+	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh bằng $5$ và tam giác $SAB$ đều. Gọi $M$ là điểm thuộc cạnh $BC$ sao cho $BM = 2$.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85]
+			\coordinate (A) at (0,0);
+			\coordinate (D) at (3.6,0);
+			\coordinate (B) at (-2.0,-1.2);
+			\coordinate (C) at (1.6,-1.2);
+			\coordinate (S) at (0,2.7);
+			\coordinate (M) at ($(B)!0.4!(C)$);
+			\draw[dashed] (S) -- (A) -- (B) (A) -- (D);
+			\draw (S) -- (B) -- (C) -- (D) -- (S) -- (C);
+			\fill (M) circle (1.6pt);
+			\node[above left] at (A) {$A$};
+			\node[below left] at (B) {$B$};
+			\node[below] at (C) {$C$};
+			\node[right] at (D) {$D$};
+			\node[above] at (S) {$S$};
+			\node[below] at (M) {$M$};
+		\end{tikzpicture}
+	\end{center}
+	\choiceTF
+	{$SA$ và $MD$ là hai đường thẳng cắt nhau}
+	{\True Đường thẳng $BC$ song song với mặt phẳng $(SAD)$}
+	{\True Đường thẳng $d$ đi qua điểm $M$ và song song với đường thẳng $AB$. Khi đó $d$ nằm trong mặt phẳng $(ABCD)$}
+	{Mặt phẳng $(\alpha)$ đi qua $M$ và song song mặt phẳng $(SAB)$. Khi đó, hình tạo bởi các đoạn giao tuyến của $(\alpha)$ với các mặt của hình chóp $S.ABCD$ là một đa giác có diện tích bằng $\dfrac{7\sqrt{3}}{4}$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Sai.} Đường thẳng $MD \subset (ABCD)$ và $A \notin MD$, trong khi $SA$ cắt $(ABCD)$ tại $A$. Do đó $SA$ và $MD$ là hai đường thẳng chéo nhau.
+			\itemch \textbf{Đúng.} Vì $ABCD$ là hình vuông nên $BC \parallel AD$. Mặt khác $AD \subset (SAD)$ và $BC \not\subset (SAD)$, suy ra $BC \parallel (SAD)$.
+			\itemch \textbf{Đúng.} Do $M \in BC \subset (ABCD)$ và $AB \subset (ABCD)$ nên đường thẳng $d$ đi qua $M$ và song song với $AB$ phải nằm trong mặt phẳng $(ABCD)$.
+			\itemch \textbf{Sai.} Vì $(\alpha) \parallel (SAB)$ và đi qua $M \in BC$:
+			\begin{itemize}
+				\item Giao tuyến của $(\alpha)$ với $(ABCD)$ là đường thẳng qua $M$ song song với $AB$, cắt $AD$ tại $N$. Suy ra $MN = AB = 5$, $AN = BM = 2$ và $DN = CM = 5 - 2 = 3$.
+				\item Giao tuyến của $(\alpha)$ với $(SBC)$ là đường thẳng qua $M$ song song với $SB$, cắt $SC$ tại $P$. Theo định lí Thales:
+				$$\dfrac{MP}{SB} = \dfrac{CP}{CS} = \dfrac{CM}{CB} = \dfrac{3}{5} \Rightarrow MP = \dfrac{3}{5}\cdot 5 = 3.$$
+				\item Giao tuyến của $(\alpha)$ với $(SAD)$ là đường thẳng qua $N$ song song với $SA$, cắt $SD$ tại $Q$. Tương tự:
+				$$\dfrac{NQ}{SA} = \dfrac{DQ}{DS} = \dfrac{DN}{DA} = \dfrac{3}{5} \Rightarrow NQ = \dfrac{3}{5}\cdot 5 = 3.$$
+				\item Giao tuyến của $(\alpha)$ với $(SCD)$ là đoạn $PQ$ với $PQ \parallel CD \parallel MN$ và $PQ = \dfrac{SP}{SC}\cdot CD = \dfrac{2}{5}\cdot 5 = 2$.
+			\end{itemize}
+			Thiết diện là hình thang cân $MNPQ$ có hai đáy $MN = 5$, $PQ = 2$ và hai cạnh bên $MP = NQ = 3$.\\
+			Chiều cao của hình thang cân $MNPQ$ là
+			$$h = \sqrt{MP^2 - \left(\dfrac{MN - PQ}{2}\right)^2} = \sqrt{3^2 - \left(\dfrac{5 - 2}{2}\right)^2} = \sqrt{9 - \dfrac{9}{4}} = \dfrac{3\sqrt{3}}{2}.$$
+			Diện tích của thiết diện là
+			$$S_{MNPQ} = \dfrac{(MN + PQ)\cdot h}{2} = \dfrac{(5 + 2)\cdot \dfrac{3\sqrt{3}}{2}}{2} = \dfrac{21\sqrt{3}}{4} \ne \dfrac{7\sqrt{3}}{4}.$$
+		\end{itemchoice}
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN III. Tự luận. (3,0 điểm)} \textit{Thí sinh trả lời từ câu 1 đến câu 3.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-BHH-TPHCM-TL]
+
+% Câu 1 TL
+\begin{ex}%[1D5H3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Hưng Hòa (TP.HCM)]
+	\textit{(1,0 điểm)} Xét tính liên tục của hàm số $f(x) = \begin{cases} \dfrac{2x^2 - 5x + 2}{x - 2} & \text{khi } x > 2 \\ x + 1 & \text{khi } x \le 2 \end{cases}$ tại điểm $x_0 = 2$.
+	\loigiai{
+		Tập xác định của hàm số là $\mathbb{R}$, chứa $x_0 = 2$.\\
+		Ta có:
+		\begin{itemize}
+			\item Giá trị của hàm số tại $x_0 = 2$: $f(2) = 2 + 1 = 3$.
+			\item Giới hạn bên trái tại $x_0 = 2$:
+			$$\lim\limits_{x\to 2^-} f(x) = \lim\limits_{x\to 2^-} (x + 1) = 2 + 1 = 3.$$
+			\item Giới hạn bên phải tại $x_0 = 2$:
+			$$\lim\limits_{x\to 2^+} f(x) = \lim\limits_{x\to 2^+} \dfrac{2x^2 - 5x + 2}{x - 2} = \lim\limits_{x\to 2^+} \dfrac{(x - 2)(2x - 1)}{x - 2} = \lim\limits_{x\to 2^+} (2x - 1) = 2\cdot 2 - 1 = 3.$$
+		\end{itemize}
+		Vì $\lim\limits_{x\to 2^-} f(x) = \lim\limits_{x\to 2^+} f(x) = f(2) = 3$ nên hàm số $f(x)$ liên tục tại điểm $x_0 = 2$.
+	}
+\end{ex}
+
+% Câu 2 TL
+\begin{ex}%[1H4H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Hưng Hòa (TP.HCM)]
+	\textit{(1,0 điểm)} Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M, N$ lần lượt là trung điểm của $BC, CD$. Chứng minh đường thẳng $BD$ song song với mặt phẳng $(SMN)$.
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=0.8]
+				\coordinate (A) at (0,0);
+				\coordinate (D) at (3.6,0);
+				\coordinate (B) at (-1.6,-1.3);
+				\coordinate (C) at (2.0,-1.3);
+				\coordinate (S) at (0.3,2.6);
+				\coordinate (M) at ($(B)!0.5!(C)$);
+				\coordinate (N) at ($(C)!0.5!(D)$);
+				\draw[dashed] (S) -- (A) -- (B) (A) -- (D) (B) -- (D) (M) -- (N);
+				\draw (S) -- (B) -- (C) -- (D) -- (S) -- (C) (S) -- (M) (S) -- (N);
+				\fill (M) circle (1.5pt) (N) circle (1.5pt);
+				\node[above left] at (A) {$A$};
+				\node[below left] at (B) {$B$};
+				\node[below] at (C) {$C$};
+				\node[right] at (D) {$D$};
+				\node[above] at (S) {$S$};
+				\node[below] at (M) {$M$};
+				\node[below right] at (N) {$N$};
+			\end{tikzpicture}
+		\end{center}
+		Xét $\triangle BCD$, ta có $M$ là trung điểm của $BC$ và $N$ là trung điểm của $CD$.\\
+		Suy ra $MN$ là đường trung bình của $\triangle BCD$, do đó $MN \parallel BD$.\\
+		Mặt khác $MN \subset (SMN)$ và $BD \not\subset (SMN)$.\\
+		Vậy $BD \parallel (SMN)$ (điều phải chứng minh).
+	}
+\end{ex}
+
+% Câu 3 TL
+\begin{ex}%[1D5V1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Hưng Hòa (TP.HCM)]
+	\immini{
+		\textit{(1,0 điểm)} Cho tam giác đều $A_1B_1C_1$ nội tiếp đường tròn tâm $O$ bán kính là $R = 6\text{ cm}$. Người ta vẽ đường tròn nội tiếp tam giác $A_1B_1C_1$ rồi dựng tam giác đều $A_2B_2C_2$ nội tiếp đường tròn đó. Tiếp theo người ta vẽ đường tròn nội tiếp tam giác $A_2B_2C_2$ rồi dựng tam giác đều $A_3B_3C_3$ nội tiếp đường tròn đó. Cứ tiếp tục quá trình như vậy. Gọi $S_1, S_2, S_3, \dots, S_n, \dots$ lần lượt là diện tích các tam giác đều $A_1B_1C_1, A_2B_2C_2, A_3B_3C_3, \dots, A_nB_nC_n, \dots$. Tính $S = S_1 + S_2 + \dots + S_n + \dots$.
+	}{
+		\begin{tikzpicture}[scale=0.85]
+			\coordinate (O) at (0,0);
+			\draw[thick] (O) circle (2.0);
+			\coordinate (A1) at (100:2.0);
+			\coordinate (B1) at (-20:2.0);
+			\coordinate (C1) at (220:2.0);
+			\draw[thick] (A1) -- (B1) -- (C1) -- cycle;
+			\draw[thick] (O) circle (1.0);
+			\coordinate (A2) at (100:1.0);
+			\coordinate (B2) at (-20:1.0);
+			\coordinate (C2) at (220:1.0);
+			\draw[thick] (A2) -- (B2) -- (C2) -- cycle;
+			\draw[thick] (O) circle (0.5);
+			\coordinate (A3) at (100:0.5);
+			\coordinate (B3) at (-20:0.5);
+			\coordinate (C3) at (220:0.5);
+			\draw[thick] (A3) -- (B3) -- (C3) -- cycle;
+			\fill (O) circle (1.3pt) node[right] {\scriptsize $O$};
+			\node[above] at (A1) {\small $A_1$};
+			\node[right] at (B1) {\small $B_1$};
+			\node[below left] at (C1) {\small $C_1$};
+			\node[above] at (A2) {\scriptsize $A_2$};
+			\node[below right] at (B2) {\scriptsize $B_2$};
+			\node[left] at (C2) {\scriptsize $C_2$};
+			\node[above] at (A3) {\tiny $A_3$};
+			\node[right] at (B3) {\tiny $B_3$};
+			\node[left] at (C3) {\tiny $C_3$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Gọi $R_n$ là bán kính đường tròn ngoại tiếp tam giác đều $A_nB_nC_n$ ($n \ge 1$). Ta có $R_1 = R = 6\text{ cm}$.\\
+		Với tam giác đều $A_nB_nC_n$ nội tiếp đường tròn bán kính $R_n$:
+		\begin{itemize}
+			\item Độ dài cạnh của tam giác đều là $a_n = R_n\sqrt{3}$.
+			\item Chiều cao của tam giác đều là $h_n = \dfrac{a_n\sqrt{3}}{2} = \dfrac{3}{2}R_n$.
+			\item Bán kính đường tròn nội tiếp tam giác đều $A_nB_nC_n$ là $r_n = \dfrac{1}{3}h_n = \dfrac{1}{2}R_n$.
+		\end{itemize}
+		Vì tam giác đều $A_{n+1}B_{n+1}C_{n+1}$ nội tiếp đường tròn nội tiếp tam giác đều $A_nB_nC_n$ nên
+		$$R_{n+1} = r_n = \dfrac{1}{2}R_n.$$
+		Diện tích tam giác đều $A_nB_nC_n$ là
+		$$S_n = \dfrac{a_n^2\sqrt{3}}{4} = \dfrac{3\sqrt{3}}{4}R_n^2.$$
+		Với $n = 1$, ta có $S_1 = \dfrac{3\sqrt{3}}{4}\cdot 6^2 = 27\sqrt{3}\text{ (cm}^2\text{)}$.\\
+		Hơn nữa, với mọi $n \ge 1$:
+		$$\dfrac{S_{n+1}}{S_n} = \left(\dfrac{R_{n+1}}{R_n}\right)^2 = \left(\dfrac{1}{2}\right)^2 = \dfrac{1}{4}.$$
+		Do đó $(S_n)$ là một cấp số nhân lùi vô hạn có số hạng đầu $S_1 = 27\sqrt{3}$ và công bội $q = \dfrac{1}{4}$ ($|q| < 1$).\\
+		Vậy tổng diện tích cần tìm là
+		$$S = S_1 + S_2 + \dots + S_n + \dots = \dfrac{S_1}{1 - q} = \dfrac{27\sqrt{3}}{1 - \dfrac{1}{4}} = 36\sqrt{3}\text{ (cm}^2\text{)}.$$
+	}
+\end{ex}
+
+\Closesolutionfile{ans}

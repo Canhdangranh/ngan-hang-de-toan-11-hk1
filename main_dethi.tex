@@ -1,0 +1,62 @@
+%=============================================================================
+% MẪU ĐỀ ÔN TẬP -- LỚP TOÁN KHÔNG CHÁN (GV: Nguyễn Đức Cảnh)
+%=============================================================================
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T5]{fontenc}
+\usepackage[vietnamese]{babel}
+\usepackage{mathptmx}
+\usepackage[top=1.5cm,bottom=1.8cm,left=1.6cm,right=1.6cm]{geometry}
+\usepackage{fancyhdr,lastpage}
+
+% ====== CÔNG TẮC CHẾ ĐỘ: [dethi] | [dapan] | [loigiai] ======
+\usepackage[loigiai]{templates/my_extest}
+
+% ====== THÔNG TIN ĐỀ ÔN TẬP ======
+\newcommand{\TenLop}{LỚP TOÁN KHÔNG CHÁN}
+\newcommand{\TenGiaoVien}{GV: NGUYỄN ĐỨC CẢNH}
+\newcommand{\TenKyThi}{ĐỀ ÔN TẬP CUỐI HỌC KÌ I -- NĂM HỌC 2026 -- 2027}
+\newcommand{\MonThi}{Môn: TOÁN -- LỚP 11 (KNTT)}
+\newcommand{\ThoiGian}{Thời gian làm bài: 90 phút \textit{(không kể thời gian phát đề)}}
+\newcommand{\MaDe}{101}
+\newcommand{\DeThiFile}{output/De_HK1_Toan11_Ma101.tex}
+
+% ====== CHÂN TRANG ======
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.4pt}
+\lfoot{\footnotesize\textit{\TenLop}}
+\cfoot{\footnotesize Trang \thepage/\pageref{LastPage}}
+\rfoot{\footnotesize\textbf{Mã đề \MaDe}}
+
+\begin{document}
+	\noindent
+	\begin{minipage}[t]{0.42\linewidth}
+		\centering
+		\textbf{\TenLop}\\
+		\textbf{\TenGiaoVien}\\[3pt]
+		\fbox{\textbf{ĐỀ ÔN TẬP}}\\[2pt]
+		\textit{\small (Đề ôn tập có \pageref{LastPage} trang)}
+	\end{minipage}\hfill
+	\begin{minipage}[t]{0.56\linewidth}
+		\centering
+		\textbf{\TenKyThi}\\
+		\textbf{\MonThi}\\
+		\small\ThoiGian\\[4pt]
+		\fbox{\textbf{Mã đề: \MaDe}}
+	\end{minipage}
+
+	\vspace{6pt}
+	\noindent
+	\textbf{Họ và tên học sinh:} \dotfill\quad \textbf{Lớp:} \makebox[2.8cm]{\dotfill}
+	\vspace{4pt}
+
+	\input{\DeThiFile}
+
+	\par\bigskip\centering
+	\textbf{------------------ HẾT ------------------}\\[2pt]
+	\textit{\small (Học sinh không được sử dụng tài liệu. Cán bộ coi thi không giải thích gì thêm.)}
+
+	\printanswerkey
+\end{document}

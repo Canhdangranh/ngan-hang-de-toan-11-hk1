@@ -1,0 +1,319 @@
+%=============================================================================
+% my_extest.sty - Gói LaTeX độc lập tương thích chuẩn ex_test (GDPT 2018)
+% Hỗ trợ pdfLaTeX (font Times tiếng Việt T5), không cần ex_test.sty bên ngoài.
+% Bao gồm: Bảng Đúng/Sai 3 cột, 4 ô điền KQ Trả lời ngắn, và Module phím bấm MTCT.
+%=============================================================================
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{my_extest}[2026/12/20 Personal standalone ex_test package with MTCT]
+
+\RequirePackage{xcolor}
+\RequirePackage{etoolbox}
+\RequirePackage{amsmath,amssymb}
+\RequirePackage{enumitem}
+\RequirePackage{tikz,tkz-tab}
+\usetikzlibrary{calc,angles,quotes,intersections,patterns,arrows.meta}
+\RequirePackage{tcolorbox}
+\tcbuselibrary{skins,breakable}
+
+% --- Tùy chọn chế độ hiển thị ---
+\newif\ifmyex@showans
+\newif\ifmyex@showsol
+\myex@showansfalse
+\myex@showsolfalse
+
+\DeclareOption{dethi}{\myex@showansfalse\myex@showsolfalse}
+\DeclareOption{dapan}{\myex@showanstrue\myex@showsolfalse}
+\DeclareOption{loigiai}{\myex@showanstrue\myex@showsoltrue}
+\ProcessOptions\relax
+
+% --- Bảng màu chủ đạo ---
+\definecolor{exPrimary}{RGB}{15, 76, 129}
+\definecolor{exAccent}{RGB}{192, 38, 38}
+\definecolor{exTeal}{RGB}{13, 115, 119}
+\definecolor{exSolBg}{RGB}{246, 249, 252}
+\definecolor{exSolLine}{RGB}{52, 116, 173}
+
+% --- Bộ đếm & lưu trữ bảng đáp án tự động ---
+\newcounter{exnum}
+\newcounter{myex@mccount}
+\newcounter{myex@tfcount}
+\newcounter{myex@sacount}
+\newcommand{\myex@mclist}{}
+\newcommand{\myex@tflist}{}
+\newcommand{\myex@salist}{}
+
+\newcommand{\resetex}{\setcounter{exnum}{0}}
+
+\NewDocumentCommand{\Opensolutionfile}{m o}{\setcounter{exnum}{0}}
+\NewDocumentCommand{\Closesolutionfile}{m}{}
+
+\providecommand{\hoac}[1]{\left[\begin{aligned}#1\end{aligned}\right.}
+\providecommand{\heva}[1]{\left\{\begin{aligned}#1\end{aligned}\right.}
+
+% --- Môi trường câu hỏi \begin{ex} ... \end{ex} ---
+\newenvironment{ex}{%
+	\par\medskip\noindent%
+	\refstepcounter{exnum}%
+	\textbf{\color{exPrimary}Câu \theexnum.}~%
+}{\par\smallskip}
+
+% --- Kiểm tra \True an toàn ---
+\newif\ifmyex@istrue
+\newcommand{\myex@settrue}{\global\myex@istruetrue}
+\newcommand{\True}{\relax}
+
+\newcommand{\myex@checktrue}[1]{%
+	\global\myex@istruefalse
+	\setbox0=\hbox{\let\True\myex@settrue #1}%
+}
+
+% --- Trắc nghiệm 4 phương án (\choice) tự động 4 / 2 / 1 cột ---
+\newlength{\myex@wA}
+\newlength{\myex@wB}
+\newlength{\myex@wC}
+\newlength{\myex@wD}
+\newlength{\myex@wmax}
+
+\newcommand{\myex@fmtopt}[2]{%
+	\myex@checktrue{#2}%
+	\ifmyex@istrue
+		\ifmyex@showans
+			\textbf{\color{exAccent}\underline{#1.}}~{\let\True\relax #2}%
+		\else
+			\textbf{#1.}~{\let\True\relax #2}%
+		\fi
+	\else
+		\textbf{#1.}~{\let\True\relax #2}%
+	\fi
+}
+
+\newcommand{\choice}[4]{%
+	\def\myex@curans{?}%
+	\myex@checktrue{#1}\ifmyex@istrue\def\myex@curans{A}\fi
+	\myex@checktrue{#2}\ifmyex@istrue\def\myex@curans{B}\fi
+	\myex@checktrue{#3}\ifmyex@istrue\def\myex@curans{C}\fi
+	\myex@checktrue{#4}\ifmyex@istrue\def\myex@curans{D}\fi
+	\stepcounter{myex@mccount}%
+	\protected@xappto\myex@mclist{\textbf{\theexnum.}\,\myex@curans\quad}%
+	\settowidth{\myex@wA}{\textbf{A.}~{\let\True\relax #1}}%
+	\settowidth{\myex@wB}{\textbf{B.}~{\let\True\relax #2}}%
+	\settowidth{\myex@wC}{\textbf{C.}~{\let\True\relax #3}}%
+	\settowidth{\myex@wD}{\textbf{D.}~{\let\True\relax #4}}%
+	\myex@wmax=\myex@wA
+	\ifdim\myex@wB>\myex@wmax \myex@wmax=\myex@wB \fi
+	\ifdim\myex@wC>\myex@wmax \myex@wmax=\myex@wC \fi
+	\ifdim\myex@wD>\myex@wmax \myex@wmax=\myex@wD \fi
+	\par\smallskip\noindent
+	\ifdim\myex@wmax<0.22\linewidth
+		\makebox[0.245\linewidth][l]{\myex@fmtopt{A}{#1}}%
+		\makebox[0.245\linewidth][l]{\myex@fmtopt{B}{#2}}%
+		\makebox[0.245\linewidth][l]{\myex@fmtopt{C}{#3}}%
+		\makebox[0.245\linewidth][l]{\myex@fmtopt{D}{#4}}\par
+	\else\ifdim\myex@wmax<0.45\linewidth
+		\makebox[0.49\linewidth][l]{\myex@fmtopt{A}{#1}}%
+		\makebox[0.49\linewidth][l]{\myex@fmtopt{B}{#2}}\\[2pt]
+		\makebox[0.49\linewidth][l]{\myex@fmtopt{C}{#3}}%
+		\makebox[0.49\linewidth][l]{\myex@fmtopt{D}{#4}}\par
+	\else
+		\begin{enumerate}[label=\textbf{\Alph*.}, leftmargin=1.8em, itemsep=2pt, topsep=2pt]
+			\item[\myex@checktrue{#1}\ifmyex@istrue\ifmyex@showans\textbf{\color{exAccent}\underline{A.}}\else\textbf{A.}\fi\else\textbf{A.}\fi] {\let\True\relax #1}
+			\item[\myex@checktrue{#2}\ifmyex@istrue\ifmyex@showans\textbf{\color{exAccent}\underline{B.}}\else\textbf{B.}\fi\else\textbf{B.}\fi] {\let\True\relax #2}
+			\item[\myex@checktrue{#3}\ifmyex@istrue\ifmyex@showans\textbf{\color{exAccent}\underline{C.}}\else\textbf{C.}\fi\else\textbf{C.}\fi] {\let\True\relax #3}
+			\item[\myex@checktrue{#4}\ifmyex@istrue\ifmyex@showans\textbf{\color{exAccent}\underline{D.}}\else\textbf{D.}\fi\else\textbf{D.}\fi] {\let\True\relax #4}
+		\end{enumerate}
+	\fi\fi
+}
+
+% --- Câu trắc nghiệm đúng sai (\choiceTF) có bảng 3 cột Phát biểu | Đúng | Sai ---
+\newcommand{\myex@tflabel}[2]{%
+	\myex@checktrue{#2}%
+	\ifmyex@showans\ifmyex@istrue\textbf{\color{exAccent}#1)}\else\textbf{#1)}\fi\else\textbf{#1)}\fi
+}
+\newcommand{\myex@tfmarkT}[1]{%
+	\myex@checktrue{#1}%
+	\ifmyex@showans\ifmyex@istrue\textbf{\color{exAccent}$\checkmark$}\fi\fi
+}
+\newcommand{\myex@tfmarkF}[1]{%
+	\myex@checktrue{#1}%
+	\ifmyex@showans\ifmyex@istrue\else\textbf{\color{exAccent}$\checkmark$}\fi\fi
+}
+\newcommand{\myex@tfrow}[2]{%
+	\myex@tflabel{#1}{#2}~{\let\True\relax #2} & \myex@tfmarkT{#2} & \myex@tfmarkF{#2} \\ \hline
+}
+
+\newcommand{\choiceTF}[4]{%
+	\def\myex@tfa{S}\myex@checktrue{#1}\ifmyex@istrue\def\myex@tfa{Đ}\fi
+	\def\myex@tfb{S}\myex@checktrue{#2}\ifmyex@istrue\def\myex@tfb{Đ}\fi
+	\def\myex@tfc{S}\myex@checktrue{#3}\ifmyex@istrue\def\myex@tfc{Đ}\fi
+	\def\myex@tfd{S}\myex@checktrue{#4}\ifmyex@istrue\def\myex@tfd{Đ}\fi
+	\stepcounter{myex@tfcount}%
+	\protected@xappto\myex@tflist{\textbf{Câu \theexnum:} \myex@tfa\myex@tfb\myex@tfc\myex@tfd\quad}%
+	\par\smallskip\noindent
+	{\renewcommand{\arraystretch}{1.35}%
+	\begin{tabular}{|p{\dimexpr\linewidth-3.2cm\relax}|c|c|}
+		\hline
+		\multicolumn{1}{|c|}{\textbf{Phát biểu}} & \textbf{Đúng} & \textbf{Sai} \\ \hline
+		\myex@tfrow{a}{#1}
+		\myex@tfrow{b}{#2}
+		\myex@tfrow{c}{#3}
+		\myex@tfrow{d}{#4}
+	\end{tabular}}\par\smallskip
+}
+
+% --- Câu trả lời ngắn (\shortans) có 4 ô điền KQ chuẩn phiếu 2025 ---
+\newcommand{\myex@ansboxes}{%
+	\tikz[baseline=2pt]{
+		\draw[line width=0.6pt] (0,0) rectangle (2.6,0.58);
+		\draw[line width=0.5pt] (0.65,0) -- (0.65,0.58) (1.30,0) -- (1.30,0.58) (1.95,0) -- (1.95,0.58);
+	}%
+}
+
+\NewDocumentCommand{\shortans}{o m}{%
+	\stepcounter{myex@sacount}%
+	\protected@xappto\myex@salist{\textbf{Câu \theexnum:} \unexpanded{#2}\quad}%
+	\ifmyex@showans
+		\par\smallskip\noindent%
+		\textbf{\color{exTeal}Đáp án:}~\fbox{\textbf{\color{exTeal}#2}}\par
+	\else
+		\par\smallskip\noindent%
+		\hfill\textbf{KQ:}~\myex@ansboxes\par
+	\fi
+}
+
+% --- Lời giải chi tiết (\loigiai) ---
+\newcommand{\loigiai}[1]{%
+	\ifmyex@showsol
+		\begin{tcolorbox}[
+			breakable,
+			enhanced,
+			colback=exSolBg,
+			colframe=exSolBg,
+			borderline west={2pt}{0pt}{exSolLine},
+			left=6pt, right=6pt, top=4pt, bottom=4pt,
+			before skip=4pt, after skip=6pt,
+			boxrule=0pt, arc=2pt
+		]
+			\noindent\textbf{\textit{\color{exPrimary}Lời giải.}}~#1
+		\end{tcolorbox}
+	\fi
+}
+
+\newenvironment{itemchoice}{%
+	\begin{enumerate}[label=\textbf{\alph*)}, leftmargin=1.6em, itemsep=2pt, topsep=3pt]
+}{\end{enumerate}}
+\newcommand{\itemch}{\item}
+
+\NewDocumentCommand{\immini}{o m m}{%
+	\par\noindent
+	\begin{minipage}[t]{0.64\linewidth}#2\end{minipage}\hfill
+	\begin{minipage}[t]{0.33\linewidth}\centering\vspace{0pt}#3\end{minipage}\par
+}
+
+% --- BẢNG ĐÁP ÁN TỰ ĐỘNG ---
+\newcommand{\printanswerkey}{%
+	\ifmyex@showans
+		\par\bigskip
+		\begin{tcolorbox}[
+			breakable,
+			enhanced,
+			title={\textbf{BẢNG ĐÁP ÁN TỰ ĐỘNG}},
+			colback=white,
+			colframe=exPrimary,
+			coltitle=white,
+			fonttitle=\bfseries,
+			arc=3pt, boxrule=0.8pt
+		]
+			\ifnum\value{myex@mccount}>0
+				\noindent\textbf{\color{exPrimary}Phần I (Nhiều phương án):}\\[3pt]
+				\myex@mclist\par\medskip
+			\fi
+			\ifnum\value{myex@tfcount}>0
+				\noindent\textbf{\color{exPrimary}Phần II (Đúng / Sai):}\\[3pt]
+				\myex@tflist\par\medskip
+			\fi
+			\ifnum\value{myex@sacount}>0
+				\noindent\textbf{\color{exPrimary}Phần III (Trả lời ngắn):}\\[3pt]
+				\myex@salist\par
+			\fi
+		\end{tcolorbox}
+	\fi
+}
+
+%=============================================================================
+% MODULE PHÍM BẤM MÁY TÍNH CẦM TAY TRỰC QUAN (Casio 880BTG / Vinacal 680EX / Flexio 799VN)
+%=============================================================================
+\definecolor{mtctBg}{RGB}{242, 250, 248}
+\definecolor{mtctLine}{RGB}{13, 148, 136}
+\definecolor{mtctKeyBorder}{RGB}{71, 85, 105}
+\definecolor{mtctShiftBg}{RGB}{254, 243, 199}
+\definecolor{mtctShiftFg}{RGB}{146, 64, 14}
+\definecolor{mtctAlphaBg}{RGB}{254, 226, 226}
+\definecolor{mtctAlphaFg}{RGB}{185, 28, 28}
+\definecolor{mtctMenuBg}{RGB}{219, 234, 254}
+\definecolor{mtctMenuFg}{RGB}{30, 64, 175}
+\definecolor{mtctDarkBg}{RGB}{51, 65, 85}
+
+\newcommand{\ckey}[1]{%
+	\tikz[baseline=(k.base)]{%
+		\node[draw=mtctKeyBorder, fill=white, rounded corners=2pt, line width=0.55pt,
+			inner xsep=3.2pt, inner ysep=1.6pt, minimum width=1.45em, minimum height=1.35em,
+			font=\sffamily\bfseries\footnotesize, text=black] (k) {#1};
+	}\hspace{1pt}%
+}
+\newcommand{\cshift}{%
+	\tikz[baseline=(k.base)]{%
+		\node[draw=mtctShiftFg, fill=mtctShiftBg, rounded corners=2pt, line width=0.55pt,
+			inner xsep=3pt, inner ysep=1.6pt, minimum height=1.35em,
+			font=\sffamily\bfseries\scriptsize, text=mtctShiftFg] (k) {SHIFT};
+	}\hspace{1pt}%
+}
+\newcommand{\calpha}{%
+	\tikz[baseline=(k.base)]{%
+		\node[draw=mtctAlphaFg, fill=mtctAlphaBg, rounded corners=2pt, line width=0.55pt,
+			inner xsep=3pt, inner ysep=1.6pt, minimum height=1.35em,
+			font=\sffamily\bfseries\scriptsize, text=mtctAlphaFg] (k) {ALPHA};
+	}\hspace{1pt}%
+}
+\newcommand{\cmenu}[1][HOME/MENU]{%
+	\tikz[baseline=(k.base)]{%
+		\node[draw=mtctMenuFg, fill=mtctMenuBg, rounded corners=2pt, line width=0.55pt,
+			inner xsep=3.2pt, inner ysep=1.6pt, minimum height=1.35em,
+			font=\sffamily\bfseries\scriptsize, text=mtctMenuFg] (k) {#1};
+	}\hspace{1pt}%
+}
+\newcommand{\cbtn}[1]{%
+	\tikz[baseline=(k.base)]{%
+		\node[draw=mtctDarkBg, fill=mtctDarkBg, rounded corners=2pt, line width=0.55pt,
+			inner xsep=3.2pt, inner ysep=1.6pt, minimum height=1.35em,
+			font=\sffamily\bfseries\scriptsize, text=white] (k) {#1};
+	}\hspace{1pt}%
+}
+\newcommand{\cexe}{\cbtn{EXE / =}}
+\newcommand{\cok}{\cbtn{OK}}
+\newcommand{\cupkey}{\ckey{$\blacktriangle$}}
+\newcommand{\cdownkey}{\ckey{$\blacktriangledown$}}
+\newcommand{\cleftkey}{\ckey{$\blacktriangleleft$}}
+\newcommand{\crightkey}{\ckey{$\blacktriangleright$}}
+\newcommand{\cderiv}{\ckey{$\frac{\mathrm{d}}{\mathrm{d}x}$}}
+\newcommand{\cint}{\ckey{$\int_{\square}^{\square}$}}
+\newcommand{\csqrt}{\ckey{$\sqrt{\square}$}}
+\newcommand{\ckfrac}{\ckey{$\frac{\square}{\square}$}}
+\newcommand{\cabs}{\ckey{$\mathrm{Abs}$}}
+
+\newcommand{\huongdanmtct}[1]{%
+	\par\smallskip
+	\begin{tcolorbox}[
+		breakable,
+		enhanced,
+		colback=mtctBg,
+		colframe=mtctBg,
+		borderline west={2pt}{0pt}{mtctLine},
+		left=6pt, right=6pt, top=3.5pt, bottom=3.5pt,
+		before skip=4pt, after skip=2pt,
+		boxrule=0pt, arc=2pt,
+		fontupper=\small
+	]
+		\noindent\textbf{\color{mtctLine}Hướng dẫn bấm MTCT (880BTG / 680EX / 799VN):}\\[2pt]
+		#1
+	\end{tcolorbox}
+}

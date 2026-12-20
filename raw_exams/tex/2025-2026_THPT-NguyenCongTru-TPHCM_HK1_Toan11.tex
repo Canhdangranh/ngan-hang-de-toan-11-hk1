@@ -1,0 +1,646 @@
+% =========================================================================
+% ĐỀ KIỂM TRA CUỐI HỌC KÌ 1 - NĂM HỌC 2025 - 2026
+% Trường THPT Nguyễn Công Trứ (TP. Hồ Chí Minh) - Môn Toán 11 - Mã đề 1101
+% =========================================================================
+
+\begin{center}
+\textbf{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn.}
+\end{center}
+\textit{Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án.}
+
+\Opensolutionfile{ans}[ans/ans-MC-2025-2026-NguyenCongTru-TPHCM]
+
+\begin{ex}%[1D5N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Phát biểu nào sau đây là \textbf{sai} về giới hạn dãy số?
+\choice
+{$\lim c = c$ ($c \in \mathbb{R}$)}
+{\True $\lim q^n = +\infty$ (với $|q| > 1$)}
+{$\lim \dfrac{1}{n} = 0$}
+{$\lim q^n = 0$ (với $|q| < 1$)}
+\loigiai{
+Ta có $\lim q^n = +\infty$ chỉ đúng khi $q > 1$. Với $|q| > 1$ mà $q < -1$ (chẳng hạn $q = -2$), dãy số $((-2)^n)$ đan dấu nên không có giới hạn là $+\infty$.\\
+Do đó phát biểu sai là $\lim q^n = +\infty$ (với $|q| > 1$).
+}
+\end{ex}
+
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Cho cấp số nhân $-4; 12; -36; \ldots$. Công bội của cấp số nhân đã cho bằng
+\choice
+{$3$}
+{\True $-3$}
+{$\dfrac{1}{3}$}
+{$-\dfrac{1}{3}$}
+\loigiai{
+Công bội của cấp số nhân đã cho là
+\[
+q = \dfrac{u_2}{u_1} = \dfrac{12}{-4} = -3.
+\]
+}
+\end{ex}
+
+\begin{ex}%[1D2N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Cho dãy số $(u_n)$ xác định bởi $\begin{cases} u_1 = 2 \\ u_n = u_{n-1} + n \end{cases}$ ($n \in \mathbb{N}^*$). Giá trị $u_3$ là
+\choice
+{\True $7$}
+{$8$}
+{$10$}
+{$5$}
+\loigiai{
+Ta có:
+\begin{align*}
+u_2 &= u_1 + 2 = 2 + 2 = 4, \\
+u_3 &= u_2 + 3 = 4 + 3 = 7.
+\end{align*}
+}
+\end{ex}
+
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Cho cấp số cộng $(u_n)$ thỏa $u_2 = 2$, $u_3 = 8$. Công sai của cấp số cộng đã cho bằng
+\choice
+{$4$}
+{$3$}
+{\True $6$}
+{$-6$}
+\loigiai{
+Công sai của cấp số cộng đã cho là
+\[
+d = u_3 - u_2 = 8 - 2 = 6.
+\]
+}
+\end{ex}
+
+\begin{ex}%[1H4N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Khẳng định nào sau đây là \textbf{sai}?
+\begin{center}
+\begin{tikzpicture}[scale=0.85, >=stealth]
+\coordinate (B) at (0,0);
+\coordinate (C) at (3.2,0);
+\coordinate (A) at (1.1,1.1);
+\coordinate (D) at (4.3,1.1);
+\coordinate (S) at (0.6,3.2);
+\draw[dashed] (S)--(A) (A)--(B) (A)--(D);
+\draw (S)--(B)--(C)--(D)--(S) (S)--(C);
+\node[above] at (S) {$S$};
+\node[left] at (A) {$A$};
+\node[below left] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[right] at (D) {$D$};
+\end{tikzpicture}
+\end{center}
+\choice
+{$AC$ và $BD$ cắt nhau}
+{$SA$ và $BD$ chéo nhau}
+{\True $SC$ và $AD$ cắt nhau}
+{$AB$ và $CD$ song song với nhau}
+\loigiai{
+Vì $ABCD$ là hình bình hành nên $AC$ cắt $BD$ và $AB \parallel CD$.\\
+Đường thẳng $AD \subset (ABCD)$, còn đường thẳng $SC$ cắt mặt phẳng $(ABCD)$ tại $C \notin AD$ nên $SC$ và $AD$ chéo nhau (không cắt nhau).\\
+Tương tự, $SA$ và $BD$ chéo nhau.\\
+Vậy khẳng định sai là ``$SC$ và $AD$ cắt nhau''.
+}
+\end{ex}
+
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Dãy số nào sau đây \textbf{không phải} là cấp số nhân?
+\choice
+{\True $\dfrac{1}{2}; \dfrac{1}{4}; \dfrac{1}{6}; \dfrac{1}{8}$}
+{$16; 8; 4; 2$}
+{$1; 0; 0; 0$}
+{$1; -1; 1; -1$}
+\loigiai{
+Xét dãy số $\dfrac{1}{2}; \dfrac{1}{4}; \dfrac{1}{6}; \dfrac{1}{8}$, ta có
+\[
+\dfrac{u_2}{u_1} = \dfrac{\frac{1}{4}}{\frac{1}{2}} = \dfrac{1}{2} \ne \dfrac{2}{3} = \dfrac{\frac{1}{6}}{\frac{1}{4}} = \dfrac{u_3}{u_2}.
+\]
+Suy ra dãy số này không phải là cấp số nhân.\\
+Các dãy số còn lại lần lượt là cấp số nhân với công bội $q = \dfrac{1}{2}$, $q = 0$ và $q = -1$.
+}
+\end{ex}
+
+\begin{ex}%[1D5N1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Cho cấp số nhân lùi vô hạn $(u_n)$ có số hạng đầu $u_1 = 2$ và công bội $q = \dfrac{3}{4}$. Tổng của cấp số nhân này bằng
+\choice
+{$\dfrac{8}{3}$}
+{\True $8$}
+{$\dfrac{8}{7}$}
+{$12$}
+\loigiai{
+Tổng của cấp số nhân lùi vô hạn đã cho là
+\[
+S = \dfrac{u_1}{1 - q} = \dfrac{2}{1 - \dfrac{3}{4}} = \dfrac{2}{\dfrac{1}{4}} = 8.
+\]
+}
+\end{ex}
+
+\begin{ex}%[1H4N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Số mặt bên của hình chóp $S.ABCDEF$ là
+\begin{center}
+\begin{tikzpicture}[scale=0.85, >=stealth]
+\coordinate (S) at (0,2.8);
+\coordinate (A) at (-1.7,0.8);
+\coordinate (B) at (-2.1,0.1);
+\coordinate (C) at (-1.1,-0.9);
+\coordinate (D) at (0.5,-0.9);
+\coordinate (E) at (1.6,-0.3);
+\coordinate (F) at (2.2,0.8);
+\coordinate (O) at (0,0);
+\draw[dashed] (A)--(F) (S)--(O) (A)--(E) (B)--(F) (C)--(F) (A)--(D) (B)--(E);
+\draw (A)--(B)--(C)--(D)--(E)--(F);
+\draw (S)--(A) (S)--(B) (S)--(C) (S)--(D) (S)--(E) (S)--(F);
+\foreach \p in {S,A,B,C,D,E,F,O} \fill (\p) circle (1.3pt);
+\node[above] at (S) {$S$};
+\node[left] at (A) {$A$};
+\node[left] at (B) {$B$};
+\node[below left] at (C) {$C$};
+\node[below] at (D) {$D$};
+\node[below right] at (E) {$E$};
+\node[right] at (F) {$F$};
+\node[below] at (O) {$O$};
+\end{tikzpicture}
+\end{center}
+\choice
+{$7$}
+{$8$}
+{\True $6$}
+{$5$}
+\loigiai{
+Hình chóp $S.ABCDEF$ có đáy là lục giác $ABCDEF$ gồm $6$ cạnh nên có $6$ mặt bên là $(SAB)$, $(SBC)$, $(SCD)$, $(SDE)$, $(SEF)$ và $(SFA)$.
+}
+\end{ex}
+
+\begin{ex}%[1D5N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Hình nào dưới đây là đồ thị của hàm số liên tục trên khoảng $(0;3)$?
+\choice
+{\True
+\begin{tikzpicture}[scale=0.52, >=stealth]
+\draw[gray!35, very thin] (-2.6,-0.6) grid (4.6,4.8);
+\draw[->] (-2.6,0) -- (4.7,0) node[below] {\scriptsize $x$};
+\draw[->] (0,-0.6) -- (0,5.0) node[right] {\scriptsize $y$};
+\foreach \x in {-2,-1,1,2,3,4} \node[below] at (\x,0) {\tiny $\x$};
+\foreach \y in {1,2,3,4} \node[left] at (0,\y) {\tiny $\y$};
+\node[below left] at (0,0) {\tiny $O$};
+\draw[blue, thick] (-2.5,2.5) -- (0,0);
+\draw[blue, thick, domain=0:2, samples=40] plot (\x, {-\x*\x + 1.5*\x + 1});
+\draw[blue, thick] (2,0) -- (3.5,4.5);
+\end{tikzpicture}
+}
+{
+\begin{tikzpicture}[scale=0.52, >=stealth]
+\draw[gray!35, very thin] (-2.6,-0.6) grid (4.6,4.8);
+\draw[->] (-2.6,0) -- (4.7,0) node[below] {\scriptsize $x$};
+\draw[->] (0,-0.6) -- (0,5.0) node[right] {\scriptsize $y$};
+\foreach \x in {-2,-1,1,2,3,4} \node[below] at (\x,0) {\tiny $\x$};
+\foreach \y in {1,2,3,4} \node[left] at (0,\y) {\tiny $\y$};
+\node[below left] at (0,0) {\tiny $O$};
+\draw[blue, thick, domain=-1.3:1, samples=40] plot (\x, {-(\x-0.5)*(\x-0.5) + 3.25});
+\draw[blue, thick] (1,1.5) -- (4,1.5);
+\end{tikzpicture}
+}
+{
+\begin{tikzpicture}[scale=0.52, >=stealth]
+\draw[gray!35, very thin] (-2.6,-0.6) grid (4.6,4.8);
+\draw[->] (-2.6,0) -- (4.7,0) node[below] {\scriptsize $x$};
+\draw[->] (0,-0.6) -- (0,5.0) node[right] {\scriptsize $y$};
+\foreach \x in {-2,-1,1,2,3,4} \node[below] at (\x,0) {\tiny $\x$};
+\foreach \y in {1,2,3,4} \node[left] at (0,\y) {\tiny $\y$};
+\node[below left] at (0,0) {\tiny $O$};
+\draw[blue, thick] (-2.5,4.5) -- (1,1);
+\draw[blue, thick] (1,2) -- (2,2);
+\draw[blue, thick] (2,1) -- (3.2,4.6);
+\end{tikzpicture}
+}
+{
+\begin{tikzpicture}[scale=0.52, >=stealth]
+\draw[gray!35, very thin] (-2.6,-0.6) grid (4.6,4.8);
+\draw[->] (-2.6,0) -- (4.7,0) node[below] {\scriptsize $x$};
+\draw[->] (0,-0.6) -- (0,5.0) node[right] {\scriptsize $y$};
+\foreach \x in {-2,-1,1,2,3,4} \node[below] at (\x,0) {\tiny $\x$};
+\foreach \y in {1,2,3,4} \node[left] at (0,\y) {\tiny $\y$};
+\node[below left] at (0,0) {\tiny $O$};
+\draw[blue, thick, domain=-1.5:2, samples=40] plot (\x, {(\x-0.5)*(\x-0.5) - 0.25});
+\draw[blue, thick] (2,3) -- (4,5);
+\end{tikzpicture}
+}
+\loigiai{
+Quan sát các đồ thị trên khoảng $(0;3)$:
+\begin{itemize}
+\item Đồ thị ở phương án A là một đường nét liền trên toàn bộ khoảng $(0;3)$, không bị ngắt quãng tại bất kì điểm nào thuộc $(0;3)$ nên hàm số liên tục trên $(0;3)$.
+\item Đồ thị ở phương án B bị gián đoạn tại $x = 1 \in (0;3)$.
+\item Đồ thị ở phương án C bị gián đoạn tại $x = 1$ và $x = 2$ thuộc $(0;3)$.
+\item Đồ thị ở phương án D bị gián đoạn tại $x = 2 \in (0;3)$.
+\end{itemize}
+}
+\end{ex}
+
+\begin{ex}%[1H4N3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Cho hình chóp tứ giác $S.ABCD$. Gọi $M, N$ lần lượt là trung điểm của $SA$ và $SC$. Đường thẳng $MN$ song song với mặt phẳng nào dưới đây?
+\begin{center}
+\begin{tikzpicture}[scale=0.85, >=stealth]
+\coordinate (A) at (0,0);
+\coordinate (B) at (3.2,0);
+\coordinate (C) at (2.5,-1.5);
+\coordinate (D) at (0.6,-2.0);
+\coordinate (S) at (1.3,2.5);
+\coordinate (M) at ($(S)!0.5!(A)$);
+\coordinate (N) at ($(S)!0.5!(C)$);
+\draw[dashed] (A)--(B) (A)--(C) (M)--(N);
+\draw (S)--(A)--(D)--(C)--(B)--(S) (S)--(D) (S)--(C);
+\foreach \p in {S,A,B,C,D,M,N} \fill (\p) circle (1.3pt);
+\node[above] at (S) {$S$};
+\node[left] at (A) {$A$};
+\node[right] at (B) {$B$};
+\node[right] at (C) {$C$};
+\node[below left] at (D) {$D$};
+\node[left] at (M) {$M$};
+\node[right] at (N) {$N$};
+\end{tikzpicture}
+\end{center}
+\choice
+{\True $(ABCD)$}
+{$(SAD)$}
+{$(SDC)$}
+{$(SAC)$}
+\loigiai{
+Trong tam giác $SAC$, vì $M, N$ lần lượt là trung điểm của $SA$ và $SC$ nên $MN$ là đường trung bình của tam giác $SAC$, suy ra $MN \parallel AC$.\\
+Ta có $\begin{cases} MN \not\subset (ABCD) \\ AC \subset (ABCD) \\ MN \parallel AC \end{cases} \Rightarrow MN \parallel (ABCD)$.
+}
+\end{ex}
+
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Dãy số nào sau đây là cấp số cộng?
+\choice
+{$-3; 9; -27; 81$}
+{$0; 1; 2; 4$}
+{\True $3; 7; 11; 15$}
+{$1; 2; 3; 5$}
+\loigiai{
+Xét dãy số $3; 7; 11; 15$, ta có $7 - 3 = 11 - 7 = 15 - 11 = 4$.\\
+Vậy dãy số $3; 7; 11; 15$ là cấp số cộng với công sai $d = 4$.
+}
+\end{ex}
+
+\begin{ex}%[1D2H1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Trong các dãy số $(u_n)$ cho bởi số hạng tổng quát $u_n$ sau, dãy số nào tăng?
+\choice
+{$u_n = 3 - 4n$}
+{$u_n = \dfrac{1}{n}$}
+{$u_n = (-1)^n$}
+{\True $u_n = \dfrac{n}{n+1}$}
+\loigiai{
+Xét dãy số $u_n = \dfrac{n}{n+1}$. Với mọi $n \in \mathbb{N}^*$, ta có:
+\[
+u_{n+1} - u_n = \dfrac{n+1}{n+2} - \dfrac{n}{n+1} = \dfrac{(n+1)^2 - n(n+2)}{(n+2)(n+1)} = \dfrac{1}{(n+1)(n+2)} > 0.
+\]
+Do đó dãy số $u_n = \dfrac{n}{n+1}$ là dãy số tăng.
+}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+% =========================================================================
+\begin{center}
+\textbf{PHẦN II. Câu trắc nghiệm đúng sai.}
+\end{center}
+\textit{Thí sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.}
+
+\Opensolutionfile{ans}[ans/ans-TF-2025-2026-NguyenCongTru-TPHCM]
+
+\begin{ex}%[1D5H3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Cho hàm số $f(x) = \begin{cases} \dfrac{\sqrt{2x+5}-3}{x-2} & \text{khi } x > 2 \\ 1 - \dfrac{x}{3} & \text{khi } x \le 2 \end{cases}$. Các mệnh đề sau đúng hay sai?
+\choiceTF
+{\True $f(2) = \dfrac{1}{3}$}
+{$\lim\limits_{x \to 2^+} f(x) = \dfrac{33}{100}$}
+{\True $\lim\limits_{x \to 2^-} f(x) = \dfrac{1}{3}$}
+{Hàm số đã cho gián đoạn tại $x = 2$}
+\loigiai{
+\begin{itemchoice}
+\itemch \textbf{Đúng.} Với $x = 2 \le 2$, ta có $f(2) = 1 - \dfrac{2}{3} = \dfrac{1}{3}$.
+\itemch \textbf{Sai.} Ta tính giới hạn phải tại $x = 2$:
+\[
+\lim\limits_{x \to 2^+} f(x) = \lim\limits_{x \to 2^+} \dfrac{\sqrt{2x+5}-3}{x-2} = \lim\limits_{x \to 2^+} \dfrac{(2x+5)-9}{(x-2)\left(\sqrt{2x+5}+3\right)} = \lim\limits_{x \to 2^+} \dfrac{2}{\sqrt{2x+5}+3} = \dfrac{2}{3+3} = \dfrac{1}{3} \ne \dfrac{33}{100}.
+\]
+\itemch \textbf{Đúng.} Ta có $\lim\limits_{x \to 2^-} f(x) = \lim\limits_{x \to 2^-} \left(1 - \dfrac{x}{3}\right) = 1 - \dfrac{2}{3} = \dfrac{1}{3}$.
+\itemch \textbf{Sai.} Vì $\lim\limits_{x \to 2^+} f(x) = \lim\limits_{x \to 2^-} f(x) = f(2) = \dfrac{1}{3}$ nên hàm số liên tục tại $x = 2$.
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[1H4H1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là tứ giác lồi (như hình vẽ). Gọi $M, N$ là các điểm lần lượt thuộc các cạnh $SA, SB$ sao cho $MN$ không song song với $AB$. Gọi $O$ là giao điểm của $AC$ và $BD$; $F$ là giao điểm của $MN$ và $AB$.
+\begin{center}
+\begin{tikzpicture}[scale=0.85, >=stealth]
+\coordinate (A) at (0,0);
+\coordinate (B) at (4.5,0);
+\coordinate (D) at (0.6,-1.6);
+\coordinate (C) at (2.3,-2.6);
+\coordinate (S) at (1.6,2.8);
+\coordinate (M) at ($(S)!0.58!(A)$);
+\coordinate (N) at ($(S)!0.4!(B)$);
+\coordinate (O) at (intersection of A--C and B--D);
+\coordinate (F) at (intersection of M--N and A--B);
+\draw[dashed] (A)--(B) (A)--(C) (B)--(D) (M)--(N);
+\draw (S)--(A)--(D)--(C)--(B)--(S) (S)--(D) (S)--(C) (F)--(A) (F)--(M);
+\node[above] at (S) {$S$};
+\node[above left] at (A) {$A$};
+\node[right] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[below left] at (D) {$D$};
+\node[above left] at (M) {$M$};
+\node[above right] at (N) {$N$};
+\node[below right] at (O) {$O$};
+\node[above] at (F) {$F$};
+\end{tikzpicture}
+\end{center}
+\choiceTF
+{\True $F \in (ABCD)$}
+{\True Giao tuyến của hai mặt phẳng $(DMN)$ và $(ABCD)$ là đường thẳng $DF$}
+{Gọi $I$ là giao điểm của $CM$ và mặt phẳng $(SBD)$. Khi đó, điểm $I$ nằm trên cạnh $SD$}
+{Gọi $H = DN \cap SO$. Khi đó, ba điểm $C, H, M$ thẳng hàng}
+\loigiai{
+\begin{itemchoice}
+\itemch \textbf{Đúng.} Vì $F = MN \cap AB$ nên $F \in AB$. Mà $AB \subset (ABCD)$ nên $F \in (ABCD)$.
+\itemch \textbf{Đúng.} Ta có $D \in (DMN) \cap (ABCD)$ và $F \in MN \subset (DMN)$, $F \in AB \subset (ABCD)$ nên $F \in (DMN) \cap (ABCD)$.\\
+Do đó $(DMN) \cap (ABCD) = DF$.
+\itemch \textbf{Sai.} Xét mặt phẳng $(SAC)$ chứa $CM$. Ta có $S \in (SAC) \cap (SBD)$ và $O = AC \cap BD \in (SAC) \cap (SBD)$ nên $(SAC) \cap (SBD) = SO$.\\
+Trong $(SAC)$, giao điểm $I = CM \cap SO$ chính là giao điểm của $CM$ và $(SBD)$. Khi đó $I$ nằm trên đoạn $SO$ (nằm bên trong tam giác $SBD$), không nằm trên cạnh $SD$.
+\itemch \textbf{Sai.} Trong mặt phẳng $(SAC)$, điểm $I = CM \cap SO$ phụ thuộc vào vị trí của $M$ trên $SA$, còn trong mặt phẳng $(SBD)$, điểm $H = DN \cap SO$ phụ thuộc vào vị trí của $N$ trên $SB$. Với hai điểm $M \in SA$, $N \in SB$ bất kì thỏa $MN \not\parallel AB$, hai điểm $H$ và $I$ nói chung không trùng nhau nên ba điểm $C, H, M$ không nhất thiết thẳng hàng.
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[1D2H2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Các mệnh đề sau đúng hay sai?
+\choiceTF
+{Cho cấp số cộng $(u_n)$ thỏa $u_1 = 5$, $u_3 = 19$. Khi đó: $u_{2025} = 14180$}
+{Cho cấp số cộng $(u_n)$ thỏa $u_3 + u_{28} = 56$. Tổng của $30$ số hạng đầu tiên của cấp số cộng đã cho bằng $812$}
+{$m$ là số thực thỏa mãn điều kiện: các số $m+2; 3m+1; 9m-7$ theo thứ tự lập thành cấp số nhân. Khi đó: $m \in (-1;2)$}
+{\True Cho cấp số nhân $(u_n)$ thỏa $\begin{cases} u_1 + u_3 = 15 \\ u_4 + u_6 = -120 \end{cases}$. Khi đó, công bội của cấp số nhân là $q = -2$}
+\loigiai{
+\begin{itemchoice}
+\itemch \textbf{Sai.} Ta có $u_3 = u_1 + 2d \Rightarrow 19 = 5 + 2d \Rightarrow d = 7$.\\
+Khi đó $u_{2025} = u_1 + 2024d = 5 + 2024 \cdot 7 = 14173 \ne 14180$.
+\itemch \textbf{Sai.} Ta có $u_3 + u_{28} = (u_1 + 2d) + (u_1 + 27d) = 2u_1 + 29d = u_1 + u_{30} = 56$.\\
+Tổng $30$ số hạng đầu tiên của cấp số cộng là
+\[
+S_{30} = \dfrac{30(u_1 + u_{30})}{2} = 15 \cdot 56 = 840 \ne 812.
+\]
+\itemch \textbf{Sai.} Ba số $m+2; 3m+1; 9m-7$ theo thứ tự lập thành cấp số nhân khi và chỉ khi
+\[
+(3m+1)^2 = (m+2)(9m-7) \Leftrightarrow 9m^2 + 6m + 1 = 9m^2 + 11m - 14 \Leftrightarrow 5m = 15 \Leftrightarrow m = 3.
+\]
+Vì $m = 3 \notin (-1;2)$ nên mệnh đề sai.
+\itemch \textbf{Đúng.} Gọi $q$ là công bội của cấp số nhân $(u_n)$. Ta có:
+\[
+\begin{cases} u_1 + u_3 = 15 \\ u_4 + u_6 = -120 \end{cases} \Leftrightarrow \begin{cases} u_1 + u_3 = 15 \\ q^3(u_1 + u_3) = -120 \end{cases} \Rightarrow 15q^3 = -120 \Leftrightarrow q^3 = -8 \Leftrightarrow q = -2.
+\]
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[1H4H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang với đáy lớn $AB = 2CD$. Gọi $G$ là trọng tâm tam giác $SAB$; $O$ là giao điểm của $AC$ và $BD$; $M, N$ lần lượt là trung điểm của $SA, SB$.
+\begin{center}
+\begin{tikzpicture}[scale=0.85, >=stealth]
+\coordinate (A) at (0,0);
+\coordinate (B) at (4.4,0);
+\coordinate (D) at (0.6,-2.0);
+\coordinate (C) at (2.8,-2.0);
+\coordinate (S) at (2.2,3.1);
+\coordinate (M) at ($(S)!0.5!(A)$);
+\coordinate (N) at ($(S)!0.5!(B)$);
+\coordinate (G) at ($(A)!0.6667!(N)$);
+\coordinate (O) at (intersection of A--C and B--D);
+\draw[dashed] (A)--(B) (A)--(C) (B)--(D) (A)--(N);
+\draw (S)--(A)--(D)--(C)--(B)--(S) (S)--(D) (S)--(C);
+\foreach \p in {G} \fill (\p) circle (1.3pt);
+\node[above] at (S) {$S$};
+\node[left] at (A) {$A$};
+\node[right] at (B) {$B$};
+\node[below left] at (D) {$D$};
+\node[below right] at (C) {$C$};
+\node[left] at (M) {$M$};
+\node[right] at (N) {$N$};
+\node[below] at (G) {$G$};
+\node[left] at (O) {$O$};
+\end{tikzpicture}
+\end{center}
+\choiceTF
+{Gọi $d$ là giao tuyến của hai mặt phẳng $(SAB)$ và $(SDC)$. Khi đó, $d \parallel AD$}
+{\True $MN \parallel DC$}
+{Đường thẳng $OG$ và mặt phẳng $(SBC)$ có đúng một điểm chung}
+{\True $NC \parallel (SAD)$}
+\loigiai{
+\begin{itemchoice}
+\itemch \textbf{Sai.} Vì $S \in (SAB) \cap (SDC)$, $AB \subset (SAB)$, $CD \subset (SDC)$ và $AB \parallel CD$ nên giao tuyến $d = (SAB) \cap (SDC)$ là đường thẳng đi qua $S$ và song song với $AB, CD$. Vì $AD$ không song song với $AB$ nên $d$ không song song với $AD$.
+\itemch \textbf{Đúng.} Trong tam giác $SAB$, $M, N$ là trung điểm của $SA, SB$ nên $MN$ là đường trung bình, suy ra $MN \parallel AB$. Mà $AB \parallel DC$ nên $MN \parallel DC$.
+\itemch \textbf{Sai.} Trong hình thang $ABCD$ có $AB \parallel CD$ và $AB = 2CD$, theo định lí Thales ta có:
+\[
+\dfrac{AO}{OC} = \dfrac{AB}{CD} = 2 \Rightarrow \dfrac{AO}{AC} = \dfrac{2}{3}.
+\]
+Trong tam giác $SAB$, $G$ là trọng tâm và $N$ là trung điểm của $SB$ nên $\dfrac{AG}{AN} = \dfrac{2}{3}$.\\
+Xét tam giác $ANC$ có $\dfrac{AO}{AC} = \dfrac{AG}{AN} = \dfrac{2}{3}$, theo định lí Thales đảo suy ra $OG \parallel NC$.\\
+Vì $NC \subset (SBC)$ và $OG \not\subset (SBC)$ nên $OG \parallel (SBC)$, tức là $OG$ và $(SBC)$ không có điểm chung.
+\itemch \textbf{Đúng.} Ta có $MN \parallel AB$, $MN = \dfrac{1}{2}AB$ và $CD \parallel AB$, $CD = \dfrac{1}{2}AB$ nên $MN \parallel CD$ và $MN = CD$.\\
+Suy ra tứ giác $MNCD$ là hình bình hành, do đó $NC \parallel MD$.\\
+Vì $MD \subset (SAD)$ và $NC \not\subset (SAD)$ nên $NC \parallel (SAD)$.
+\end{itemchoice}
+}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+% =========================================================================
+\begin{center}
+\textbf{PHẦN III. Câu trắc nghiệm trả lời ngắn.}
+\end{center}
+\textit{Thí sinh trả lời từ câu 1 đến câu 6.}
+
+\Opensolutionfile{ans}[ans/ans-SA-2025-2026-NguyenCongTru-TPHCM]
+
+\begin{ex}%[1D5V1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Cho một hình vuông lớn có cạnh bằng $1$. Từ hình vuông này, ta thực hiện quá trình tô màu như sau:
+\begin{itemize}
+\item Bước 1: Tô màu tam giác vuông có $2$ cạnh là cạnh của hình vuông ban đầu (như hình vẽ).
+\item Bước 2: Ở tam giác vuông còn lại chưa được tô màu, ta dựng hình vuông mới có $3$ trong $4$ đỉnh là trung điểm của các cạnh của tam giác. Sau đó lặp lại như bước 1.
+\end{itemize}
+Bước 2 được lặp lại liên tục.
+\begin{center}
+\begin{tikzpicture}[scale=3.2, >=stealth]
+% Step 1
+\fill[yellow!80!orange] (0,0) -- (1,0) -- (0,1) -- cycle;
+% Step 2
+\fill[yellow!80!orange] (0.5,0.5) -- (1,0.5) -- (0.5,1) -- cycle;
+% Step 3
+\fill[yellow!80!orange] (0.75,0.75) -- (1,0.75) -- (0.75,1) -- cycle;
+% Step 4
+\fill[yellow!80!orange] (0.875,0.875) -- (1,0.875) -- (0.875,1) -- cycle;
+% Step 5
+\fill[yellow!80!orange] (0.9375,0.9375) -- (1,0.9375) -- (0.9375,1) -- cycle;
+% Outlines
+\draw (0,0) rectangle (1,1);
+\draw (0,1) -- (1,0);
+\draw (0.5,0.5) rectangle (1,1);
+\draw (0.5,1) -- (1,0.5);
+\draw (0.75,0.75) rectangle (1,1);
+\draw (0.75,1) -- (1,0.75);
+\draw (0.875,0.875) rectangle (1,1);
+\draw (0.875,1) -- (1,0.875);
+\draw[densely dotted] (0,0) -- (1,1);
+% Dimensions
+\draw[<->] (-0.08,0) -- (-0.08,1) node[midway, fill=white, inner sep=1pt] {$1$};
+\draw[<->] (0,-0.08) -- (1,-0.08) node[midway, fill=white, inner sep=1pt] {$1$};
+\end{tikzpicture}
+\end{center}
+Tính tổng diện tích phần tô màu. (làm tròn đến hàng phần trăm)
+\shortans{0,67}
+\loigiai{
+Hình vuông ban đầu có cạnh $a_1 = 1$. Diện tích tam giác vuông cân được tô màu ở bước 1 là:
+\[
+S_1 = \dfrac{1}{2} a_1^2 = \dfrac{1}{2}.
+\]
+Ở bước 2, hình vuông mới có cạnh bằng một nửa cạnh hình vuông ban đầu: $a_2 = \dfrac{1}{2}$. Diện tích tam giác được tô màu ở bước 2 là:
+\[
+S_2 = \dfrac{1}{2} a_2^2 = \dfrac{1}{2} \cdot \left(\dfrac{1}{2}\right)^2 = \dfrac{1}{2} \cdot \dfrac{1}{4}.
+\]
+Tương tự, diện tích tam giác được tô màu ở bước thứ $n$ là:
+\[
+S_n = \dfrac{1}{2} \cdot \left(\dfrac{1}{4}\right)^{n-1}.
+\]
+Dãy diện tích $(S_n)$ là một cấp số nhân lùi vô hạn có số hạng đầu $S_1 = \dfrac{1}{2}$ và công bội $q = \dfrac{1}{4}$.\\
+Tổng diện tích phần tô màu là:
+\[
+S = \dfrac{S_1}{1 - q} = \dfrac{\dfrac{1}{2}}{1 - \dfrac{1}{4}} = \dfrac{2}{3} \approx 0,67.
+\]
+}
+\end{ex}
+
+\begin{ex}%[1D5H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Tìm giá trị của $m$ để hàm số $f(x) = \begin{cases} \dfrac{\sqrt{x+1}-2}{2x-6} & \text{khi } x > 3 \\ \dfrac{m}{4} - \dfrac{x}{2} & \text{khi } x \le 3 \end{cases}$ liên tục tại $x_0 = 3$.
+\shortans{6,5}
+\loigiai{
+Ta có:
+\begin{align*}
+f(3) &= \lim\limits_{x \to 3^-} f(x) = \dfrac{m}{4} - \dfrac{3}{2}, \\
+\lim\limits_{x \to 3^+} f(x) &= \lim\limits_{x \to 3^+} \dfrac{\sqrt{x+1}-2}{2(x-3)} = \lim\limits_{x \to 3^+} \dfrac{(x+1)-4}{2(x-3)\left(\sqrt{x+1}+2\right)} = \lim\limits_{x \to 3^+} \dfrac{1}{2\left(\sqrt{x+1}+2\right)} = \dfrac{1}{8}.
+\end{align*}
+Để hàm số liên tục tại $x_0 = 3$ thì $\lim\limits_{x \to 3^+} f(x) = \lim\limits_{x \to 3^-} f(x) = f(3)$, hay:
+\[
+\dfrac{m}{4} - \dfrac{3}{2} = \dfrac{1}{8} \Leftrightarrow \dfrac{m}{4} = \dfrac{13}{8} \Leftrightarrow m = \dfrac{13}{2} = 6,5.
+\]
+}
+\end{ex}
+
+\begin{ex}%[1D5H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Một công ty dịch vụ theo dõi hiệu suất xử lý hồ sơ của nhân viên mới. Tốc độ xử lý hồ sơ trong một giờ của một nhân viên sau $x$ ngày làm việc là: $f(x) = \dfrac{48x}{6+4x}$ (hồ sơ/giờ). Hỏi sau một thời gian đủ dài, nhân viên này có thể xử lý bao nhiêu hồ sơ trong một giờ?
+\shortans{12}
+\loigiai{
+Sau một thời gian đủ dài ($x \to +\infty$), số hồ sơ nhân viên này có thể xử lý trong một giờ là:
+\[
+\lim\limits_{x \to +\infty} f(x) = \lim\limits_{x \to +\infty} \dfrac{48x}{6+4x} = \lim\limits_{x \to +\infty} \dfrac{48}{\dfrac{6}{x} + 4} = \dfrac{48}{4} = 12 \text{ (hồ sơ/giờ)}.
+\]
+}
+\end{ex}
+
+\begin{ex}%[1D2V2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Một sân vận động lớn đang xây dựng khu vực khán đài chính theo dạng bậc thang để tối ưu hóa tầm nhìn cho khán giả. Khán đài này được thiết kế với tổng cộng $3900$ chỗ ngồi. Theo thiết kế, hàng ghế đầu tiên có $60$ chỗ ngồi và có độ cao là $0,8\text{ m}$ so với mặt sân. Số lượng ghế được bố trí theo quy luật: mỗi hàng ghế sau có số lượng ghế tăng thêm $8$ ghế so với hàng ghế ngay trước đó, và độ cao của hàng ghế cũng tăng thêm $0,15\text{ m}$ so với hàng ghế ngay trước đó. Hỏi hàng ghế cuối cùng của khu vực khán đài đó sẽ cao bao nhiêu mét so với mặt sân?
+\shortans{4,4}
+\loigiai{
+Số ghế ở mỗi hàng lập thành một cấp số cộng $(u_n)$ với số hạng đầu $u_1 = 60$ và công sai $d = 8$.\\
+Giả sử khán đài có $n$ hàng ghế ($n \in \mathbb{N}^*$). Khi đó tổng số chỗ ngồi là:
+\[
+S_n = \dfrac{n}{2}\left[2u_1 + (n-1)d\right] = 3900 \Leftrightarrow \dfrac{n}{2}\left[120 + 8(n-1)\right] = 3900
+\]
+\[
+\Leftrightarrow 4n^2 + 56n - 3900 = 0 \Leftrightarrow n^2 + 14n - 975 = 0 \Leftrightarrow \left[\begin{array}{l} n = 25 \text{ (nhận)} \\ n = -39 \text{ (loại).} \end{array}\right.
+\]
+Vậy khán đài có $25$ hàng ghế.\\
+Độ cao của các hàng ghế so với mặt sân lập thành một cấp số cộng $(h_n)$ với $h_1 = 0,8\text{ m}$ và công sai $d_h = 0,15\text{ m}$.\\
+Độ cao của hàng ghế cuối cùng (hàng thứ $25$) so với mặt sân là:
+\[
+h_{25} = h_1 + 24d_h = 0,8 + 24 \cdot 0,15 = 4,4\text{ (m)}.
+\]
+}
+\end{ex}
+
+\begin{ex}%[1H4V4-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành với $AB = 8$, $AD = 7$. Gọi $M$ là điểm thuộc cạnh $SA$ sao cho $\dfrac{SM}{SA} = \dfrac{2}{3}$. Qua $M$ kẻ các đường thẳng song song với $AB, AD$ lần lượt cắt $SB, SD$ tại $N, Q$. Mặt phẳng $(MNQ)$ cắt cạnh $SC$ tại $P$. Tính chu vi của tứ giác $MNPQ$.
+\begin{center}
+\begin{tikzpicture}[scale=0.85, >=stealth]
+\coordinate (D) at (0,0);
+\coordinate (C) at (3.6,0);
+\coordinate (A) at (1.0,1.4);
+\coordinate (B) at (4.6,1.4);
+\coordinate (S) at (1.5,4.2);
+\coordinate (M) at ($(S)!0.6667!(A)$);
+\coordinate (M1) at ($(S)!0.3333!(A)$);
+\draw[dashed] (S)--(A) (A)--(B) (A)--(D);
+\draw (S)--(D)--(C)--(B)--(S) (S)--(C);
+\fill[red!70!black] (M) circle (1.5pt) (M1) circle (1.5pt);
+\node[above] at (S) {$S$};
+\node[left] at (A) {$A$};
+\node[right] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[below left] at (D) {$D$};
+\node[right] at (M) {$M$};
+\end{tikzpicture}
+\end{center}
+\shortans{20}
+\loigiai{
+Vì $MN \parallel AB \subset (ABCD)$ và $MQ \parallel AD \subset (ABCD)$, hơn nữa $MN$ cắt $MQ$ tại $M$ nên $(MNQ) \parallel (ABCD)$.\\
+Mặt phẳng $(MNQ)$ cắt các mặt bên $(SAB)$, $(SBC)$, $(SCD)$, $(SDA)$ lần lượt theo các giao tuyến $MN$, $NP$, $PQ$, $QM$ nên $MN \parallel AB$, $NP \parallel BC$, $PQ \parallel CD$ và $QM \parallel DA$.\\
+Suy ra tứ giác $MNPQ$ là hình bình hành.\\
+Áp dụng định lí Thales trong hai tam giác $SAB$ và $SAD$, ta có:
+\begin{align*}
+\dfrac{MN}{AB} &= \dfrac{SM}{SA} = \dfrac{2}{3} \Rightarrow MN = \dfrac{2}{3} AB = \dfrac{2}{3} \cdot 8 = \dfrac{16}{3}, \\
+\dfrac{MQ}{AD} &= \dfrac{SM}{SA} = \dfrac{2}{3} \Rightarrow MQ = \dfrac{2}{3} AD = \dfrac{2}{3} \cdot 7 = \dfrac{14}{3}.
+\end{align*}
+Vậy chu vi của tứ giác $MNPQ$ là:
+\[
+C_{MNPQ} = 2(MN + MQ) = 2\left(\dfrac{16}{3} + \dfrac{14}{3}\right) = 20.
+\]
+}
+\end{ex}
+
+\begin{ex}%[1H4V1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $G$ là trọng tâm tam giác $SAD$, $M$ là trung điểm của $SB$. Đường thẳng $GM$ cắt mặt phẳng $(ABCD)$ tại $I$. Tính tỷ số $\dfrac{GM}{GI}$.
+\begin{center}
+\begin{tikzpicture}[scale=0.85, >=stealth]
+\coordinate (D) at (0,0);
+\coordinate (C) at (3.2,0);
+\coordinate (A) at (1.5,1.8);
+\coordinate (B) at (4.7,1.8);
+\coordinate (S) at (1.5,4.3);
+\coordinate (E) at ($(A)!0.5!(D)$);
+\coordinate (K) at ($(S)!0.5!(A)$);
+\coordinate (G) at ($(S)!0.6667!(E)$);
+\coordinate (M) at ($(S)!0.5!(B)$);
+\draw[dashed] (S)--(A) (A)--(B) (A)--(D) (S)--(E) (D)--(K);
+\draw[dashed, red, thick] (G)--(M);
+\draw (S)--(D)--(C)--(B)--(S) (S)--(C);
+\node[above] at (S) {$S$};
+\node[above right] at (A) {$A$};
+\node[right] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[below left] at (D) {$D$};
+\node[below] at (G) {$G$};
+\node[above right] at (M) {$M$};
+\end{tikzpicture}
+\end{center}
+\shortans{0,5}
+\loigiai{
+Gọi $E$ là trung điểm của $AD$. Vì $G$ là trọng tâm tam giác $SAD$ nên $G \in SE$ và $GE = \dfrac{1}{3}SE$.\\
+Trong mặt phẳng $(SEB)$, đường thẳng $GM$ cắt đường thẳng $EB$ tại $I$. Vì $EB \subset (ABCD)$ nên $I = GM \cap (ABCD)$.\\
+Trong mặt phẳng $(SEB)$, kẻ $MK \parallel SE$ với $K \in EB$. Vì $M$ là trung điểm của $SB$ nên $MK$ là đường trung bình của tam giác $SEB$, suy ra $MK = \dfrac{1}{2}SE$.\\
+Xét tam giác $IMK$ có $GE \parallel MK$ ($G \in IM$, $E \in IK$). Theo định lí Thales, ta có:
+\[
+\dfrac{IG}{IM} = \dfrac{GE}{MK} = \dfrac{\dfrac{1}{3}SE}{\dfrac{1}{2}SE} = \dfrac{2}{3}.
+\]
+Vì $G$ nằm giữa $I$ và $M$ nên $GM = IM - IG = \dfrac{1}{3}IM$.\\
+Do đó:
+\[
+\dfrac{GM}{GI} = \dfrac{\dfrac{1}{3}IM}{\dfrac{2}{3}IM} = \dfrac{1}{2} = 0,5.
+\]
+}
+\end{ex}
+
+\Closesolutionfile{ans}

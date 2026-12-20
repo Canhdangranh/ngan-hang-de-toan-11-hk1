@@ -1,0 +1,504 @@
+%=============================================================================
+% NGÂN HÀNG CÂU HỎI TOÁN 11 HK1 (KNTT) - Bài 14. Phép chiếu song song
+% Tổng số câu: 20 (tự động cập nhật bởi scripts/bank_manager.py)
+%=============================================================================
+
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (16 câu) ----------
+\begin{ex}%[1H4N5-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
+Cho hình hộp $ABCD.A'B'C'D'$ (tham khảo hình vẽ bên dưới).
+\begin{center}
+\begin{tikzpicture}[scale=0.85, line join=round, line cap=round]
+\coordinate (A) at (0,0);
+\coordinate (B) at (3,0);
+\coordinate (D) at (1.2,1.1);
+\coordinate (C) at ($(B)+(D)-(A)$);
+\coordinate (A') at (0.6,2.5);
+\coordinate (B') at ($(B)+(A')-(A)$);
+\coordinate (C') at ($(C)+(A')-(A)$);
+\coordinate (D') at ($(D)+(A')-(A)$);
+\draw[dashed] (A)--(D)--(C) (D)--(D');
+\draw (A)--(B)--(C)--(C')--(B')--(A')--(A) (B)--(B') (A')--(D')--(C');
+\foreach \p/\g in {A/left, B/below, C/right, D/above left, A'/left, B'/right, C'/right, D'/above left}
+  \node[\g, font=\footnotesize] at (\p) {$\p$};
+\end{tikzpicture}
+\end{center}
+Hình chiếu của điểm $C'$ trên mặt phẳng $(ABCD)$ theo phương $A'A$ là điểm nào?
+\choice
+{\True Điểm $C$}
+{Điểm $D$}
+{Điểm $A$}
+{Điểm $B$}
+\loigiai{
+Vì $ABCD.A'B'C'D'$ là hình hộp nên $C'C \parallel A'A$ và $C \in (ABCD)$.\\
+Do đó, hình chiếu song song của điểm $C'$ trên mặt phẳng $(ABCD)$ theo phương $A'A$ là điểm $C$.
+}
+\end{ex}
+
+\begin{ex}%[1H4N5-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Dương Văn Dương (TP.HCM)]
+	\immini{
+		Cho hình lăng trụ $ABCD.EFGH$. Hình chiếu của điểm $H$ lên mặt phẳng $(ABCD)$ theo phương chiếu $EB$ là điểm nào?
+	}{
+		\begin{tikzpicture}[scale=0.8, >=stealth, font=\footnotesize]
+			\coordinate (D) at (0,0);
+			\coordinate (C) at (2.6,0);
+			\coordinate (B) at (3.4,0.9);
+			\coordinate (A) at (0.8,0.9);
+			\coordinate (H) at (0.3,2.0);
+			\coordinate (G) at (2.9,2.0);
+			\coordinate (F) at (3.7,2.9);
+			\coordinate (E) at (1.1,2.9);
+			\draw[dashed] (D)--(A)--(B) (A)--(E);
+			\draw (D)--(C)--(B) (H)--(G)--(F)--(E)--(H) (D)--(H) (C)--(G) (B)--(F);
+			\node[left] at (D) {$D$};
+			\node[below] at (C) {$C$};
+			\node[right] at (B) {$B$};
+			\node[left] at (A) {$A$};
+			\node[left] at (H) {$H$};
+			\node[right] at (G) {$G$};
+			\node[right] at (F) {$F$};
+			\node[left] at (E) {$E$};
+		\end{tikzpicture}
+	}
+	\choice
+	{Điểm $D$}
+	{Điểm $B$}
+	{\True Điểm $C$}
+	{Điểm $A$}
+	\loigiai{
+		Trong hình hộp $ABCD.EFGH$, ta có $EH \parallel BC$ và $EH = BC$ (vì cùng song song và bằng $AD$).\\
+		Do đó tứ giác $EHCB$ là hình bình hành, suy ra $HC \parallel EB$.\\
+		Vì $HC \parallel EB$ và $C \in (ABCD)$ nên hình chiếu song song của điểm $H$ lên mặt phẳng $(ABCD)$ theo phương chiếu $EB$ là điểm $C$.
+	}
+\end{ex}
+
+\begin{ex}%[1H4N5-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]
+	Cho hình lăng trụ $ABC.A'B'C'$, qua phép chiếu song song theo phương $AA'$ lên mặt phẳng $(A'B'C')$, tam giác $ABC'$ biến thành tam giác nào sau đây?
+	\choice
+	{$AB'C'$}
+	{$A'B'C$}
+	{\True $A'B'C'$}
+	{$ABC$}
+	\loigiai{
+		Qua phép chiếu song song theo phương $AA'$ lên mặt phẳng $(A'B'C')$:
+		\begin{itemize}
+			\item Ảnh của điểm $A$ là điểm $A'$ (vì $AA' \parallel AA'$ và $A' \in (A'B'C')$).
+			\item Ảnh của điểm $B$ là điểm $B'$ (vì $BB' \parallel AA'$ và $B' \in (A'B'C')$).
+			\item Ảnh của điểm $C'$ là điểm $C'$ (vì $C' \in (A'B'C')$).
+		\end{itemize}
+		Vậy tam giác $ABC'$ biến thành tam giác $A'B'C'$.
+	}
+\end{ex}
+
+\begin{ex}%[1H4N5-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lương Thế Vinh (TP.HCM)]
+	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Hình chiếu song song của điểm $C$ lên mặt phẳng $(SAB)$ theo phương chiếu $DA$ là
+	\choice
+	{Đoạn thẳng $BC$}
+	{Đoạn thẳng $AB$}
+	{\True Điểm $B$}
+	{Điểm $A$}
+	\loigiai{
+		Vì $ABCD$ là hình bình hành nên $CB \parallel DA$, mà $B \in (SAB)$.\\
+		Do đó hình chiếu song song của điểm $C$ lên mặt phẳng $(SAB)$ theo phương chiếu $DA$ là điểm $B$.
+	}
+\end{ex}
+
+\begin{ex}%[1H4N5-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Du (TP.HCM)]
+	Cho hình lăng trụ $ABC.DEF$. Hình chiếu song song của điểm $D$ lên mặt phẳng $(BCFE)$ theo phương $AC$ là điểm nào?
+	\begin{center}
+		\begin{tikzpicture}[scale=0.9, line join=round, line cap=round]
+			\coordinate (A) at (0,0);
+			\coordinate (C) at (2.8,0);
+			\coordinate (B) at (1.5,-0.7);
+			\coordinate (D) at (0.7,2.4);
+			\coordinate (F) at ($(D)+(C)-(A)$);
+			\coordinate (E) at ($(D)+(B)-(A)$);
+			\draw[dashed] (A)--(C);
+			\draw (A)--(B)--(C) (D)--(E)--(F)--cycle (A)--(D) (B)--(E) (C)--(F);
+			\node[left] at (A) {$A$};
+			\node[below] at (B) {$B$};
+			\node[right] at (C) {$C$};
+			\node[above left] at (D) {$D$};
+			\node[above] at (E) {$E$};
+			\node[above right] at (F) {$F$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{Điểm $E$}
+	{\True Điểm $F$}
+	{Điểm $A$}
+	{Điểm $C$}
+	\loigiai{
+		Vì $ABC.DEF$ là hình lăng trụ nên tứ giác $ACFD$ là hình bình hành, suy ra $DF \parallel AC$.\\
+		Mặt khác, $F \in (BCFE)$ nên giao điểm của đường thẳng đi qua $D$ song song với $AC$ và mặt phẳng $(BCFE)$ chính là điểm $F$.\\
+		Vậy hình chiếu song song của điểm $D$ lên mặt phẳng $(BCFE)$ theo phương $AC$ là điểm $F$.
+	}
+\end{ex}
+
+\begin{ex}%[1H4N5-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]
+	Mệnh đề nào sau đây \textbf{sai}?
+	\choice
+	{Hình biểu diễn của hình thoi là hình bình hành}
+	{Hình biểu diễn của hình chữ nhật là hình bình hành}
+	{Hình biểu diễn của hình vuông là hình bình hành}
+	{\True Hình biểu diễn của hình thang là hình bình hành}
+	\loigiai{
+		Theo tính chất của phép chiếu song song, hình biểu diễn của hình bình hành (nói riêng là hình thoi, hình chữ nhật, hình vuông) là hình bình hành.\\
+		Hình biểu diễn của hình thang là một hình thang có tỉ số độ dài hai đáy bằng tỉ số độ dài hai đáy của hình thang ban đầu, không thể là hình bình hành.\\
+		Vậy mệnh đề sai là đáp án D.
+	}
+\end{ex}
+
+\begin{ex}%[1H4N5-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Phú Lộc (Huế)]
+	Mệnh đề nào trong các mệnh đề sau đây là \textbf{sai}?
+	\choice
+	{Hình biểu diễn của hình tam giác (vuông, cân, đều) trong không gian là hình tam giác}
+	{Hình biểu diễn của hình bình hành (hình vuông, hình thoi, hình chữ nhật) trong không gian là hình bình hành}
+	{\True Hình biểu diễn của hình tròn trong không gian là hình tròn}
+	{Hình biểu diễn của hai đường thẳng song song trong không gian là hai đường thẳng song song}
+	\loigiai{
+		Trong hình học không gian, hình biểu diễn của một hình tròn thường là một hình elip (không nhất thiết là hình tròn). Do đó mệnh đề \lq\lq Hình biểu diễn của hình tròn trong không gian là hình tròn\rq\rq\ là sai.
+	}
+\end{ex}
+
+\begin{ex}%[1H4N5-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quế Sơn (Đà Nẵng)]
+	Chọn phát biểu đúng?
+	\choice
+	{Phép chiếu song song biến $2$ đường thẳng song song thành $2$ đường thẳng có thể cắt nhau}
+	{Phép chiếu song song biến $2$ đường thẳng song song thành $2$ đường thẳng có thể chéo nhau}
+	{\True Phép chiếu song song biến $2$ đường thẳng song song thành $2$ đường thẳng có thể trùng nhau}
+	{Phép chiếu song song giữ nguyên tỉ số độ dài của hai đoạn thẳng bất kỳ}
+	\loigiai{
+		Theo tính chất của phép chiếu song song:
+		\begin{itemize}
+			\item Phép chiếu song song biến hai đường thẳng song song thành hai đường thẳng song song hoặc trùng nhau (trùng nhau khi mặt phẳng chứa hai đường thẳng đó song song hoặc chứa phương chiếu). Do đó phát biểu C đúng, A và B sai.
+			\item Phép chiếu song song chỉ giữ nguyên tỉ số độ dài của hai đoạn thẳng nằm trên cùng một đường thẳng hoặc trên hai đường thẳng song song (không đúng với hai đoạn thẳng bất kỳ). Do đó D sai.
+		\end{itemize}
+	}
+\end{ex}
+
+\begin{ex}%[1H4N5-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Số 1 Lê Lợi (Quảng Trị)]
+	Hình chiếu song song của hình vuông \textbf{không thể} là hình nào trong các hình sau?
+	\choice
+	{\True Hình thang vuông}
+	{Hình bình hành}
+	{Hình thoi}
+	{Hình vuông}
+	\loigiai{
+		Phép chiếu song song biến hai đường thẳng song song thành hai đường thẳng song song (hoặc trùng nhau). Do đó, hình chiếu song song của hình vuông (là một hình bình hành đặc biệt) là một hình bình hành (có thể là hình bình hành, hình thoi, hình vuông, hình chữ nhật) hoặc suy biến thành một đoạn thẳng, không thể là hình thang vuông (chỉ có một cặp cạnh đối song song).
+	}
+\end{ex}
+
+\begin{ex}%[1H4N5-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	Cho hình lăng trụ tam giác $MNP.M'N'P'$ như hình bên dưới.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.95, line join=round, line cap=round]
+			\coordinate (M') at (0,0);
+			\coordinate (P') at (3.2,0);
+			\coordinate (N') at (1.2,-1.0);
+			\coordinate (M) at (0.7,2.1);
+			\coordinate (P) at ($(P')+(0.7,2.1)$);
+			\coordinate (N) at ($(N')+(0.7,2.1)$);
+			\draw[dashed] (M')--(P');
+			\draw (M)--(N)--(P)--(M) (M')--(N')--(P') (M)--(M') (N)--(N') (P)--(P');
+			\node[above left] at (M) {$M$};
+			\node[above right] at (P) {$P$};
+			\node[below right] at (N) {$N$};
+			\node[left] at (M') {$M'$};
+			\node[right] at (P') {$P'$};
+			\node[below] at (N') {$N'$};
+		\end{tikzpicture}
+	\end{center}
+	Hình chiếu song song của điểm $M$ lên mặt phẳng $(NPP'N')$ theo phương chiếu $M'P'$ là điểm nào trong các điểm sau đây?
+	\choice
+	{Điểm $M'$}
+	{\True Điểm $P$}
+	{Điểm $N$}
+	{Điểm $P'$}
+	\loigiai{
+		Vì $MNP.M'N'P'$ là hình lăng trụ nên $MPP'M'$ là hình bình hành, suy ra $MP \parallel M'P'$.\\
+		Do đó đường thẳng đi qua $M$ và song song với phương chiếu $M'P'$ là đường thẳng $MP$.\\
+		Mà $MP \cap (NPP'N') = P$ nên hình chiếu song song của điểm $M$ lên mặt phẳng $(NPP'N')$ theo phương chiếu $M'P'$ là điểm $P$.
+	}
+\end{ex}
+
+\begin{ex}%[1H4H5-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trung học Thực hành ĐHSP (TP.HCM)]
+\immini{
+Cho hình chóp $S.ABCD$ có đáy là hình bình hành, gọi $M$ là trung điểm của cạnh $SC$. Hình chiếu song song của điểm $M$ theo phương $AC$ lên mặt phẳng $(SAD)$ là điểm nào sau đây?
+\choice
+{Trung điểm của $SB$}
+{Trung điểm của $SD$}
+{\True Trung điểm của $SA$}
+{Điểm $D$}
+}{
+\begin{tikzpicture}[scale=0.8]
+\coordinate (B) at (0,0);
+\coordinate (C) at (2.2,0);
+\coordinate (A) at (1.1,0.9);
+\coordinate (D) at (3.3,0.9);
+\coordinate (S) at (1.7,3.2);
+\coordinate (M) at ($(S)!0.5!(C)$);
+\draw (S)--(B)--(C)--(D)--(S) (S)--(C);
+\draw[dashed] (S)--(A)--(B) (A)--(D) (A)--(C);
+\foreach \p/\pos in {S/above, A/left, B/below, C/below, D/right, M/right}
+  \fill (\p) circle (1.2pt) node[\pos] {$\p$};
+\end{tikzpicture}
+}
+\loigiai{
+Gọi $N$ là trung điểm của $SA$.\\
+Trong $\triangle SAC$, vì $M, N$ lần lượt là trung điểm của $SC, SA$ nên $MN$ là đường trung bình của $\triangle SAC$, suy ra $MN \parallel AC$.\\
+Lại có $N \in SA \subset (SAD)$.\\
+Do đó hình chiếu song song của điểm $M$ theo phương $AC$ lên mặt phẳng $(SAD)$ là điểm $N$, tức là trung điểm của $SA$.
+}
+\end{ex}
+
+\begin{ex}%[1H4H5-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Mạc Đĩnh Chi (TP.HCM)]
+\immini{
+Cho lăng trụ tam giác $ABC.A'B'C'$, gọi $M$ là trung điểm của $AC$. Khi đó ảnh của điểm $M$ qua phép chiếu song song lên mặt phẳng $(AA'B'B)$ theo phương $CB$ là
+\choice
+{Điểm $A$}
+{Điểm $B$}
+{\True Trung điểm của $AB$}
+{Trung điểm của $BC$}
+}{
+\begin{tikzpicture}[scale=0.85, font=\footnotesize]
+\coordinate (A) at (0,0);
+\coordinate (B) at (1.3,-1);
+\coordinate (C) at (4,0);
+\coordinate (A') at (0,2.6);
+\coordinate (B') at (1.3,1.6);
+\coordinate (C') at (4,2.6);
+\coordinate (M) at ($(A)!0.5!(C)$);
+\draw (A)--(B)--(C)--(C')--(A')--(A) (A')--(B')--(C') (B)--(B');
+\draw (A)--(C);
+\fill (M) circle (1.5pt);
+\node[left] at (A) {$A$};
+\node[below] at (B) {$B$};
+\node[below] at (C) {$C$};
+\node[left] at (A') {$A'$};
+\node[above left] at (B') {$B'$};
+\node[right] at (C') {$C'$};
+\node[above] at (M) {$M$};
+\end{tikzpicture}
+}
+\loigiai{
+Trong mặt phẳng $(ABC)$, qua trung điểm $M$ của $AC$ kẻ đường thẳng song song với $CB$ cắt $AB$ tại $N$.\\
+Khi đó $N$ là trung điểm của $AB$.\\
+Vì $MN \parallel CB$ và $N \in AB \subset (AA'B'B)$ nên ảnh của $M$ qua phép chiếu song song lên mặt phẳng $(AA'B'B)$ theo phương $CB$ là trung điểm $N$ của $AB$.
+}
+\end{ex}
+
+\begin{ex}%[1H4H5-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Ngô Gia Tự 1 (Đắk Lắk)]
+Cho hình lăng trụ tam giác $ABC.A'B'C'$, gọi $I, I'$ lần lượt là trung điểm của $AB, A'B'$. Phép chiếu song song theo phương $AI'$, mặt phẳng chiếu $(A'B'C')$ biến $I$ thành điểm nào?
+\choice
+{\True $B'$}
+{$A'$}
+{$I'$}
+{$C'$}
+\loigiai{
+Vì $ABC.A'B'C'$ là hình lăng trụ nên $ABB'A'$ là hình bình hành. Do đó $AB \parallel A'B'$ và $AB = A'B'$.\\
+Mà $I, I'$ lần lượt là trung điểm của $AB, A'B'$ nên $AI \parallel I'B'$ và $AI = I'B'$.\\
+Suy ra tứ giác $AIB'I'$ là hình bình hành, do đó $IB' \parallel AI'$.\\
+Lại có $B' \in (A'B'C')$, nên phép chiếu song song theo phương $AI'$ lên mặt phẳng $(A'B'C')$ biến điểm $I$ thành điểm $B'$.
+}
+\end{ex}
+
+\begin{ex}%[1H4H5-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]
+	\immini{
+		Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Hình chiếu song song của điểm $C$ lên $(SAB)$ theo phương của đường thẳng $AD$ là:
+	}{
+		\begin{tikzpicture}[scale=0.65, line join=round, line cap=round]
+			\coordinate (D) at (0,0);
+			\coordinate (C) at (2.8,0);
+			\coordinate (A) at (0.9,1.1);
+			\coordinate (B) at (3.7,1.1);
+			\coordinate (S) at (0.6,3.5);
+			\draw[dashed] (S)--(A)--(D) (A)--(B);
+			\draw (S)--(D)--(C)--(B)--(S)--(C);
+			\foreach \p/\g in {S/90, A/160, B/20, C/-30, D/-150}
+				\fill (\p) circle (1.4pt) node[shift={(\g:2.8mm)}] {\footnotesize $\p$};
+		\end{tikzpicture}
+	}
+	\choice
+	{\True Điểm $B$}
+	{Điểm $A$}
+	{Điểm $D$}
+	{Điểm $O$}
+	\loigiai{
+		Vì $ABCD$ là hình bình hành nên $CB \parallel AD$.\\
+		Hơn nữa $B \in (SAB)$ nên giao điểm của đường thẳng đi qua $C$ và song song với $AD$ với mặt phẳng $(SAB)$ chính là điểm $B$.\\
+		Vậy hình chiếu song song của điểm $C$ lên $(SAB)$ theo phương $AD$ là điểm $B$.
+	}
+\end{ex}
+
+\begin{ex}%[1H4H5-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quảng Trị (Quảng Trị)]
+	Cho hình chóp $S.ABCD$ có đáy là hình bình hành, gọi $M$ là trung điểm của cạnh $SC$. Hình chiếu song song của điểm $M$ theo phương $AC$ lên mặt phẳng $(SAD)$ là điểm nào sau đây?
+	\choice
+	{Trung điểm $SB$}
+	{Trung điểm $SD$}
+	{Điểm $D$}
+	{\True Trung điểm $SA$}
+	\loigiai{
+		Gọi $P$ là trung điểm của cạnh $SA$.\\
+		Trong $\triangle SAC$, vì $M$ là trung điểm $SC$ và $P$ là trung điểm $SA$ nên $MP$ là đường trung bình của $\triangle SAC$, suy ra $MP \parallel AC$.\\
+		Mặt khác $P \in SA \subset (SAD)$, do đó $P$ là hình chiếu song song của điểm $M$ theo phương $AC$ lên mặt phẳng $(SAD)$.\\
+		Vậy hình chiếu song song cần tìm là trung điểm của $SA$.
+	}
+\end{ex}
+
+\begin{ex}%[1H4H5-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Thanh Miện (Hải Phòng)]
+	\immini{
+		Cho hình lăng trụ $ABC.A'B'C'$, gọi $I, I'$ lần lượt là trung điểm của $AB, A'B'$. Qua phép chiếu song song theo phương $AI'$ lên mặt phẳng $(A'B'C')$, điểm $I$ biến thành điểm nào sau đây?
+		\choice
+		{$I'$}
+		{$C'$}
+		{$A'$}
+		{\True $B'$}
+	}{
+		\begin{tikzpicture}[scale=0.8, line join=round, line cap=round]
+			\coordinate (A') at (0,0);
+			\coordinate (B') at (3.2,0);
+			\coordinate (C') at (1.1,-0.9);
+			\coordinate (A) at (0,2.7);
+			\coordinate (B) at (3.2,2.7);
+			\coordinate (C) at (1.1,1.8);
+			\coordinate (I) at (1.6,2.7);
+			\coordinate (I') at (1.6,0);
+			\draw (A)--(B)--(C)--cycle;
+			\draw (A)--(A')--(C')--(B')--(B) (C)--(C');
+			\draw[dashed] (A')--(B') (A)--(I');
+			\foreach \p/\pos in {A/above left, B/above right, C/below right, A'/left, B'/right, C'/below, I/above, I'/below}
+				\fill (\p) circle (1.2pt) node[\pos] {$\p$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Vì $ABC.A'B'C'$ là hình lăng trụ nên $AB \parallel A'B'$ và $AB = A'B'$.\\
+		Do $I, I'$ lần lượt là trung điểm của $AB, A'B'$ nên $AI \parallel I'B'$ và $AI = I'B' = \dfrac{1}{2}AB$.\\
+		Suy ra tứ giác $AIB'I'$ là hình bình hành, do đó $IB' \parallel AI'$.\\
+		Mà $B' \in (A'B'C')$ nên qua phép chiếu song song theo phương $AI'$ lên mặt phẳng $(A'B'C')$, điểm $I$ biến thành điểm $B'$.
+	}
+\end{ex}
+
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (1 câu) ----------
+\begin{ex}%[1H4N5-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quế Sơn (Đà Nẵng)]
+	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M$ là trung điểm của $SB$.
+	\choiceTF
+	{\True Điểm $M$ thuộc mặt phẳng $(SBD)$}
+	{Hai đường thẳng $BM$ và $SO$ chéo nhau}
+	{Hai mặt phẳng $(SAD)$ và $(SBC)$ song song}
+	{\True Hình chiếu của điểm $A$ trên mặt phẳng $(SBC)$ theo phương chiếu $CD$ là điểm $B$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Đúng}. Vì $M \in SB$ mà $SB \subset (SBD)$ nên $M \in (SBD)$.
+			\itemch \textbf{Sai}. Vì $M$ là trung điểm của $SB$ nên đường thẳng $BM$ chính là đường thẳng $SB$. Hai đường thẳng $SB$ và $SO$ cắt nhau tại $S$ nên chúng không chéo nhau.
+			\itemch \textbf{Sai}. Hai mặt phẳng $(SAD)$ và $(SBC)$ có điểm chung là $S$ nên chúng cắt nhau (theo giao tuyến qua $S$ và song song với $AD, BC$).
+			\itemch \textbf{Đúng}. Vì $ABCD$ là hình bình hành nên $AB \parallel CD$. Do đó đường thẳng đi qua $A$ song song với phương chiếu $CD$ là đường thẳng $AB$, cắt mặt phẳng $(SBC)$ tại điểm $B$. Vậy hình chiếu của $A$ trên $(SBC)$ theo phương $CD$ là điểm $B$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (1 câu) ----------
+\begin{ex}%[1H4V5-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh bằng $16$. Gọi $M$ là trung điểm của đoạn thẳng $SB$ và điểm $N$ thuộc đoạn thẳng $SC$ sao cho $NS = 3NC$. Phép chiếu song song lên mặt phẳng $(SCD)$ theo phương chiếu $BD$ biến điểm $M$ thành điểm $P$. Phép chiếu song song lên mặt phẳng $(ABCD)$ theo phương chiếu $SA$ biến tam giác $MNP$ thành hình $T$. Khi đó diện tích hình $T$ bằng bao nhiêu?
+	\shortans{64}
+	\loigiai{
+		Trong mặt phẳng $(SBD)$, qua $M$ kẻ đường thẳng song song với $BD$ cắt $SD$ tại $P$. Vì $P \in SD \subset (SCD)$ nên $P$ là ảnh của $M$ qua phép chiếu song song lên $(SCD)$ theo phương $BD$. Do $M$ là trung điểm của $SB$ nên $P$ là trung điểm của $SD$.\\
+		Gọi $M', N', P'$ lần lượt là hình chiếu song song của $M, N, P$ lên mặt phẳng $(ABCD)$ theo phương chiếu $SA$. Khi đó hình $T$ là tam giác $M'N'P'$.
+		\begin{itemize}
+			\item Vì $MM' \parallel SA$, $M' \in AB$ và $M$ là trung điểm $SB$ nên $M'$ là trung điểm $AB$.
+			\item Tương tự, $P'$ là trung điểm $AD$.
+			\item Vì $NN' \parallel SA$, $N' \in AC$ nên $\dfrac{CN'}{CA} = \dfrac{CN}{CS} = \dfrac{1}{4}$, suy ra $AN' = \dfrac{3}{4}AC = \dfrac{3}{4}\cdot 16\sqrt{2} = 12\sqrt{2}$.
+		\end{itemize}
+		Ta có $M'P'$ là đường trung bình của tam giác $ABD$ nên $M'P' \parallel BD$ và $M'P' = \dfrac{1}{2}BD = 8\sqrt{2}$.\\
+		Gọi $O = AC \cap BD$ và $H = AC \cap M'P'$. Trong tam giác $ABO$, có $M'H \parallel BO$ và $M'$ là trung điểm $AB$ nên $H$ là trung điểm $AO$, suy ra $AH = \dfrac{1}{4}AC = 4\sqrt{2}$.\\
+		Vì $AC \perp BD$ và $M'P' \parallel BD$ nên $N'H \perp M'P'$, với $N'H = AN' - AH = 12\sqrt{2} - 4\sqrt{2} = 8\sqrt{2}$.\\
+		Vậy diện tích hình $T$ là $S_T = \dfrac{1}{2}\cdot N'H \cdot M'P' = \dfrac{1}{2}\cdot 8\sqrt{2}\cdot 8\sqrt{2} = 64$.
+	}
+\end{ex}
+
+%---------- PHẦN IV. Tự luận. (2 câu) ----------
+\begin{ex}%[1H4V5-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quảng Trị (Quảng Trị)]
+	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh $a$. Trên cạnh $SB$, $SD$ lần lượt lấy điểm $M$, $N$ sao cho $SM = 2MB$ và $SN = \dfrac{1}{3}SD$. Tính diện tích hình chiếu song song của tam giác $AMN$ lên mặt phẳng $(ABCD)$ theo phương chiếu là đường thẳng $SC$.
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=0.9, font=\footnotesize]
+				\coordinate (A) at (0,0);
+				\coordinate (D) at (4.2,0);
+				\coordinate (B) at (-1.2,-1.6);
+				\coordinate (C) at ($(B)+(D)-(A)$);
+				\coordinate (S) at (0.3,3.4);
+				\coordinate (M) at ($(S)!0.667!(B)$);
+				\coordinate (N) at ($(S)!0.333!(D)$);
+				\coordinate (P) at ($(B)!0.333!(C)$);
+				\coordinate (Q) at ($(C)!0.333!(D)$);
+				\draw[dashed] (S) -- (A) -- (D) (A) -- (B) (A) -- (P) (A) -- (Q) (P) -- (Q) (A) -- (M) (A) -- (N) (M) -- (N);
+				\draw (S) -- (B) -- (C) -- (D) -- (S) -- (C) (M) -- (P) (N) -- (Q);
+				\foreach \pt/\pos in {S/above, A/above left, B/below left, C/below right, D/right, M/left, N/above right, P/below, Q/right}{
+					\fill (\pt) circle (1.4pt) node[\pos]{$\pt$};
+				}
+			\end{tikzpicture}
+		\end{center}
+		Gọi $P$, $Q$ lần lượt là hình chiếu song song của $M$, $N$ lên mặt phẳng $(ABCD)$ theo phương chiếu $SC$.
+		\begin{itemize}
+			\item Vì $A \in (ABCD)$ nên hình chiếu song song của $A$ lên $(ABCD)$ là chính điểm $A$.
+			\item Trong $(SBC)$, qua $M$ kẻ đường thẳng song song với $SC$ cắt $BC$ tại $P$. Vì $MP \parallel SC$ và $P \in (ABCD)$ nên $P$ là hình chiếu song song của $M$. Theo định lí Thalès:
+			$$\dfrac{BP}{BC} = \dfrac{BM}{BS} = \dfrac{1}{3} \Rightarrow BP = \dfrac{a}{3},\quad PC = \dfrac{2a}{3}.$$
+			\item Trong $(SCD)$, qua $N$ kẻ đường thẳng song song với $SC$ cắt $CD$ tại $Q$. Vì $NQ \parallel SC$ và $Q \in (ABCD)$ nên $Q$ là hình chiếu song song của $N$. Theo định lí Thalès:
+			$$\dfrac{CQ}{CD} = \dfrac{SN}{SD} = \dfrac{1}{3} \Rightarrow CQ = \dfrac{a}{3},\quad QD = \dfrac{2a}{3}.$$
+		\end{itemize}
+		Vậy hình chiếu song song của $\triangle AMN$ lên $(ABCD)$ theo phương $SC$ là $\triangle APQ$.\\
+		Diện tích tam giác $APQ$ là
+		\begin{align*}
+			S_{\triangle APQ} &= S_{ABCD} - S_{\triangle ABP} - S_{\triangle PCQ} - S_{\triangle ADQ} \\
+			&= a^2 - \dfrac{1}{2}\cdot a \cdot \dfrac{a}{3} - \dfrac{1}{2}\cdot \dfrac{2a}{3} \cdot \dfrac{a}{3} - \dfrac{1}{2}\cdot a \cdot \dfrac{2a}{3} \\
+			&= a^2 - \dfrac{a^2}{6} - \dfrac{a^2}{9} - \dfrac{a^2}{3} = \dfrac{7}{18}a^2.
+		\end{align*}
+	}
+\end{ex}
+
+\begin{ex}%[1H4V5-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Số 1 Lê Lợi (Quảng Trị)]
+	Cho hình chóp $S.ABCD$ có đáy là hình thang $ABCD$ với $AB \parallel CD$ và $AB = 2CD = 2a$. Gọi $M, N$ lần lượt là trung điểm của $AD$ và $BC$, $P$ là điểm trên cạnh $SB$ thỏa mãn $BP = 2SP$.
+	\begin{enumerate}[label=\textbf{\alph*)}]
+		\item Chứng minh $CD \parallel (SMN)$.
+		\item Gọi $Q$ là hình chiếu song song của điểm $P$ trên mặt phẳng $(ABCD)$ theo phương $SA$. Tính $PQ$ theo $a$ biết tam giác $SAB$ là tam giác đều.
+		\item Xác định giao điểm $E$ của $SC$ và mặt phẳng $(ADP)$.
+	\end{enumerate}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=0.85, line join=round, line cap=round]
+				\coordinate (A) at (0,0);
+				\coordinate (B) at (5,0);
+				\coordinate (D) at (1.1,-1.5);
+				\coordinate (C) at (3.6,-1.5);
+				\coordinate (S) at (1.5,3.5);
+				\coordinate (M) at ($(A)!0.5!(D)$);
+				\coordinate (N) at ($(B)!0.5!(C)$);
+				\coordinate (P) at ($(S)!0.333!(B)$);
+				\coordinate (Q) at ($(A)!0.333!(B)$);
+				\coordinate (K) at (2.2,-3.0);
+				\coordinate (E) at (intersection of K--P and S--C);
+				\draw[dashed] (A)--(B) (M)--(N) (P)--(Q) (S)--(M) (A)--(P);
+				\draw (S)--(A)--(D)--(C)--(B)--(S) (S)--(D) (S)--(C) (S)--(N);
+				\draw (D)--(K)--(C) (K)--(P);
+				\foreach \pt/\pos in {S/above, A/left, B/right, C/below right, D/below left, M/left, N/right, P/above right, Q/below, K/below, E/right}
+					\fill (\pt) circle (1.4pt) node[\pos] {$\pt$};
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumerate}[label=\textbf{\alph*)}]
+			\item Trong hình thang $ABCD$ ($AB \parallel CD$), vì $M, N$ lần lượt là trung điểm của $AD, BC$ nên $MN$ là đường trung bình của hình thang $ABCD$, suy ra $MN \parallel CD$.\\
+			Mặt khác, $MN \subset (SMN)$ và $CD \not\subset (SMN)$ (vì nếu $CD \subset (SMN)$ thì $M, N, C, D$ đồng phẳng kéo theo $(SMN) \equiv (ABCD)$, vô lý do $S \notin (ABCD)$).\\
+			Vậy $CD \parallel (SMN)$.
+			\item Trong mặt phẳng $(SAB)$, kẻ đường thẳng đi qua $P$ song song với $SA$, cắt cạnh $AB$ tại điểm $Q$.\\
+			Vì $PQ \parallel SA$ và $Q \in AB \subset (ABCD)$ nên $Q$ là hình chiếu song song của điểm $P$ trên mặt phẳng $(ABCD)$ theo phương $SA$.\\
+			Ta có $BP = 2SP \Rightarrow \dfrac{BP}{BS} = \dfrac{2}{3}$.\\
+			Áp dụng định lí Thales trong $\triangle SAB$ (với $PQ \parallel SA$), ta được
+			\[\dfrac{PQ}{SA} = \dfrac{BP}{BS} = \dfrac{2}{3} \Rightarrow PQ = \dfrac{2}{3}SA.\]
+			Vì $\triangle SAB$ đều và $AB = 2a$ nên $SA = AB = 2a$.\\
+			Vậy $PQ = \dfrac{2}{3} \cdot 2a = \dfrac{4a}{3}$.
+			\item Trong mặt phẳng $(ABCD)$, vì $ABCD$ là hình thang có $AB \parallel CD$ và $AB = 2CD \neq CD$ nên hai cạnh bên $AD$ và $BC$ cắt nhau tại một điểm $K$.\\
+			Khi đó $K \in AD \subset (ADP)$ và $K \in BC \subset (SBC)$.\\
+			Xét trong mặt phẳng $(SBC)$: hai đường thẳng $KP$ và $SC$ cùng nằm trong $(SBC)$ và cắt nhau tại điểm $E$ (vì $C$ là trung điểm $KB$ do $CD \parallel AB, CD = \dfrac{1}{2}AB$, còn $P \in SB$ với $BP = 2SP$, nên $KP$ cắt $SC$ tại điểm $E$ nằm trên đoạn $SC$).\\
+			Ta có $E \in SC$ và $E \in KP \subset (ADP)$.\\
+			Vậy $E = KP \cap SC$ là giao điểm của đường thẳng $SC$ và mặt phẳng $(ADP)$.
+		\end{enumerate}
+	}
+\end{ex}

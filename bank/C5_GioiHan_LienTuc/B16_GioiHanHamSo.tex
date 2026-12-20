@@ -1,0 +1,1131 @@
+%=============================================================================
+% NGÂN HÀNG CÂU HỎI TOÁN 11 HK1 (KNTT) - Bài 16. Giới hạn của hàm số
+% Tổng số câu: 79 (tự động cập nhật bởi scripts/bank_manager.py)
+%=============================================================================
+
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (40 câu) ----------
+\begin{ex}%[1D5N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Hưng Hòa (TP.HCM)]
+	Cho $\lim\limits_{x\to 3} f(x) = -2$. Tính $\lim\limits_{x\to 3} 2f(x)$.
+	\choice
+	{$-6$}
+	{\True $-4$}
+	{$4$}
+	{$6$}
+	\loigiai{
+		Ta có $\lim\limits_{x\to 3} 2f(x) = 2\lim\limits_{x\to 3} f(x) = 2\cdot(-2) = -4$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Dương Văn Dương (TP.HCM)]
+	Cho các giới hạn: $\lim\limits_{x \to x_0} f(x) = \dfrac{1}{2}$; $\lim\limits_{x \to x_0} g(x) = -3$. Khi đó $\lim\limits_{x \to x_0} \left[f(x) - 2g(x)\right]$ bằng
+	\choice
+	{$-\dfrac{7}{2}$}
+	{\True $\dfrac{13}{2}$}
+	{$4$}
+	{$\dfrac{7}{2}$}
+	\loigiai{
+		Ta có
+		$$\lim_{x \to x_0} \left[f(x) - 2g(x)\right] = \lim_{x \to x_0} f(x) - 2 \lim_{x \to x_0} g(x) = \dfrac{1}{2} - 2 \cdot (-3) = \dfrac{1}{2} + 6 = \dfrac{13}{2}.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D5N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]
+	Nếu $\lim\limits_{x\to 3} f(x) = 2$ thì $\lim\limits_{x\to 3} \left[3x - 4f(x)\right]$ bằng
+	\choice
+	{$-1$}
+	{$6$}
+	{$-3$}
+	{\True $1$}
+	\loigiai{
+		Ta có $\lim\limits_{x\to 3} \left[3x - 4f(x)\right] = 3\cdot 3 - 4\cdot 2 = 9 - 8 = 1$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Krông Bông (Đắk Lắk)]
+Biết $\lim\limits_{x\to 2025} f(x) = a$, $\lim\limits_{x\to 2025} g(x) = b$. Tính $\lim\limits_{x\to 2025} [f(x) + g(x)]$.
+\choice
+{$2025$}
+{$2025(a+b)$}
+{$a\cdot b$}
+{\True $a+b$}
+\loigiai{
+Theo quy tắc tính giới hạn của tổng hai hàm số, ta có:
+\[
+\lim\limits_{x\to 2025} [f(x) + g(x)] = \lim\limits_{x\to 2025} f(x) + \lim\limits_{x\to 2025} g(x) = a + b.
+\]
+}
+\end{ex}
+
+\begin{ex}%[1D5N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Quý Đôn (Quảng Ngãi)]
+Cho hai hàm số $f(x)$ và $g(x)$ thoả mãn $\lim\limits_{x\to x_0} f(x) = a > 0$ và $\lim\limits_{x\to x_0} g(x) = -\infty$. Giá trị của $\lim\limits_{x\to x_0} [f(x) \cdot g(x)]$ bằng
+\choice
+{$1$}
+{$0$}
+{$+\infty$}
+{\True $-\infty$}
+\loigiai{
+Vì $\lim\limits_{x\to x_0} f(x) = a > 0$ và $\lim\limits_{x\to x_0} g(x) = -\infty$ nên theo quy tắc tính giới hạn vô cực ta có $\lim\limits_{x\to x_0} [f(x) \cdot g(x)] = -\infty$.
+}
+\end{ex}
+
+\begin{ex}%[1D5N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lương Thế Vinh (TP.HCM)]
+	Tìm giới hạn $A = \lim\limits_{x \to 1} \dfrac{\sqrt[3]{x + 7} + 1}{x - 2}$.
+	\choice
+	{$3$}
+	{$1$}
+	{$\dfrac{-1}{2}$}
+	{\True $-3$}
+	\loigiai{
+		Ta có $A = \lim\limits_{x \to 1} \dfrac{\sqrt[3]{x + 7} + 1}{x - 2} = \dfrac{\sqrt[3]{1 + 7} + 1}{1 - 2} = \dfrac{2 + 1}{-1} = -3$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Mạc Đĩnh Chi (TP.HCM)]
+Giới hạn $\lim_{x \to 1} \dfrac{(x+1)(2x-3)}{x^2 - 4}$ bằng
+\choice
+{$2$}
+{$+\infty$}
+{\True $\dfrac{2}{3}$}
+{$-\infty$}
+\loigiai{
+Ta có $\lim_{x \to 1} \dfrac{(x+1)(2x-3)}{x^2 - 4} = \dfrac{(1+1)(2\cdot 1 - 3)}{1^2 - 4} = \dfrac{2\cdot(-1)}{-3} = \dfrac{2}{3}$.
+}
+\end{ex}
+
+\begin{ex}%[1D5N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Ngô Gia Tự 1 (Đắk Lắk)]
+Giới hạn $I = \lim\limits_{x \to 1} (x^3 + x + 1)$ bằng
+\choice
+{$I = +\infty$}
+{\True $I = 3$}
+{$I = -\infty$}
+{$I = 5$}
+\loigiai{
+Ta có $I = \lim\limits_{x \to 1} (x^3 + x + 1) = 1^3 + 1 + 1 = 3$.
+}
+\end{ex}
+
+\begin{ex}%[1D5N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thị Minh Khai (Hà Tĩnh)]
+	Giới hạn $\lim\limits_{x \to 1} \dfrac{x^2 - 2x + 3}{x + 1}$ bằng:
+	\choice
+	{$2$}
+	{\True $1$}
+	{$0$}
+	{$3$}
+	\loigiai{
+		Ta có:
+		\[\lim\limits_{x \to 1} \dfrac{x^2 - 2x + 3}{x + 1} = \dfrac{1^2 - 2 \cdot 1 + 3}{1 + 1} = \dfrac{2}{2} = 1.\]
+	}
+\end{ex}
+
+\begin{ex}%[1D5N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]
+	Giới hạn $\lim\limits_{x \to 1} \dfrac{-2x+4}{x+1}$ bằng
+	\choice
+	{$+\infty$}
+	{\True $1$}
+	{$-\infty$}
+	{$-2$}
+	\loigiai{
+		Ta có $\lim\limits_{x \to 1} \dfrac{-2x+4}{x+1} = \dfrac{-2\cdot 1 + 4}{1 + 1} = \dfrac{2}{2} = 1$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Phú Lộc (Huế)]
+	Giá trị của $\lim\limits_{x\to 1}\left(2x^2 - 3x + 1\right)$ bằng
+	\choice
+	{$1$}
+	{\True $0$}
+	{$2$}
+	{$+\infty$}
+	\loigiai{
+		Ta có $\lim\limits_{x\to 1}\left(2x^2 - 3x + 1\right) = 2\cdot 1^2 - 3\cdot 1 + 1 = 0$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Thanh Miện (Hải Phòng)]
+	Nếu $\lim\limits_{x\to 3} f(x) = 2$ thì $\lim\limits_{x\to 3} \left[4x - 3f(x)\right]$ bằng:
+	\choice
+	{$3$}
+	{$-1$}
+	{\True $6$}
+	{$2$}
+	\loigiai{
+		Ta có $\lim\limits_{x\to 3} \left[4x - 3f(x)\right] = 4\cdot 3 - 3\cdot \lim\limits_{x\to 3} f(x) = 12 - 3\cdot 2 = 6$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
+	Kết quả của giới hạn $\lim\limits_{x \to 5} \dfrac{x - 5}{x - 2}$ là?
+	\choice
+	{$-1$}
+	{$2$}
+	{\True $0$}
+	{$1$}
+	\loigiai{
+		Ta có $\lim\limits_{x \to 5} \dfrac{x - 5}{x - 2} = \dfrac{5 - 5}{5 - 2} = \dfrac{0}{3} = 0$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trường Chinh (TP.HCM)]
+	Giới hạn $\lim_{x \to 1} \dfrac{x^2 - 2x + 3}{x + 1}$ bằng
+	\choice
+	{\True $1$}
+	{$3$}
+	{$0$}
+	{$2$}
+	\loigiai{
+		Ta có $\lim_{x \to 1} \dfrac{x^2 - 2x + 3}{x + 1} = \dfrac{1^2 - 2 \cdot 1 + 3}{1 + 1} = \dfrac{2}{2} = 1$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	Giá trị của $\lim\limits_{x \to 2} (x^3 + 1)$ bằng:
+	\choice
+	{$1$}
+	{\True $9$}
+	{$+\infty$}
+	{$-\infty$}
+	\loigiai{
+		Ta có $\lim\limits_{x \to 2} (x^3 + 1) = 2^3 + 1 = 9$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N2-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Tính giới hạn $\lim\limits_{x\to 2}\left(x^2-3x+5\right)$.
+\choice
+{$7$}
+{$5$}
+{\True $3$}
+{$1$}
+\loigiai{
+Ta có $\lim\limits_{x\to 2}\left(x^2-3x+5\right) = 2^2 - 3\cdot 2 + 5 = 3$.
+}
+\end{ex}
+
+\begin{ex}%[1D5N2-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Việt Đức (Hà Nội)]
+	Tính $\lim\limits_{x \to 2} \dfrac{3x + 4}{x - 1}$.
+	\choice
+	{$6$}
+	{$0$}
+	{$8$}
+	{\True $10$}
+	\loigiai{
+		Ta có $\lim\limits_{x \to 2} \dfrac{3x + 4}{x - 1} = \dfrac{3 \cdot 2 + 4}{2 - 1} = 10$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
+	Tính $\lim\limits_{x \to -2} \dfrac{-2x^2 - 6x - 4}{5x + 10}$.
+	\choice
+	{$1$}
+	{$-\dfrac{1}{5}$}
+	{$\dfrac{3}{5}$}
+	{\True $\dfrac{2}{5}$}
+	\loigiai{
+		Ta có
+		$$\lim\limits_{x \to -2} \dfrac{-2x^2 - 6x - 4}{5x + 10} = \lim\limits_{x \to -2} \dfrac{-2(x+1)(x+2)}{5(x+2)} = \lim\limits_{x \to -2} \dfrac{-2(x+1)}{5} = \dfrac{-2(-2+1)}{5} = \dfrac{2}{5}.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trung học Thực hành Sài Gòn (TP.HCM)]
+Cho $f(x) = \begin{cases} \dfrac{x^2 - 3x + 2}{x - 2} & \text{khi } x > 2 \\ -x^2 & \text{khi } x \le 2 \end{cases}$. Giá trị của $\lim\limits_{x \to 1} f(x)$ là
+\choice
+{$1$}
+{$-4$}
+{$0$}
+{\True $-1$}
+\loigiai{
+Vì $x \to 1 < 2$ nên trong một lân cận đủ nhỏ của $1$, ta luôn có $x < 2$, do đó $f(x) = -x^2$.\\
+Suy ra $\lim\limits_{x \to 1} f(x) = \lim\limits_{x \to 1} (-x^2) = -1^2 = -1$.
+}
+\end{ex}
+
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THCS-THPT Diên Hồng (TP.HCM)]
+	Tính $\lim\limits_{x \to 2} \dfrac{3x^2 - 4x - 4}{4x - 8}$.
+	\choice
+	{\True $2$}
+	{$5$}
+	{$0$}
+	{$-1$}
+	\loigiai{
+		Ta có
+		$$\lim\limits_{x \to 2} \dfrac{3x^2 - 4x - 4}{4x - 8} = \lim\limits_{x \to 2} \dfrac{(x - 2)(3x + 2)}{4(x - 2)} = \lim\limits_{x \to 2} \dfrac{3x + 2}{4} = \dfrac{3 \cdot 2 + 2}{4} = 2.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Hồng Phong 1 (Đắk Lắk)]
+$\lim\limits_{x \to -2} \dfrac{2|x+1|-5\sqrt{x^2-3}}{2x+3}$ bằng
+\choice
+{$7$}
+{\True $3$}
+{$\dfrac{1}{7}$}
+{$\dfrac{1}{3}$}
+\loigiai{
+Ta có:
+$$\lim_{x \to -2} \dfrac{2|x+1|-5\sqrt{x^2-3}}{2x+3} = \dfrac{2|-2+1|-5\sqrt{(-2)^2-3}}{2(-2)+3} = \dfrac{2\cdot 1 - 5\cdot 1}{-4+3} = \dfrac{-3}{-1} = 3.$$
+}
+\end{ex}
+
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]
+	Tính giới hạn $I = \lim\limits_{x \to 2} \dfrac{x^2 - 5x + 6}{x^2 - 4}$.
+	\choice
+	{$I = \dfrac{1}{4}$}
+	{$I = \dfrac{1}{2}$}
+	{\True $I = -\dfrac{1}{4}$}
+	{$I = -\dfrac{1}{2}$}
+	\loigiai{
+		Ta có
+		$$I = \lim\limits_{x \to 2} \dfrac{(x - 2)(x - 3)}{(x - 2)(x + 2)} = \lim\limits_{x \to 2} \dfrac{x - 3}{x + 2} = \dfrac{2 - 3}{2 + 2} = -\dfrac{1}{4}.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thái Bình (TP.HCM)]
+Tính $\lim\limits_{x \to 1} \dfrac{2x^2 - 3x + 1}{x - 1}$.
+\choice
+{\True $1$}
+{$-1$}
+{$-2$}
+{$2$}
+\loigiai{
+Ta có:
+$$\lim\limits_{x \to 1} \dfrac{2x^2 - 3x + 1}{x - 1} = \lim\limits_{x \to 1} \dfrac{(x - 1)(2x - 1)}{x - 1} = \lim\limits_{x \to 1} (2x - 1) = 2 \cdot 1 - 1 = 1.$$
+}
+\end{ex}
+
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
+	Giới hạn $\lim\limits_{x \to 3} \dfrac{x^2 - 5x + 6}{x^2 - 9} = \dfrac{a}{b}$, với $\dfrac{a}{b}$ là phân số tối giản và $a, b \in \mathbb{Z}$. Khi đó $a + b$ bằng
+	\choice
+	{$5$}
+	{\True $7$}
+	{$6$}
+	{$0$}
+	\loigiai{
+		Ta có:
+		$$\lim\limits_{x \to 3} \dfrac{x^2 - 5x + 6}{x^2 - 9} = \lim\limits_{x \to 3} \dfrac{(x - 2)(x - 3)}{(x - 3)(x + 3)} = \lim\limits_{x \to 3} \dfrac{x - 2}{x + 3} = \dfrac{3 - 2}{3 + 3} = \dfrac{1}{6}.$$
+		Suy ra $a = 1$, $b = 6$, do đó $a + b = 1 + 6 = 7$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	$\lim\limits_{x \to 2} \dfrac{\sqrt{x + 7} - 3}{x - 2}$ bằng
+	\choice
+	{$-3$}
+	{\True $\dfrac{1}{6}$}
+	{$-\dfrac{1}{6}$}
+	{$3$}
+	\loigiai{
+		Nhân cả tử và mẫu với biểu thức liên hợp $\sqrt{x + 7} + 3$, ta được:
+		$$\lim_{x \to 2} \dfrac{\sqrt{x + 7} - 3}{x - 2} = \lim_{x \to 2} \dfrac{(x + 7) - 9}{(x - 2)\left(\sqrt{x + 7} + 3\right)} = \lim_{x \to 2} \dfrac{1}{\sqrt{x + 7} + 3} = \dfrac{1}{\sqrt{9} + 3} = \dfrac{1}{6}.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Giá trị của $\lim\limits_{x\to 1}\dfrac{x^2-x}{x^2-1}$ bằng
+\choice
+{$1$}
+{\True $\dfrac{1}{2}$}
+{$-\dfrac{1}{2}$}
+{$0$}
+\loigiai{
+Ta có $\lim\limits_{x\to 1}\dfrac{x^2-x}{x^2-1} = \lim\limits_{x\to 1}\dfrac{x(x-1)}{(x-1)(x+1)} = \lim\limits_{x\to 1}\dfrac{x}{x+1} = \dfrac{1}{2}$.
+}
+\end{ex}
+
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	Biết $\lim\limits_{x\to 1}\dfrac{4x^2-5x+1}{x^2-1} = \dfrac{a}{b}$, trong đó $a, b \in \mathbb{N}^*$ và phân số $\dfrac{a}{b}$ là tối giản. Tính $S = a^3 + b^3$.
+	\choice
+	{$29$}
+	{\True $35$}
+	{$13$}
+	{$25$}
+	\loigiai{
+		Ta có $\lim\limits_{x\to 1}\dfrac{4x^2-5x+1}{x^2-1} = \lim\limits_{x\to 1}\dfrac{(x-1)(4x-1)}{(x-1)(x+1)} = \lim\limits_{x\to 1}\dfrac{4x-1}{x+1} = \dfrac{3}{2}$.\\
+		Suy ra $a = 3$, $b = 2$. Do đó $S = a^3 + b^3 = 3^3 + 2^3 = 27 + 8 = 35$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trung học Thực hành ĐHSP (TP.HCM)]
+Kết quả của giới hạn $\lim\limits_{x \to 2^+} \dfrac{x - 15}{x - 2}$ là:
+\choice
+{\True $-\infty$}
+{$+\infty$}
+{$-\dfrac{15}{2}$}
+{$1$}
+\loigiai{
+Ta có $\lim\limits_{x \to 2^+} (x - 15) = -13 < 0$, $\lim\limits_{x \to 2^+} (x - 2) = 0$ và $x - 2 > 0$ khi $x \to 2^+$.\\
+Do đó $\lim\limits_{x \to 2^+} \dfrac{x - 15}{x - 2} = -\infty$.
+}
+\end{ex}
+
+\begin{ex}%[1D5N2-2][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Tính giới hạn một bên $\lim\limits_{x\to 1^+}\dfrac{2x+1}{x-1}$.
+\choice
+{$-\infty$}
+{$2$}
+{\True $+\infty$}
+{$-1$}
+\loigiai{
+Ta có $\lim\limits_{x\to 1^+}(2x+1) = 3 > 0$, $\lim\limits_{x\to 1^+}(x-1) = 0$ và $x-1 > 0$ khi $x > 1$.\\
+Do đó $\lim\limits_{x\to 1^+}\dfrac{2x+1}{x-1} = +\infty$.
+}
+\end{ex}
+
+\begin{ex}%[1D5H2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Chiểu (TP.HCM)]
+	Tìm giới hạn $\lim\limits_{x\to 4^-} \dfrac{2x^2 - 5x}{x - 4}$.
+	\choice
+	{$+\infty$}
+	{\True $-\infty$}
+	{$0$}
+	{$2$}
+	\loigiai{
+		Ta có $\lim\limits_{x\to 4^-} (2x^2 - 5x) = 2\cdot 4^2 - 5\cdot 4 = 12 > 0$.\\
+		Mặt khác $\lim\limits_{x\to 4^-} (x - 4) = 0$ và với $x < 4$ thì $x - 4 < 0$.\\
+		Do đó $\lim\limits_{x\to 4^-} \dfrac{2x^2 - 5x}{x - 4} = -\infty$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5H2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Kiến An (Hải Phòng)]
+	Tìm giới hạn $\lim\limits_{x \to (-3)^+} \dfrac{3 + 2x}{x + 3}$.
+	\choice
+	{\True $-\infty$}
+	{$\dfrac{7}{4}$}
+	{$-\dfrac{1}{4}$}
+	{$+\infty$}
+	\loigiai{
+		Ta có:
+		\begin{itemize}
+			\item $\lim\limits_{x \to (-3)^+} (3 + 2x) = 3 + 2(-3) = -3 < 0$.
+			\item $\lim\limits_{x \to (-3)^+} (x + 3) = 0$ và $x + 3 > 0$ khi $x > -3$.
+		\end{itemize}
+		Do đó $\lim\limits_{x \to (-3)^+} \dfrac{3 + 2x}{x + 3} = -\infty$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5H2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
+	Kết quả của $\lim\limits_{x \to 2^+} \dfrac{x - 15}{x - 2}$ bằng?
+	\choice
+	{$+\infty$}
+	{$-\dfrac{15}{2}$}
+	{\True $-\infty$}
+	{$1$}
+	\loigiai{
+		Ta có $\lim\limits_{x \to 2^+} (x - 15) = 2 - 15 = -13 < 0$, $\lim\limits_{x \to 2^+} (x - 2) = 0$ và $x - 2 > 0$ khi $x \to 2^+$.\\
+		Suy ra $\lim\limits_{x \to 2^+} \dfrac{x - 15}{x - 2} = -\infty$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - Sở GD&ĐT Hưng Yên]
+	Giá trị của $\lim\limits_{x\to +\infty}\dfrac{x+1}{1-2x}$ là
+	\choice
+	{$\dfrac{1}{2}$}
+	{\True $-\dfrac{1}{2}$}
+	{$1$}
+	{$-1$}
+	\loigiai{
+		Chia cả tử và mẫu cho $x$ (với $x \ne 0$), ta được:
+		$$\lim\limits_{x\to +\infty}\dfrac{x+1}{1-2x} = \lim\limits_{x\to +\infty}\dfrac{1+\dfrac{1}{x}}{\dfrac{1}{x}-2} = \dfrac{1+0}{0-2} = -\dfrac{1}{2}.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D5N2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Chiểu (TP.HCM)]
+	Tính $\lim\limits_{x\to +\infty} \dfrac{3x^2 - x + 3}{x - x^2 + 5}$.
+	\choice
+	{$3$}
+	{$0$}
+	{$-\infty$}
+	{\True $-3$}
+	\loigiai{
+		Chia cả tử và mẫu cho $x^2$, ta có
+		$$\lim\limits_{x\to +\infty} \dfrac{3x^2 - x + 3}{x - x^2 + 5} = \lim\limits_{x\to +\infty} \dfrac{3 - \dfrac{1}{x} + \dfrac{3}{x^2}}{\dfrac{1}{x} - 1 + \dfrac{5}{x^2}} = \dfrac{3}{-1} = -3.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D5N2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Krông Bông (Đắk Lắk)]
+Tính $L = \lim\limits_{x\to -\infty} (-x^4 + x^2 + 2)$.
+\choice
+{$-1\cdot 10^{40}$}
+{$L = +\infty$}
+{$L = 2$}
+{\True $L = -\infty$}
+\loigiai{
+Ta có
+\[
+L = \lim\limits_{x\to -\infty} (-x^4 + x^2 + 2) = \lim\limits_{x\to -\infty} x^4\left(-1 + \dfrac{1}{x^2} + \dfrac{2}{x^4}\right).
+\]
+Vì $\lim\limits_{x\to -\infty} x^4 = +\infty$ và $\lim\limits_{x\to -\infty} \left(-1 + \dfrac{1}{x^2} + \dfrac{2}{x^4}\right) = -1 < 0$ nên $L = -\infty$.
+}
+\end{ex}
+
+\begin{ex}%[1D5N2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lương Thế Vinh (TP.HCM)]
+	Cho $\lim\limits_{x \to +\infty} f(x) = -5$; $\lim\limits_{x \to +\infty} g(x) = -\infty$. Tìm $\lim\limits_{x \to +\infty} [f(x) \cdot g(x)]$.
+	\choice
+	{$-\infty$}
+	{$5$}
+	{$0$}
+	{\True $+\infty$}
+	\loigiai{
+		Vì $\lim\limits_{x \to +\infty} f(x) = -5 < 0$ và $\lim\limits_{x \to +\infty} g(x) = -\infty$ nên theo quy tắc tính giới hạn của tích, ta có
+		\[\lim\limits_{x \to +\infty} [f(x) \cdot g(x)] = +\infty.\]
+	}
+\end{ex}
+
+\begin{ex}%[1D5N2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Tây Thạnh (TP.HCM)]
+Tính giới hạn $\lim\limits_{x \to -\infty} \left(2x^3 - x^2 + 1\right)$.
+\choice
+{$+\infty$}
+{\True $-\infty$}
+{$0$}
+{$2$}
+\loigiai{
+Ta có $\lim\limits_{x \to -\infty} \left(2x^3 - x^2 + 1\right) = \lim\limits_{x \to -\infty} x^3 \left(2 - \dfrac{1}{x} + \dfrac{1}{x^3}\right) = -\infty$, vì $\lim\limits_{x \to -\infty} x^3 = -\infty$ và $\lim\limits_{x \to -\infty} \left(2 - \dfrac{1}{x} + \dfrac{1}{x^3}\right) = 2 > 0$.
+}
+\end{ex}
+
+\begin{ex}%[1D5N2-3][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Giới hạn $\lim\limits_{x\to -\infty}\left(2x^3+5x^2-4\right)$ bằng
+\choice
+{$0$}
+{\True $-\infty$}
+{$-2$}
+{$+\infty$}
+\loigiai{
+Ta có $\lim\limits_{x\to -\infty}\left(2x^3+5x^2-4\right) = \lim\limits_{x\to -\infty} x^3\left(2 + \dfrac{5}{x} - \dfrac{4}{x^3}\right)$.\\
+Vì $\lim\limits_{x\to -\infty} x^3 = -\infty$ và $\lim\limits_{x\to -\infty}\left(2 + \dfrac{5}{x} - \dfrac{4}{x^3}\right) = 2 > 0$ nên $\lim\limits_{x\to -\infty}\left(2x^3+5x^2-4\right) = -\infty$.
+}
+\end{ex}
+
+\begin{ex}%[1D5H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Hưng Hòa (TP.HCM)]
+	Sự phân hủy của rác thải hữu cơ có trong nước sẽ làm tiêu hao lượng oxygen hòa tan trong nước. Sau khi một lượng rác thải hữu cơ được xả vào một hồ nước thì nồng độ oxygen ($\text{mg/l}$) trong hồ sau $t$ giờ ($t \ge 0$) được biểu diễn bởi hàm số $f(t) = 5 - \dfrac{15t}{9t^2+1}$. Tính $\lim\limits_{t\to +\infty} f(t)$.\\
+	\textit{(Theo: ResearchGate, Microrespirometric characterization of activated sludge inhibition by copper and zinc).}
+	\choice
+	{\True $5$}
+	{$+\infty$}
+	{$\dfrac{5}{3}$}
+	{$\dfrac{10}{3}$}
+	\loigiai{
+		Ta có
+		$$\lim\limits_{t\to +\infty} f(t) = \lim\limits_{t\to +\infty}\left(5 - \dfrac{15t}{9t^2+1}\right) = \lim\limits_{t\to +\infty}\left(5 - \dfrac{\dfrac{15}{t}}{9 + \dfrac{1}{t^2}}\right) = 5 - \dfrac{0}{9 + 0} = 5.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D5H2-3][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Tính giới hạn $\lim\limits_{x\to +\infty}\dfrac{\sqrt{4x^2+x}+3x}{2x-1}$.
+\choice
+{$\dfrac{1}{2}$}
+{$\dfrac{7}{2}$}
+{$2$}
+{\True $\dfrac{5}{2}$}
+\loigiai{
+Với $x > 0$ ta có $\sqrt{4x^2+x} = x\sqrt{4+\dfrac{1}{x}}$. Do đó
+\[\lim\limits_{x\to +\infty}\dfrac{\sqrt{4x^2+x}+3x}{2x-1} = \lim\limits_{x\to +\infty}\dfrac{x\sqrt{4+\dfrac{1}{x}}+3x}{2x-1} = \lim\limits_{x\to +\infty}\dfrac{\sqrt{4+\dfrac{1}{x}}+3}{2-\dfrac{1}{x}} = \dfrac{2+3}{2} = \dfrac{5}{2}.\]
+}
+\end{ex}
+
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (7 câu) ----------
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Số 1 Lê Lợi (Quảng Trị)]
+	Các mệnh đề sau đúng hay sai?
+	\choiceTF
+	{\True $\lim\limits_{x \to 2^-} \dfrac{3}{2 - x} = +\infty$}
+	{$\lim\limits_{n \to +\infty} q^n = 0$, với $\forall q \in \mathbb{R}$}
+	{\True Hàm số $f(x) = \dfrac{3x - 1}{x + 4}$ liên tục tại $x = 0$}
+	{\True $\lim\limits_{x \to -1} \left(\dfrac{3x^2 - 5}{\sqrt{x^2 + 2}}\right) = -\dfrac{2}{\sqrt{3}}$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} Khi $x \to 2^-$, ta có $x < 2 \Rightarrow 2 - x > 0$ và $\lim\limits_{x \to 2^-}(2 - x) = 0$, còn tử số là $3 > 0$. Do đó $\lim\limits_{x \to 2^-} \dfrac{3}{2 - x} = +\infty$.
+			\itemch \textbf{Sai.} Công thức $\lim\limits_{n \to +\infty} q^n = 0$ chỉ đúng khi $|q| < 1$ (không đúng với mọi $q \in \mathbb{R}$, chẳng hạn với $q = 1$ thì $\lim\limits_{n \to +\infty} 1^n = 1$).
+			\itemch \textbf{Đúng.} Hàm số phân thức hữu tỉ $f(x) = \dfrac{3x - 1}{x + 4}$ có tập xác định $\mathcal{D} = \mathbb{R} \setminus \{-4\}$ nên liên tục trên $\mathcal{D}$. Vì $0 \in \mathcal{D}$ nên $f(x)$ liên tục tại $x = 0$.
+			\itemch \textbf{Đúng.} Thay trực tiếp $x = -1$ vào biểu thức ta được
+			\[\lim\limits_{x \to -1} \left(\dfrac{3x^2 - 5}{\sqrt{x^2 + 2}}\right) = \dfrac{3(-1)^2 - 5}{\sqrt{(-1)^2 + 2}} = -\dfrac{2}{\sqrt{3}}.\]
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[1D5H2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trung học Thực hành Sài Gòn (TP.HCM)]
+Xét tính đúng sai của các khẳng định sau (hình vẽ dùng cho ý d):
+\begin{center}
+\begin{tikzpicture}[scale=0.65, >=stealth]
+\draw[->, thick] (-2.6, 0) -- (3.2, 0) node[above left] {$x$};
+\draw[->, thick] (0, -3.2) -- (0, 4.4) node[below right] {$y$};
+\foreach \x in {-2, -1, 1, 2} \draw (\x, 0.08) -- (\x, -0.08) node[below] {$\x$};
+\foreach \y in {-2, -1, 1, 2, 3} \draw (0.08, \y) -- (-0.08, \y) node[left] {$\y$};
+\node[above right] at (0,0) {$O$};
+\draw[thick] (0,0) -- (-1.5, -3) node[above left] {$t$};
+\draw[thick, domain=0:1.5, samples=50] plot (\x, {\x*\x + 2});
+\node[right] at (1.35, 3.85) {$(C)$};
+\fill (0,0) circle (2.2pt);
+\draw[fill=white, thick] (0,2) circle (2.5pt);
+\end{tikzpicture}
+\end{center}
+\choiceTF
+{Nếu $\lim u_n = c$ ($c$ là hằng số) thì $u_n = c$ với mọi $n \in \mathbb{N}^*$}
+{\True $\lim\limits_{x \to +\infty} \dfrac{\sqrt{4x^4 + 2x^2}}{2x^2 + 2} = 1$}
+{\True $\lim\limits_{x \to 1^-} \dfrac{2025x}{\sqrt{1 - x^2}} = +\infty$}
+{Cho hàm số $y = f(x)$ có đồ thị là đường cong $(C)$ và tia $Ot$ như hình vẽ trên. Khi đó $\lim\limits_{x \to 0} f(x) = 2$}
+\loigiai{
+\begin{itemchoice}
+\itemch \textbf{Sai.} Ví dụ dãy số $u_n = 1 + \dfrac{1}{n}$ có $\lim u_n = 1$ nhưng $u_n \ne 1$ với mọi $n \in \mathbb{N}^*$.
+\itemch \textbf{Đúng.} Với $x > 0$, ta có:
+$$\lim\limits_{x \to +\infty} \dfrac{\sqrt{4x^4 + 2x^2}}{2x^2 + 2} = \lim\limits_{x \to +\infty} \dfrac{x^2\sqrt{4 + \dfrac{2}{x^2}}}{x^2\left(2 + \dfrac{2}{x^2}\right)} = \lim\limits_{x \to +\infty} \dfrac{\sqrt{4 + \dfrac{2}{x^2}}}{2 + \dfrac{2}{x^2}} = \dfrac{\sqrt{4}}{2} = 1.$$
+\itemch \textbf{Đúng.} Ta có $\lim\limits_{x \to 1^-} (2025x) = 2025 > 0$, $\lim\limits_{x \to 1^-} \sqrt{1 - x^2} = 0$ và $\sqrt{1 - x^2} > 0$ với mọi $x \in (-1; 1)$.\\
+Do đó $\lim\limits_{x \to 1^-} \dfrac{2025x}{\sqrt{1 - x^2}} = +\infty$.
+\itemch \textbf{Sai.} Dựa vào đồ thị hàm số $y = f(x)$, ta có:
+$$\lim\limits_{x \to 0^+} f(x) = 2 \quad \text{và} \quad \lim\limits_{x \to 0^-} f(x) = 0.$$
+Vì $\lim\limits_{x \to 0^+} f(x) \ne \lim\limits_{x \to 0^-} f(x)$ nên không tồn tại $\lim\limits_{x \to 0} f(x)$.
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[1D5H2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Ngô Gia Tự 1 (Đắk Lắk)]
+Cho hàm số $f(x) = 2x^2 - 3x + 1$. Các khẳng định dưới đây đúng hay sai?
+\choiceTF
+{\True Hàm số $f(x) = 2x^2 - 3x + 1$ liên tục trên $\mathbb{R}$}
+{$\lim\limits_{x \to 1^-} \dfrac{f(x)}{(x - 1)^2} = +\infty$}
+{\True $\lim\limits_{x \to -\infty} \dfrac{f(x)}{x^2 - 2x} = 2$}
+{$\lim\limits_{x \to 1} f(x) = -1$}
+\loigiai{
+\begin{itemchoice}
+\itemch \textbf{Đúng}.\\
+$f(x) = 2x^2 - 3x + 1$ là hàm đa thức nên liên tục trên $\mathbb{R}$.
+\itemch \textbf{Sai}.\\
+Ta có $\dfrac{f(x)}{(x - 1)^2} = \dfrac{(x - 1)(2x - 1)}{(x - 1)^2} = \dfrac{2x - 1}{x - 1}$.\\
+Khi $x \to 1^-$, ta có $\lim\limits_{x \to 1^-} (2x - 1) = 1 > 0$, $\lim\limits_{x \to 1^-} (x - 1) = 0$ và $x - 1 < 0$.\\
+Suy ra $\lim\limits_{x \to 1^-} \dfrac{f(x)}{(x - 1)^2} = -\infty$.
+\itemch \textbf{Đúng}.\\
+Ta có $\lim\limits_{x \to -\infty} \dfrac{2x^2 - 3x + 1}{x^2 - 2x} = \lim\limits_{x \to -\infty} \dfrac{2 - \dfrac{3}{x} + \dfrac{1}{x^2}}{1 - \dfrac{2}{x}} = 2$.
+\itemch \textbf{Sai}.\\
+Ta có $\lim\limits_{x \to 1} f(x) = f(1) = 2 \cdot 1^2 - 3 \cdot 1 + 1 = 0 \ne -1$.
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[1D5H2-2][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Marie Curie (TP.HCM)]
+	Cho hàm số $f(x) = \heva{&\dfrac{x^2 - 4}{x - 2} &&\text{khi } x > 2 \\ &mx + 2 &&\text{khi } x \le 2}$ ($m$ là tham số).
+	\choiceTF
+	{Tập xác định của hàm số $f(x)$ là $\mathbb{R} \setminus \{2\}$}
+	{\True Giới hạn bên trái của hàm số tại $x = 2$ là $\lim\limits_{x \to 2^-} f(x) = 2m + 2$}
+	{Giới hạn bên phải của hàm số tại $x = 2$ là $\lim\limits_{x \to 2^+} f(x) = 0$}
+	{\True Hàm số có giới hạn tại $x = 2$ khi và chỉ khi $m = 1$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Sai.} Với $x > 2$ thì $x - 2 \ne 0$ nên $f(x) = \dfrac{x^2 - 4}{x - 2}$ xác định; với $x \le 2$ thì $f(x) = mx + 2$ xác định. Vậy tập xác định của hàm số là $\mathbb{R}$.
+			\itemch \textbf{Đúng.} Ta có $\lim\limits_{x \to 2^-} f(x) = \lim\limits_{x \to 2^-} (mx + 2) = 2m + 2$.
+			\itemch \textbf{Sai.} Ta có $\lim\limits_{x \to 2^+} f(x) = \lim\limits_{x \to 2^+} \dfrac{x^2 - 4}{x - 2} = \lim\limits_{x \to 2^+} \dfrac{(x - 2)(x + 2)}{x - 2} = \lim\limits_{x \to 2^+} (x + 2) = 4$.
+			\itemch \textbf{Đúng.} Hàm số có giới hạn tại $x = 2$ khi và chỉ khi $\lim\limits_{x \to 2^-} f(x) = \lim\limits_{x \to 2^+} f(x) \Leftrightarrow 2m + 2 = 4 \Leftrightarrow m = 1$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[1D5H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Krông Bông (Đắk Lắk)]
+Số dân của một xã $X$ sau $t$ năm kể từ ngày $1/7/2025$ được ước tính bởi công thức $f(t) = \dfrac{26t + 10}{t + 5}$ với $t \ge 0$, $f(t)$ được tính bằng nghìn người.
+\choiceTF
+{\True Về lâu dài số dân của xã $X$ không vượt quá $26$ nghìn người}
+{$\lim\limits_{t\to 5} f(t) = 20$}
+{$\lim\limits_{t\to 0^+} f(t) = +\infty$}
+{\True Số dân của xã $X$ vào ngày $1/7/2035$ là $18$ nghìn người}
+\loigiai{
+\begin{itemchoice}
+	\itemch \textbf{Đúng.} Ta có $f(t) = \dfrac{26(t+5) - 120}{t+5} = 26 - \dfrac{120}{t+5} < 26$ với mọi $t \ge 0$, đồng thời $\lim\limits_{t\to +\infty} f(t) = 26$. Vậy về lâu dài số dân của xã $X$ không vượt quá $26$ nghìn người.
+	\itemch \textbf{Sai.} Ta có $\lim\limits_{t\to 5} f(t) = \dfrac{26\cdot 5 + 10}{5 + 5} = \dfrac{140}{10} = 14 \ne 20$.
+	\itemch \textbf{Sai.} Ta có $\lim\limits_{t\to 0^+} f(t) = \dfrac{26\cdot 0 + 10}{0 + 5} = 2 \ne +\infty$.
+	\itemch \textbf{Đúng.} Từ ngày $1/7/2025$ đến ngày $1/7/2035$ ứng với $t = 2035 - 2025 = 10$ (năm). Số dân của xã $X$ khi đó là $f(10) = \dfrac{26\cdot 10 + 10}{10 + 5} = \dfrac{270}{15} = 18$ (nghìn người).
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[1D5H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Hồng Phong 1 (Đắk Lắk)]
+Cho hàm số $f(x) = \dfrac{\sqrt{4x^2+1}}{2x+1}$ và $g(x) = \dfrac{2x}{2x+3}$.
+\choiceTF
+{$\lim\limits_{x \to +\infty} \dfrac{f(x)}{g(x)} = -1$}
+{$\lim\limits_{x \to -\infty} f(x) = 1$}
+{\True $\lim\limits_{x \to -\infty} \left(f(x) - g(x)\right) = -2$}
+{\True $\lim\limits_{x \to -\infty} g(x) = 1$}
+\loigiai{
+Ta tính các giới hạn cơ bản:
+\begin{itemize}
+\item $\lim\limits_{x \to +\infty} f(x) = \lim\limits_{x \to +\infty} \dfrac{x\sqrt{4+\dfrac{1}{x^2}}}{x\left(2+\dfrac{1}{x}\right)} = \dfrac{2}{2} = 1$.
+\item $\lim\limits_{x \to -\infty} f(x) = \lim\limits_{x \to -\infty} \dfrac{-x\sqrt{4+\dfrac{1}{x^2}}}{x\left(2+\dfrac{1}{x}\right)} = \dfrac{-2}{2} = -1$.
+\item $\lim\limits_{x \to +\infty} g(x) = \lim\limits_{x \to -\infty} g(x) = \lim\limits_{x \to \pm\infty} \dfrac{2}{2+\dfrac{3}{x}} = 1$.
+\end{itemize}
+\begin{itemchoice}
+\itemch Sai. $\lim\limits_{x \to +\infty} \dfrac{f(x)}{g(x)} = \dfrac{1}{1} = 1$.
+\itemch Sai. $\lim\limits_{x \to -\infty} f(x) = -1$.
+\itemch Đúng. $\lim\limits_{x \to -\infty} \left(f(x) - g(x)\right) = -1 - 1 = -2$.
+\itemch Đúng. $\lim\limits_{x \to -\infty} g(x) = 1$.
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[1D5H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Tây Thạnh (TP.HCM)]
+Xét các khẳng định sau:
+\choiceTF
+{\True $\lim\limits_{x \to 2} (3x^3 - 2x + 1) = 21$}
+{Hàm số $y = f(x) = \sqrt{2x - 3}$ liên tục tại $x_0 = 1$}
+{\True Cho $\lim\limits_{x \to 1} f(x) = -2$, $\lim\limits_{x \to 1} g(x) = 5$. Khi đó $\lim\limits_{x \to 1} \left[3f(x) - 2g(x) + 2025\right] = 2009$}
+{Cho $\lim\limits_{x \to -\infty} \left(\sqrt{2025x^2 + bx + 1} + ax\right) = -\dfrac{1}{90}$. Khi đó $a + b = 44$}
+\loigiai{
+\begin{itemchoice}
+\itemch Đúng. Ta có $\lim\limits_{x \to 2} (3x^3 - 2x + 1) = 3 \cdot 2^3 - 2 \cdot 2 + 1 = 24 - 4 + 1 = 21$.
+\itemch Sai. Hàm số $f(x) = \sqrt{2x - 3}$ xác định khi $2x - 3 \ge 0 \Leftrightarrow x \ge \dfrac{3}{2}$. Do $x_0 = 1$ không thuộc tập xác định nên hàm số không liên tục tại $x_0 = 1$.
+\itemch Đúng. Ta có
+\[\lim\limits_{x \to 1} \left[3f(x) - 2g(x) + 2025\right] = 3\lim\limits_{x \to 1} f(x) - 2\lim\limits_{x \to 1} g(x) + 2025 = 3(-2) - 2(5) + 2025 = 2009.\]
+\itemch Sai. Khi $x \to -\infty$, ta có $\sqrt{2025x^2 + bx + 1} = -x\sqrt{2025 + \dfrac{b}{x} + \dfrac{1}{x^2}}$.\\
+Để giới hạn $\lim\limits_{x \to -\infty} \left(\sqrt{2025x^2 + bx + 1} + ax\right)$ hữu hạn thì phải có $a - \sqrt{2025} = 0 \Leftrightarrow a = 45$.\\
+Khi $a = 45$, ta tính được:
+\begin{align*}
+\lim\limits_{x \to -\infty} \left(\sqrt{2025x^2 + bx + 1} + 45x\right)
+&= \lim\limits_{x \to -\infty} \dfrac{2025x^2 + bx + 1 - 2025x^2}{\sqrt{2025x^2 + bx + 1} - 45x} \\
+&= \lim\limits_{x \to -\infty} \dfrac{bx + 1}{-x\sqrt{2025 + \dfrac{b}{x} + \dfrac{1}{x^2}} - 45x} \\
+&= \lim\limits_{x \to -\infty} \dfrac{b + \dfrac{1}{x}}{-\sqrt{2025 + \dfrac{b}{x} + \dfrac{1}{x^2}} - 45} = -\dfrac{b}{90}.
+\end{align*}
+Theo giả thiết $-\dfrac{b}{90} = -\dfrac{1}{90} \Rightarrow b = 1$. Suy ra $a + b = 45 + 1 = 46 \ne 44$.
+\end{itemchoice}
+}
+\end{ex}
+
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (15 câu) ----------
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thị Minh Khai (Hà Tĩnh)]
+	Giá trị của $\lim\limits_{x \to 1} \dfrac{x^2 + 25x - 26}{x - 1}$ bằng bao nhiêu?
+	\shortans{27}
+	\loigiai{
+		Ta có:
+		\[\lim\limits_{x \to 1} \dfrac{x^2 + 25x - 26}{x - 1} = \lim\limits_{x \to 1} \dfrac{(x - 1)(x + 26)}{x - 1} = \lim\limits_{x \to 1} (x + 26) = 1 + 26 = 27.\]
+	}
+\end{ex}
+
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Việt Đức (Hà Nội)]
+	Biết $\lim\limits_{x \to 2} \dfrac{\sqrt{4x - 7} - 1}{2x^2 - 3x - 2} = \dfrac{a}{b}$ ($\dfrac{a}{b}$ là phân số tối giản, $a \in \mathbb{Z}$, $b \in \mathbb{N}$). Tính giá trị biểu thức $S = a^2 + b^2$.
+	\shortans{29}
+	\loigiai{
+		Ta có
+		\[\lim\limits_{x \to 2} \dfrac{\sqrt{4x - 7} - 1}{2x^2 - 3x - 2} = \lim\limits_{x \to 2} \dfrac{4x - 8}{(x - 2)(2x + 1)\left(\sqrt{4x - 7} + 1\right)} = \lim\limits_{x \to 2} \dfrac{4}{(2x + 1)\left(\sqrt{4x - 7} + 1\right)} = \dfrac{4}{5 \cdot 2} = \dfrac{2}{5}.\]
+		Suy ra $a = 2$, $b = 5$. Do đó $S = a^2 + b^2 = 2^2 + 5^2 = 29$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5V2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Du (TP.HCM)]
+	Cho $a$ và $b$ là các số thực thỏa mãn $\lim_{x \to 6} \dfrac{x^2 + ax + b}{x - 6} = -5$. Tính $-2a - b$.
+	\shortans{-32}
+	\loigiai{
+		Vì $\lim_{x \to 6}(x - 6) = 0$ và giới hạn $\lim_{x \to 6} \dfrac{x^2 + ax + b}{x - 6} = -5$ là hữu hạn nên tử thức phải nhận $x = 6$ làm nghiệm:
+		$$6^2 + 6a + b = 0 \Leftrightarrow b = -6a - 36.$$
+		Khi đó $x^2 + ax + b = x^2 + ax - 6a - 36 = (x - 6)(x + 6 + a)$.\\
+		Thay vào giới hạn, ta được
+		$$\lim_{x \to 6} \dfrac{(x - 6)(x + 6 + a)}{x - 6} = \lim_{x \to 6} (x + 6 + a) = 12 + a.$$
+		Theo giả thiết: $12 + a = -5 \Leftrightarrow a = -17$.\\
+		Suy ra $b = -6(-17) - 36 = 66$.\\
+		Vậy $-2a - b = -2(-17) - 66 = 34 - 66 = -32$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - Sở GD&ĐT Hưng Yên]
+	Tại một công ty sản xuất đồ chơi A, công ty phải chi $10\,000$ USD để thiết lập dây chuyền sản xuất ban đầu. Sau đó, cứ sản xuất được một sản phẩm đồ chơi A, công ty phải trả $5$ USD cho nguyên liệu thô và nhân công. Gọi $x$ ($x \ge 1$) là số đồ chơi A mà công ty đã sản xuất và $T(x)$ (đơn vị USD) là tổng số tiền bao gồm cả chi phí ban đầu mà công ty phải chi trả khi sản xuất $x$ đồ chơi A. Người ta xác định chi phí trung bình cho mỗi sản phẩm đồ chơi A là $M(x) = \dfrac{T(x)}{x}$. Xem $M(x)$ là hàm số theo $x$ xác định trên nửa khoảng $[1; +\infty)$, tìm $\lim\limits_{x\to +\infty} M(x)$.
+	\shortans{5}
+	\loigiai{
+		Tổng chi phí để sản xuất $x$ đồ chơi A là:
+		$$T(x) = 10\,000 + 5x \text{ (USD)}.$$
+		Chi phí trung bình cho mỗi sản phẩm đồ chơi A là:
+		$$M(x) = \dfrac{T(x)}{x} = \dfrac{10\,000 + 5x}{x} = \dfrac{10\,000}{x} + 5.$$
+		Suy ra:
+		$$\lim\limits_{x\to +\infty} M(x) = \lim\limits_{x\to +\infty}\left(\dfrac{10\,000}{x} + 5\right) = 0 + 5 = 5.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D5H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Chiểu (TP.HCM)]
+	Giới hạn của hàm số $\lim\limits_{x\to -\infty} \dfrac{x^2\sqrt{2} + 2x}{2x^2 - 3x + 7}$ có dạng $\dfrac{\sqrt{m}}{n}$. Tính giá trị biểu thức $T = m + n$.
+	\shortans{4}
+	\loigiai{
+		Chia cả tử và mẫu cho $x^2$, ta được
+		$$\lim\limits_{x\to -\infty} \dfrac{x^2\sqrt{2} + 2x}{2x^2 - 3x + 7} = \lim\limits_{x\to -\infty} \dfrac{\sqrt{2} + \dfrac{2}{x}}{2 - \dfrac{3}{x} + \dfrac{7}{x^2}} = \dfrac{\sqrt{2}}{2}.$$
+		Suy ra $m = 2$ và $n = 2$. Vậy $T = m + n = 2 + 2 = 4$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Krông Bông (Đắk Lắk)]
+Cho hàm số $f(x) = \dfrac{2x^2 - x + 1}{x + 1}$, $x \ne -1$. Biết $a = \lim\limits_{x\to +\infty} \dfrac{f(x)}{x}$ và $b = \lim\limits_{x\to +\infty} [f(x) - ax]$. Tính tổng $T = a^2 + b^2$.
+\shortans{13}
+\loigiai{
+Ta có:
+\[
+a = \lim\limits_{x\to +\infty} \dfrac{f(x)}{x} = \lim\limits_{x\to +\infty} \dfrac{2x^2 - x + 1}{x^2 + x} = \lim\limits_{x\to +\infty} \dfrac{2 - \dfrac{1}{x} + \dfrac{1}{x^2}}{1 + \dfrac{1}{x}} = 2.
+\]
+Khi đó:
+\[
+b = \lim\limits_{x\to +\infty} [f(x) - 2x] = \lim\limits_{x\to +\infty} \left(\dfrac{2x^2 - x + 1}{x + 1} - 2x\right) = \lim\limits_{x\to +\infty} \dfrac{-3x + 1}{x + 1} = \lim\limits_{x\to +\infty} \dfrac{-3 + \dfrac{1}{x}}{1 + \dfrac{1}{x}} = -3.
+\]
+Vậy $T = a^2 + b^2 = 2^2 + (-3)^2 = 4 + 9 = 13$.
+}
+\end{ex}
+
+\begin{ex}%[1D5H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Hồng Phong 1 (Đắk Lắk)]
+Chi phí (đơn vị: triệu đồng) để sản xuất $x$ sản phẩm của một công ty được xác định bởi hàm số: $C(x) = 5x+12$ (triệu đồng). Khi số sản phẩm sản xuất ra càng lớn thì chi phí trung bình của mỗi sản phẩm ngày càng giảm nhưng không vượt quá $a$ triệu đồng. Tìm giá trị nhỏ nhất của $a$.
+\shortans{5}
+\loigiai{
+Chi phí trung bình để sản xuất một sản phẩm là:
+$$\overline{C}(x) = \dfrac{C(x)}{x} = \dfrac{5x+12}{x} = 5 + \dfrac{12}{x} \quad (x > 0).$$
+Khi số sản phẩm sản xuất ra càng lớn ($x \to +\infty$), chi phí trung bình giảm dần về:
+$$\lim_{x \to +\infty} \overline{C}(x) = \lim_{x \to +\infty} \left(5 + \dfrac{12}{x}\right) = 5 \text{ (triệu đồng)}.$$
+Vậy giá trị cần tìm là $a = 5$.
+}
+\end{ex}
+
+\begin{ex}%[1D5H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Một công ty dịch vụ theo dõi hiệu suất xử lý hồ sơ của nhân viên mới. Tốc độ xử lý hồ sơ trong một giờ của một nhân viên sau $x$ ngày làm việc là: $f(x) = \dfrac{48x}{6+4x}$ (hồ sơ/giờ). Hỏi sau một thời gian đủ dài, nhân viên này có thể xử lý bao nhiêu hồ sơ trong một giờ?
+\shortans{12}
+\loigiai{
+Sau một thời gian đủ dài ($x \to +\infty$), số hồ sơ nhân viên này có thể xử lý trong một giờ là:
+\[
+\lim\limits_{x \to +\infty} f(x) = \lim\limits_{x \to +\infty} \dfrac{48x}{6+4x} = \lim\limits_{x \to +\infty} \dfrac{48}{\dfrac{6}{x} + 4} = \dfrac{48}{4} = 12 \text{ (hồ sơ/giờ)}.
+\]
+}
+\end{ex}
+
+\begin{ex}%[1D5H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quảng Trị (Quảng Trị)]
+	Một công ty sản xuất máy tính đã xác định được rằng, tính trung bình một nhân viên có thể lắp ráp được $N(t) = \dfrac{50t}{t+4}$ ($t \ge 0$) bộ phận mỗi ngày sau $t$ ngày đào tạo. Tính $\lim\limits_{t \to +\infty} N(t)$.
+	\shortans{50}
+	\loigiai{
+		Ta có
+		$$\lim\limits_{t \to +\infty} N(t) = \lim\limits_{t \to +\infty} \dfrac{50t}{t+4} = \lim\limits_{t \to +\infty} \dfrac{50}{1 + \dfrac{4}{t}} = \dfrac{50}{1 + 0} = 50.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D5V2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
+	Ta có $\lim\limits_{x \to -\infty} \left(\sqrt{17x^2 + 12x + 2025} + ax + b\right) = 0$. Tính $a + b$ (kết quả làm tròn đến hàng phần trăm).
+	\shortans{5,58}
+	\loigiai{
+		Với $x < 0$, ta có $\sqrt{x^2} = -x$, do đó
+		$$\sqrt{17x^2 + 12x + 2025} + ax + b = x\left(a - \sqrt{17 + \dfrac{12}{x} + \dfrac{2025}{x^2}}\right) + b.$$
+		Để giới hạn khi $x \to -\infty$ hữu hạn (bằng $0$), điều kiện cần là $a - \sqrt{17} = 0 \Leftrightarrow a = \sqrt{17}$.\\
+		Thay $a = \sqrt{17}$, ta nhân lượng liên hợp:
+		\begin{align*}
+			\lim\limits_{x \to -\infty} \left(\sqrt{17x^2 + 12x + 2025} + \sqrt{17}x + b\right)
+			&= \lim\limits_{x \to -\infty} \dfrac{12x + 2025}{\sqrt{17x^2 + 12x + 2025} - \sqrt{17}x} + b \\
+			&= \lim\limits_{x \to -\infty} \dfrac{12 + \dfrac{2025}{x}}{-\sqrt{17 + \dfrac{12}{x} + \dfrac{2025}{x^2}} - \sqrt{17}} + b \\
+			&= \dfrac{12}{-2\sqrt{17}} + b = -\dfrac{6}{\sqrt{17}} + b.
+		\end{align*}
+		Theo giả thiết giới hạn bằng $0$, suy ra $b = \dfrac{6}{\sqrt{17}}$.\\
+		Do đó $a + b = \sqrt{17} + \dfrac{6}{\sqrt{17}} = \dfrac{23}{\sqrt{17}} \approx 5{,}58$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5V2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]
+	Có bao nhiêu giá trị $a$ nguyên thuộc $[-20; 20]$ để $\lim\limits_{x\to -\infty} \left(2ax^3 + 3x^2 + ax - 4\right) = -\infty$? (Với $a$ là tham số)
+	\shortans{20}
+	\loigiai{
+		\begin{itemize}
+			\item Nếu $a = 0$, ta có $\lim\limits_{x\to -\infty} (3x^2 - 4) = +\infty$ (không thỏa mãn).
+			\item Nếu $a \ne 0$, ta có
+			\[
+				\lim\limits_{x\to -\infty} \left(2ax^3 + 3x^2 + ax - 4\right) = \lim\limits_{x\to -\infty} x^3\left(2a + \dfrac{3}{x} + \dfrac{a}{x^2} - \dfrac{4}{x^3}\right).
+			\]
+			Vì $\lim\limits_{x\to -\infty} x^3 = -\infty$ và $\lim\limits_{x\to -\infty} \left(2a + \dfrac{3}{x} + \dfrac{a}{x^2} - \dfrac{4}{x^3}\right) = 2a$, nên để giới hạn trên bằng $-\infty$ thì $2a > 0 \Leftrightarrow a > 0$.
+		\end{itemize}
+		Kết hợp với $a \in \mathbb{Z}$ và $a \in [-20; 20]$, ta được $a \in \{1; 2; \dots; 20\}$.\\
+		Vậy có $20$ giá trị nguyên của $a$ thỏa mãn yêu cầu bài toán.
+	}
+\end{ex}
+
+\begin{ex}%[1D5V2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Kiến An (Hải Phòng)]
+	Tại một cơ sở sản xuất nước tinh khiết, nhân viên phụ trách sản xuất cho biết, nếu mỗi ngày cơ sở này sản xuất $x\ (\text{m}^3)$ nước tinh khiết thì phải chi phí các khoản sau: $3{,}5$ triệu đồng chi phí cố định; $0{,}2$ triệu đồng chi phí bảo dưỡng máy móc cho mỗi mét khối sản phẩm. Gọi $C(x)$ là chi phí sản xuất $x\ (\text{m}^3)$ sản phẩm mỗi ngày và $\overline{C}(x)$ là chi phí trung bình mỗi mét khối sản phẩm. Khi đó tính $\lim\limits_{x \to +\infty} \overline{C}(x)$ (nghìn đồng).
+	\shortans{200}
+	\loigiai{
+		Đổi đơn vị: $3{,}5\text{ triệu đồng} = 3500\text{ nghìn đồng}$ và $0{,}2\text{ triệu đồng} = 200\text{ nghìn đồng}$.\\
+		Chi phí sản xuất $x\ (\text{m}^3)$ sản phẩm mỗi ngày (tính theo nghìn đồng) là:
+		$$C(x) = 3500 + 200x.$$
+		Chi phí trung bình mỗi mét khối sản phẩm là:
+		$$\overline{C}(x) = \dfrac{C(x)}{x} = \dfrac{3500 + 200x}{x} = \dfrac{3500}{x} + 200.$$
+		Khi đó:
+		$$\lim_{x \to +\infty} \overline{C}(x) = \lim_{x \to +\infty} \left(\dfrac{3500}{x} + 200\right) = 0 + 200 = 200\ (\text{nghìn đồng}).$$
+	}
+\end{ex}
+
+\begin{ex}%[1D5V2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]
+	Cho biết $\lim\limits_{x \to -\infty} \left(\sqrt{x^2 + ax - 3} + x\right) = 3$, tính giá trị của $a$.
+	\shortans{-6}
+	\loigiai{
+		Ta có:
+		\[\lim_{x \to -\infty} \left(\sqrt{x^2 + ax - 3} + x\right) = \lim_{x \to -\infty} \dfrac{(x^2 + ax - 3) - x^2}{\sqrt{x^2 + ax - 3} - x} = \lim_{x \to -\infty} \dfrac{ax - 3}{\sqrt{x^2 + ax - 3} - x}.\]
+		Vì $x \to -\infty$ nên $x < 0$, do đó $\sqrt{x^2} = |x| = -x$. Chia cả tử và mẫu cho $x$, ta được:
+		\[\lim_{x \to -\infty} \dfrac{a - \dfrac{3}{x}}{-\sqrt{1 + \dfrac{a}{x} - \dfrac{3}{x^2}} - 1} = \dfrac{a}{-1 - 1} = -\dfrac{a}{2}.\]
+		Theo giả thiết: $-\dfrac{a}{2} = 3 \Leftrightarrow a = -6$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5V2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quế Sơn (Đà Nẵng)]
+	Biết $\lim\limits_{x \to +\infty}\left(\sqrt{x^2 - ax + 2025} - x\right) = 3$. Giá trị $a$ bằng bao nhiêu?
+	\shortans{-6}
+	\loigiai{
+		Ta có:
+		\begin{align*}
+			\lim_{x \to +\infty}\left(\sqrt{x^2 - ax + 2025} - x\right)
+			&= \lim_{x \to +\infty}\dfrac{(x^2 - ax + 2025) - x^2}{\sqrt{x^2 - ax + 2025} + x} \\
+			&= \lim_{x \to +\infty}\dfrac{-ax + 2025}{\sqrt{x^2 - ax + 2025} + x} \\
+			&= \lim_{x \to +\infty}\dfrac{-a + \dfrac{2025}{x}}{\sqrt{1 - \dfrac{a}{x} + \dfrac{2025}{x^2}} + 1} = \dfrac{-a}{2}.
+		\end{align*}
+		Theo giả thiết, $\dfrac{-a}{2} = 3 \Leftrightarrow a = -6$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5V2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
+	Kết quả của giới hạn $\lim\limits_{x \to +\infty} \left(\sqrt{4x^2 - 8x + 5} - 2x + 2025\right)$ bằng bao nhiêu?
+	\shortans{2023}
+	\loigiai{
+		Ta có:
+		\begin{align*}
+			\lim\limits_{x \to +\infty} \left(\sqrt{4x^2 - 8x + 5} - 2x + 2025\right) &= \lim\limits_{x \to +\infty} \dfrac{(4x^2 - 8x + 5) - 4x^2}{\sqrt{4x^2 - 8x + 5} + 2x} + 2025 \\
+			&= \lim\limits_{x \to +\infty} \dfrac{-8x + 5}{\sqrt{4x^2 - 8x + 5} + 2x} + 2025 \\
+			&= \lim\limits_{x \to +\infty} \dfrac{-8 + \dfrac{5}{x}}{\sqrt{4 - \dfrac{8}{x} + \dfrac{5}{x^2}} + 2} + 2025 \\
+			&= \dfrac{-8}{2 + 2} + 2025 = -2 + 2025 = 2023.
+		\end{align*}
+	}
+\end{ex}
+
+%---------- PHẦN IV. Tự luận. (17 câu) ----------
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trung học Thực hành ĐHSP (TP.HCM)]
+(0,8 điểm) Tính các giới hạn sau:
+\begin{enumerate}
+\item[a)] $\lim \left(\sqrt{9n^2 + 2n} - 3n + 1\right)$.
+\item[b)] $\lim\limits_{x \to 2} \dfrac{-x^2 + x + 2}{2x^2 + x - 10}$.
+\end{enumerate}
+\loigiai{
+\begin{enumerate}
+\item[a)] Ta có:
+\begin{align*}
+\lim \left(\sqrt{9n^2 + 2n} - 3n + 1\right) &= \lim \left[\dfrac{(9n^2 + 2n) - 9n^2}{\sqrt{9n^2 + 2n} + 3n} + 1\right] \\
+&= \lim \left(\dfrac{2n}{\sqrt{9n^2 + 2n} + 3n} + 1\right) \\
+&= \lim \left(\dfrac{2}{\sqrt{9 + \dfrac{2}{n}} + 3} + 1\right) = \dfrac{2}{3 + 3} + 1 = \dfrac{4}{3}.
+\end{align*}
+\item[b)] Ta có:
+\begin{align*}
+\lim\limits_{x \to 2} \dfrac{-x^2 + x + 2}{2x^2 + x - 10} &= \lim\limits_{x \to 2} \dfrac{-(x - 2)(x + 1)}{(x - 2)(2x + 5)} \\
+&= \lim\limits_{x \to 2} \dfrac{-(x + 1)}{2x + 5} = \dfrac{-(2 + 1)}{2 \cdot 2 + 5} = -\dfrac{3}{9} = -\dfrac{1}{3}.
+\end{align*}
+\end{enumerate}
+}
+\end{ex}
+
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Chiểu (TP.HCM)]
+	Tìm giới hạn của các hàm số sau:
+	\begin{enumerate}[label=\alph*)]
+		\item $\lim\limits_{x\to -5} \dfrac{2x^2 + 9x - 5}{x + 5}$;
+		\item $\lim\limits_{x\to 6} \dfrac{\sqrt{x - 2} - 2}{x^2 - 6x}$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}[label=\alph*)]
+			\item Phân tích tử thức thành nhân tử, ta có
+			$$\lim\limits_{x\to -5} \dfrac{2x^2 + 9x - 5}{x + 5} = \lim\limits_{x\to -5} \dfrac{(x + 5)(2x - 1)}{x + 5} = \lim\limits_{x\to -5} (2x - 1) = 2\cdot(-5) - 1 = -11.$$
+			\item Nhân liên hợp ở tử thức và đặt nhân tử chung ở mẫu thức, ta có
+			\begin{align*}
+				\lim\limits_{x\to 6} \dfrac{\sqrt{x - 2} - 2}{x^2 - 6x}
+				&= \lim\limits_{x\to 6} \dfrac{(\sqrt{x - 2} - 2)(\sqrt{x - 2} + 2)}{x(x - 6)(\sqrt{x - 2} + 2)} \\
+				&= \lim\limits_{x\to 6} \dfrac{x - 6}{x(x - 6)(\sqrt{x - 2} + 2)} \\
+				&= \lim\limits_{x\to 6} \dfrac{1}{x(\sqrt{x - 2} + 2)} = \dfrac{1}{6(\sqrt{6 - 2} + 2)} = \dfrac{1}{24}.
+			\end{align*}
+		\end{enumerate}
+	}
+\end{ex}
+
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Dương Văn Dương (TP.HCM)]
+	Tính $\lim\limits_{x \to 5} \dfrac{3x^2 - 13x - 10}{25 - x^2}$.
+	\loigiai{
+		Ta có:
+		$$\lim_{x \to 5} \dfrac{3x^2 - 13x - 10}{25 - x^2} = \lim_{x \to 5} \dfrac{(x - 5)(3x + 2)}{(5 - x)(5 + x)} = \lim_{x \to 5} \dfrac{-(3x + 2)}{5 + x} = \dfrac{-(3 \cdot 5 + 2)}{5 + 5} = -\dfrac{17}{10}.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Ngô Gia Tự 1 (Đắk Lắk)]
+Tính giới hạn sau: $\lim\limits_{x \to 4} \dfrac{\sqrt{2x + 1} - 3}{x^2 - 16}$.
+\loigiai{
+Ta có:
+\begin{align*}
+\lim\limits_{x \to 4} \dfrac{\sqrt{2x + 1} - 3}{x^2 - 16} &= \lim\limits_{x \to 4} \dfrac{(\sqrt{2x + 1} - 3)(\sqrt{2x + 1} + 3)}{(x^2 - 16)(\sqrt{2x + 1} + 3)} \\
+&= \lim\limits_{x \to 4} \dfrac{2x + 1 - 9}{(x - 4)(x + 4)(\sqrt{2x + 1} + 3)} \\
+&= \lim\limits_{x \to 4} \dfrac{2(x - 4)}{(x - 4)(x + 4)(\sqrt{2x + 1} + 3)} \\
+&= \lim\limits_{x \to 4} \dfrac{2}{(x + 4)(\sqrt{2x + 1} + 3)} = \dfrac{2}{(4 + 4)(3 + 3)} = \dfrac{1}{24}.
+\end{align*}
+}
+\end{ex}
+
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thị Minh Khai (TP.HCM)]
+	Tính các giới hạn sau:
+	\begin{enumerate}[label=\textbf{\alph*)}]
+		\item $\lim\limits_{x\to 1} \dfrac{3 - \sqrt{8x+1}}{x-1}$.
+		\item $\lim\limits_{x\to (-3)^-} \dfrac{x^3 + 27}{|x^2 + 5x + 6|}$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}[label=\textbf{\alph*)}]
+			\item Nhân liên hợp ở tử số, ta có:
+			$$\lim\limits_{x\to 1} \dfrac{3 - \sqrt{8x+1}}{x-1} = \lim\limits_{x\to 1} \dfrac{9 - (8x+1)}{(x-1)\left(3 + \sqrt{8x+1}\right)} = \lim\limits_{x\to 1} \dfrac{-8(x-1)}{(x-1)\left(3 + \sqrt{8x+1}\right)} = \lim\limits_{x\to 1} \dfrac{-8}{3 + \sqrt{8x+1}} = \dfrac{-8}{3+3} = -\dfrac{4}{3}.$$
+			\item Khi $x \to (-3)^-$ thì $x < -3$, suy ra $x + 3 < 0$ nên $|x+3| = -(x+3)$. Ta có:
+			\begin{align*}
+				\lim\limits_{x\to (-3)^-} \dfrac{x^3 + 27}{|x^2 + 5x + 6|}
+				&= \lim\limits_{x\to (-3)^-} \dfrac{(x+3)(x^2 - 3x + 9)}{|(x+2)(x+3)|} \\
+				&= \lim\limits_{x\to (-3)^-} \dfrac{(x+3)(x^2 - 3x + 9)}{-|x+2|(x+3)} \\
+				&= \lim\limits_{x\to (-3)^-} \dfrac{x^2 - 3x + 9}{-|x+2|} = \dfrac{(-3)^2 - 3(-3) + 9}{-|-3+2|} = \dfrac{27}{-1} = -27.
+			\end{align*}
+		\end{enumerate}
+	}
+\end{ex}
+
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Phú Lộc (Huế)]
+	\textit{(0,5 điểm)} Tính giới hạn sau: $\lim\limits_{x\to 2} \dfrac{x^2 - 3x + 2}{x^2 - 4}$.
+	\loigiai{
+		Ta có
+		$$\lim\limits_{x\to 2} \dfrac{x^2 - 3x + 2}{x^2 - 4} = \lim\limits_{x\to 2} \dfrac{(x - 1)(x - 2)}{(x - 2)(x + 2)} = \lim\limits_{x\to 2} \dfrac{x - 1}{x + 2} = \dfrac{2 - 1}{2 + 2} = \dfrac{1}{4}.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Số 1 Lê Lợi (Quảng Trị)]
+	Tính:
+	\begin{enumerate}[label=\textbf{\alph*)}]
+		\item $\lim\limits_{x \to -\infty} \dfrac{1 + x - 5x^2}{8x^2 + 4x - 2}$.
+		\item $\lim\limits_{x \to 3} \dfrac{x^2 - 7x + 12}{\sqrt{5x - 6} - 3}$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}[label=\textbf{\alph*)}]
+			\item Chia cả tử và mẫu cho $x^2$, ta được
+			\[\lim\limits_{x \to -\infty} \dfrac{1 + x - 5x^2}{8x^2 + 4x - 2} = \lim\limits_{x \to -\infty} \dfrac{\dfrac{1}{x^2} + \dfrac{1}{x} - 5}{8 + \dfrac{4}{x} - \dfrac{2}{x^2}} = -\dfrac{5}{8}.\]
+			\item Khử dạng vô định $\dfrac{0}{0}$ bằng cách phân tích tử thức và nhân lượng liên hợp ở mẫu thức:
+			\begin{align*}
+				\lim\limits_{x \to 3} \dfrac{x^2 - 7x + 12}{\sqrt{5x - 6} - 3}
+				&= \lim\limits_{x \to 3} \dfrac{(x - 3)(x - 4)\left(\sqrt{5x - 6} + 3\right)}{(5x - 6) - 9} \\
+				&= \lim\limits_{x \to 3} \dfrac{(x - 3)(x - 4)\left(\sqrt{5x - 6} + 3\right)}{5(x - 3)} \\
+				&= \lim\limits_{x \to 3} \dfrac{(x - 4)\left(\sqrt{5x - 6} + 3\right)}{5} = \dfrac{(3 - 4)(\sqrt{9} + 3)}{5} = -\dfrac{6}{5}.
+			\end{align*}
+		\end{enumerate}
+	}
+\end{ex}
+
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Tây Thạnh (TP.HCM)]
+Tính giới hạn $\lim\limits_{x \to -1} \dfrac{x + 1}{-4x^2 - x + 3}$.
+\loigiai{
+Ta có:
+\[\lim\limits_{x \to -1} \dfrac{x + 1}{-4x^2 - x + 3} = \lim\limits_{x \to -1} \dfrac{x + 1}{(x + 1)(-4x + 3)} = \lim\limits_{x \to -1} \dfrac{1}{-4x + 3} = \dfrac{1}{-4(-1) + 3} = \dfrac{1}{7}.\]
+}
+\end{ex}
+
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Thanh Miện (Hải Phòng)]
+	Tính các giới hạn sau:
+	\begin{enumerate}
+		\item[a)] $\lim\left(\dfrac{3^n - 4^n + 1}{2\cdot 5^n - 6}\right)$.
+		\item[b)] $\lim\limits_{x\to 2}\dfrac{2x-4}{x^2+x-6}$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item[a)] Chia cả tử và mẫu của biểu thức cho $5^n$, ta được:
+			$$\lim\left(\dfrac{3^n - 4^n + 1}{2\cdot 5^n - 6}\right) = \lim\dfrac{\left(\dfrac{3}{5}\right)^n - \left(\dfrac{4}{5}\right)^n + \left(\dfrac{1}{5}\right)^n}{2 - 6\cdot \left(\dfrac{1}{5}\right)^n} = \dfrac{0 - 0 + 0}{2 - 6\cdot 0} = 0.$$
+			\item[b)] Ta có:
+			$$\lim\limits_{x\to 2}\dfrac{2x-4}{x^2+x-6} = \lim\limits_{x\to 2}\dfrac{2(x-2)}{(x-2)(x+3)} = \lim\limits_{x\to 2}\dfrac{2}{x+3} = \dfrac{2}{5}.$$
+		\end{enumerate}
+	}
+\end{ex}
+
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
+	\textit{(0,5 điểm)} Tính giới hạn $\lim\limits_{x \to 45} \dfrac{x^2 - 2025}{x - 45}$.
+	\loigiai{
+		Ta có $2025 = 45^2$, nên:
+		$$\lim\limits_{x \to 45} \dfrac{x^2 - 2025}{x - 45} = \lim\limits_{x \to 45} \dfrac{(x - 45)(x + 45)}{x - 45} = \lim\limits_{x \to 45} (x + 45) = 45 + 45 = 90.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	\textbf{(1,0 điểm)} Tính giới hạn của hàm số $\lim\limits_{x \to 2} \left(\dfrac{3x^2 - x - 10}{x^2 - 4}\right)$.
+	\loigiai{
+		Ta phân tích tử thức và mẫu thức thành nhân tử để khử dạng vô định $\dfrac{0}{0}$:
+		$$\lim_{x \to 2} \left(\dfrac{3x^2 - x - 10}{x^2 - 4}\right) = \lim_{x \to 2} \dfrac{(x - 2)(3x + 5)}{(x - 2)(x + 2)} = \lim_{x \to 2} \dfrac{3x + 5}{x + 2} = \dfrac{3 \cdot 2 + 5}{2 + 2} = \dfrac{11}{4}.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	\textit{(1,0 điểm)} Tính các giới hạn sau:
+	\begin{enumerate}
+		\item[a)] $\lim\limits_{n\to+\infty}\dfrac{3n^2 - 4n + 2027}{-5n^2 + 1}$.
+		\item[b)] $\lim\limits_{x\to 2}\dfrac{-3x^2 + 5x + 2}{\sqrt{4x+1} - 3}$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item[a)] Ta có
+			\[\lim\limits_{n\to+\infty}\dfrac{3n^2 - 4n + 2027}{-5n^2 + 1} = \lim\limits_{n\to+\infty}\dfrac{3 - \dfrac{4}{n} + \dfrac{2027}{n^2}}{-5 + \dfrac{1}{n^2}} = -\dfrac{3}{5}.\]
+			\item[b)] Ta có
+			\begin{align*}
+				\lim\limits_{x\to 2}\dfrac{-3x^2 + 5x + 2}{\sqrt{4x+1} - 3}
+				&= \lim\limits_{x\to 2}\dfrac{-(x-2)(3x+1)\left(\sqrt{4x+1}+3\right)}{(4x+1)-9}\\
+				&= \lim\limits_{x\to 2}\dfrac{-(x-2)(3x+1)\left(\sqrt{4x+1}+3\right)}{4(x-2)}\\
+				&= \lim\limits_{x\to 2}\dfrac{-(3x+1)\left(\sqrt{4x+1}+3\right)}{4} = \dfrac{-7\cdot 6}{4} = -\dfrac{21}{2}.
+			\end{align*}
+		\end{enumerate}
+	}
+\end{ex}
+
+\begin{ex}%[1D5V2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quế Sơn (Đà Nẵng)]
+	Tính các giới hạn sau:
+	\[A = \lim_{n \to +\infty}\dfrac{2n + 3}{5 - n}; \qquad B = \lim_{x \to 3}\dfrac{\sqrt{x + 1} - 2}{x^2 - 9}.\]
+	\loigiai{
+		\begin{itemize}
+			\item Tính $A$:
+			\[A = \lim_{n \to +\infty}\dfrac{2n + 3}{5 - n} = \lim_{n \to +\infty}\dfrac{2 + \dfrac{3}{n}}{\dfrac{5}{n} - 1} = \dfrac{2 + 0}{0 - 1} = -2.\]
+			\item Tính $B$:
+			\begin{align*}
+				B &= \lim_{x \to 3}\dfrac{\sqrt{x + 1} - 2}{x^2 - 9}
+				= \lim_{x \to 3}\dfrac{(\sqrt{x + 1} - 2)(\sqrt{x + 1} + 2)}{(x^2 - 9)(\sqrt{x + 1} + 2)} \\
+				&= \lim_{x \to 3}\dfrac{(x + 1) - 4}{(x - 3)(x + 3)(\sqrt{x + 1} + 2)} \\
+				&= \lim_{x \to 3}\dfrac{x - 3}{(x - 3)(x + 3)(\sqrt{x + 1} + 2)} \\
+				&= \lim_{x \to 3}\dfrac{1}{(x + 3)(\sqrt{x + 1} + 2)}
+				= \dfrac{1}{(3 + 3)(\sqrt{3 + 1} + 2)} = \dfrac{1}{24}.
+			\end{align*}
+		\end{itemize}
+	}
+\end{ex}
+
+\begin{ex}%[1D5H2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Quý Đôn (Quảng Ngãi)]
+Tính các giới hạn sau:
+\begin{enumerate}
+\item[a)] $\lim\limits_{x\to 2^-} \dfrac{x-6}{x-2}$.
+\item[b)] $\lim\limits_{x\to 3} \dfrac{\sqrt{x+6}-3}{x-3}$.
+\end{enumerate}
+\loigiai{
+\begin{enumerate}
+\item[a)] Ta có $\lim\limits_{x\to 2^-} (x-6) = -4 < 0$, $\lim\limits_{x\to 2^-} (x-2) = 0$ và khi $x \to 2^-$ thì $x < 2 \Rightarrow x - 2 < 0$.\\
+Do đó $\lim\limits_{x\to 2^-} \dfrac{x-6}{x-2} = +\infty$.
+\item[b)] Ta có
+\[
+\lim\limits_{x\to 3} \dfrac{\sqrt{x+6}-3}{x-3} = \lim\limits_{x\to 3} \dfrac{\left(\sqrt{x+6}-3\right)\left(\sqrt{x+6}+3\right)}{(x-3)\left(\sqrt{x+6}+3\right)} = \lim\limits_{x\to 3} \dfrac{x-3}{(x-3)\left(\sqrt{x+6}+3\right)} = \lim\limits_{x\to 3} \dfrac{1}{\sqrt{x+6}+3} = \dfrac{1}{6}.
+\]
+\end{enumerate}
+}
+\end{ex}
+
+\begin{ex}%[1D5H2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
+	Cho hàm số $f(x) = \begin{cases} 5x + 2 & \text{khi } x \ge 1 \\ x^2 - 3 & \text{khi } x < 1 \end{cases}$. Tính $\lim\limits_{x \to 1^-} f(x)$, $\lim\limits_{x \to 1^+} f(x)$, $\lim\limits_{x \to 1} f(x)$.
+	\loigiai{
+		Ta có:
+		\begin{itemize}
+			\item $\lim\limits_{x \to 1^-} f(x) = \lim\limits_{x \to 1^-} (x^2 - 3) = 1^2 - 3 = -2$.
+			\item $\lim\limits_{x \to 1^+} f(x) = \lim\limits_{x \to 1^+} (5x + 2) = 5 \cdot 1 + 2 = 7$.
+		\end{itemize}
+		Vì $\lim\limits_{x \to 1^-} f(x) \ne \lim\limits_{x \to 1^+} f(x)$ nên không tồn tại $\lim\limits_{x \to 1} f(x)$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Mạc Đĩnh Chi (TP.HCM)]
+Tại một công ty sản xuất đồ chơi an toàn cho trẻ em, công ty phải chi $30\,000$ USD để thiết lập dây chuyền sản xuất ban đầu. Sau đó, cứ sản xuất được một sản phẩm đồ chơi $X$, công ty bỏ ra chi phí là $8$ USD. Gọi $x$ ($x \in \mathbb{N}^*$) là số đồ chơi $X$ mà công ty đã sản xuất.
+\begin{enumerate}[label=\alph*)]
+\item Tính chi phí trung bình $\overline{C}(x)$ để sản xuất một sản phẩm đồ chơi $X$.
+\item Tính $\lim_{x \to +\infty} \overline{C}(x)$.
+\end{enumerate}
+\loigiai{
+\begin{enumerate}[label=\alph*)]
+\item Tổng chi phí để sản xuất $x$ sản phẩm đồ chơi $X$ là $C(x) = 30\,000 + 8x$ (USD).\\
+Chi phí trung bình để sản xuất một sản phẩm đồ chơi $X$ là
+$$\overline{C}(x) = \dfrac{C(x)}{x} = \dfrac{30\,000 + 8x}{x} = \dfrac{30\,000}{x} + 8 \quad \text{(USD)}.$$
+\item Ta có
+$$\lim_{x \to +\infty} \overline{C}(x) = \lim_{x \to +\infty} \left(\dfrac{30\,000}{x} + 8\right) = 0 + 8 = 8.$$
+\end{enumerate}
+}
+\end{ex}
+
+\begin{ex}%[1D5H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thị Minh Khai (Hà Tĩnh)]
+	Tính: $\lim\limits_{x \to -\infty} \dfrac{31x^3 - 12x^2 + 2025}{2x^3 + x + 1}$.
+	\loigiai{
+		Chia cả tử và mẫu cho $x^3$, ta có:
+		\[\lim\limits_{x \to -\infty} \dfrac{31x^3 - 12x^2 + 2025}{2x^3 + x + 1} = \lim\limits_{x \to -\infty} \dfrac{31 - \dfrac{12}{x} + \dfrac{2025}{x^3}}{2 + \dfrac{1}{x^2} + \dfrac{1}{x^3}} = \dfrac{31 - 0 + 0}{2 + 0 + 0} = \dfrac{31}{2}.\]
+	}
+\end{ex}

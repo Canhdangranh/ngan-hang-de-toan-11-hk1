@@ -1,0 +1,557 @@
+%=============================================================================
+% ĐỀ KIỂM TRA CUỐI KÌ 1 TOÁN 11 NĂM HỌC 2026 - 2027
+% TRƯỜNG THPT MARIE CURIE - TP. HỒ CHÍ MINH (MÃ ĐỀ 1164)
+%=============================================================================
+
+\begin{center}
+	\textbf{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn.} Thí sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án.
+\end{center}
+\Opensolutionfile{ans}[ans/ans-2026-2027-MarieCurie-P1]
+
+%--- Câu 1 ---
+\begin{ex}%[1D2N1-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Marie Curie (TP.HCM)]
+	Cho dãy số $(u_n)$ xác định bởi $u_1 = 2$ và $u_{n+1} = 3u_n - 1$ với mọi $n \ge 1$. Số hạng $u_4$ bằng
+	\choice
+	{$43$}
+	{$14$}
+	{$40$}
+	{\True $41$}
+	\loigiai{
+		Ta có:
+		\begin{align*}
+			u_2 &= 3u_1 - 1 = 3 \cdot 2 - 1 = 5,\\
+			u_3 &= 3u_2 - 1 = 3 \cdot 5 - 1 = 14,\\
+			u_4 &= 3u_3 - 1 = 3 \cdot 14 - 1 = 41.
+		\end{align*}
+		Vậy $u_4 = 41$.
+	}
+\end{ex}
+
+%--- Câu 2 ---
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Marie Curie (TP.HCM)]
+	Cho cấp số nhân $(u_n)$ có $u_1 = 3$ và công bội $q = -2$. Số hạng $u_5$ bằng
+	\choice
+	{\True $48$}
+	{$-96$}
+	{$96$}
+	{$-48$}
+	\loigiai{
+		Ta có $u_5 = u_1 q^4 = 3 \cdot (-2)^4 = 3 \cdot 16 = 48$.
+	}
+\end{ex}
+
+%--- Câu 3 ---
+\begin{ex}%[1D3N2-4][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Marie Curie (TP.HCM)]
+	Lượng nước tiêu thụ trong một tháng của các hộ kinh doanh ở một khu phố được thống kê trong bảng sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|c|}
+			\hline
+			Lượng nước ($\text{m}^3$) & $[0; 20)$ & $[20; 40)$ & $[40; 60)$ & $[60; 80)$ & $[80; 100)$ & $[100; 120)$ \\
+			\hline
+			Số hộ & $5$ & $8$ & $14$ & $12$ & $3$ & $1$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Giá trị đại diện của nhóm chứa mốt của mẫu số liệu trên là
+	\choice
+	{\True $50$}
+	{$70$}
+	{$30$}
+	{$55$}
+	\loigiai{
+		Nhóm $[40; 60)$ có tần số lớn nhất (bằng $14$) nên là nhóm chứa mốt.\\
+		Giá trị đại diện của nhóm $[40; 60)$ là $\dfrac{40 + 60}{2} = 50$.
+	}
+\end{ex}
+
+%--- Câu 4 ---
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Marie Curie (TP.HCM)]
+	Cho $a$ là số thực. Giá trị của $\lim\limits_{n \to +\infty} \dfrac{an - 1}{2n + 5}$ bằng
+	\choice
+	{\True $\dfrac{a}{2}$}
+	{$\dfrac{a}{2} - \dfrac{1}{5}$}
+	{$+\infty$}
+	{$\dfrac{a - 1}{2}$}
+	\loigiai{
+		Ta có $\lim\limits_{n \to +\infty} \dfrac{an - 1}{2n + 5} = \lim\limits_{n \to +\infty} \dfrac{a - \dfrac{1}{n}}{2 + \dfrac{5}{n}} = \dfrac{a}{2}$.
+	}
+\end{ex}
+
+%--- Câu 5 ---
+\begin{ex}%[1H4N1-2][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Marie Curie (TP.HCM)]
+	\immini{
+		Cho hình chóp $S.ABCD$ có đáy là hình bình hành. Gọi $M$ là trung điểm của cạnh $SA$. Giao tuyến của hai mặt phẳng $(MCD)$ và $(SAD)$ là đường thẳng
+		\choice
+		{$AD$}
+		{$SD$}
+		{\True $MD$}
+		{$MC$}
+	}{
+		\begin{tikzpicture}[scale=0.65, font=\footnotesize]
+			\coordinate (A) at (0,0);
+			\coordinate (B) at (-1.3,-1.3);
+			\coordinate (D) at (3,0);
+			\coordinate (C) at ($(B)+(D)-(A)$);
+			\coordinate (S) at (0,3);
+			\coordinate (M) at ($(S)!0.5!(A)$);
+			\draw[dashed] (S)--(A)--(B) (A)--(D) (M)--(D) (M)--(C);
+			\draw (S)--(B)--(C)--(D)--(S) (S)--(C) (M)--(B);
+			\foreach \p/\g in {S/90, A/160, B/-135, C/-45, D/0, M/160}{
+				\fill (\p) circle (1.3pt) node[shift={(\g:0.25)}]{$\p$};
+			}
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Ta có $D$ là một điểm chung của hai mặt phẳng $(MCD)$ và $(SAD)$.\\
+		Lại có $M \in SA \subset (SAD)$ và $M \in (MCD)$ nên $M$ là điểm chung thứ hai của $(MCD)$ và $(SAD)$.\\
+		Vậy giao tuyến của hai mặt phẳng $(MCD)$ và $(SAD)$ là đường thẳng $MD$.
+	}
+\end{ex}
+
+%--- Câu 6 ---
+\begin{ex}%[1D2N2-2][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Marie Curie (TP.HCM)]
+	Cho cấp số cộng $(u_n)$ có $u_1 = 4$ và công sai $d = -2$. Tổng $10$ số hạng đầu tiên của cấp số cộng đó bằng
+	\choice
+	{$-40$}
+	{\True $-50$}
+	{$50$}
+	{$-14$}
+	\loigiai{
+		Tổng $10$ số hạng đầu tiên của cấp số cộng là:
+		\[S_{10} = \dfrac{10 \left[2u_1 + 9d\right]}{2} = 5 \cdot \left[2 \cdot 4 + 9 \cdot (-2)\right] = 5 \cdot (-10) = -50.\]
+	}
+\end{ex}
+
+%--- Câu 7 ---
+\begin{ex}%[1D1N4-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Marie Curie (TP.HCM)]
+	Nghiệm của phương trình $2\sin x - \sqrt{3} = 0$ là
+	\choice
+	{$x = \dfrac{\pi}{3} + k\pi\ (k \in \mathbb{Z})$}
+	{$\hoac{&x = \dfrac{\pi}{6} + k2\pi \\ &x = \dfrac{5\pi}{6} + k2\pi}\ (k \in \mathbb{Z})$}
+	{$x = \pm \dfrac{\pi}{3} + k2\pi\ (k \in \mathbb{Z})$}
+	{\True $\hoac{&x = \dfrac{\pi}{3} + k2\pi \\ &x = \dfrac{2\pi}{3} + k2\pi}\ (k \in \mathbb{Z})$}
+	\loigiai{
+		Ta có:
+		\[2\sin x - \sqrt{3} = 0 \Leftrightarrow \sin x = \dfrac{\sqrt{3}}{2} \Leftrightarrow \sin x = \sin \dfrac{\pi}{3} \Leftrightarrow \hoac{&x = \dfrac{\pi}{3} + k2\pi \\ &x = \dfrac{2\pi}{3} + k2\pi}\ (k \in \mathbb{Z}).\]
+	}
+\end{ex}
+
+%--- Câu 8 ---
+\begin{ex}%[1D1N3-4][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Marie Curie (TP.HCM)]
+	Đường cong trong hình dưới đây là đồ thị của hàm số nào?
+	\begin{center}
+		\begin{tikzpicture}[scale=0.65, font=\footnotesize]
+			\draw[->, >=stealth] (-4.8,0) -- (4.8,0) node[below]{$x$};
+			\draw[->, >=stealth] (0,-2.3) -- (0,2.3) node[left]{$y$};
+			\node[below right] at (0,0) {$O$};
+			\foreach \x in {-4.2, -1.4, 1.4, 4.2}{
+				\draw[dashed] (\x,-2.2) -- (\x,2.2);
+			}
+			\node[below] at (-2.8,0) {$-\pi$};
+			\node[above left] at (-1.4,0) {$-\frac{\pi}{2}$};
+			\node[below left] at (1.4,0) {$\frac{\pi}{2}$};
+			\node[below] at (2.8,0) {$\pi$};
+			\begin{scope}
+				\clip (-4.6,-2.1) rectangle (4.6,2.1);
+				\draw[thick, smooth, domain=-1.2:1.2, samples=60] plot (\x, {0.55*tan(\x*90/1.4)});
+				\draw[thick, smooth, domain=1.6:4.0, samples=60] plot (\x, {0.55*tan((\x-2.8)*90/1.4)});
+				\draw[thick, smooth, domain=-4.0:-1.6, samples=60] plot (\x, {0.55*tan((\x+2.8)*90/1.4)});
+			\end{scope}
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$y = \cot x$}
+	{\True $y = \tan x$}
+	{$y = \sin x$}
+	{$y = \cos x$}
+	\loigiai{
+		Đồ thị đi qua gốc tọa độ $O$ và nhận các đường thẳng $x = \pm \dfrac{\pi}{2}$ làm đường tiệm cận đứng nên loại $y = \sin x$, $y = \cos x$ (xác định trên $\mathbb{R}$) và $y = \cot x$ (không xác định tại $x = 0$).\\
+		Hơn nữa, hàm số đồng biến trên mỗi khoảng $\left(-\dfrac{\pi}{2} + k\pi; \dfrac{\pi}{2} + k\pi\right)$ nên đây là đồ thị của hàm số $y = \tan x$.
+	}
+\end{ex}
+
+%--- Câu 9 ---
+\begin{ex}%[1D5N3-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Marie Curie (TP.HCM)]
+	\immini{
+		Cho hàm số $y = f(x)$ có đồ thị như hình bên. Hàm số gián đoạn tại điểm có hoành độ nào sau đây?
+		\choice
+		{$x = 3$}
+		{$x = 2$}
+		{$x = 0$}
+		{\True $x = 1$}
+	}{
+		\begin{tikzpicture}[scale=0.65, font=\footnotesize]
+			\draw[->, >=stealth] (-0.8,0) -- (4.2,0) node[below]{$x$};
+			\draw[->, >=stealth] (0,-0.4) -- (0,3.8) node[left]{$y$};
+			\node[below left] at (0,0) {$O$};
+			\foreach \x in {1,2,3}{\node[below] at (\x,0) {$\x$};}
+			\foreach \y in {1,2,3}{\node[left] at (0,\y) {$\y$};}
+			\draw[dashed] (0,3)--(1,3)--(1,0) (0,1)--(1,1) (3,0)--(3,1);
+			\draw[thick] (-0.5,1.5) -- (1,3);
+			\draw[thick, smooth, domain=1:3.6, samples=50] plot (\x, {(\x-2)^2});
+			\fill[white] (1,3) circle (2.2pt);
+			\draw[thick] (1,3) circle (2.2pt);
+			\fill (1,1) circle (2.2pt);
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Từ đồ thị ta thấy $\lim\limits_{x \to 1^-} f(x) = 3$, trong khi $f(1) = 1$ (và $\lim\limits_{x \to 1^+} f(x) = 1$).\\
+		Do $\lim\limits_{x \to 1^-} f(x) \ne \lim\limits_{x \to 1^+} f(x)$ nên hàm số gián đoạn tại điểm có hoành độ $x = 1$.
+	}
+\end{ex}
+
+%--- Câu 10 ---
+\begin{ex}%[1D1H2-2][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Marie Curie (TP.HCM)]
+	Trong mặt phẳng tọa độ $Oxy$, điểm $M\left(-\dfrac{3}{5}; \dfrac{4}{5}\right)$ thuộc đường tròn lượng giác và góc lượng giác $(Ox, OM)$ có số đo bằng $\alpha$. Giá trị của $\sin 2\alpha$ bằng
+	\choice
+	{$\dfrac{24}{25}$}
+	{$-\dfrac{7}{25}$}
+	{\True $-\dfrac{24}{25}$}
+	{$-\dfrac{12}{25}$}
+	\loigiai{
+		Vì $M\left(-\dfrac{3}{5}; \dfrac{4}{5}\right)$ thuộc đường tròn lượng giác và góc lượng giác $(Ox, OM)$ có số đo bằng $\alpha$ nên $\cos\alpha = -\dfrac{3}{5}$ và $\sin\alpha = \dfrac{4}{5}$.\\
+		Do đó $\sin 2\alpha = 2\sin\alpha \cos\alpha = 2 \cdot \dfrac{4}{5} \cdot \left(-\dfrac{3}{5}\right) = -\dfrac{24}{25}$.
+	}
+\end{ex}
+
+%--- Câu 11 ---
+\begin{ex}%[1H4N3-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Marie Curie (TP.HCM)]
+	Cho hai đường thẳng $a$ và $b$ chéo nhau. Có bao nhiêu mặt phẳng chứa $a$ và song song với $b$?
+	\choice
+	{Vô số}
+	{$0$}
+	{\True $1$}
+	{$2$}
+	\loigiai{
+		Theo tính chất cơ bản trong không gian, với hai đường thẳng $a$ và $b$ chéo nhau thì có duy nhất một mặt phẳng chứa $a$ và song song với $b$.
+	}
+\end{ex}
+
+%--- Câu 12 ---
+\begin{ex}%[1H4N4-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Marie Curie (TP.HCM)]
+	\immini{
+		Cho hình hộp $ABCD.A'B'C'D'$. Mệnh đề nào sau đây \textbf{sai}?
+		\choice
+		{$(ABCD)$ song song với $(A'B'C'D')$}
+		{\True $(BDD'B')$ song song với $(ACC'A')$}
+		{$(ABB'A')$ song song với $(DCC'D')$}
+		{$(ADD'A')$ song song với $(BCC'B')$}
+	}{
+		\begin{tikzpicture}[scale=0.65, font=\footnotesize]
+			\coordinate (A) at (0,0);
+			\coordinate (B) at (-1.2,-1.1);
+			\coordinate (D) at (2.8,0);
+			\coordinate (C) at ($(B)+(D)-(A)$);
+			\coordinate (A') at (0.6,2.1);
+			\coordinate (B') at ($(A')+(B)-(A)$);
+			\coordinate (C') at ($(A')+(C)-(A)$);
+			\coordinate (D') at ($(A')+(D)-(A)$);
+			\draw[dashed] (A)--(B) (A)--(D) (A)--(A');
+			\draw (B)--(C)--(D) (A')--(B')--(C')--(D')--cycle (B)--(B') (C)--(C') (D)--(D');
+			\foreach \p/\g in {A/160, B/-135, C/-45, D/0, A'/120, B'/160, C'/-30, D'/30}{
+				\fill (\p) circle (1.2pt) node[shift={(\g:0.25)}]{$\p$};
+			}
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Gọi $O$, $O'$ lần lượt là tâm của hai đáy $ABCD$ và $A'B'C'D'$.\\
+		Hai mặt phẳng $(BDD'B')$ và $(ACC'A')$ có hai điểm chung là $O$ và $O'$ nên chúng cắt nhau theo giao tuyến $OO'$, không song song.\\
+		Các mệnh đề còn lại đều đúng vì đó là các cặp mặt đối diện của hình hộp.
+	}
+\end{ex}
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN II. Câu trắc nghiệm đúng sai.} Thí sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.
+\end{center}
+\Opensolutionfile{ans}[ans/ans-2026-2027-MarieCurie-P2]
+
+%--- Câu 1 ---
+\begin{ex}%[1D1H3-4][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Marie Curie (TP.HCM)]
+	Cho hàm số $y = \sin x$ ($x \in \mathbb{R}$) có đồ thị trên đoạn $[-\pi; 2\pi]$ như hình dưới đây.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, font=\footnotesize]
+			\draw[->, >=stealth] (-3.2,0) -- (5.8,0) node[below]{$x$};
+			\draw[->, >=stealth] (0,-1.5) -- (0,1.5) node[right]{$y$};
+			\node[below right] at (0,0) {$O$};
+			\draw[dashed] (-1.2,0)--(-1.2,-1)--(3.6,-1)--(3.6,0);
+			\draw[dashed] (0,1)--(1.2,1)--(1.2,0);
+			\node[left] at (0,1) {$1$};
+			\node[below left] at (0,-1) {$-1$};
+			\node[above left] at (-2.4,0) {$-\pi$};
+			\node[above] at (-1.2,0) {$-\frac{\pi}{2}$};
+			\node[below] at (1.2,0) {$\frac{\pi}{2}$};
+			\node[above right] at (2.4,0) {$\pi$};
+			\node[above] at (3.6,0) {$\frac{3\pi}{2}$};
+			\node[above right] at (4.8,0) {$2\pi$};
+			\draw[thick, smooth, domain=-2.4:4.8, samples=100] plot (\x, {sin(\x*75)});
+		\end{tikzpicture}
+	\end{center}
+	\choiceTF
+	{\True Tập giá trị của hàm số $y = \sin x$ là $[-1; 1]$}
+	{Hàm số $y = \sin x$ đồng biến trên khoảng $\left(\dfrac{\pi}{2}; \dfrac{3\pi}{2}\right)$}
+	{\True Hàm số $y = \sin x$ là hàm số lẻ}
+	{Phương trình $\sin x = -\dfrac{2}{3}$ có đúng $3$ nghiệm thuộc đoạn $[-\pi; 2\pi]$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} Với mọi $x \in \mathbb{R}$ ta có $-1 \le \sin x \le 1$, nên tập giá trị của hàm số $y = \sin x$ là $[-1; 1]$.
+			\itemch \textbf{Sai.} Từ đồ thị, trên khoảng $\left(\dfrac{\pi}{2}; \dfrac{3\pi}{2}\right)$ đồ thị đi xuống từ trái sang phải nên hàm số $y = \sin x$ nghịch biến trên khoảng này.
+			\itemch \textbf{Đúng.} Hàm số có tập xác định $D = \mathbb{R}$ đối xứng; với mọi $x \in \mathbb{R}$ ta có $-x \in \mathbb{R}$ và $\sin(-x) = -\sin x$ nên hàm số $y = \sin x$ là hàm số lẻ.
+			\itemch \textbf{Sai.} Số nghiệm của phương trình $\sin x = -\dfrac{2}{3}$ trên đoạn $[-\pi; 2\pi]$ bằng số giao điểm của đồ thị hàm số $y = \sin x$ trên $[-\pi; 2\pi]$ và đường thẳng $y = -\dfrac{2}{3}$.\\
+			Vì $-1 < -\dfrac{2}{3} < 0$ nên đường thẳng $y = -\dfrac{2}{3}$ cắt đồ thị tại $2$ điểm thuộc khoảng $(-\pi; 0)$ và $2$ điểm thuộc khoảng $(\pi; 2\pi)$. Vậy phương trình có $4$ nghiệm thuộc đoạn $[-\pi; 2\pi]$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+%--- Câu 2 ---
+\begin{ex}%[1D5H2-2][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Marie Curie (TP.HCM)]
+	Cho hàm số $f(x) = \heva{&\dfrac{x^2 - 4}{x - 2} &&\text{khi } x > 2 \\ &mx + 2 &&\text{khi } x \le 2}$ ($m$ là tham số).
+	\choiceTF
+	{Tập xác định của hàm số $f(x)$ là $\mathbb{R} \setminus \{2\}$}
+	{\True Giới hạn bên trái của hàm số tại $x = 2$ là $\lim\limits_{x \to 2^-} f(x) = 2m + 2$}
+	{Giới hạn bên phải của hàm số tại $x = 2$ là $\lim\limits_{x \to 2^+} f(x) = 0$}
+	{\True Hàm số có giới hạn tại $x = 2$ khi và chỉ khi $m = 1$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Sai.} Với $x > 2$ thì $x - 2 \ne 0$ nên $f(x) = \dfrac{x^2 - 4}{x - 2}$ xác định; với $x \le 2$ thì $f(x) = mx + 2$ xác định. Vậy tập xác định của hàm số là $\mathbb{R}$.
+			\itemch \textbf{Đúng.} Ta có $\lim\limits_{x \to 2^-} f(x) = \lim\limits_{x \to 2^-} (mx + 2) = 2m + 2$.
+			\itemch \textbf{Sai.} Ta có $\lim\limits_{x \to 2^+} f(x) = \lim\limits_{x \to 2^+} \dfrac{x^2 - 4}{x - 2} = \lim\limits_{x \to 2^+} \dfrac{(x - 2)(x + 2)}{x - 2} = \lim\limits_{x \to 2^+} (x + 2) = 4$.
+			\itemch \textbf{Đúng.} Hàm số có giới hạn tại $x = 2$ khi và chỉ khi $\lim\limits_{x \to 2^-} f(x) = \lim\limits_{x \to 2^+} f(x) \Leftrightarrow 2m + 2 = 4 \Leftrightarrow m = 1$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+%--- Câu 3 ---
+\begin{ex}%[1H4H3-2][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Marie Curie (TP.HCM)]
+	\immini{
+		Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $E$, $F$ lần lượt là trung điểm của $AB$, $AD$; $G$, $K$ lần lượt là trọng tâm của các tam giác $SAB$, $SAD$.
+		\choiceTF
+		{\True Tỉ số độ dài thỏa mãn $\dfrac{SG}{SE} = \dfrac{SK}{SF} = \dfrac{2}{3}$}
+		{\True Đường thẳng $GK$ đi qua trọng tâm của tam giác $SEF$}
+		{\True Đường thẳng $GK$ song song với đường thẳng $BD$}
+		{Đường thẳng $GK$ cắt mặt phẳng $(SBD)$}
+	}{
+		\begin{tikzpicture}[scale=0.72, font=\footnotesize]
+			\coordinate (A) at (0,0);
+			\coordinate (B) at (-1.5,-1.4);
+			\coordinate (D) at (3.2,0);
+			\coordinate (C) at ($(B)+(D)-(A)$);
+			\coordinate (S) at (0.3,3.2);
+			\coordinate (O) at ($(A)!0.5!(C)$);
+			\coordinate (E) at ($(A)!0.5!(B)$);
+			\coordinate (F) at ($(A)!0.5!(D)$);
+			\coordinate (G) at ($(S)!0.6667!(E)$);
+			\coordinate (K) at ($(S)!0.6667!(F)$);
+			\draw[dashed] (S)--(A)--(B) (A)--(D) (A)--(C) (B)--(D) (E)--(F) (S)--(E) (S)--(F) (G)--(K);
+			\draw (S)--(B)--(C)--(D)--(S) (S)--(C);
+			\foreach \p/\g in {S/90, A/160, B/-135, C/-45, D/0, O/-90, E/160, F/45, G/160, K/30}{
+				\fill (\p) circle (1.2pt) node[shift={(\g:0.25)}]{$\p$};
+			}
+		\end{tikzpicture}
+	}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} Vì $G$ là trọng tâm tam giác $SAB$ và $SE$ là đường trung tuyến nên $\dfrac{SG}{SE} = \dfrac{2}{3}$. Tương tự, $K$ là trọng tâm tam giác $SAD$ và $SF$ là đường trung tuyến nên $\dfrac{SK}{SF} = \dfrac{2}{3}$.
+			\itemch \textbf{Đúng.} Gọi $I$ là trung điểm của $EF$, $J$ là giao điểm của $GK$ và $SI$ trong mặt phẳng $(SEF)$.\\
+			Trong tam giác $SEF$, có $\dfrac{SG}{SE} = \dfrac{SK}{SF} = \dfrac{2}{3}$ nên $GK \parallel EF$ (theo định lí Thalès đảo).\\
+			Suy ra $\dfrac{SJ}{SI} = \dfrac{SG}{SE} = \dfrac{2}{3}$, mà $SI$ là đường trung tuyến của tam giác $SEF$ nên $J$ là trọng tâm tam giác $SEF$. Vậy đường thẳng $GK$ đi qua trọng tâm của tam giác $SEF$.
+			\itemch \textbf{Đúng.} Vì $EF$ là đường trung bình của tam giác $ABD$ nên $EF \parallel BD$. Mà $GK \parallel EF$ nên $GK \parallel BD$.
+			\itemch \textbf{Sai.} Ta có $GK \parallel BD$, $BD \subset (SBD)$ và $GK \not\subset (SBD)$ nên $GK \parallel (SBD)$. Vậy $GK$ không cắt mặt phẳng $(SBD)$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+%--- Câu 4 ---
+\begin{ex}%[1D5H1-3][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Marie Curie (TP.HCM)]
+	Cho cấp số nhân $(u_n)$ có công bội $q$, biết $u_1 + u_3 = 10$ và $u_2 + u_4 = 5$.
+	\choiceTF
+	{\True Các số hạng của cấp số nhân thỏa mãn $u_2 + u_4 = q(u_1 + u_3)$}
+	{Công bội của cấp số nhân là $q = 2$}
+	{\True Số hạng đầu của cấp số nhân là $u_1 = 8$}
+	{\True Tổng của cấp số nhân lùi vô hạn $(u_n)$ là $S = u_1 + u_2 + u_3 + \cdots + u_n + \cdots = 16$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} Ta có $u_2 + u_4 = u_1 q + u_3 q = q(u_1 + u_3)$.
+			\itemch \textbf{Sai.} Từ $u_2 + u_4 = q(u_1 + u_3)$ suy ra $5 = 10q \Leftrightarrow q = \dfrac{1}{2}$.
+			\itemch \textbf{Đúng.} Ta có $u_1 + u_3 = 10 \Leftrightarrow u_1 + u_1 q^2 = 10 \Leftrightarrow u_1 \left(1 + \dfrac{1}{4}\right) = 10 \Leftrightarrow \dfrac{5}{4} u_1 = 10 \Leftrightarrow u_1 = 8$.
+			\itemch \textbf{Đúng.} Vì $|q| = \dfrac{1}{2} < 1$ nên $(u_n)$ là cấp số nhân lùi vô hạn và có tổng
+			\[S = \dfrac{u_1}{1 - q} = \dfrac{8}{1 - \dfrac{1}{2}} = 16.\]
+		\end{itemchoice}
+	}
+\end{ex}
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN III. Câu trắc nghiệm trả lời ngắn.} Thí sinh trả lời từ câu 1 đến câu 6.
+\end{center}
+\Opensolutionfile{ans}[ans/ans-2026-2027-MarieCurie-P3]
+
+%--- Câu 1 ---
+\begin{ex}%[1H4V3-2][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Marie Curie (TP.HCM)]
+	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang với $AD$ song song với $BC$ và $AD = 3BC$. Điểm $M$ thuộc cạnh $SD$ sao cho $CM$ song song với mặt phẳng $(SAB)$. Biết $SD = 36\text{ cm}$. Tính độ dài đoạn $SM$ (đơn vị: cm).
+	\shortans{12}
+	\loigiai{
+		Vì $ABCD$ là hình thang có $AD \parallel BC$ và $AD = 3BC$ nên $AB$ và $CD$ cắt nhau. Gọi $I = AB \cap CD$.\\
+		Trong tam giác $IAD$ có $BC \parallel AD$ nên theo định lí Thalès:
+		\[\dfrac{IC}{ID} = \dfrac{BC}{AD} = \dfrac{1}{3} \Rightarrow \dfrac{DC}{DI} = \dfrac{2}{3}.\]
+		Hai mặt phẳng $(SCD)$ và $(SAB)$ có hai điểm chung $S$ và $I$ nên $(SCD) \cap (SAB) = SI$.\\
+		Ta có $CM \subset (SCD)$ và $CM \parallel (SAB)$ nên $CM \parallel SI$.\\
+		Trong tam giác $DSI$ có $CM \parallel SI$ nên theo định lí Thalès:
+		\[\dfrac{DM}{DS} = \dfrac{DC}{DI} = \dfrac{2}{3} \Rightarrow DM = \dfrac{2}{3} \cdot 36 = 24\text{ (cm)}.\]
+		Do đó $SM = SD - DM = 36 - 24 = 12\text{ (cm)}$.
+	}
+\end{ex}
+
+%--- Câu 2 ---
+\begin{ex}%[1D2V2-3][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Marie Curie (TP.HCM)]
+	\immini{
+		Bảng hình chữ H gồm $13$ ô vuông như hình bên: hai cột dọc, mỗi cột $5$ ô, và hàng ngang ở giữa gồm $5$ ô (kể cả hai ô chung với hai cột). Người ta điền vào mỗi ô một số thực sao cho các số trên mỗi cột (đọc từ trên xuống) và các số trên hàng ngang ở giữa (đọc từ trái sang phải) đều lập thành cấp số cộng. Một số ô đã được điền sẵn như hình. Tìm $x$.
+	}{
+		\begin{tikzpicture}[scale=0.58, font=\footnotesize]
+			% Left column (5 cells)
+			\foreach \y in {0,1,2,3,4}{
+				\draw (0,\y) rectangle (1,\y+1);
+			}
+			% Right column (5 cells)
+			\foreach \y in {0,1,2,3,4}{
+				\draw (4,\y) rectangle (5,\y+1);
+			}
+			% Middle horizontal cells (x=1,2,3, y=2)
+			\foreach \x in {1,2,3}{
+				\draw (\x,2) rectangle (\x+1,3);
+			}
+			\node at (0.5,4.5) {$2$};
+			\node at (0.5,1.5) {$17$};
+			\node at (1.5,2.5) {$16$};
+			\node at (4.5,4.5) {$46$};
+			\node at (4.5,0.5) {$x$};
+		\end{tikzpicture}
+	}
+	\shortans{10}
+	\loigiai{
+		Cột trái là một cấp số cộng có số hạng thứ nhất là $2$ và số hạng thứ tư là $17$ nên công sai là
+		\[d_1 = \dfrac{17 - 2}{3} = 5.\]
+		Do đó các số trên cột trái từ trên xuống là $2$; $7$; $12$; $17$; $22$. Suy ra ô đầu tiên của hàng ngang ở giữa là $12$.\\
+		Hàng ngang ở giữa là một cấp số cộng có hai số hạng đầu là $12$ và $16$ nên công sai là $d_2 = 16 - 12 = 4$.\\
+		Do đó các số trên hàng ngang từ trái sang phải là $12$; $16$; $20$; $24$; $28$. Suy ra ô thứ ba của cột phải là $28$.\\
+		Cột phải là một cấp số cộng có số hạng thứ nhất là $46$ và số hạng thứ ba là $28$ nên công sai là
+		\[d_3 = \dfrac{28 - 46}{2} = -9.\]
+		Các số trên cột phải từ trên xuống là $46$; $37$; $28$; $19$; $10$.\\
+		Vậy $x = 10$.
+	}
+\end{ex}
+
+%--- Câu 3 ---
+\begin{ex}%[1D1V4-3][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Marie Curie (TP.HCM)]
+	\immini{
+		Một vật $M$ gắn vào đầu một lò xo, dao động điều hòa quanh vị trí cân bằng $O$ (hình bên). Li độ $x$ (cm) của vật tại thời điểm $t$ (giây) được cho bởi công thức
+		\[x(t) = 5\cos\left(\pi t - \dfrac{\pi}{3}\right).\]
+		Trong khoảng thời gian từ $t = 0$ đến $t = 3$ giây, vật đi qua vị trí cân bằng ($x = 0$) bao nhiêu lần?
+	}{
+		\begin{tikzpicture}[scale=0.65, font=\footnotesize]
+			% Wall
+			\draw[thick] (0,0.2) -- (0,1.6);
+			\foreach \y in {0.3,0.55,0.8,1.05,1.3,1.55}{
+				\draw (0,\y) -- (-0.2,\y-0.15);
+			}
+			% Floor line
+			\draw (0,0.4) -- (5.2,0.4);
+			% Spring loops
+			\draw[thick] (0,0.8) -- (0.3,0.8);
+			\foreach \i in {0,1,2,3,4,5,6}{
+				\draw[thick] ({0.3+\i*0.35},0.8) .. controls ({0.3+\i*0.35+0.1},1.2) and ({0.3+\i*0.35+0.28},1.2) .. ({0.3+\i*0.35+0.35},0.8);
+				\draw[thick] ({0.3+\i*0.35+0.35},0.8) .. controls ({0.3+\i*0.35+0.28},0.45) and ({0.3+\i*0.35+0.18},0.45) .. ({0.3+\i*0.35+0.25},0.8);
+			}
+			\draw[thick] (2.75,0.8) -- (3.6,0.8);
+			% Mass M
+			\draw[thick, fill=white] (3.9,0.8) circle (0.32) node{$M$};
+			% Axis Ox
+			\draw[->, >=stealth] (0,-0.3) -- (5.4,-0.3) node[below]{$x$};
+			\draw[dashed] (3.1,0.4) -- (3.1,-0.3);
+			\draw[dashed] (3.9,0.48) -- (3.9,-0.3);
+			\draw (1.6,-0.22) -- (1.6,-0.38) node[below]{$-5$};
+			\draw (3.1,-0.22) -- (3.1,-0.38) node[below]{$O$};
+			\draw (4.6,-0.22) -- (4.6,-0.38) node[below]{$5$};
+		\end{tikzpicture}
+	}
+	\shortans{3}
+	\loigiai{
+		Vật đi qua vị trí cân bằng khi $x(t) = 0$:
+		\[5\cos\left(\pi t - \dfrac{\pi}{3}\right) = 0 \Leftrightarrow \pi t - \dfrac{\pi}{3} = \dfrac{\pi}{2} + k\pi \Leftrightarrow \pi t = \dfrac{5\pi}{6} + k\pi \Leftrightarrow t = \dfrac{5}{6} + k\ (k \in \mathbb{Z}).\]
+		Vì $0 \le t \le 3$ nên:
+		\[0 \le \dfrac{5}{6} + k \le 3 \Leftrightarrow -\dfrac{5}{6} \le k \le \dfrac{13}{6}.\]
+		Do $k \in \mathbb{Z}$ nên $k \in \{0; 1; 2\}$.\\
+		Vậy trong khoảng thời gian từ $t = 0$ đến $t = 3$ giây, vật đi qua vị trí cân bằng $3$ lần.
+	}
+\end{ex}
+
+%--- Câu 4 ---
+\begin{ex}%[1D5H3-2][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Marie Curie (TP.HCM)]
+	Cho hàm số $f(x) = \heva{&\dfrac{x^2 + mx - m - 1}{x - 1} &&\text{khi } x \ne 1 \\ &4 &&\text{khi } x = 1}$ với $m$ là tham số thực. Tìm giá trị của $m$ để hàm số $f(x)$ liên tục tại điểm $x = 1$.
+	\shortans{2}
+	\loigiai{
+		Ta có $x^2 + mx - m - 1 = (x^2 - 1) + m(x - 1) = (x - 1)(x + m + 1)$.\\
+		Do đó:
+		\[\lim\limits_{x \to 1} f(x) = \lim\limits_{x \to 1} \dfrac{(x - 1)(x + m + 1)}{x - 1} = \lim\limits_{x \to 1} (x + m + 1) = m + 2.\]
+		Hàm số $f(x)$ liên tục tại $x = 1$ khi và chỉ khi
+		\[\lim\limits_{x \to 1} f(x) = f(1) \Leftrightarrow m + 2 = 4 \Leftrightarrow m = 2.\]
+	}
+\end{ex}
+
+%--- Câu 5 ---
+\begin{ex}%[1H4V4-2][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Marie Curie (TP.HCM)]
+	\immini{
+		Khi thăm dò khoáng sản, người ta xem ba mặt phân cách giữa các lớp đất đá là ba mặt phẳng đôi một song song $(P)$, $(Q)$, $(R)$ (từ trên xuống). Giếng khoan thứ nhất là đoạn thẳng $AC$ cắt $(P)$, $(Q)$, $(R)$ lần lượt tại $A$, $B$, $C$ với $AB = 120\text{ m}$ và $BC = 80\text{ m}$. Giếng khoan thứ hai là đoạn thẳng $A'C'$ (hai đường thẳng $AC$ và $A'C'$ chéo nhau) cắt $(P)$, $(Q)$, $(R)$ lần lượt tại $A'$, $B'$, $C'$ và có $A'C' = 0{,}25\text{ km}$ (hình bên). Tính độ dài đoạn $A'B'$ (đơn vị: km).
+	}{
+		\begin{tikzpicture}[scale=0.65, font=\footnotesize]
+			% Three parallel planes
+			\foreach \y/\lbl in {2.6/(P), 1.0/(Q), -0.6/(R)}{
+				\draw (0,\y) -- (3.8,\y) -- (4.8,\y+0.6) -- (1.0,\y+0.6) -- cycle;
+				\node[right] at (4.9,\y+0.3) {$\lbl$};
+			}
+			% Two drill lines
+			\coordinate (A) at (1.8,2.85);
+			\coordinate (B) at (1.5,1.25);
+			\coordinate (C) at (1.2,-0.35);
+			\coordinate (A') at (3.0,2.95);
+			\coordinate (B') at (3.3,1.35);
+			\coordinate (C') at (3.6,-0.25);
+			\draw[thick] (A)--(C) (A')--(C');
+			\foreach \p/\g in {A/160, B/160, C/160, A'/20, B'/20, C'/20}{
+				\fill (\p) circle (1.4pt) node[shift={(\g:0.28)}]{$\p$};
+			}
+		\end{tikzpicture}
+	}
+	\shortans{0,15}
+	\loigiai{
+		Đổi đơn vị: $AB = 120\text{ m} = 0{,}12\text{ km}$, $BC = 80\text{ m} = 0{,}08\text{ km}$.\\
+		Suy ra $AC = AB + BC = 0{,}12 + 0{,}08 = 0{,}2\text{ (km)}$.\\
+		Vì ba mặt phẳng $(P)$, $(Q)$, $(R)$ đôi một song song nên theo định lí Thalès trong không gian, ta có:
+		\[\dfrac{A'B'}{AB} = \dfrac{A'C'}{AC} \Rightarrow A'B' = \dfrac{AB \cdot A'C'}{AC} = \dfrac{0{,}12 \cdot 0{,}25}{0{,}2} = 0{,}15\text{ (km)}.\]
+	}
+\end{ex}
+
+%--- Câu 6 ---
+\begin{ex}%[1D3H2-3][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Marie Curie (TP.HCM)]
+	Thời gian chờ phục vụ (phút) của $50$ khách hàng ở một quán trà sữa được thống kê trong bảng sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[0; 10)$ & $[10; 20)$ & $[20; 30)$ & $[30; 40)$ & $[40; 50)$ \\
+			\hline
+			Số khách & $4$ & $15$ & $15$ & $10$ & $6$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Chủ quán muốn niêm yết mốc thời gian chờ $t$ phút sao cho $75\%$ số khách hàng chờ không quá mốc đó. Hãy tính tứ phân vị thứ ba của mẫu số liệu ghép nhóm trên (đơn vị: phút).
+	\shortans{33,5}
+	\loigiai{
+		Cỡ mẫu $n = 4 + 15 + 15 + 10 + 6 = 50$.\\
+		Gọi $x_1; x_2; \dots; x_{50}$ là thời gian chờ của $50$ khách hàng được sắp xếp theo thứ tự không giảm.\\
+		Ta có: $x_1, \dots, x_4 \in [0; 10)$; $x_5, \dots, x_{19} \in [10; 20)$; $x_{20}, \dots, x_{34} \in [20; 30)$; $x_{35}, \dots, x_{44} \in [30; 40)$; $x_{45}, \dots, x_{50} \in [40; 50)$.\\
+		Tứ phân vị thứ ba của mẫu số liệu gốc là $x_{38}$, thuộc nhóm $[30; 40)$.\\
+		Áp dụng công thức tính tứ phân vị thứ ba cho mẫu số liệu ghép nhóm:
+		\[Q_3 = 30 + \dfrac{\dfrac{3 \cdot 50}{4} - (4 + 15 + 15)}{10} \cdot (40 - 30) = 30 + \dfrac{37{,}5 - 34}{10} \cdot 10 = 33{,}5\text{ (phút)}.\]
+	}
+\end{ex}
+\Closesolutionfile{ans}

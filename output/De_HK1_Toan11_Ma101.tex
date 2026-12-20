@@ -1,0 +1,474 @@
+% ĐỀ THI TỰ ĐỘNG BỐC THEO MA TRẬN: Ma trận kiểm tra cuối HK1 Toán 11 - KNTT (Chuẩn 2025)
+% Seed: 101
+
+\begin{center}
+	\textbf{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn.}
+	\textit{Học sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi học sinh chỉ chọn một phương án.}
+\end{center}
+\Opensolutionfile{ans}[ans/auto-P1]
+
+\begin{ex}%[1D1H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
+	Cho các góc lượng giác $a, b$ thỏa mãn $0 < a < \dfrac{\pi}{2}$; $0 < b < \dfrac{\pi}{2}$ và $\sin a = \dfrac{2}{5}$; $\cos b = \dfrac{3}{5}$. Tính $\cos(a + b)$?
+	\choice
+	{$-\dfrac{8}{25}$}
+	{$\dfrac{12}{25}$}
+	{\True $\dfrac{3\sqrt{21} - 8}{25}$}
+	{$\dfrac{5\sqrt{21} - 13}{25}$}
+	\loigiai{
+		Vì $0 < a < \dfrac{\pi}{2}$ nên $\cos a > 0$, suy ra
+		$$\cos a = \sqrt{1 - \sin^2 a} = \sqrt{1 - \dfrac{4}{25}} = \dfrac{\sqrt{21}}{5}.$$
+		Vì $0 < b < \dfrac{\pi}{2}$ nên $\sin b > 0$, suy ra
+		$$\sin b = \sqrt{1 - \cos^2 b} = \sqrt{1 - \dfrac{9}{25}} = \dfrac{4}{5}.$$
+		Áp dụng công thức cộng, ta được
+		$$\cos(a + b) = \cos a \cos b - \sin a \sin b = \dfrac{\sqrt{21}}{5} \cdot \dfrac{3}{5} - \dfrac{2}{5} \cdot \dfrac{4}{5} = \dfrac{3\sqrt{21} - 8}{25}.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D1N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]
+	Công thức nào sau đây \textbf{sai}?
+	\choice
+	{$\sin(a-b) = \sin a\cos b - \cos a\sin b$}
+	{$\sin(a+b) = \sin a\cos b + \cos a\sin b$}
+	{$\cos(a-b) = \sin a\sin b + \cos a\cos b$}
+	{\True $\cos(a+b) = \sin a\sin b - \cos a\cos b$}
+	\loigiai{
+		Theo công thức cộng lượng giác, ta có $\cos(a+b) = \cos a\cos b - \sin a\sin b$.\\
+		Do đó công thức $\cos(a+b) = \sin a\sin b - \cos a\cos b$ là sai.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Số 1 Lê Lợi (Quảng Trị)]
+	Cho các dãy số sau. Dãy số nào là dãy số \textbf{giảm}?
+	\choice
+	{\True $-\dfrac{2}{3}; -\dfrac{3}{4}; -\dfrac{4}{5}; -\dfrac{5}{6}; -\dfrac{6}{7}; \ldots$}
+	{$-1; -2; -3; -4; 5; \ldots$}
+	{$1; 3; 5; 7; 9; \ldots$}
+	{$1; -\dfrac{1}{3}; \dfrac{1}{9}; -\dfrac{1}{27}; \dfrac{1}{81}; \ldots$}
+	\loigiai{
+		Xét dãy số ở đáp án A có số hạng tổng quát $u_n = -\dfrac{n + 1}{n + 2} = -1 + \dfrac{1}{n + 2}$.\\
+		Với mọi $n \in \mathbb{N}^*$, ta có $u_{n+1} - u_n = \dfrac{1}{n + 3} - \dfrac{1}{n + 2} < 0 \Rightarrow u_{n+1} < u_n$.\\
+		Vậy dãy số $-\dfrac{2}{3}; -\dfrac{3}{4}; -\dfrac{4}{5}; -\dfrac{5}{6}; -\dfrac{6}{7}; \ldots$ là dãy số giảm.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Cho cấp số nhân $-4; 12; -36; \ldots$. Công bội của cấp số nhân đã cho bằng
+\choice
+{$3$}
+{\True $-3$}
+{$\dfrac{1}{3}$}
+{$-\dfrac{1}{3}$}
+\loigiai{
+Công bội của cấp số nhân đã cho là
+\[
+q = \dfrac{u_2}{u_1} = \dfrac{12}{-4} = -3.
+\]
+}
+\end{ex}
+
+\begin{ex}%[1D3N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trường Chinh (TP.HCM)]
+	Bảng sau đây là thống kê về việc trồng lúa của một xã A:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|}
+			\hline
+			\textbf{Năng suất (tấn/ha)} & $[3;4)$ & $[4;5)$ & $[5;6]$ \\
+			\hline
+			\textbf{Số hộ gia đình} & $30$ & $40$ & $20$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tìm số trung bình (làm tròn hai chữ số sau dấu phẩy).
+	\choice
+	{$4{,}4$}
+	{$4{,}50$}
+	{$4{,}38$}
+	{\True $4{,}39$}
+	\loigiai{
+		Giá trị đại diện của các nhóm $[3;4)$, $[4;5)$, $[5;6]$ lần lượt là $3{,}5$; $4{,}5$; $5{,}5$.\\
+		Cỡ mẫu là $n = 30 + 40 + 20 = 90$.\\
+		Số trung bình của mẫu số liệu ghép nhóm là
+		$$\overline{x} = \dfrac{30 \cdot 3{,}5 + 40 \cdot 4{,}5 + 20 \cdot 5{,}5}{90} = \dfrac{395}{90} = \dfrac{79}{18} \approx 4{,}39.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D3N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
+Khảo sát về số tiền trả cho việc tiêu thụ điện của một số hộ gia đình được cho ở bảng sau:
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+Số tiền (nghìn đồng) & $[350; 400)$ & $[400; 450)$ & $[450; 500)$ & $[500; 550)$ & $[550; 600)$ \\
+\hline
+Số hộ gia đình & $6$ & $14$ & $21$ & $17$ & $2$ \\
+\hline
+\end{tabular}
+\end{center}
+Mẫu số liệu trên cho biết có bao nhiêu hộ gia đình được khảo sát?
+\choice
+{$350$}
+{\True $60$}
+{$250$}
+{$50$}
+\loigiai{
+Số hộ gia đình được khảo sát là cỡ mẫu:
+\[n = 6 + 14 + 21 + 17 + 2 = 60.\]
+}
+\end{ex}
+
+\begin{ex}%[1H4H3-2][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Việt Đức (Hà Nội)]
+	Cho lăng trụ $ABC.A'B'C'$. Gọi $M, K$ lần lượt là trung điểm của các cạnh $AC$ và $B'C'$. Mệnh đề nào sau đây là mệnh đề đúng?
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, >=stealth, font=\footnotesize]
+			\coordinate (A') at (0,0);
+			\coordinate (B') at (1.5,-1);
+			\coordinate (C') at (4.5,0);
+			\coordinate (A) at (0.6,2.8);
+			\coordinate (B) at ($(A)+(B')-(A')$);
+			\coordinate (C) at ($(A)+(C')-(A')$);
+			\coordinate (M) at ($(A)!0.5!(C)$);
+			\coordinate (K) at ($(B')!0.5!(C')$);
+			\draw[thick] (A) -- (B) -- (C) -- cycle;
+			\draw[thick] (A) -- (A') -- (B') -- (C') -- (C);
+			\draw[thick] (B) -- (B');
+			\draw[dashed, thick] (A') -- (C');
+			\draw[dashed, thick] (M) -- (K);
+			\node[above left] at (A) {$A$};
+			\node[left] at (B) {$B$};
+			\node[above right] at (C) {$C$};
+			\node[left] at (A') {$A'$};
+			\node[below] at (B') {$B'$};
+			\node[right] at (C') {$C'$};
+			\node[above] at (M) {$M$};
+			\node[below right] at (K) {$K$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{Đường thẳng $MK$ song song với mặt phẳng $(ACC')$}
+	{\True Đường thẳng $MK$ song song với mặt phẳng $(ABB')$}
+	{Đường thẳng $MK$ song song với mặt phẳng $(B'BC)$}
+	{Đường thẳng $MK$ song song với mặt phẳng $(ABC)$}
+	\loigiai{
+		Gọi $N$ là trung điểm của cạnh $AB$.\\
+		Khi đó $MN$ là đường trung bình của tam giác $ABC$ nên $MN \parallel BC$ và $MN = \dfrac{1}{2}BC$.\\
+		Mặt khác $B'K \parallel BC$ và $B'K = \dfrac{1}{2}B'C' = \dfrac{1}{2}BC$.\\
+		Suy ra $MN \parallel B'K$ và $MN = B'K$, do đó tứ giác $NMKB'$ là hình bình hành, suy ra $MK \parallel NB'$.\\
+		Vì $NB' \subset (ABB')$ và $M \notin (ABB')$ nên $MK \parallel (ABB')$.
+	}
+\end{ex}
+
+\begin{ex}%[1H4N4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Mạc Đĩnh Chi (TP.HCM)]
+Trong các khẳng định sau đây, khẳng định nào đúng?
+\choice
+{\True Nếu $(\alpha) \parallel (\beta)$ và $a \subset (\alpha)$ thì $a \parallel (\beta)$}
+{Nếu $(\alpha) \parallel (\beta)$ và $a \subset (\alpha)$, $b \subset (\beta)$ thì $a \parallel b$}
+{Nếu $a \parallel (\alpha)$ và $b \parallel (\beta)$ thì $a \parallel b$}
+{Nếu $a \parallel b$ và $a \subset (\alpha)$, $b \subset (\beta)$ thì $(\alpha) \parallel (\beta)$}
+\loigiai{
+Vì $(\alpha) \parallel (\beta)$ nên $(\alpha) \cap (\beta) = \varnothing$. Do $a \subset (\alpha)$ nên $a \cap (\beta) = \varnothing$, suy ra $a \parallel (\beta)$.
+Các khẳng định còn lại đều sai (ví dụ: ở phương án B, $a$ và $b$ có thể chéo nhau; ở phương án D, $(\alpha)$ và $(\beta)$ có thể cắt nhau theo giao tuyến song song với $a$ và $b$).
+}
+\end{ex}
+
+\begin{ex}%[1H4H5-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Mạc Đĩnh Chi (TP.HCM)]
+\immini{
+Cho lăng trụ tam giác $ABC.A'B'C'$, gọi $M$ là trung điểm của $AC$. Khi đó ảnh của điểm $M$ qua phép chiếu song song lên mặt phẳng $(AA'B'B)$ theo phương $CB$ là
+\choice
+{Điểm $A$}
+{Điểm $B$}
+{\True Trung điểm của $AB$}
+{Trung điểm của $BC$}
+}{
+\begin{tikzpicture}[scale=0.85, font=\footnotesize]
+\coordinate (A) at (0,0);
+\coordinate (B) at (1.3,-1);
+\coordinate (C) at (4,0);
+\coordinate (A') at (0,2.6);
+\coordinate (B') at (1.3,1.6);
+\coordinate (C') at (4,2.6);
+\coordinate (M) at ($(A)!0.5!(C)$);
+\draw (A)--(B)--(C)--(C')--(A')--(A) (A')--(B')--(C') (B)--(B');
+\draw (A)--(C);
+\fill (M) circle (1.5pt);
+\node[left] at (A) {$A$};
+\node[below] at (B) {$B$};
+\node[below] at (C) {$C$};
+\node[left] at (A') {$A'$};
+\node[above left] at (B') {$B'$};
+\node[right] at (C') {$C'$};
+\node[above] at (M) {$M$};
+\end{tikzpicture}
+}
+\loigiai{
+Trong mặt phẳng $(ABC)$, qua trung điểm $M$ của $AC$ kẻ đường thẳng song song với $CB$ cắt $AB$ tại $N$.\\
+Khi đó $N$ là trung điểm của $AB$.\\
+Vì $MN \parallel CB$ và $N \in AB \subset (AA'B'B)$ nên ảnh của $M$ qua phép chiếu song song lên mặt phẳng $(AA'B'B)$ theo phương $CB$ là trung điểm $N$ của $AB$.
+}
+\end{ex}
+
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	Biết $\lim\limits_{x\to 1}\dfrac{4x^2-5x+1}{x^2-1} = \dfrac{a}{b}$, trong đó $a, b \in \mathbb{N}^*$ và phân số $\dfrac{a}{b}$ là tối giản. Tính $S = a^3 + b^3$.
+	\choice
+	{$29$}
+	{\True $35$}
+	{$13$}
+	{$25$}
+	\loigiai{
+		Ta có $\lim\limits_{x\to 1}\dfrac{4x^2-5x+1}{x^2-1} = \lim\limits_{x\to 1}\dfrac{(x-1)(4x-1)}{(x-1)(x+1)} = \lim\limits_{x\to 1}\dfrac{4x-1}{x+1} = \dfrac{3}{2}$.\\
+		Suy ra $a = 3$, $b = 2$. Do đó $S = a^3 + b^3 = 3^3 + 2^3 = 27 + 8 = 35$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Krông Bông (Đắk Lắk)]
+Biết $\lim\limits_{x\to 2025} f(x) = a$, $\lim\limits_{x\to 2025} g(x) = b$. Tính $\lim\limits_{x\to 2025} [f(x) + g(x)]$.
+\choice
+{$2025$}
+{$2025(a+b)$}
+{$a\cdot b$}
+{\True $a+b$}
+\loigiai{
+Theo quy tắc tính giới hạn của tổng hai hàm số, ta có:
+\[
+\lim\limits_{x\to 2025} [f(x) + g(x)] = \lim\limits_{x\to 2025} f(x) + \lim\limits_{x\to 2025} g(x) = a + b.
+\]
+}
+\end{ex}
+
+\begin{ex}%[1D5N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Ngô Gia Tự 1 (Đắk Lắk)]
+Giới hạn $I = \lim\limits_{x \to 1} (x^3 + x + 1)$ bằng
+\choice
+{$I = +\infty$}
+{\True $I = 3$}
+{$I = -\infty$}
+{$I = 5$}
+\loigiai{
+Ta có $I = \lim\limits_{x \to 1} (x^3 + x + 1) = 1^3 + 1 + 1 = 3$.
+}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN II. Câu trắc nghiệm đúng sai.}
+	\textit{Học sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, học sinh chọn đúng hoặc sai.}
+\end{center}
+\Opensolutionfile{ans}[ans/auto-P2]
+
+\begin{ex}%[1D1H3-4][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Marie Curie (TP.HCM)]
+	Cho hàm số $y = \sin x$ ($x \in \mathbb{R}$) có đồ thị trên đoạn $[-\pi; 2\pi]$ như hình dưới đây.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, font=\footnotesize]
+			\draw[->, >=stealth] (-3.2,0) -- (5.8,0) node[below]{$x$};
+			\draw[->, >=stealth] (0,-1.5) -- (0,1.5) node[right]{$y$};
+			\node[below right] at (0,0) {$O$};
+			\draw[dashed] (-1.2,0)--(-1.2,-1)--(3.6,-1)--(3.6,0);
+			\draw[dashed] (0,1)--(1.2,1)--(1.2,0);
+			\node[left] at (0,1) {$1$};
+			\node[below left] at (0,-1) {$-1$};
+			\node[above left] at (-2.4,0) {$-\pi$};
+			\node[above] at (-1.2,0) {$-\frac{\pi}{2}$};
+			\node[below] at (1.2,0) {$\frac{\pi}{2}$};
+			\node[above right] at (2.4,0) {$\pi$};
+			\node[above] at (3.6,0) {$\frac{3\pi}{2}$};
+			\node[above right] at (4.8,0) {$2\pi$};
+			\draw[thick, smooth, domain=-2.4:4.8, samples=100] plot (\x, {sin(\x*75)});
+		\end{tikzpicture}
+	\end{center}
+	\choiceTF
+	{\True Tập giá trị của hàm số $y = \sin x$ là $[-1; 1]$}
+	{Hàm số $y = \sin x$ đồng biến trên khoảng $\left(\dfrac{\pi}{2}; \dfrac{3\pi}{2}\right)$}
+	{\True Hàm số $y = \sin x$ là hàm số lẻ}
+	{Phương trình $\sin x = -\dfrac{2}{3}$ có đúng $3$ nghiệm thuộc đoạn $[-\pi; 2\pi]$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} Với mọi $x \in \mathbb{R}$ ta có $-1 \le \sin x \le 1$, nên tập giá trị của hàm số $y = \sin x$ là $[-1; 1]$.
+			\itemch \textbf{Sai.} Từ đồ thị, trên khoảng $\left(\dfrac{\pi}{2}; \dfrac{3\pi}{2}\right)$ đồ thị đi xuống từ trái sang phải nên hàm số $y = \sin x$ nghịch biến trên khoảng này.
+			\itemch \textbf{Đúng.} Hàm số có tập xác định $D = \mathbb{R}$ đối xứng; với mọi $x \in \mathbb{R}$ ta có $-x \in \mathbb{R}$ và $\sin(-x) = -\sin x$ nên hàm số $y = \sin x$ là hàm số lẻ.
+			\itemch \textbf{Sai.} Số nghiệm của phương trình $\sin x = -\dfrac{2}{3}$ trên đoạn $[-\pi; 2\pi]$ bằng số giao điểm của đồ thị hàm số $y = \sin x$ trên $[-\pi; 2\pi]$ và đường thẳng $y = -\dfrac{2}{3}$.\\
+			Vì $-1 < -\dfrac{2}{3} < 0$ nên đường thẳng $y = -\dfrac{2}{3}$ cắt đồ thị tại $2$ điểm thuộc khoảng $(-\pi; 0)$ và $2$ điểm thuộc khoảng $(\pi; 2\pi)$. Vậy phương trình có $4$ nghiệm thuộc đoạn $[-\pi; 2\pi]$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[1D2H2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Dương Văn Dương (TP.HCM)]
+	Cho cấp số cộng $(u_n)$ có $u_1 = 5$, $u_6 = 15$. Khi đó:
+	\choiceTF
+	{\True $d = 2$}
+	{\True Tổng $n$ số hạng đầu tiên của cấp số cộng là $S_n = n^2 + 4n$}
+	{Có $49$ số hạng của $(u_n)$ bé hơn $100$}
+	{\True Số $209$ là số hạng của cấp số cộng}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Đúng}. Ta có $u_6 = u_1 + 5d \Leftrightarrow 15 = 5 + 5d \Leftrightarrow d = 2$.
+			\itemch \textbf{Đúng}. Tổng $n$ số hạng đầu tiên của cấp số cộng là
+			$$S_n = \dfrac{n\left[2u_1 + (n-1)d\right]}{2} = \dfrac{n\left[10 + 2(n-1)\right]}{2} = \dfrac{n(2n+8)}{2} = n^2 + 4n.$$
+			\itemch \textbf{Sai}. Số hạng tổng quát là $u_n = u_1 + (n-1)d = 5 + 2(n-1) = 2n + 3$.\\
+			Xét $u_n < 100 \Leftrightarrow 2n + 3 < 100 \Leftrightarrow 2n < 97 \Leftrightarrow n < 48{,}5$.\\
+			Vì $n \in \mathbb{N}^*$ nên $n \in \{1; 2; \dots; 48\}$, tức là chỉ có $48$ số hạng của $(u_n)$ bé hơn $100$.
+			\itemch \textbf{Đúng}. Xét $u_n = 209 \Leftrightarrow 2n + 3 = 209 \Leftrightarrow 2n = 206 \Leftrightarrow n = 103 \in \mathbb{N}^*$.\\
+			Vậy $209$ là số hạng thứ $103$ của cấp số cộng.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[1H4H1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Quý Đôn (Quảng Ngãi)]
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $I$. Gọi $N$ là trung điểm $SC$.
+\begin{center}
+\begin{tikzpicture}[scale=0.85, line join=round, line cap=round]
+\coordinate (A) at (0,0);
+\coordinate (B) at (-1.5,-1.2);
+\coordinate (C) at (2.2,-1.2);
+\coordinate (D) at (3.7,0);
+\coordinate (S) at (0.8,3);
+\coordinate (I) at (1.1,-0.6);
+\coordinate (N) at (1.5,0.9);
+\draw (S)--(B)--(C)--(D)--(S) (S)--(C);
+\draw[dashed] (S)--(A)--(B) (A)--(D) (A)--(C) (B)--(D);
+\foreach \p/\g in {S/90, A/180, B/180, C/-90, D/0, I/-90, N/20}
+  \fill (\p) circle (1.2pt) node[shift={(\g:3mm)}]{$\p$};
+\end{tikzpicture}
+\end{center}
+\choiceTF
+{\True $N \in (SAC)$}
+{\True $BI \cap (SCD) = D$}
+{$(SAC) \cap (SBD) = SA$}
+{$IN \parallel (SAC)$}
+\loigiai{
+\begin{itemchoice}
+\itemch \textbf{Đúng.} Vì $N$ là trung điểm của $SC$ và $SC \subset (SAC)$ nên $N \in (SAC)$.
+\itemch \textbf{Đúng.} Vì $I$ là tâm hình bình hành $ABCD$ nên $B, I, D$ thẳng hàng, do đó đường thẳng $BI$ chính là đường thẳng $BD$. Ta có $D \in BI$ và $D \in (SCD)$ (với $BI \not\subset (SCD)$) nên $BI \cap (SCD) = D$.
+\itemch \textbf{Sai.} Xét hai mặt phẳng $(SAC)$ và $(SBD)$ có $S$ và $I$ là hai điểm chung phân biệt nên $(SAC) \cap (SBD) = SI$.
+\itemch \textbf{Sai.} Ta có $I \in AC \subset (SAC)$ và $N \in SC \subset (SAC)$ nên $IN \subset (SAC)$, không song song với $(SAC)$.
+\end{itemchoice}
+}
+\end{ex}
+
+\begin{ex}%[1D5H3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Marie Curie (TP.HCM)]
+Cho hàm số $f(x) = \begin{cases} \dfrac{x^2 - 5x + 6}{(x-3)(x-4)} & \text{nếu } x \ne 3 \\ -1 & \text{nếu } x = 3. \end{cases}$
+\choiceTF
+{\True $f(3) = -1$}
+{\True $\lim_{x \to 3} f(x) = -1$}
+{\True Hàm số $f(x)$ liên tục tại $x = 3$}
+{$f(x)$ liên tục trên $\mathbb{R}$}
+\loigiai{
+\begin{itemchoice}
+\itemch \textbf{Đúng.} Theo công thức xác định hàm số, tại $x = 3$ ta có $f(3) = -1$.
+\itemch \textbf{Đúng.} Với $x \ne 3$ và $x \ne 4$, ta có $f(x) = \dfrac{(x-2)(x-3)}{(x-3)(x-4)} = \dfrac{x-2}{x-4}$.\\
+Do đó $\lim_{x \to 3} f(x) = \lim_{x \to 3} \dfrac{x-2}{x-4} = \dfrac{3-2}{3-4} = -1$.
+\itemch \textbf{Đúng.} Vì $\lim_{x \to 3} f(x) = -1 = f(3)$ nên hàm số $f(x)$ liên tục tại $x = 3$.
+\itemch \textbf{Sai.} Tập xác định của hàm số là $\mathcal{D} = \mathbb{R} \setminus \{4\}$. Vì hàm số không xác định tại $x = 4$ nên $f(x)$ không liên tục tại $x = 4$, suy ra $f(x)$ không liên tục trên $\mathbb{R}$.
+\end{itemchoice}
+}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN III. Câu trắc nghiệm trả lời ngắn.}
+	\textit{Học sinh trả lời từ câu 1 đến câu 6.}
+\end{center}
+\Opensolutionfile{ans}[ans/auto-P3]
+
+\begin{ex}%[1D1V4-3][Nguồn: Đề HK1 Toán 11 2025-2026 - Sở GD&ĐT Hưng Yên]
+	Cho phương trình $\cos x = 2 - m$. Có bao nhiêu giá trị nguyên của $m$ để phương trình có đúng $2$ nghiệm $x \in \left[-\dfrac{\pi}{3}; 2\pi\right]$?
+	\shortans{2}
+	\loigiai{
+		Đặt $t = 2 - m$. Xét sự biến thiên của hàm số $y = \cos x$ trên đoạn $\left[-\dfrac{\pi}{3}; 2\pi\right]$:
+		\begin{itemize}
+			\item Trên $\left[-\dfrac{\pi}{3}; 0\right]$, $\cos x$ tăng từ $\dfrac{1}{2}$ đến $1$.
+			\item Trên $[0; \pi]$, $\cos x$ giảm từ $1$ xuống $-1$.
+			\item Trên $[\pi; 2\pi]$, $\cos x$ tăng từ $-1$ lên $1$.
+		\end{itemize}
+		Dựa vào đồ thị hàm số $y = \cos x$ trên $\left[-\dfrac{\pi}{3}; 2\pi\right]$, phương trình $\cos x = t$ có đúng $2$ nghiệm khi và chỉ khi:
+		$$\hoac{&t = 1 \\ &-1 < t < \dfrac{1}{2}} \Leftrightarrow \hoac{&2 - m = 1 \\ &-1 < 2 - m < \dfrac{1}{2}} \Leftrightarrow \hoac{&m = 1 \\ &\dfrac{3}{2} < m < 3.}$$
+		Vì $m \in \mathbb{Z}$ nên $m \in \{1; 2\}$. Vậy có $2$ giá trị nguyên của $m$ thỏa mãn bài toán.
+	}
+\end{ex}
+
+\begin{ex}%[1D2V3-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Mạc Đĩnh Chi (TP.HCM)]
+Một du khách vào trường đua chó ở Phú Quốc và tham gia vào đặt cược, biết rằng nếu thắng anh ta sẽ nhận được số tiền bằng đúng số tiền cược bỏ ra. Anh ta đã nghĩ ra một chiến lược, đó là lần đầu anh ta đặt cược $3$ USD, nếu thua cược anh ta sẽ cược gấp đôi số tiền cược so với lần trước đó đến khi nào thắng cược thì thôi. Du khách đó đã thua $9$ lần liên tiếp và thắng ở lần cược thứ $10$. Hỏi tổng cộng trong $10$ lần cược, du khách đó đã thắng được bao nhiêu USD?
+\shortans{3}
+\loigiai{
+Gọi $u_n$ (USD) là số tiền du khách đặt cược ở lần thứ $n$ ($n \in \mathbb{N}^*$).\\
+Dãy số $(u_n)$ là một cấp số nhân với số hạng đầu $u_1 = 3$ và công bội $q = 2$.\\
+Tổng số tiền du khách đã thua trong $9$ lần đầu tiên là
+$$S_9 = u_1 \cdot \dfrac{q^9 - 1}{q - 1} = 3 \cdot \dfrac{2^9 - 1}{2 - 1} = 3 \cdot 511 = 1533 \text{ (USD)}.$$
+Số tiền du khách đặt cược (cũng là số tiền thắng được) ở lần cược thứ $10$ là
+$$u_{10} = u_1 \cdot q^9 = 3 \cdot 2^9 = 3 \cdot 512 = 1536 \text{ (USD)}.$$
+Vậy tổng cộng trong $10$ lần cược, du khách đó đã thắng được số tiền là $1536 - 1533 = 3$ (USD).
+}
+\end{ex}
+
+\begin{ex}%[1D3H2-4][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Du (TP.HCM)]
+	Để đánh giá thói quen sử dụng điện thoại, Văn phòng Đoàn trường THPT Nguyễn Du đã khảo sát $40$ học sinh. Thời gian sử dụng điện thoại trong ngày của các học sinh này được thống kê ở bảng dưới đây:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			\textbf{Số giờ sử dụng} & $[1; 3)$ & $[3; 5)$ & $[5; 7)$ & $[7; 9)$ & $[9; 11]$ \\
+			\hline
+			\textbf{Số học sinh} & $10$ & $4$ & $12$ & $8$ & $6$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Dựa vào bảng số liệu, hãy ước lượng mốt của mẫu số liệu ghép nhóm (kết quả làm tròn ở hàng phần trăm).
+	\shortans{6,33}
+	\loigiai{
+		Nhóm có tần số lớn nhất là nhóm $[5; 7)$ với tần số $n_m = 12$, đầu mút trái $u_m = 5$, độ dài nhóm $h = 7 - 5 = 2$.\\
+		Tần số của hai nhóm liền kề là $n_{m-1} = 4$ và $n_{m+1} = 8$.\\
+		Mốt của mẫu số liệu ghép nhóm là
+		$$M_o = 5 + \dfrac{12 - 4}{(12 - 4) + (12 - 8)} \cdot 2 = 5 + \dfrac{8}{12} \cdot 2 = 5 + \dfrac{4}{3} = \dfrac{19}{3} \approx 6{,}33.$$
+	}
+\end{ex}
+
+\begin{ex}%[1H4V3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Hồng Phong 1 (Đắk Lắk)]
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $E$, $F$, $K$ lần lượt là các điểm thuộc các cạnh $AB$, $SA$, $SD$ (khác đầu mút) sao cho $\dfrac{EA}{EB} = \dfrac{FA}{FS} = \dfrac{KD}{KS}$ và gọi $H$ là giao điểm của cạnh $CD$ và mặt phẳng $(EFK)$. Xét các khẳng định sau:
+\begin{enumerate}
+\item[(1)] $EK \parallel (SBC)$.
+\item[(2)] $KH \parallel (SBC)$.
+\item[(3)] $EH \parallel (SAD)$.
+\item[(4)] $FK \parallel (SAD)$.
+\end{enumerate}
+Trong các khẳng định trên có tất cả bao nhiêu khẳng định đúng?
+\shortans{3}
+\loigiai{
+Đặt $\dfrac{EA}{EB} = \dfrac{FA}{FS} = \dfrac{KD}{KS} = k > 0$.\\
+Từ $\dfrac{FA}{FS} = \dfrac{KD}{KS} = k$ suy ra $\dfrac{SF}{SA} = \dfrac{SK}{SD} = \dfrac{1}{1+k}$, do đó $FK \parallel AD$.\\
+Mặt phẳng $(EFK)$ chứa đường thẳng $FK \parallel AD$ nên cắt mặt phẳng $(ABCD)$ theo giao tuyến $EH$ đi qua $E$ và song song với $AD$ (với $H \in CD$).\\
+Suy ra $EH \parallel AD \parallel BC$, tứ giác $AEHD$ là hình bình hành nên $DH = AE$ và $HC = EB$, do đó:
+$$\dfrac{HD}{HC} = \dfrac{EA}{EB} = k = \dfrac{KD}{KS} \Rightarrow \dfrac{DH}{DC} = \dfrac{DK}{DS} = \dfrac{k}{1+k}.$$
+Theo định lý Thales đảo trong $\triangle SCD$, ta có $KH \parallel SC$.\\
+Ta kiểm tra từng khẳng định:
+\begin{itemize}
+\item Vì $KH \parallel SC \subset (SBC)$ và $KH \not\subset (SBC)$ nên $KH \parallel (SBC)$ $\Rightarrow$ \textbf{(2) đúng}.
+\item Vì $EH \parallel BC \subset (SBC)$ và $KH \parallel SC \subset (SBC)$ nên $(EFKH) \parallel (SBC)$. Vì $EK \subset (EFKH)$ nên $EK \parallel (SBC)$ $\Rightarrow$ \textbf{(1) đúng}.
+\item Vì $EH \parallel AD \subset (SAD)$ và $E \notin (SAD)$ nên $EH \parallel (SAD)$ $\Rightarrow$ \textbf{(3) đúng}.
+\item Vì $F \in SA$ và $K \in SD$ nên $FK \subset (SAD)$, không song song với $(SAD)$ $\Rightarrow$ \textbf{(4) sai}.
+\end{itemize}
+Vậy có tất cả $3$ khẳng định đúng.
+}
+\end{ex}
+
+\begin{ex}%[1D5H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Chiểu (TP.HCM)]
+	Tìm $a$ để hàm số $f(x) = \begin{cases} \dfrac{4x + a}{x + 1} & \text{khi } x \le 1 \\[6pt] \dfrac{x^3 - x^2 + 3x - 3}{x^2 - 1} & \text{khi } x > 1 \end{cases}$ liên tục tại $x = 1$.
+	\shortans{0}
+	\loigiai{
+		Ta có:
+		\begin{itemize}
+			\item $f(1) = \dfrac{4\cdot 1 + a}{1 + 1} = \dfrac{4 + a}{2}$.
+			\item $\lim\limits_{x\to 1^-} f(x) = \lim\limits_{x\to 1^-} \dfrac{4x + a}{x + 1} = \dfrac{4 + a}{2}$.
+			\item $\lim\limits_{x\to 1^+} f(x) = \lim\limits_{x\to 1^+} \dfrac{x^3 - x^2 + 3x - 3}{x^2 - 1} = \lim\limits_{x\to 1^+} \dfrac{(x - 1)(x^2 + 3)}{(x - 1)(x + 1)} = \lim\limits_{x\to 1^+} \dfrac{x^2 + 3}{x + 1} = \dfrac{1^2 + 3}{1 + 1} = 2$.
+		\end{itemize}
+		Để hàm số $f(x)$ liên tục tại $x = 1$ thì
+		$$\lim\limits_{x\to 1^+} f(x) = \lim\limits_{x\to 1^-} f(x) = f(1) \Leftrightarrow \dfrac{4 + a}{2} = 2 \Leftrightarrow 4 + a = 4 \Leftrightarrow a = 0.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D5H1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Phú Lộc (Huế)]
+	Cho biết $\lim\limits_{n\to +\infty} \dfrac{n^2 + 6n - 2025}{7n^2 + 4} = \dfrac{1}{a}$. Giá trị $a$ bằng bao nhiêu?
+	\shortans{7}
+	\loigiai{
+		Ta có
+		$$\lim\limits_{n\to +\infty} \dfrac{n^2 + 6n - 2025}{7n^2 + 4} = \lim\limits_{n\to +\infty} \dfrac{1 + \dfrac{6}{n} - \dfrac{2025}{n^2}}{7 + \dfrac{4}{n^2}} = \dfrac{1}{7}.$$
+		Suy ra $a = 7$.
+	}
+\end{ex}
+
+\Closesolutionfile{ans}

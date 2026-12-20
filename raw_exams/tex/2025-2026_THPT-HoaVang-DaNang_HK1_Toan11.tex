@@ -1,0 +1,449 @@
+\begin{center}
+	\textbf{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn (3,0 điểm)}
+\end{center}
+\Opensolutionfile{ans}[ans/2025-2026_THPT-HoaVang-DaNang_HK1_Toan11_P1]
+
+% Câu 1
+\begin{ex}%[1D2N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]
+	Cho dãy số $(u_n)$, biết $u_n = \dfrac{2n}{2^n+1}$. Ba số hạng đầu tiên của dãy số đó là
+	\choice
+	{\True $\dfrac{2}{3}; \dfrac{4}{5}; \dfrac{2}{3}$}
+	{$\dfrac{1}{2}; \dfrac{1}{4}; \dfrac{1}{8}$}
+	{$\dfrac{4}{5}; \dfrac{2}{3}; \dfrac{3}{4}$}
+	{$\dfrac{1}{2}; \dfrac{3}{4}; \dfrac{4}{5}$}
+	\loigiai{
+		Ta tính ba số hạng đầu tiên của dãy số:
+		\begin{itemize}
+			\item $u_1 = \dfrac{2\cdot 1}{2^1 + 1} = \dfrac{2}{3}$.
+			\item $u_2 = \dfrac{2\cdot 2}{2^2 + 1} = \dfrac{4}{5}$.
+			\item $u_3 = \dfrac{2\cdot 3}{2^3 + 1} = \dfrac{6}{9} = \dfrac{2}{3}$.
+		\end{itemize}
+		Vậy ba số hạng đầu tiên của dãy số là $\dfrac{2}{3}; \dfrac{4}{5}; \dfrac{2}{3}$.
+	}
+\end{ex}
+
+% Câu 2
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]
+	Cho cấp số cộng $(u_n)$ có $u_1 = -3$, $u_6 = 27$. Công sai của cấp số cộng đó là
+	\choice
+	{$8$}
+	{$5$}
+	{$7$}
+	{\True $6$}
+	\loigiai{
+		Ta có $u_6 = u_1 + 5d \Leftrightarrow 27 = -3 + 5d \Leftrightarrow 5d = 30 \Leftrightarrow d = 6$.
+	}
+\end{ex}
+
+% Câu 3
+\begin{ex}%[1D5N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]
+	Trong các giới hạn sau, giới hạn nào bằng $0$?
+	\choice
+	{$\lim\limits_{n\to+\infty} 2^n$}
+	{\True $\lim\limits_{n\to+\infty} \left(\dfrac{4}{5}\right)^n$}
+	{$\lim\limits_{n\to+\infty} \dfrac{n}{n+1}$}
+	{$\lim\limits_{n\to+\infty} n^4$}
+	\loigiai{
+		Vì $\left|\dfrac{4}{5}\right| < 1$ nên $\lim\limits_{n\to+\infty} \left(\dfrac{4}{5}\right)^n = 0$.\\
+		Còn $\lim\limits_{n\to+\infty} 2^n = +\infty$, $\lim\limits_{n\to+\infty} \dfrac{n}{n+1} = 1$, $\lim\limits_{n\to+\infty} n^4 = +\infty$.
+	}
+\end{ex}
+
+% Câu 4
+\begin{ex}%[1D5N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]
+	Nếu $\lim\limits_{x\to 3} f(x) = 2$ thì $\lim\limits_{x\to 3} \left[3x - 4f(x)\right]$ bằng
+	\choice
+	{$-1$}
+	{$6$}
+	{$-3$}
+	{\True $1$}
+	\loigiai{
+		Ta có $\lim\limits_{x\to 3} \left[3x - 4f(x)\right] = 3\cdot 3 - 4\cdot 2 = 9 - 8 = 1$.
+	}
+\end{ex}
+
+% Câu 5
+\begin{ex}%[1H4N4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]
+	Cho hình hộp $ABCD.A'B'C'D'$. Mặt phẳng $(ABA')$ song song với mặt phẳng nào sau đây?
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, line join=round, line cap=round]
+			\coordinate (A) at (0,0);
+			\coordinate (D) at (3,0);
+			\coordinate (B) at (1,1);
+			\coordinate (C) at ($(B)+(D)-(A)$);
+			\coordinate (A') at (0.5,2.6);
+			\coordinate (D') at ($(A')+(D)-(A)$);
+			\coordinate (B') at ($(A')+(B)-(A)$);
+			\coordinate (C') at ($(A')+(C)-(A)$);
+			\draw[dashed] (A)--(B)--(C) (B)--(B');
+			\draw (A)--(D)--(C)--(C')--(D')--(A')--(A) (D)--(D') (A')--(B')--(C');
+			\foreach \p/\g in {A/-135, D/-45, C/-30, B/150, A'/150, D'/-10, C'/45, B'/90}
+				\fill (\p) circle (1.3pt) node[shift={(\g:0.28)}] {$\p$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$(ADD')$}
+	{$(BB'A')$}
+	{$(AA'C')$}
+	{\True $(DCD')$}
+	\loigiai{
+		Trong hình hộp $ABCD.A'B'C'D'$, mặt phẳng $(ABA')$ chính là mặt bên $(ABB'A')$ và mặt phẳng $(DCD')$ chính là mặt bên $(DCC'D')$.\\
+		Do hai mặt bên đối diện của hình hộp song song với nhau nên $(ABA') \parallel (DCD')$.
+	}
+\end{ex}
+
+% Câu 6
+\begin{ex}%[1D1N1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]
+	Cho $-\dfrac{\pi}{2} < \alpha < 0$. Khẳng định nào sau đây đúng?
+	\choice
+	{\True $\sin\alpha < 0;\; \cos\alpha > 0$}
+	{$\sin\alpha > 0;\; \cos\alpha < 0$}
+	{$\sin\alpha < 0;\; \cos\alpha < 0$}
+	{$\sin\alpha > 0;\; \cos\alpha > 0$}
+	\loigiai{
+		Với $-\dfrac{\pi}{2} < \alpha < 0$, điểm biểu diễn góc lượng giác $\alpha$ trên đường tròn lượng giác nằm ở góc phần tư thứ IV, nên $\sin\alpha < 0$ và $\cos\alpha > 0$.
+	}
+\end{ex}
+
+% Câu 7
+\begin{ex}%[1H4N3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]
+	Cho tứ diện $ABCD$, gọi $I$, $J$ lần lượt là trung điểm của các cạnh $AB$ và $AD$. Khẳng định nào sau đây đúng?
+	\choice
+	{$IJ \parallel (ACD)$}
+	{\True $IJ \parallel (BCD)$}
+	{$IJ \parallel (ABC)$}
+	{$IJ \parallel (ABD)$}
+	\loigiai{
+		Xét tam giác $ABD$ có $I$, $J$ lần lượt là trung điểm của $AB$ và $AD$ nên $IJ$ là đường trung bình của tam giác $ABD$, suy ra $IJ \parallel BD$.\\
+		Mà $BD \subset (BCD)$ và $IJ \not\subset (BCD)$ nên $IJ \parallel (BCD)$.
+	}
+\end{ex}
+
+% Câu 8
+\begin{ex}%[1H4N5-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]
+	Cho hình lăng trụ $ABC.A'B'C'$, qua phép chiếu song song theo phương $AA'$ lên mặt phẳng $(A'B'C')$, tam giác $ABC'$ biến thành tam giác nào sau đây?
+	\choice
+	{$AB'C'$}
+	{$A'B'C$}
+	{\True $A'B'C'$}
+	{$ABC$}
+	\loigiai{
+		Qua phép chiếu song song theo phương $AA'$ lên mặt phẳng $(A'B'C')$:
+		\begin{itemize}
+			\item Ảnh của điểm $A$ là điểm $A'$ (vì $AA' \parallel AA'$ và $A' \in (A'B'C')$).
+			\item Ảnh của điểm $B$ là điểm $B'$ (vì $BB' \parallel AA'$ và $B' \in (A'B'C')$).
+			\item Ảnh của điểm $C'$ là điểm $C'$ (vì $C' \in (A'B'C')$).
+		\end{itemize}
+		Vậy tam giác $ABC'$ biến thành tam giác $A'B'C'$.
+	}
+\end{ex}
+
+% Câu 9
+\begin{ex}%[1D1N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]
+	Công thức nào sau đây \textbf{sai}?
+	\choice
+	{$\sin(a-b) = \sin a\cos b - \cos a\sin b$}
+	{$\sin(a+b) = \sin a\cos b + \cos a\sin b$}
+	{$\cos(a-b) = \sin a\sin b + \cos a\cos b$}
+	{\True $\cos(a+b) = \sin a\sin b - \cos a\cos b$}
+	\loigiai{
+		Theo công thức cộng lượng giác, ta có $\cos(a+b) = \cos a\cos b - \sin a\sin b$.\\
+		Do đó công thức $\cos(a+b) = \sin a\sin b - \cos a\cos b$ là sai.
+	}
+\end{ex}
+
+% Câu 10
+\begin{ex}%[1H4N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]
+	Các yếu tố nào sau đây xác định một mặt phẳng duy nhất?
+	\choice
+	{Một điểm và một đường thẳng}
+	{Bốn điểm phân biệt}
+	{\True Hai đường thẳng cắt nhau}
+	{Ba điểm phân biệt}
+	\loigiai{
+		Hai đường thẳng cắt nhau xác định một mặt phẳng duy nhất.\\
+		(Các phương án khác chưa đủ điều kiện: điểm có thể thuộc đường thẳng, ba hoặc bốn điểm có thể thẳng hàng hoặc không đồng phẳng.)
+	}
+\end{ex}
+
+% Câu 11
+\begin{ex}%[1D3N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]
+	Điểm thi môn Toán (thang điểm $100$, điểm được làm tròn đến hàng đơn vị) của $60$ thí sinh được cho trong bảng sau:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|c|c|c|}
+			\hline
+			Điểm & $[20;30)$ & $[30;40)$ & $[40;50)$ & $[50;60)$ & $[60;70)$ & $[70;80)$ & $[80;90)$ & $[90;100]$ \\
+			\hline
+			Số thí sinh & $4$ & $6$ & $15$ & $12$ & $10$ & $6$ & $4$ & $3$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Có bao nhiêu học sinh đạt từ $50$ điểm trở lên?
+	\choice
+	{$34$}
+	{$36$}
+	{\True $35$}
+	{$37$}
+	\loigiai{
+		Số học sinh đạt từ $50$ điểm trở lên là tổng số thí sinh thuộc các nhóm $[50;60)$, $[60;70)$, $[70;80)$, $[80;90)$, $[90;100]$:
+		\[12 + 10 + 6 + 4 + 3 = 35 \text{ (học sinh).}\]
+	}
+\end{ex}
+
+% Câu 12
+\begin{ex}%[1H4N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]
+	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $F$, $H$ là hai điểm lần lượt nằm trên các cạnh $SA$, $SD$ (như hình vẽ).
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, line join=round, line cap=round]
+			\coordinate (A) at (0,0);
+			\coordinate (D) at (3.2,0.1);
+			\coordinate (B) at (-1.1,-1.3);
+			\coordinate (C) at ($(B)+(D)-(A)$);
+			\coordinate (S) at (-0.2,2.6);
+			\coordinate (F) at ($(S)!0.65!(A)$);
+			\coordinate (H) at ($(S)!0.3!(D)$);
+			\draw[dashed] (S)--(A)--(D) (A)--(B) (F)--(H);
+			\draw (S)--(B)--(C)--(D)--(S) (S)--(C);
+			\foreach \p/\g in {S/90, A/180, B/-135, C/-45, D/0, F/180, H/45}
+				\fill (\p) circle (1.3pt) node[shift={(\g:0.25)}] {$\p$};
+		\end{tikzpicture}
+	\end{center}
+	Vị trí tương đối của hai đường thẳng $FH$ và $CD$ là
+	\choice
+	{cắt nhau}
+	{\True chéo nhau}
+	{song song}
+	{trùng nhau}
+	\loigiai{
+		Ta có $FH \subset (SAD)$, đường thẳng $CD$ cắt mặt phẳng $(SAD)$ tại điểm $D$ và $D \notin FH$.\\
+		Suy ra hai đường thẳng $FH$ và $CD$ chéo nhau.
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN II. Câu trắc nghiệm đúng sai (2,0 điểm)}
+\end{center}
+\Opensolutionfile{ans}[ans/2025-2026_THPT-HoaVang-DaNang_HK1_Toan11_P2]
+
+% Câu 1
+\begin{ex}%[1H4H4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]
+	Cho hình chóp $S.ABCD$ có đáy là hình bình hành tâm $O$. Gọi $M$, $N$ lần lượt là trung điểm của $SA$, $AD$.
+	\choiceTF
+	{\True Giao tuyến của mặt phẳng $(SAC)$ và mặt phẳng $(SBD)$ là đường thẳng $SO$}
+	{Giao tuyến của mặt phẳng $(SCD)$ và mặt phẳng $(SAB)$ là đường thẳng qua $S$ song song với $BC$}
+	{\True Mặt phẳng $(MNO)$ song song với mặt phẳng $(SCD)$}
+	{Đường thẳng $OM$ cắt mặt phẳng $(SBC)$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Đúng}. Vì $S$ là điểm chung thứ nhất và $O = AC \cap BD$ là điểm chung thứ hai của $(SAC)$ và $(SBD)$ nên $(SAC) \cap (SBD) = SO$.
+			\itemch \textbf{Sai}. Hai mặt phẳng $(SCD)$ và $(SAB)$ có điểm chung $S$ và chứa hai đường thẳng song song $CD \parallel AB$ nên giao tuyến của chúng là đường thẳng qua $S$ song song với $AB$ và $CD$ (không song song với $BC$).
+			\itemch \textbf{Đúng}. Ta có $MN$ là đường trung bình của tam giác $SAD$ nên $MN \parallel SD$, suy ra $MN \parallel (SCD)$.\\
+			Lại có $NO$ là đường trung bình của tam giác $ACD$ nên $NO \parallel CD$, suy ra $NO \parallel (SCD)$.\\
+			Vì $MN$ và $NO$ là hai đường thẳng cắt nhau nằm trong $(MNO)$ nên $(MNO) \parallel (SCD)$.
+			\itemch \textbf{Sai}. Xét tam giác $SAC$ có $O$, $M$ lần lượt là trung điểm của $AC$, $SA$ nên $OM$ là đường trung bình của tam giác $SAC$, suy ra $OM \parallel SC$.\\
+			Mà $SC \subset (SBC)$ và $O \notin (SBC)$ nên $OM \parallel (SBC)$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+% Câu 2
+\begin{ex}%[1D1H4-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]
+	Cho hàm số $f(x) = 2\sin\left(3x + \dfrac{\pi}{3}\right) + \sqrt{3}$.
+	\choiceTF
+	{Hàm số có tập giá trị là $[-2; 2]$}
+	{\True Hàm số có tập xác định là $\mathbb{R}$}
+	{Phương trình $f(x) = 0$ có tập nghiệm là $S = \left\{ -\dfrac{\pi}{9} + k\dfrac{2\pi}{3};\; \dfrac{\pi}{3} + k\dfrac{2\pi}{3} \mid k \in \mathbb{Z} \right\}$}
+	{\True Tổng các nghiệm của phương trình $f(x) = 0$ trong khoảng $\left(0; \dfrac{\pi}{2}\right)$ bằng $\dfrac{7\pi}{9}$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Sai}. Với mọi $x \in \mathbb{R}$, ta có $-1 \le \sin\left(3x + \dfrac{\pi}{3}\right) \le 1 \Leftrightarrow -2 + \sqrt{3} \le f(x) \le 2 + \sqrt{3}$.\\
+			Vậy tập giá trị của hàm số là $[-2+\sqrt{3};\, 2+\sqrt{3}]$.
+			\itemch \textbf{Đúng}. Hàm số xác định với mọi $x \in \mathbb{R}$ nên tập xác định là $\mathbb{R}$.
+			\itemch \textbf{Sai}. Ta có
+			\[
+				f(x) = 0 \Leftrightarrow \sin\left(3x + \dfrac{\pi}{3}\right) = -\dfrac{\sqrt{3}}{2} = \sin\left(-\dfrac{\pi}{3}\right)
+				\Leftrightarrow \left[\begin{aligned}
+					&3x + \dfrac{\pi}{3} = -\dfrac{\pi}{3} + k2\pi \\
+					&3x + \dfrac{\pi}{3} = \dfrac{4\pi}{3} + k2\pi
+				\end{aligned}\right.
+				\Leftrightarrow \left[\begin{aligned}
+					&x = -\dfrac{2\pi}{9} + k\dfrac{2\pi}{3} \\
+					&x = \dfrac{\pi}{3} + k\dfrac{2\pi}{3}
+				\end{aligned}\right. \quad (k \in \mathbb{Z}).
+			\]
+			Do đó tập nghiệm đã cho là sai ở họ nghiệm thứ nhất.
+			\itemch \textbf{Đúng}. Xét các nghiệm thuộc khoảng $\left(0; \dfrac{\pi}{2}\right)$:
+			\begin{itemize}
+				\item Với $x = -\dfrac{2\pi}{9} + k\dfrac{2\pi}{3} \in \left(0; \dfrac{\pi}{2}\right) \Leftrightarrow 0 < -\dfrac{2}{9} + \dfrac{2k}{3} < \dfrac{1}{2} \Leftrightarrow \dfrac{1}{3} < k < \dfrac{13}{12}$. Vì $k \in \mathbb{Z}$ nên $k = 1$, được nghiệm $x = \dfrac{4\pi}{9}$.
+				\item Với $x = \dfrac{\pi}{3} + k\dfrac{2\pi}{3} \in \left(0; \dfrac{\pi}{2}\right) \Leftrightarrow 0 < \dfrac{1}{3} + \dfrac{2k}{3} < \dfrac{1}{2} \Leftrightarrow -\dfrac{1}{2} < k < \dfrac{1}{4}$. Vì $k \in \mathbb{Z}$ nên $k = 0$, được nghiệm $x = \dfrac{\pi}{3}$.
+			\end{itemize}
+			Tổng các nghiệm của phương trình trong khoảng $\left(0; \dfrac{\pi}{2}\right)$ là $\dfrac{4\pi}{9} + \dfrac{\pi}{3} = \dfrac{7\pi}{9}$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN III. Câu trắc nghiệm trả lời ngắn (2,0 điểm)}
+\end{center}
+\Opensolutionfile{ans}[ans/2025-2026_THPT-HoaVang-DaNang_HK1_Toan11_P3]
+
+% Câu 1
+\begin{ex}%[1D2V3-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]
+	Bác Nam có một căn nhà cho thuê, năm đầu tiên bác cho thuê với giá $120$ triệu đồng/năm, kể từ năm thứ $2$ trở đi giá cho thuê mỗi năm tăng $4\%$ so với năm liền trước nó. Hỏi sau $5$ năm, tổng số tiền bác nhận được từ tiền cho thuê nhà là bao nhiêu triệu đồng? (làm tròn đến hàng đơn vị)
+	\shortans{650}
+	\loigiai{
+		Giá tiền cho thuê nhà mỗi năm lập thành một cấp số nhân $(u_n)$ với số hạng đầu $u_1 = 120$ (triệu đồng) và công bội $q = 1 + 4\% = 1{,}04$.\\
+		Tổng số tiền bác Nam nhận được sau $5$ năm là
+		\[
+			S_5 = u_1 \cdot \dfrac{q^5 - 1}{q - 1} = 120 \cdot \dfrac{1{,}04^5 - 1}{1{,}04 - 1} \approx 649{,}96 \approx 650 \text{ (triệu đồng).}
+		\]
+	}
+\end{ex}
+
+% Câu 2
+\begin{ex}%[1D3H2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]
+	Khảo sát tổng thời gian sử dụng điện thoại thông minh trong ngày (đơn vị: phút) của một số học sinh, thu được mẫu số liệu ghép nhóm sau:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|c|}
+			\hline
+			Thời gian & $[0;30)$ & $[30;60)$ & $[60;90)$ & $[90;120)$ & $[120;150)$ & $[150;180)$ \\
+			\hline
+			Số học sinh & $12$ & $24$ & $30$ & $20$ & $12$ & $2$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tìm trung vị của mẫu số liệu trên.
+	\shortans{74}
+	\loigiai{
+		Cỡ mẫu là $n = 12 + 24 + 30 + 20 + 12 + 2 = 100$.\\
+		Ta có $\dfrac{n}{2} = 50$. Vì $12 + 24 = 36 < 50 \le 12 + 24 + 30 = 66$ nên nhóm chứa trung vị là $[60; 90)$.\\
+		Trung vị của mẫu số liệu ghép nhóm là
+		\[
+			M_e = 60 + \dfrac{50 - 36}{30}\cdot(90 - 60) = 60 + 14 = 74.
+		\]
+	}
+\end{ex}
+
+% Câu 3
+\begin{ex}%[1H4H1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]
+	Cho hình chóp $S.ABCD$ có đáy là hình bình hành. Gọi $M$ là trung điểm của $SC$; $I$ là giao điểm của $AM$ và $(SBD)$. Tính tỉ số $\dfrac{IA}{IM}$.
+	\shortans{2}
+	\loigiai{
+		Gọi $O$ là giao điểm của $AC$ và $BD$. Khi đó $O$ là trung điểm của $AC$ và $SO = (SAC) \cap (SBD)$.\\
+		Vì $I = AM \cap (SBD)$ và $AM \subset (SAC)$ nên $I = AM \cap SO$.\\
+		Xét tam giác $SAC$ có hai đường trung tuyến $AM$ và $SO$ cắt nhau tại $I$, suy ra $I$ là trọng tâm tam giác $SAC$.\\
+		Do đó $IA = 2IM$, hay $\dfrac{IA}{IM} = 2$.
+	}
+\end{ex}
+
+% Câu 4
+\begin{ex}%[1D5V2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]
+	Có bao nhiêu giá trị $a$ nguyên thuộc $[-20; 20]$ để $\lim\limits_{x\to -\infty} \left(2ax^3 + 3x^2 + ax - 4\right) = -\infty$? (Với $a$ là tham số)
+	\shortans{20}
+	\loigiai{
+		\begin{itemize}
+			\item Nếu $a = 0$, ta có $\lim\limits_{x\to -\infty} (3x^2 - 4) = +\infty$ (không thỏa mãn).
+			\item Nếu $a \ne 0$, ta có
+			\[
+				\lim\limits_{x\to -\infty} \left(2ax^3 + 3x^2 + ax - 4\right) = \lim\limits_{x\to -\infty} x^3\left(2a + \dfrac{3}{x} + \dfrac{a}{x^2} - \dfrac{4}{x^3}\right).
+			\]
+			Vì $\lim\limits_{x\to -\infty} x^3 = -\infty$ và $\lim\limits_{x\to -\infty} \left(2a + \dfrac{3}{x} + \dfrac{a}{x^2} - \dfrac{4}{x^3}\right) = 2a$, nên để giới hạn trên bằng $-\infty$ thì $2a > 0 \Leftrightarrow a > 0$.
+		\end{itemize}
+		Kết hợp với $a \in \mathbb{Z}$ và $a \in [-20; 20]$, ta được $a \in \{1; 2; \dots; 20\}$.\\
+		Vậy có $20$ giá trị nguyên của $a$ thỏa mãn yêu cầu bài toán.
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN IV. Câu tự luận (3,0 điểm)}
+\end{center}
+
+% Câu 1 TL
+\begin{ex}%[1D5H1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]
+	Tính các giới hạn sau:
+	\begin{enumerate}
+		\item[a)] $\lim\limits_{n\to+\infty}\left(\dfrac{3n + \sqrt{9n^2 - 2n}}{2n + 1}\right)$.
+		\item[b)] $\lim\limits_{x\to 3^-}\dfrac{x - 5}{x - 3}$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item[a)] Ta có
+			\[
+				\lim\limits_{n\to+\infty}\left(\dfrac{3n + \sqrt{9n^2 - 2n}}{2n + 1}\right)
+				= \lim\limits_{n\to+\infty}\dfrac{3n + n\sqrt{9 - \dfrac{2}{n}}}{2n + 1}
+				= \lim\limits_{n\to+\infty}\dfrac{3 + \sqrt{9 - \dfrac{2}{n}}}{2 + \dfrac{1}{n}}
+				= \dfrac{3 + \sqrt{9}}{2} = 3.
+			\]
+			\item[b)] Vì $\begin{cases} \lim\limits_{x\to 3^-}(x - 5) = -2 < 0 \\ \lim\limits_{x\to 3^-}(x - 3) = 0 \\ x \to 3^- \Rightarrow x - 3 < 0 \end{cases}$ nên $\lim\limits_{x\to 3^-}\dfrac{x - 5}{x - 3} = +\infty$.
+		\end{enumerate}
+	}
+\end{ex}
+
+% Câu 2 TL
+\begin{ex}%[1D5H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]
+	Cho hàm số $f(x) = \begin{cases} \dfrac{\sqrt{m^2 x + 4} - 2}{x} & \text{khi } x > 0 \\ x^2 + 1 & \text{khi } x \le 0 \end{cases}$, với $m$ là tham số. Tìm giá trị của tham số $m$ để hàm số $f(x)$ liên tục tại $x = 0$.
+	\loigiai{
+		Tập xác định của hàm số là $D = \mathbb{R}$.\\
+		Ta có $f(0) = 0^2 + 1 = 1$ và $\lim\limits_{x\to 0^-} f(x) = \lim\limits_{x\to 0^-}\left(x^2 + 1\right) = 1$.\\
+		Lại có
+		\[
+			\lim\limits_{x\to 0^+} f(x)
+			= \lim\limits_{x\to 0^+}\dfrac{\sqrt{m^2 x + 4} - 2}{x}
+			= \lim\limits_{x\to 0^+}\dfrac{m^2 x}{x\left(\sqrt{m^2 x + 4} + 2\right)}
+			= \lim\limits_{x\to 0^+}\dfrac{m^2}{\sqrt{m^2 x + 4} + 2}
+			= \dfrac{m^2}{4}.
+		\]
+		Để hàm số $f(x)$ liên tục tại $x = 0$ thì
+		\[
+			\lim\limits_{x\to 0^+} f(x) = \lim\limits_{x\to 0^-} f(x) = f(0) \Leftrightarrow \dfrac{m^2}{4} = 1 \Leftrightarrow m^2 = 4 \Leftrightarrow m = \pm 2.
+		\]
+		Vậy $m = \pm 2$.
+	}
+\end{ex}
+
+% Câu 3 TL
+\begin{ex}%[1H4V3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]
+	Cho hình chóp $S.ABCD$ có đáy là hình thang, $AB \parallel CD$ và $AB = 2CD$. Gọi $O$ là giao điểm của $AC$ và $BD$; $G$ là trọng tâm tam giác $SAB$.
+	\begin{enumerate}
+		\item[a)] Chứng minh rằng $OG \parallel (SAD)$.
+		\item[b)] Tìm giao điểm $I$ của đường thẳng $BG$ và mặt phẳng $(SCD)$.
+	\end{enumerate}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=0.9, line join=round, line cap=round]
+				\coordinate (A) at (0,0);
+				\coordinate (B) at (4.2,0);
+				\coordinate (D) at (0.8,-1.5);
+				\coordinate (C) at ($(D)+(2.1,0)$);
+				\coordinate (S) at (1.8,3.2);
+				\coordinate (M) at ($(S)!0.5!(A)$);
+				\coordinate (G) at ($(B)!2/3!(M)$);
+				\coordinate (O) at (intersection of A--C and B--D);
+				\coordinate (Sx) at ($(S)-(4.8,0)$);
+				\coordinate (I) at (intersection of B--G and S--Sx);
+				\draw[dashed] (A)--(B) (A)--(C) (B)--(D) (O)--(G) (M)--(D);
+				\draw (S)--(A)--(D)--(C)--(B)--(S) (S)--(D) (S)--(C) (B)--(I) (S)--(I);
+				\foreach \p/\g in {S/90, A/180, B/0, C/-45, D/-135, M/150, G/45, O/-90, I/90}
+					\fill (\p) circle (1.3pt) node[shift={(\g:0.25)}] {$\p$};
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumerate}
+			\item[a)] Gọi $M$ là trung điểm của $SA$.\\
+			Vì $G$ là trọng tâm tam giác $SAB$ nên $\dfrac{BG}{BM} = \dfrac{2}{3}$.\\
+			Vì $AB \parallel CD$ nên $\triangle OAB \backsim \triangle OCD \Rightarrow \dfrac{OB}{OD} = \dfrac{AB}{CD} = 2 \Rightarrow \dfrac{OB}{BD} = \dfrac{2}{3}$.\\
+			Xét tam giác $BMD$ có $\dfrac{BG}{BM} = \dfrac{OB}{BD} = \dfrac{2}{3}$, suy ra $OG \parallel MD$ (theo định lí Thalès đảo).\\
+			Mà $MD \subset (SAD)$ và $OG \not\subset (SAD)$, suy ra $OG \parallel (SAD)$.
+			\item[b)] Ta có $S$ là điểm chung của hai mặt phẳng $(SAB)$ và $(SCD)$.\\
+			Mà $AB \subset (SAB)$, $CD \subset (SCD)$ và $AB \parallel CD$, nên giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$ là đường thẳng $Sx$ đi qua $S$ và song song với $AB$, $CD$.\\
+			Trong mặt phẳng $(SAB)$, gọi $I = BG \cap Sx$.\\
+			Ta có $\begin{cases} I \in BG \\ I \in Sx,\; Sx \subset (SCD) \end{cases} \Rightarrow I = BG \cap (SCD)$.\\
+			Vậy giao điểm của đường thẳng $BG$ và mặt phẳng $(SCD)$ là điểm $I$.
+		\end{enumerate}
+	}
+\end{ex}

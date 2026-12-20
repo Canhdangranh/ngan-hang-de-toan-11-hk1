@@ -1,0 +1,427 @@
+\begin{center}
+	\textbf{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn.} \textit{Học sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi thí sinh chỉ chọn một phương án.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-2025-2026-THPT-LeTrongTan-TPHCM-MC]
+
+\begin{ex}%[1D2H3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]
+	Cho cấp số nhân $(u_n)$ thỏa mãn $\begin{cases} u_{20} = 8u_{17} \\ u_1 + u_5 = 272 \end{cases}$. Chọn khẳng định đúng?
+	\choice
+	{$q = -2$}
+	{$q = -4$}
+	{$q = 4$}
+	{\True $q = 2$}
+	\loigiai{
+		Gọi $q$ là công bội của cấp số nhân $(u_n)$. Vì $u_1 + u_5 = 272 \ne 0$ nên $u_1 \ne 0$ và $q \ne 0$.\\
+		Ta có $u_{20} = 8u_{17} \Leftrightarrow u_1 q^{19} = 8u_1 q^{16} \Leftrightarrow q^3 = 8 \Leftrightarrow q = 2$.
+	}
+\end{ex}
+
+\begin{ex}%[1D3H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]
+	Doanh thu bán hàng trong $20$ ngày được lựa chọn ngẫu nhiên của một cửa hàng được ghi lại ở bảng sau (đơn vị: triệu đồng):
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Doanh thu & $[5;7)$ & $[7;9)$ & $[9;11)$ & $[11;13)$ & $[13;15)$ \\
+			\hline
+			Số ngày & $2$ & $7$ & $7$ & $3$ & $1$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tứ phân vị thứ ba của mẫu số liệu bằng \textit{(kết quả làm tròn đến hàng đơn vị)}
+	\choice
+	{\True $11$}
+	{$12$}
+	{$13$}
+	{$10$}
+	\loigiai{
+		Cỡ mẫu $n = 2 + 7 + 7 + 3 + 1 = 20$.\\
+		Ta có $\dfrac{3n}{4} = \dfrac{3 \cdot 20}{4} = 15$.\\
+		Tần số tích lũy của các nhóm lần lượt là $2$; $9$; $16$; $19$; $20$.\\
+		Vì $9 < 15 \le 16$ nên nhóm chứa tứ phân vị thứ ba $Q_3$ là $[9;11)$.\\
+		Do đó
+		$$Q_3 = 9 + \dfrac{15 - 9}{7} \cdot (11 - 9) = 9 + \dfrac{12}{7} \approx 10{,}71 \approx 11.$$
+	}
+\end{ex}
+
+\begin{ex}%[1H4H4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]
+	Cho hình lăng trụ $ABC.A'B'C'$. Gọi $I$, $J$, $K$ lần lượt là trọng tâm tam giác $ABC$, $ACC'$, $AB'C'$. Mặt phẳng nào sau đây song song với $(IJK)$?
+	\choice
+	{$(AA'B)$}
+	{$(CC'A)$}
+	{$(BC'A)$}
+	{\True $(BB'C)$}
+	\loigiai{
+		Gọi $M$, $N$, $P$ lần lượt là trung điểm của các cạnh $BC$, $CC'$, $B'C'$.\\
+		Vì $I$, $J$, $K$ lần lượt là trọng tâm của các tam giác $ABC$, $ACC'$, $AB'C'$ nên ta có
+		$$\dfrac{AI}{AM} = \dfrac{AJ}{AN} = \dfrac{AK}{AP} = \dfrac{2}{3}.$$
+		Theo định lí Thalès đảo, suy ra $IJ \parallel MN$ và $JK \parallel NP$.\\
+		Vì $MN \subset (BB'C'C)$ và $NP \subset (BB'C'C)$, mặt phẳng $(BB'C'C)$ chính là mặt phẳng $(BB'C)$ nên $IJ \parallel (BB'C)$ và $JK \parallel (BB'C)$.\\
+		Mà $IJ \cap JK = J$ nên $(IJK) \parallel (BB'C)$.
+	}
+\end{ex}
+
+\begin{ex}%[1H4H1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]
+	Cho tứ diện $ABCD$. Gọi $M$, $N$ lần lượt là trung điểm $AB$ và $CD$. Mặt phẳng $(\alpha)$ đi qua $MN$, cắt $AD$, $BC$ lần lượt tại $P$ và $Q$. Gọi $I$ là giao điểm của $MP$ và $NQ$. Ba điểm nào sau đây thẳng hàng?
+	\choice
+	{\True $I, B, D$}
+	{$I, A, C$}
+	{$I, A, B$}
+	{$I, D, C$}
+	\loigiai{
+		Ta có $M \in AB \subset (ABD)$ và $P \in AD \subset (ABD)$ nên $MP \subset (ABD)$.\\
+		Tương tự, $N \in CD \subset (BCD)$ và $Q \in BC \subset (BCD)$ nên $NQ \subset (BCD)$.\\
+		Vì $I = MP \cap NQ$ nên $I \in (ABD) \cap (BCD)$.\\
+		Mà $(ABD) \cap (BCD) = BD$, suy ra $I \in BD$. Vậy ba điểm $I, B, D$ thẳng hàng.
+	}
+\end{ex}
+
+\begin{ex}%[1D1N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]
+	Tìm tập xác định $D$ của hàm số $y = \tan\left(2x - \dfrac{\pi}{4}\right)$.
+	\choice
+	{$D = \mathbb{R} \setminus \left\{\dfrac{\pi}{2} + k\pi, k \in \mathbb{Z}\right\}$}
+	{$D = \mathbb{R} \setminus \left\{\dfrac{3\pi}{4} + k\pi, k \in \mathbb{Z}\right\}$}
+	{$D = \mathbb{R} \setminus \left\{\dfrac{3\pi}{4} + \dfrac{k\pi}{2}, k \in \mathbb{Z}\right\}$}
+	{\True $D = \mathbb{R} \setminus \left\{\dfrac{3\pi}{8} + \dfrac{k\pi}{2}, k \in \mathbb{Z}\right\}$}
+	\loigiai{
+		Hàm số xác định khi và chỉ khi
+		$$\cos\left(2x - \dfrac{\pi}{4}\right) \ne 0 \Leftrightarrow 2x - \dfrac{\pi}{4} \ne \dfrac{\pi}{2} + k\pi \Leftrightarrow 2x \ne \dfrac{3\pi}{4} + k\pi \Leftrightarrow x \ne \dfrac{3\pi}{8} + \dfrac{k\pi}{2} \quad (k \in \mathbb{Z}).$$
+		Vậy tập xác định là $D = \mathbb{R} \setminus \left\{\dfrac{3\pi}{8} + \dfrac{k\pi}{2}, k \in \mathbb{Z}\right\}$.
+	}
+\end{ex}
+
+\begin{ex}%[1H4N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]
+	Cho hình lập phương $ABCD.A'B'C'D'$; $AC \cap BD = O$, $A'C' \cap B'D' = O'$. Khi đó giao tuyến của hai mặt phẳng $(ACC'A')$ và $(AB'D')$ là đường thẳng nào sau đây?
+	\choice
+	{$A'O$}
+	{\True $AO'$}
+	{$A'C'$}
+	{$B'D'$}
+	\loigiai{
+		Ta có $A \in (ACC'A') \cap (AB'D')$.\\
+		Lại có $O' \in A'C' \subset (ACC'A')$ và $O' \in B'D' \subset (AB'D')$ nên $O' \in (ACC'A') \cap (AB'D')$.\\
+		Vậy $(ACC'A') \cap (AB'D') = AO'$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]
+	Tìm $I = \lim \dfrac{7n^2 - 2n^3 + 1}{3n^3 + 2n^2 + 1}$.
+	\choice
+	{\True $-\dfrac{2}{3}$}
+	{$\dfrac{7}{3}$}
+	{$0$}
+	{$1$}
+	\loigiai{
+		Chia cả tử và mẫu cho $n^3$, ta được
+		$$I = \lim \dfrac{\dfrac{7}{n} - 2 + \dfrac{1}{n^3}}{3 + \dfrac{2}{n} + \dfrac{1}{n^3}} = -\dfrac{2}{3}.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]
+	Cho cấp số cộng $(u_n)$ có số hạng tổng quát là $u_n = 3n + 5$. Tìm công sai $d$ của cấp số cộng.
+	\choice
+	{$d = -2$}
+	{$d = 2$}
+	{\True $d = 3$}
+	{$d = -3$}
+	\loigiai{
+		Ta có công sai $d = u_{n+1} - u_n = [3(n+1) + 5] - (3n + 5) = 3$.
+	}
+\end{ex}
+
+\begin{ex}%[1D3H2-4][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]
+	Khảo sát thời gian chạy bộ trong một ngày của một nhóm học sinh thu được mẫu số liệu ghép nhóm sau:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			\textbf{Thời gian (phút)} & $[0;20)$ & $[20;40)$ & $[40;60)$ & $[60;80)$ & $[80;100)$ \\
+			\hline
+			\textbf{Số học sinh} & $5$ & $9$ & $12$ & $10$ & $6$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Mẫu số liệu ghép nhóm này có mốt là
+	\choice
+	{$53$}
+	{$59$}
+	{$40$}
+	{\True $52$}
+	\loigiai{
+		Nhóm chứa mốt là nhóm có tần số lớn nhất, đó là nhóm $[40;60)$ với tần số $n_m = 12$, tần số nhóm liền trước $n_{m-1} = 9$, tần số nhóm liền sau $n_{m+1} = 10$.\\
+		Mốt của mẫu số liệu ghép nhóm là
+		$$M_o = 40 + \dfrac{12 - 9}{(12 - 9) + (12 - 10)} \cdot (60 - 40) = 40 + \dfrac{3}{5} \cdot 20 = 52.$$
+	}
+\end{ex}
+
+\begin{ex}%[1H4H4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]
+	Cho hình chóp $S.ABCD$, có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M$, $N$ lần lượt là trung điểm $SA$, $SD$. Mặt phẳng $(OMN)$ song song với mặt phẳng nào sau đây?
+	\choice
+	{\True $(SBC)$}
+	{$(SAB)$}
+	{$(SCD)$}
+	{$(ABCD)$}
+	\loigiai{
+		Vì $O$ là trung điểm của $AC$ và $BD$, còn $M$, $N$ lần lượt là trung điểm của $SA$, $SD$ nên:
+		\begin{itemize}
+			\item $OM$ là đường trung bình của $\triangle SAC \Rightarrow OM \parallel SC \Rightarrow OM \parallel (SBC)$.
+			\item $ON$ là đường trung bình của $\triangle SBD \Rightarrow ON \parallel SB \Rightarrow ON \parallel (SBC)$.
+		\end{itemize}
+		Mà $OM \cap ON = O$ trong $(OMN)$, suy ra $(OMN) \parallel (SBC)$.
+	}
+\end{ex}
+
+\begin{ex}%[1D1N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]
+	Trong mặt phẳng tọa độ $Oxy$, trên đường tròn lượng giác gọi điểm $M$ là điểm biểu diễn của góc $\alpha = \dfrac{\pi}{6}$. Lấy điểm $N$ đối xứng với $M$ qua gốc tọa độ. Hỏi $N$ là điểm biểu diễn của góc có số đo bằng bao nhiêu?
+	\choice
+	{\True $\dfrac{7\pi}{6}$}
+	{$-\dfrac{\pi}{6}$}
+	{$\dfrac{\pi}{6}$}
+	{$\dfrac{5\pi}{6}$}
+	\loigiai{
+		Vì $N$ đối xứng với $M$ qua gốc tọa độ $O$ nên góc lượng giác biểu diễn bởi điểm $N$ có số đo dạng $\alpha + \pi + k2\pi = \dfrac{\pi}{6} + \pi + k2\pi = \dfrac{7\pi}{6} + k2\pi$ ($k \in \mathbb{Z}$).\\
+		Với $k = 0$, ta được góc có số đo bằng $\dfrac{7\pi}{6}$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]
+	Tính giới hạn $I = \lim\limits_{x \to 2} \dfrac{x^2 - 5x + 6}{x^2 - 4}$.
+	\choice
+	{$I = \dfrac{1}{4}$}
+	{$I = \dfrac{1}{2}$}
+	{\True $I = -\dfrac{1}{4}$}
+	{$I = -\dfrac{1}{2}$}
+	\loigiai{
+		Ta có
+		$$I = \lim\limits_{x \to 2} \dfrac{(x - 2)(x - 3)}{(x - 2)(x + 2)} = \lim\limits_{x \to 2} \dfrac{x - 3}{x + 2} = \dfrac{2 - 3}{2 + 2} = -\dfrac{1}{4}.$$
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN II. Câu trắc nghiệm đúng sai.} \textit{Học sinh trả lời từ câu 1 đến câu 2. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-2025-2026-THPT-LeTrongTan-TPHCM-TF]
+
+\begin{ex}%[1D5H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]
+	Cho các hàm số $f(x) = \dfrac{3x - \sqrt{x^2 + 2}}{x + 4}$ và $g(x) = \dfrac{x^2 + 5x + 6}{x + 2}$. Xét tính đúng, sai của các mệnh đề sau:
+	\choiceTF
+	{\True $\lim\limits_{x \to -\infty} f(x) = 4$}
+	{$\lim\limits_{x \to 2} g(x) = -5$}
+	{\True Hàm số $h(x) = \begin{cases} g(x) & \text{khi } x \ne 2 \\ \dfrac{m}{2}x + f(x) & \text{khi } x = 2 \end{cases}$ liên tục tại $x = 2$ khi $m = \dfrac{24 + \sqrt{6}}{6}$}
+	{$\lim\limits_{x \to -\infty} \left(\sqrt{x^2 + ax + 5} + x\right) = -6$ thì giá trị của $a$ là một nghiệm của phương trình $x^2 + 11x - 12 = 0$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} Khi $x \to -\infty$ thì $x < 0$ nên $\sqrt{x^2 + 2} = -x\sqrt{1 + \dfrac{2}{x^2}}$. Do đó
+			$$\lim\limits_{x \to -\infty} f(x) = \lim\limits_{x \to -\infty} \dfrac{3x + x\sqrt{1 + \dfrac{2}{x^2}}}{x + 4} = \lim\limits_{x \to -\infty} \dfrac{3 + \sqrt{1 + \dfrac{2}{x^2}}}{1 + \dfrac{4}{x}} = 3 + 1 = 4.$$
+			\itemch \textbf{Sai.} Ta có $\lim\limits_{x \to 2} g(x) = \dfrac{2^2 + 5 \cdot 2 + 6}{2 + 2} = \dfrac{20}{4} = 5 \ne -5$.
+			\itemch \textbf{Đúng.} Ta có $\lim\limits_{x \to 2} h(x) = \lim\limits_{x \to 2} g(x) = 5$ và
+			$$h(2) = \dfrac{m}{2} \cdot 2 + f(2) = m + \dfrac{6 - \sqrt{6}}{6} = m + 1 - \dfrac{\sqrt{6}}{6}.$$
+			Hàm số $h(x)$ liên tục tại $x = 2$ khi và chỉ khi
+			$$h(2) = \lim\limits_{x \to 2} h(x) \Leftrightarrow m + 1 - \dfrac{\sqrt{6}}{6} = 5 \Leftrightarrow m = 4 + \dfrac{\sqrt{6}}{6} = \dfrac{24 + \sqrt{6}}{6}.$$
+			\itemch \textbf{Sai.} Ta có
+			$$\lim\limits_{x \to -\infty} \left(\sqrt{x^2 + ax + 5} + x\right) = \lim\limits_{x \to -\infty} \dfrac{ax + 5}{\sqrt{x^2 + ax + 5} - x} = \lim\limits_{x \to -\infty} \dfrac{a + \dfrac{5}{x}}{-\sqrt{1 + \dfrac{a}{x} + \dfrac{5}{x^2}} - 1} = -\dfrac{a}{2}.$$
+			Theo giả thiết $-\dfrac{a}{2} = -6 \Leftrightarrow a = 12$.\\
+			Thay $x = 12$ vào phương trình $x^2 + 11x - 12 = 0$, ta được $12^2 + 11 \cdot 12 - 12 = 264 \ne 0$. Do đó $a = 12$ không phải là nghiệm của phương trình đã cho.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[1H4V1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]
+	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M$, $N$, $P$ theo thứ tự là trung điểm của các cạnh $SB$, $BC$ và $SD$. Xét tính đúng, sai của các mệnh đề sau:
+	\choiceTF
+	{\True Đường thẳng $SA$ là giao tuyến của hai mặt phẳng $(SAB)$ và $(SAC)$}
+	{Hai đường thẳng $MP$ và $SC$ cắt nhau}
+	{\True Giao tuyến của mặt phẳng $(MNP)$ và mặt phẳng $(ABCD)$ là đường thẳng đi qua $N$ và song song với đường thẳng $BD$}
+	{Biết rằng đường thẳng $SA$ cắt mặt phẳng $(MNP)$ tại điểm $K$, khi đó $\dfrac{SK}{SA} = \dfrac{3}{4}$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} Hai mặt phẳng $(SAB)$ và $(SAC)$ có hai điểm chung phân biệt là $S$ và $A$ nên $(SAB) \cap (SAC) = SA$.
+			\itemch \textbf{Sai.} Ta có $MP \subset (SBD)$ và $SC \cap (SBD) = S$. Vì $M, P$ lần lượt là trung điểm của $SB, SD$ nên $MP$ không đi qua $S$. Do đó $MP$ và $SC$ chéo nhau.
+			\itemch \textbf{Đúng.} Ta có $N \in (MNP) \cap (ABCD)$. Lại có $MP$ là đường trung bình của $\triangle SBD$ nên $MP \parallel BD$, với $MP \subset (MNP)$ và $BD \subset (ABCD)$.\\
+			Suy ra giao tuyến của $(MNP)$ và $(ABCD)$ là đường thẳng $d$ đi qua $N$ và song song với $BD$.
+			\itemch \textbf{Sai.} Gọi $O = AC \cap BD$. Trong $(ABCD)$, gọi $H = d \cap AC$. Vì $N$ là trung điểm $BC$ và $NH \parallel BD$ nên $H$ là trung điểm của $OC$, suy ra $\dfrac{HA}{HO} = 3$.\\
+			Trong $(SBD)$, gọi $G = MP \cap SO$ thì $G$ là trung điểm của $SO$.\\
+			Trong $(SAC)$, giao tuyến của $(MNP)$ và $(SAC)$ là đường thẳng $GH$, do đó $K = GH \cap SA$.\\
+			Áp dụng định lí Menelaus cho $\triangle SAO$ với cát tuyến $K, G, H$, ta có
+			$$\dfrac{KS}{KA} \cdot \dfrac{HA}{HO} \cdot \dfrac{GO}{GS} = 1 \Leftrightarrow \dfrac{KS}{KA} \cdot 3 \cdot 1 = 1 \Leftrightarrow \dfrac{KS}{KA} = \dfrac{1}{3} \Rightarrow \dfrac{SK}{SA} = \dfrac{1}{4} \ne \dfrac{3}{4}.$$
+		\end{itemchoice}
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN III. Câu trắc nghiệm trả lời ngắn.} \textit{Học sinh trả lời từ câu 1 đến câu 4.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-2025-2026-THPT-LeTrongTan-TPHCM-SA]
+
+\begin{ex}%[1D1H1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]
+	Cho $\tan\alpha = 5$. Tính giá trị của biểu thức $M = \dfrac{\sin\alpha - \cos\alpha}{\sin^3\alpha + 3\cos^3\alpha + 2\sin\alpha}$ \textit{(kết quả quy tròn đến hàng phần trăm)}.
+	\shortans{0,27}
+	\loigiai{
+		Vì $\tan\alpha = 5$ nên $\cos\alpha \ne 0$. Chia cả tử và mẫu của biểu thức $M$ cho $\cos^3\alpha$, ta được
+		\begin{align*}
+			M &= \dfrac{\dfrac{\sin\alpha - \cos\alpha}{\cos\alpha} \cdot \dfrac{1}{\cos^2\alpha}}{\dfrac{\sin^3\alpha}{\cos^3\alpha} + 3 + 2\dfrac{\sin\alpha}{\cos\alpha} \cdot \dfrac{1}{\cos^2\alpha}} \\
+			&= \dfrac{(\tan\alpha - 1)(1 + \tan^2\alpha)}{\tan^3\alpha + 3 + 2\tan\alpha(1 + \tan^2\alpha)}.
+		\end{align*}
+		Thay $\tan\alpha = 5$ vào biểu thức trên, ta được
+		$$M = \dfrac{(5 - 1)(1 + 5^2)}{5^3 + 3 + 2 \cdot 5 \cdot (1 + 5^2)} = \dfrac{4 \cdot 26}{125 + 3 + 260} = \dfrac{104}{388} = \dfrac{26}{97} \approx 0{,}27.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D5V1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]
+	Bạn An thả một quả bóng tennis từ tầng 2 của một tòa nhà có độ cao tương ứng $12\text{ m}$ theo phương thẳng đứng. Mỗi khi chạm đất nó lại nảy lên theo phương thẳng đứng với độ cao bằng $\dfrac{3}{4}$ độ cao trước đó. Tính tổng quãng đường bóng đi được đến khi bóng tennis dừng hẳn.
+	\shortans{84}
+	\loigiai{
+		Quãng đường bóng rơi lần đầu tiên là $h_0 = 12\text{ m}$.\\
+		Sau lần chạm đất thứ nhất, bóng nảy lên đến độ cao $h_1 = 12 \cdot \dfrac{3}{4} = 9\text{ m}$ rồi lại rơi xuống đất, đi được quãng đường $2h_1$.\\
+		Cứ tiếp tục như vậy, sau lần chạm đất thứ $n$, bóng nảy lên đến độ cao $h_n = 12 \cdot \left(\dfrac{3}{4}\right)^n$ rồi rơi xuống đất.\\
+		Tổng quãng đường bóng đi được đến khi dừng hẳn là
+		$$S = h_0 + 2(h_1 + h_2 + \cdots + h_n + \cdots) = 12 + 2 \cdot \dfrac{9}{1 - \dfrac{3}{4}} = 12 + 2 \cdot 36 = 84\text{ (m)}.$$
+	}
+\end{ex}
+
+\begin{ex}%[1H4V1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]
+	Cho tứ diện $ABCD$ có tất cả các cạnh bằng $3$. Gọi $I$, $J$ lần lượt là trung điểm của $AC$, $BC$. Gọi $K$ là một điểm trên cạnh $BD$ với $KB = 2KD$. Xác định thiết diện của tứ diện với mặt phẳng $(IJK)$. Tính diện tích thiết diện \textit{(kết quả làm tròn đến hàng phần trăm)}.
+	\shortans{2,23}
+	\loigiai{
+		Vì $I$, $J$ lần lượt là trung điểm của $AC$, $BC$ nên $IJ$ là đường trung bình của $\triangle ABC$, suy ra $IJ \parallel AB$ và $IJ = \dfrac{1}{2}AB = \dfrac{3}{2}$.\\
+		Ta có $K \in (IJK) \cap (ABD)$, $IJ \subset (IJK)$, $AB \subset (ABD)$ và $IJ \parallel AB$ nên giao tuyến của $(IJK)$ và $(ABD)$ là đường thẳng qua $K$ song song với $AB$, cắt $AD$ tại $L$.\\
+		Thiết diện của tứ diện $ABCD$ cắt bởi mặt phẳng $(IJK)$ là tứ giác $IJKL$, có $IJ \parallel KL$ nên $IJKL$ là hình thang.\\
+		Vì $KL \parallel AB$ và $KB = 2KD$ nên $\dfrac{DL}{DA} = \dfrac{DK}{DB} = \dfrac{1}{3}$, suy ra $KL = \dfrac{1}{3}AB = 1$ và $LA = 2$, $KB = 2$.\\
+		Xét $\triangle BCD$ đều cạnh $3$ có $BJ = \dfrac{3}{2}$, $BK = 2$, $\widehat{CBD} = 60^\circ$. Áp dụng định lí côsin:
+		$$JK^2 = BJ^2 + BK^2 - 2 \cdot BJ \cdot BK \cdot \cos 60^\circ = \dfrac{9}{4} + 4 - 2 \cdot \dfrac{3}{2} \cdot 2 \cdot \dfrac{1}{2} = \dfrac{13}{4} \Rightarrow JK = \dfrac{\sqrt{13}}{2}.$$
+		Tương tự trong $\triangle ACD$ đều cạnh $3$, ta tính được $IL = \dfrac{\sqrt{13}}{2}$.\\
+		Vậy $IJKL$ là hình thang cân có hai đáy $IJ = \dfrac{3}{2}$, $KL = 1$ và cạnh bên $JK = IL = \dfrac{\sqrt{13}}{2}$.\\
+		Chiều cao của hình thang cân $IJKL$ là
+		$$h = \sqrt{JK^2 - \left(\dfrac{IJ - KL}{2}\right)^2} = \sqrt{\dfrac{13}{4} - \left(\dfrac{\dfrac{3}{2} - 1}{2}\right)^2} = \sqrt{\dfrac{13}{4} - \dfrac{1}{16}} = \dfrac{\sqrt{51}}{4}.$$
+		Diện tích thiết diện là
+		$$S_{IJKL} = \dfrac{IJ + KL}{2} \cdot h = \dfrac{\dfrac{3}{2} + 1}{2} \cdot \dfrac{\sqrt{51}}{4} = \dfrac{5\sqrt{51}}{16} \approx 2{,}23.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D3H2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]
+	Chiều cao (đơn vị: $\text{m}$) của $35$ cây tùng gió được cho ở bảng sau:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Số đo chiều cao ($\text{m}$) & $[6{,}5;7)$ & $[7;7{,}5)$ & $[7{,}5;8)$ & $[8;8{,}5)$ & $[8{,}5;9)$ \\
+			\hline
+			Số cây & $6$ & $9$ & $15$ & $4$ & $1$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Hãy tìm trung vị của mẫu số liệu ghép nhóm trên? \textit{(kết quả quy tròn đến hàng phần trăm)}
+	\shortans{7,58}
+	\loigiai{
+		Cỡ mẫu $n = 35$, suy ra $\dfrac{n}{2} = 17{,}5$.\\
+		Tần số tích lũy của các nhóm lần lượt là $6$; $15$; $30$; $34$; $35$.\\
+		Vì $15 < 17{,}5 \le 30$ nên nhóm chứa trung vị là $[7{,}5;8)$.\\
+		Trung vị của mẫu số liệu ghép nhóm là
+		$$M_e = 7{,}5 + \dfrac{17{,}5 - 15}{15} \cdot (8 - 7{,}5) = 7{,}5 + \dfrac{2{,}5}{30} = 7{,}5 + \dfrac{1}{12} = \dfrac{91}{12} \approx 7{,}58.$$
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN IV. Tự luận.} \textit{Học sinh thực hiện trên giấy từ câu 1 đến câu 4.}
+\end{center}
+
+\begin{ex}%[1D1H4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]
+	Giải phương trình $\sin\left(\dfrac{x}{2} + \dfrac{\pi}{3}\right) = -\dfrac{\sqrt{3}}{2}$.
+	\loigiai{
+		Ta có
+		\begin{align*}
+			\sin\left(\dfrac{x}{2} + \dfrac{\pi}{3}\right) = -\dfrac{\sqrt{3}}{2}
+			&\Leftrightarrow \sin\left(\dfrac{x}{2} + \dfrac{\pi}{3}\right) = \sin\left(-\dfrac{\pi}{3}\right) \\
+			&\Leftrightarrow \left[\begin{aligned}
+				&\dfrac{x}{2} + \dfrac{\pi}{3} = -\dfrac{\pi}{3} + k2\pi \\
+				&\dfrac{x}{2} + \dfrac{\pi}{3} = \pi - \left(-\dfrac{\pi}{3}\right) + k2\pi
+			\end{aligned}\right. \quad (k \in \mathbb{Z}) \\
+			&\Leftrightarrow \left[\begin{aligned}
+				&\dfrac{x}{2} = -\dfrac{2\pi}{3} + k2\pi \\
+				&\dfrac{x}{2} = \pi + k2\pi
+			\end{aligned}\right. \quad (k \in \mathbb{Z}) \\
+			&\Leftrightarrow \left[\begin{aligned}
+				&x = -\dfrac{4\pi}{3} + k4\pi \\
+				&x = 2\pi + k4\pi
+			\end{aligned}\right. \quad (k \in \mathbb{Z}).
+		\end{align*}
+		Vậy phương trình có các nghiệm là $x = -\dfrac{4\pi}{3} + k4\pi$ và $x = 2\pi + k4\pi$ ($k \in \mathbb{Z}$).
+	}
+\end{ex}
+
+\begin{ex}%[1D5H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]
+	Tìm $a$ để hàm số $f(x) = \begin{cases} \dfrac{\sqrt{2x + 1} - \sqrt{x + 5}}{x - 4} & \text{khi } x > 4 \\ \dfrac{(a + 2)x}{4} & \text{khi } x \le 4 \end{cases}$ liên tục trên tập xác định.
+	\loigiai{
+		Tập xác định của hàm số là $D = \mathbb{R}$.\\
+		Hàm số $f(x)$ liên tục trên các khoảng $(-\infty;4)$ và $(4;+\infty)$.\\
+		Ta tính các giới hạn một bên và giá trị của hàm số tại $x = 4$:
+		\begin{align*}
+			\lim\limits_{x \to 4^+} f(x) &= \lim\limits_{x \to 4^+} \dfrac{\left(\sqrt{2x + 1} - \sqrt{x + 5}\right)\left(\sqrt{2x + 1} + \sqrt{x + 5}\right)}{(x - 4)\left(\sqrt{2x + 1} + \sqrt{x + 5}\right)} \\
+			&= \lim\limits_{x \to 4^+} \dfrac{x - 4}{(x - 4)\left(\sqrt{2x + 1} + \sqrt{x + 5}\right)} = \lim\limits_{x \to 4^+} \dfrac{1}{\sqrt{2x + 1} + \sqrt{x + 5}} = \dfrac{1}{3 + 3} = \dfrac{1}{6}.
+		\end{align*}
+		$$\lim\limits_{x \to 4^-} f(x) = \lim\limits_{x \to 4^-} \dfrac{(a + 2)x}{4} = a + 2, \qquad f(4) = \dfrac{(a + 2)\cdot 4}{4} = a + 2.$$
+		Để hàm số $f(x)$ liên tục trên $\mathbb{R}$ thì $f(x)$ phải liên tục tại $x = 4$, tức là
+		$$\lim\limits_{x \to 4^+} f(x) = \lim\limits_{x \to 4^-} f(x) = f(4) \Leftrightarrow a + 2 = \dfrac{1}{6} \Leftrightarrow a = -\dfrac{11}{6}.$$
+		Vậy $a = -\dfrac{11}{6}$.
+	}
+\end{ex}
+
+\begin{ex}%[1H4H1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]
+	Cho hình chóp tứ giác $S.ABCD$ có các cặp cạnh đối ở đáy không song song, gọi $O$ là giao điểm của hai đường chéo $AC$ và $BD$. Một mặt phẳng $(\alpha)$ cắt các cạnh bên $SA, SB, SC, SD$ tương ứng tại các điểm $M, N, P, Q$.
+	\begin{enumerate}
+		\item[a)] Xác định giao điểm $E$ của $AB$ và mặt phẳng $(SCD)$.
+		\item[b)] Chứng minh rằng các đường thẳng $MP, NQ, SO$ đồng quy.
+	\end{enumerate}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=0.85, line join=round, line cap=round, >=stealth]
+				\coordinate (S) at (1.5,4.2);
+				\coordinate (A) at (0,1.2);
+				\coordinate (B) at (1.0,0);
+				\coordinate (C) at (4.2,-0.2);
+				\coordinate (D) at (4.8,1.5);
+				\coordinate (O) at (intersection of A--C and B--D);
+				\coordinate (E) at (intersection of A--B and C--D);
+				\coordinate (M) at ($(S)!0.42!(A)$);
+				\coordinate (N) at ($(S)!0.50!(B)$);
+				\coordinate (Q) at ($(S)!0.48!(D)$);
+				% Find P on SC such that MP and NQ intersect on SO
+				\coordinate (I) at (intersection of N--Q and S--O);
+				\coordinate (P) at (intersection of M--I and S--C);
+				
+				\draw[dashed] (A)--(D) (A)--(C) (B)--(D) (S)--(O) (M)--(Q) (M)--(P) (N)--(Q);
+				\draw (S)--(A)--(B)--(C)--(D)--(S) (S)--(B) (S)--(C) (B)--(E)--(C) (M)--(N)--(P)--(Q);
+				
+				\foreach \p/\pos in {S/above, A/left, B/below left, C/below right, D/right, O/below, E/below, M/left, N/below left, P/below right, Q/above right, I/above right}
+				\fill (\p) circle (1.5pt) node[\pos] {$\p$};
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumerate}
+			\item[a)] Trong mặt phẳng $(ABCD)$, vì hai cạnh đối $AB$ và $CD$ không song song nên chúng cắt nhau. Gọi $E = AB \cap CD$.\\
+			Ta có $\begin{cases} E \in CD, \, CD \subset (SCD) \Rightarrow E \in (SCD) \\ E \in AB. \end{cases}$\\
+			Suy ra $E = AB \cap (SCD)$.
+			\item[b)] Trong mặt phẳng $(\alpha)$ (chính là mặt phẳng $(MNPQ)$), gọi $I = MP \cap NQ$.\\
+			Dễ thấy $SO = (SAC) \cap (SBD)$ (vì $S \in (SAC) \cap (SBD)$ và $O = AC \cap BD \in (SAC) \cap (SBD)$).\\
+			Ta có
+			$$\begin{cases} I \in MP \subset (SAC) \\ I \in NQ \subset (SBD) \end{cases} \Rightarrow \begin{cases} I \in (SAC) \\ I \in (SBD) \end{cases} \Rightarrow I \in (SAC) \cap (SBD) = SO.$$
+			Vậy ba đường thẳng $MP$, $NQ$, $SO$ đồng quy tại $I$.
+		\end{enumerate}
+	}
+\end{ex}
+
+\begin{ex}%[1D2V2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]
+	Chu vi của một đa giác là $45\text{ cm}$, số đo các cạnh của nó lập thành một cấp số cộng với công sai $d = 3\text{ cm}$. Biết cạnh lớn nhất là $15\text{ cm}$, tính số cạnh của đa giác đó.
+	\loigiai{
+		Gọi số cạnh của đa giác là $n$ ($n \in \mathbb{N}^*$, $n \ge 3$) và độ dài cạnh nhỏ nhất của đa giác là $u_1$ ($u_1 > 0$, đơn vị: $\text{cm}$).\\
+		Vì độ dài các cạnh lập thành một cấp số cộng có công sai $d = 3$ và cạnh lớn nhất là $u_n = 15$ nên
+		$$u_n = u_1 + (n - 1)d \Leftrightarrow 15 = u_1 + 3(n - 1) \Leftrightarrow u_1 = 18 - 3n.$$
+		Do $u_1 > 0$ nên $18 - 3n > 0 \Leftrightarrow n < 6$.\\
+		Chu vi của đa giác là $45\text{ cm}$ nên tổng độ dài $n$ cạnh là
+		$$S_n = \dfrac{n(u_1 + u_n)}{2} = 45 \Leftrightarrow \dfrac{n(18 - 3n + 15)}{2} = 45 \Leftrightarrow n(33 - 3n) = 90 \Leftrightarrow 3n^2 - 33n + 90 = 0 \Leftrightarrow \left[\begin{aligned} &n = 5 \\ &n = 6. \end{aligned}\right.$$
+		Kết hợp với điều kiện $n \in \mathbb{N}^*$, $3 \le n < 6$, ta nhận $n = 5$.\\
+		Vậy đa giác đó có $5$ cạnh.
+	}
+\end{ex}

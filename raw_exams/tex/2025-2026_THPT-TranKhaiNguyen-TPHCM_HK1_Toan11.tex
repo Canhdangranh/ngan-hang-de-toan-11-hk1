@@ -1,0 +1,428 @@
+\begin{center}
+	\textbf{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-2025-2026-THPT-TranKhaiNguyen-TPHCM-HK1-P1]
+
+% Câu 1
+\begin{ex}%[1H4N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
+	Trong các khẳng định sau, khẳng định nào \textbf{sai}?
+	\choice
+	{Có một và chỉ một đường thẳng đi qua hai điểm phân biệt cho trước}
+	{Tồn tại bốn điểm không cùng thuộc một mặt phẳng}
+	{Hai mặt phẳng phân biệt có một điểm chung thì chúng có một đường thẳng chung duy nhất chứa tất cả các điểm chung của hai mặt phẳng đó}
+	{\True Có một và chỉ một mặt phẳng đi qua ba điểm phân biệt}
+	\loigiai{
+		Theo các tính chất thừa nhận của hình học không gian:
+		\begin{itemize}
+			\item Có một và chỉ một đường thẳng đi qua hai điểm phân biệt cho trước (đúng).
+			\item Tồn tại bốn điểm không cùng thuộc một mặt phẳng (đúng).
+			\item Hai mặt phẳng phân biệt có một điểm chung thì chúng có một đường thẳng chung duy nhất chứa tất cả các điểm chung của hai mặt phẳng đó (đúng).
+			\item Có một và chỉ một mặt phẳng đi qua ba điểm \textbf{không thẳng hàng}. Nếu ba điểm phân biệt thẳng hàng thì có vô số mặt phẳng đi qua chúng.
+		\end{itemize}
+		Vậy khẳng định sai là: ``Có một và chỉ một mặt phẳng đi qua ba điểm phân biệt''.
+	}
+\end{ex}
+
+% Câu 2
+\begin{ex}%[1D5N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
+	Trong các giới hạn sau, giới hạn nào bằng $0$?
+	\choice
+	{$\lim (-3{,}02)^n$}
+	{\True $\lim \left(-\dfrac{1}{3}\right)^n$}
+	{$\lim \left(\sqrt{2}\right)^n$}
+	{$\lim \left(\dfrac{4}{3}\right)^n$}
+	\loigiai{
+		Ta biết $\lim q^n = 0$ khi $|q| < 1$.\\
+		Vì $\left|-\dfrac{1}{3}\right| = \dfrac{1}{3} < 1$ nên $\lim \left(-\dfrac{1}{3}\right)^n = 0$.
+	}
+\end{ex}
+
+% Câu 3
+\begin{ex}%[1H4N3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
+	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M, N$ lần lượt là trung điểm của $SA, SB$. Mệnh đề nào sau đây đúng?
+	\begin{center}
+		\begin{tikzpicture}[scale=0.85, font=\footnotesize, line join=round, line cap=round]
+			\coordinate (A) at (0,0);
+			\coordinate (B) at (-1.3,-1.1);
+			\coordinate (D) at (3.2,0);
+			\coordinate (C) at (1.9,-1.1);
+			\coordinate (S) at (0.3,2.8);
+			\coordinate (M) at ($(S)!0.5!(A)$);
+			\coordinate (N) at ($(S)!0.5!(B)$);
+			\draw[dashed] (S)--(A)--(B) (A)--(D) (A)--(C) (B)--(D) (M)--(N);
+			\draw (S)--(B)--(C)--(D)--cycle (S)--(C);
+			\foreach \p/\g in {S/90, A/170, B/-135, C/-45, D/0, M/20, N/150}
+				\fill (\p) circle (1.2pt) node[shift={(\g:3mm)}]{$\p$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$MN \parallel (SAC)$}
+	{$MN \parallel (SBD)$}
+	{$MN \parallel (SAB)$}
+	{\True $MN \parallel (SCD)$}
+	\loigiai{
+		Trong tam giác $SAB$, $M$ và $N$ lần lượt là trung điểm của $SA$ và $SB$ nên $MN$ là đường trung bình của tam giác $SAB$, suy ra $MN \parallel AB$.\\
+		Mặt khác, $ABCD$ là hình bình hành nên $AB \parallel CD$. Do đó $MN \parallel CD$.\\
+		Ta có $CD \subset (SCD)$ và $MN \not\subset (SCD)$ nên $MN \parallel (SCD)$.
+	}
+\end{ex}
+
+% Câu 4
+\begin{ex}%[1D2N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
+	Dãy số $(u_n)$ được gọi là dãy số tăng nếu với mọi số tự nhiên $n \ge 1$ thì
+	\choice
+	{\True $u_{n+1} > u_n$}
+	{$u_{n+1} \ge u_n$}
+	{$u_{n+1} < u_n$}
+	{$u_{n+1} = u_n$}
+	\loigiai{
+		Theo định nghĩa, dãy số $(u_n)$ được gọi là dãy số tăng nếu $u_{n+1} > u_n$ với mọi $n \in \mathbb{N}^*$.
+	}
+\end{ex}
+
+% Câu 5
+\begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
+	Trong các dãy số sau, dãy số nào là cấp số nhân?
+	\choice
+	{\True $1; -1; 1; -1; 1; \ldots$}
+	{$-1; -3; -5; -7; -9; \ldots$}
+	{$-1; 2; 4; 8; 16; \ldots$}
+	{$-2; 4; 8; -16; 32$}
+	\loigiai{
+		Dãy số $1; -1; 1; -1; 1; \ldots$ là cấp số nhân có số hạng đầu $u_1 = 1$ và công bội $q = -1$ (vì tỉ số giữa hai số hạng liên tiếp luôn bằng $-1$).
+	}
+\end{ex}
+
+% Câu 6
+\begin{ex}%[1D2N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
+	Cho dãy số $-\dfrac{1}{2}; 0; \dfrac{1}{2}; \ldots$ là một cấp số cộng. Mệnh đề nào sau đây đúng?
+	\choice
+	{$\begin{cases} u_1 = -\dfrac{1}{2} \\ d = 1 \end{cases}$}
+	{$\begin{cases} u_1 = 1 \\ d = 0 \end{cases}$}
+	{\True $\begin{cases} u_1 = -\dfrac{1}{2} \\ d = \dfrac{1}{2} \end{cases}$}
+	{$\begin{cases} u_1 = \dfrac{1}{2} \\ d = 1 \end{cases}$}
+	\loigiai{
+		Cấp số cộng đã cho có số hạng đầu $u_1 = -\dfrac{1}{2}$ và công sai $d = u_2 - u_1 = 0 - \left(-\dfrac{1}{2}\right) = \dfrac{1}{2}$.
+	}
+\end{ex}
+
+% Câu 7
+\begin{ex}%[1D5H2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
+	Kết quả của $\lim\limits_{x \to 2^+} \dfrac{x - 15}{x - 2}$ bằng?
+	\choice
+	{$+\infty$}
+	{$-\dfrac{15}{2}$}
+	{\True $-\infty$}
+	{$1$}
+	\loigiai{
+		Ta có $\lim\limits_{x \to 2^+} (x - 15) = 2 - 15 = -13 < 0$, $\lim\limits_{x \to 2^+} (x - 2) = 0$ và $x - 2 > 0$ khi $x \to 2^+$.\\
+		Suy ra $\lim\limits_{x \to 2^+} \dfrac{x - 15}{x - 2} = -\infty$.
+	}
+\end{ex}
+
+% Câu 8
+\begin{ex}%[1D5N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
+	Kết quả của giới hạn $\lim\limits_{x \to 5} \dfrac{x - 5}{x - 2}$ là?
+	\choice
+	{$-1$}
+	{$2$}
+	{\True $0$}
+	{$1$}
+	\loigiai{
+		Ta có $\lim\limits_{x \to 5} \dfrac{x - 5}{x - 2} = \dfrac{5 - 5}{5 - 2} = \dfrac{0}{3} = 0$.
+	}
+\end{ex}
+
+% Câu 9
+\begin{ex}%[1D1H1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
+	Trên đường tròn lượng giác, lấy điểm $M$ thỏa mãn $\widehat{AOM} = \dfrac{\pi}{3}$ và điểm $N$ là điểm đối xứng với $M$ qua $O$ như hình vẽ. Số đo của các góc lượng giác có tia đầu $OA$ và tia cuối $ON$ là?
+	\begin{center}
+		\begin{tikzpicture}[scale=1.1, font=\footnotesize]
+			\draw[->] (-1.5,0)--(1.6,0) node[below]{$x$};
+			\draw[->] (0,-1.5)--(0,1.6) node[left]{$y$};
+			\draw (0,0) circle (1.1);
+			\coordinate (O) at (0,0);
+			\coordinate (A) at (1.1,0);
+			\coordinate (A') at (-1.1,0);
+			\coordinate (B) at (0,1.1);
+			\coordinate (B') at (0,-1.1);
+			\coordinate (M) at (60:1.1);
+			\coordinate (N) at (240:1.1);
+			\draw (M)--(N);
+			\draw[->] (0.35,0) arc (0:60:0.35);
+			\node at (30:0.62) {$\dfrac{\pi}{3}$};
+			\node[below right] at (O) {$O$};
+			\node[above right] at (A) {$A$};
+			\node[above left] at (A') {$A'$};
+			\node[above right] at (B) {$B$};
+			\node[below right] at (B') {$B'$};
+			\node[above right] at (M) {$M$};
+			\node[below left] at (N) {$N$};
+			\fill (M) circle (1.2pt) (N) circle (1.2pt);
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$\dfrac{\pi}{3} + k2\pi \; (k \in \mathbb{Z})$}
+	{$\dfrac{4\pi}{3} + k\pi \; (k \in \mathbb{Z})$}
+	{$-\dfrac{2\pi}{3} + k\pi \; (k \in \mathbb{Z})$}
+	{\True $-\dfrac{2\pi}{3} + k2\pi \; (k \in \mathbb{Z})$}
+	\loigiai{
+		Điểm $M$ biểu diễn góc lượng giác có số đo $\dfrac{\pi}{3}$.\\
+		Vì $N$ đối xứng với $M$ qua $O$ nên góc lượng giác $(OA, ON)$ có một số đo là $\dfrac{\pi}{3} - \pi = -\dfrac{2\pi}{3}$ (hoặc $\dfrac{\pi}{3} + \pi = \dfrac{4\pi}{3}$).\\
+		Vậy số đo tổng quát của các góc lượng giác có tia đầu $OA$ và tia cuối $ON$ là $-\dfrac{2\pi}{3} + k2\pi \; (k \in \mathbb{Z})$.
+	}
+\end{ex}
+
+% Câu 10
+\begin{ex}%[1D1H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
+	Cho các góc lượng giác $a, b$ thỏa mãn $0 < a < \dfrac{\pi}{2}$; $0 < b < \dfrac{\pi}{2}$ và $\sin a = \dfrac{2}{5}$; $\cos b = \dfrac{3}{5}$. Tính $\cos(a + b)$?
+	\choice
+	{$-\dfrac{8}{25}$}
+	{$\dfrac{12}{25}$}
+	{\True $\dfrac{3\sqrt{21} - 8}{25}$}
+	{$\dfrac{5\sqrt{21} - 13}{25}$}
+	\loigiai{
+		Vì $0 < a < \dfrac{\pi}{2}$ nên $\cos a > 0$, suy ra
+		$$\cos a = \sqrt{1 - \sin^2 a} = \sqrt{1 - \dfrac{4}{25}} = \dfrac{\sqrt{21}}{5}.$$
+		Vì $0 < b < \dfrac{\pi}{2}$ nên $\sin b > 0$, suy ra
+		$$\sin b = \sqrt{1 - \cos^2 b} = \sqrt{1 - \dfrac{9}{25}} = \dfrac{4}{5}.$$
+		Áp dụng công thức cộng, ta được
+		$$\cos(a + b) = \cos a \cos b - \sin a \sin b = \dfrac{\sqrt{21}}{5} \cdot \dfrac{3}{5} - \dfrac{2}{5} \cdot \dfrac{4}{5} = \dfrac{3\sqrt{21} - 8}{25}.$$
+	}
+\end{ex}
+
+% Câu 11
+\begin{ex}%[1H4H4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
+	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $I, J, K$ lần lượt là trung điểm các cạnh $AB, CD, SA$. Khẳng định nào sau đây đúng?
+	\choice
+	{$(SBJ) \parallel (ADK)$}
+	{\True $(KID) \parallel (SBJ)$}
+	{$(SBC) \parallel (IKD)$}
+	{$(SDJ) \parallel (IAK)$}
+	\loigiai{
+		Trong tam giác $SAB$, $I$ và $K$ lần lượt là trung điểm của $AB$ và $SA$ nên $IK \parallel SB$.\\
+		Vì $ABCD$ là hình bình hành và $I, J$ lần lượt là trung điểm của $AB, CD$ nên $IB \parallel JD$ và $IB = JD$, suy ra $IBJD$ là hình bình hành. Do đó $ID \parallel BJ$.\\
+		Trong mặt phẳng $(KID)$ có hai đường thẳng cắt nhau $IK, ID$ lần lượt song song với $SB, BJ$ nằm trong mặt phẳng $(SBJ)$, suy ra $(KID) \parallel (SBJ)$.
+	}
+\end{ex}
+
+% Câu 12
+\begin{ex}%[1D1H4-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
+	Tìm nghiệm của phương trình $1 + \sin x = 0$ trên đoạn $[3\pi; 5\pi]$.
+	\choice
+	{$-\dfrac{\pi}{2}$}
+	{$\dfrac{9\pi}{2}$}
+	{$3\pi$}
+	{\True $\dfrac{7\pi}{2}$}
+	\loigiai{
+		Ta có $1 + \sin x = 0 \Leftrightarrow \sin x = -1 \Leftrightarrow x = -\dfrac{\pi}{2} + k2\pi \; (k \in \mathbb{Z})$.\\
+		Vì $x \in [3\pi; 5\pi]$ nên
+		$$3\pi \le -\dfrac{\pi}{2} + k2\pi \le 5\pi \Leftrightarrow \dfrac{7}{2} \le 2k \le \dfrac{11}{2} \Leftrightarrow \dfrac{7}{4} \le k \le \dfrac{11}{4}.$$
+		Do $k \in \mathbb{Z}$ nên $k = 2$, suy ra $x = -\dfrac{\pi}{2} + 4\pi = \dfrac{7\pi}{2}$.
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN II. Câu trắc nghiệm đúng sai.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-2025-2026-THPT-TranKhaiNguyen-TPHCM-HK1-P2]
+
+% Câu 1
+\begin{ex}%[1H4H1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
+	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là tứ giác có các cặp cạnh đối không song song biết $AB$ cắt $CD$ tại $E$, $AC$ cắt $BD$ tại $F$ trong mặt phẳng đáy $(ABCD)$.
+	\choiceTF
+	{\True $AC$ là giao tuyến của hai mặt phẳng $(SAC)$ và $(ABCD)$}
+	{Đường thẳng $EF$ không nằm trong mặt phẳng $(ABCD)$}
+	{$SF$ là giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$, $SE$ là giao tuyến của mặt phẳng $(SAC)$ và $(SBD)$}
+	{\True Gọi $G = EF \cap AD$. Khi đó, $SG$ là giao tuyến của mặt phẳng $(SEF)$ và mặt phẳng $(SAD)$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} Hai điểm phân biệt $A, C$ cùng thuộc hai mặt phẳng $(SAC)$ và $(ABCD)$ nên $(SAC) \cap (ABCD) = AC$.
+			\itemch \textbf{Sai.} Vì $E = AB \cap CD$ và $F = AC \cap BD$ nên cả hai điểm $E, F$ đều thuộc mặt phẳng $(ABCD)$, do đó đường thẳng $EF$ nằm trong mặt phẳng $(ABCD)$.
+			\itemch \textbf{Sai.} Ta có $E = AB \cap CD$ nên $(SAB) \cap (SCD) = SE$; còn $F = AC \cap BD$ nên $(SAC) \cap (SBD) = SF$.
+			\itemch \textbf{Đúng.} Ta có $S \in (SEF) \cap (SAD)$. Mặt khác $G = EF \cap AD$ nên $G \in EF \subset (SEF)$ và $G \in AD \subset (SAD)$, suy ra $G \in (SEF) \cap (SAD)$. Vậy $(SEF) \cap (SAD) = SG$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+% Câu 2
+\begin{ex}%[1D2H2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
+	Cho dãy số $(u_n)$ với $u_n = 2(5 - 3n) - 2025, \; \forall n \in \mathbb{N}^*$ và $(v_n)$ là một cấp số nhân với $v_1 = 7$ và $v_4 = 875$.
+	\choiceTF
+	{\True Tổng $226$ số hạng đầu tiên của dãy số $(u_n)$ bằng $-609296$}
+	{$(u_n)$ là một cấp số cộng với công sai bằng $-3$}
+	{Số hạng thứ $6$ của cấp số nhân $(v_n)$ lớn hơn $50000$}
+	{\True Công bội của cấp số nhân $(v_n)$ là $q = 5$}
+	\loigiai{
+		Ta có $u_n = 2(5 - 3n) - 2025 = -6n - 2015$.\\
+		Suy ra $u_{n+1} - u_n = [-6(n+1) - 2015] - (-6n - 2015) = -6$ với mọi $n \in \mathbb{N}^*$.\\
+		Vậy $(u_n)$ là một cấp số cộng có số hạng đầu $u_1 = -6 \cdot 1 - 2015 = -2021$ và công sai $d = -6$.\\
+		Đối với cấp số nhân $(v_n)$, ta có $v_4 = v_1 q^3 \Leftrightarrow 875 = 7q^3 \Leftrightarrow q^3 = 125 \Leftrightarrow q = 5$.
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} Tổng $226$ số hạng đầu tiên của $(u_n)$ là
+			$$S_{226} = \dfrac{226}{2}\left[2u_1 + (226 - 1)d\right] = 113\left[2(-2021) + 225(-6)\right] = 113 \cdot (-5392) = -609296.$$
+			\itemch \textbf{Sai.} Công sai của cấp số cộng $(u_n)$ là $d = -6$.
+			\itemch \textbf{Sai.} Số hạng thứ $6$ của cấp số nhân $(v_n)$ là $v_6 = v_1 q^5 = 7 \cdot 5^5 = 7 \cdot 3125 = 21875 < 50000$.
+			\itemch \textbf{Đúng.} Công bội của cấp số nhân $(v_n)$ là $q = 5$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+% Câu 3
+\begin{ex}%[1D5H3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
+	Cho hàm số $f(x) = \begin{cases} -\dfrac{x}{2} & \text{khi } x \le 1 \\ \dfrac{x^2 - 3x + 2}{x^2 - 1} & \text{khi } x > 1 \end{cases}$ và $g(x) = x^2 - 3x + 1$. Xét tính Đúng - Sai của các mệnh đề sau.
+	\choiceTF
+	{Hàm số $g(x)$ gián đoạn tại điểm $x_0 = 1$}
+	{\True Hàm số $f(x)$ liên tục tại điểm $x_0 = 1$}
+	{Hàm số $y = f(x) - g(x)$ không liên tục tại điểm $x_0 = 1$}
+	{$f(1) = \dfrac{1}{2}$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Sai.} Vì $g(x) = x^2 - 3x + 1$ là hàm đa thức nên liên tục trên $\mathbb{R}$, do đó $g(x)$ liên tục tại $x_0 = 1$.
+			\itemch \textbf{Đúng.} Ta có:
+			\begin{itemize}
+				\item $f(1) = -\dfrac{1}{2}$;
+				\item $\lim\limits_{x \to 1^-} f(x) = \lim\limits_{x \to 1^-} \left(-\dfrac{x}{2}\right) = -\dfrac{1}{2}$;
+				\item $\lim\limits_{x \to 1^+} f(x) = \lim\limits_{x \to 1^+} \dfrac{x^2 - 3x + 2}{x^2 - 1} = \lim\limits_{x \to 1^+} \dfrac{(x - 1)(x - 2)}{(x - 1)(x + 1)} = \lim\limits_{x \to 1^+} \dfrac{x - 2}{x + 1} = -\dfrac{1}{2}$.
+			\end{itemize}
+			Vì $\lim\limits_{x \to 1^-} f(x) = \lim\limits_{x \to 1^+} f(x) = f(1) = -\dfrac{1}{2}$ nên hàm số $f(x)$ liên tục tại điểm $x_0 = 1$.
+			\itemch \textbf{Sai.} Vì cả $f(x)$ và $g(x)$ đều liên tục tại $x_0 = 1$ nên hiệu $y = f(x) - g(x)$ cũng liên tục tại $x_0 = 1$.
+			\itemch \textbf{Sai.} Theo công thức của $f(x)$ khi $x \le 1$, ta có $f(1) = -\dfrac{1}{2}$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN III. Câu trắc nghiệm trả lời ngắn.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-2025-2026-THPT-TranKhaiNguyen-TPHCM-HK1-P3]
+
+% Câu 1
+\begin{ex}%[1D2V2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
+	Một rạp hát có $18$ hàng ghế cho khán giả được xếp theo hình quạt. Hàng thứ nhất có $16$ ghế, hàng thứ hai có $20$ ghế, hàng thứ ba có $24$ ghế,... cứ thế cho đến hàng cuối cùng. Trong một buổi hoà nhạc, ban tổ chức đã bán hết sạch vé và số tiền thu được chỉ từ việc bán vé là $126$ triệu đồng. Hỏi giá tiền mỗi tấm vé là bao nhiêu nghìn đồng, biết rằng các tấm vé đồng giá và số vé bán ra bằng số ghế trong rạp hát.
+	\shortans{140}
+	\loigiai{
+		Số ghế ở mỗi hàng lập thành một cấp số cộng $(u_n)$ gồm $n = 18$ số hạng với số hạng đầu $u_1 = 16$ và công sai $d = 20 - 16 = 4$.\\
+		Tổng số ghế trong rạp hát là
+		$$S_{18} = \dfrac{18}{2}\left[2u_1 + (18 - 1)d\right] = 9 \cdot (2 \cdot 16 + 17 \cdot 4) = 9 \cdot 100 = 900 \text{ (ghế)}.$$
+		Tổng số tiền bán vé là $126$ triệu đồng $= 126\,000$ nghìn đồng.\\
+		Giá tiền mỗi tấm vé là $\dfrac{126\,000}{900} = 140$ (nghìn đồng).
+	}
+\end{ex}
+
+% Câu 2
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
+	Tính $\lim \dfrac{3n^2 - 2n + 1}{4n^3 + 11n^2 - 5n - 13}$.
+	\shortans{0}
+	\loigiai{
+		Chia cả tử và mẫu cho $n^3$, ta được
+		$$\lim \dfrac{3n^2 - 2n + 1}{4n^3 + 11n^2 - 5n - 13} = \lim \dfrac{\dfrac{3}{n} - \dfrac{2}{n^2} + \dfrac{1}{n^3}}{4 + \dfrac{11}{n} - \dfrac{5}{n^2} - \dfrac{13}{n^3}} = \dfrac{0}{4} = 0.$$
+	}
+\end{ex}
+
+% Câu 3
+\begin{ex}%[1D5H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
+	Biết hàm số $f(x) = \begin{cases} \dfrac{x^2 - 16}{x - 4} & \text{khi } x > 4 \\ mx + 1 & \text{khi } x \le 4 \end{cases}$ liên tục trên $\mathbb{R}$ khi tham số $m = \dfrac{a}{b}$ ($\dfrac{a}{b}$ là phân số tối giản). Khi đó $2a + b$ bằng?
+	\shortans{18}
+	\loigiai{
+		Trên các khoảng $(-\infty; 4)$ và $(4; +\infty)$, hàm số $f(x)$ là các hàm đa thức và phân thức hữu tỉ xác định nên liên tục.\\
+		Do đó, hàm số $f(x)$ liên tục trên $\mathbb{R}$ khi và chỉ khi $f(x)$ liên tục tại $x = 4$.\\
+		Ta có:
+		\begin{itemize}
+			\item $f(4) = 4m + 1$;
+			\item $\lim\limits_{x \to 4^-} f(x) = \lim\limits_{x \to 4^-} (mx + 1) = 4m + 1$;
+			\item $\lim\limits_{x \to 4^+} f(x) = \lim\limits_{x \to 4^+} \dfrac{x^2 - 16}{x - 4} = \lim\limits_{x \to 4^+} (x + 4) = 8$.
+		\end{itemize}
+		Để hàm số liên tục tại $x = 4$ thì $4m + 1 = 8 \Leftrightarrow m = \dfrac{7}{4}$.\\
+		Vì $m = \dfrac{a}{b}$ là phân số tối giản nên $a = 7$ và $b = 4$.\\
+		Suy ra $2a + b = 2 \cdot 7 + 4 = 18$.
+	}
+\end{ex}
+
+% Câu 4
+\begin{ex}%[1D1V3-4][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
+	Mặt cắt của một cây cầu bắt qua con kênh là một phần của đồ thị hàm số $y = \dfrac{39}{10}\sin\left(\dfrac{x}{8}\right)$ (như hình vẽ). Biết đơn vị trên hệ trục là mét, tính khoảng cách $OA$ giữa hai chân cầu? (Kết quả làm tròn đến hàng phần chục).
+	\begin{center}
+		\begin{tikzpicture}[scale=0.9, font=\footnotesize]
+			\draw[->] (-0.6,0)--(4.6,0) node[above left]{$x$};
+			\draw[->] (0,-0.5)--(0,1.5) node[left]{$y$};
+			\draw[thick, domain=0:3.8, samples=80] plot (\x, {0.9*sin(deg(\x*pi/3.8))});
+			\node[below right] at (0,0) {$O$};
+			\node[below] at (3.8,0) {$A$};
+			\fill (3.8,0) circle (1.2pt);
+		\end{tikzpicture}
+	\end{center}
+	\shortans{25,1}
+	\loigiai{
+		Hai chân cầu $O$ và $A$ nằm trên trục hoành nên hoành độ của chúng là nghiệm của phương trình
+		$$\dfrac{39}{10}\sin\left(\dfrac{x}{8}\right) = 0 \Leftrightarrow \sin\left(\dfrac{x}{8}\right) = 0 \Leftrightarrow \dfrac{x}{8} = k\pi \Leftrightarrow x = 8k\pi \; (k \in \mathbb{Z}).$$
+		Dựa vào đồ thị, chân cầu $O$ ứng với $k = 0$ ($x_O = 0$) và chân cầu $A$ là giao điểm dương đầu tiên ứng với $k = 1$, tức là $x_A = 8\pi$.\\
+		Vậy khoảng cách giữa hai chân cầu là $OA = 8\pi \approx 25{,}1$ (m).
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN IV. Câu hỏi tự luận.}
+\end{center}
+\Opensolutionfile{ans}[ans/ans-2025-2026-THPT-TranKhaiNguyen-TPHCM-HK1-P4]
+
+% Câu 1
+\begin{ex}%[1D5H2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
+	Cho hàm số $f(x) = \begin{cases} 5x + 2 & \text{khi } x \ge 1 \\ x^2 - 3 & \text{khi } x < 1 \end{cases}$. Tính $\lim\limits_{x \to 1^-} f(x)$, $\lim\limits_{x \to 1^+} f(x)$, $\lim\limits_{x \to 1} f(x)$.
+	\loigiai{
+		Ta có:
+		\begin{itemize}
+			\item $\lim\limits_{x \to 1^-} f(x) = \lim\limits_{x \to 1^-} (x^2 - 3) = 1^2 - 3 = -2$.
+			\item $\lim\limits_{x \to 1^+} f(x) = \lim\limits_{x \to 1^+} (5x + 2) = 5 \cdot 1 + 2 = 7$.
+		\end{itemize}
+		Vì $\lim\limits_{x \to 1^-} f(x) \ne \lim\limits_{x \to 1^+} f(x)$ nên không tồn tại $\lim\limits_{x \to 1} f(x)$.
+	}
+\end{ex}
+
+% Câu 2
+\begin{ex}%[1H4V3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
+	Cho hình chóp tứ giác $S.ABCD$ có đáy $ABCD$ là hình thang với $AB \parallel CD$, $AB = 2CD$. Gọi $O$ là giao điểm của $AC$ và $BD$, $E$ là điểm trên cạnh $SD$ thỏa mãn $SE = 2ED$.
+	\begin{enumerate}
+		\item[a)] Tìm giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$.
+		\item[b)] Chứng minh $OE \parallel (SAB)$.
+	\end{enumerate}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=0.9, font=\footnotesize, line join=round, line cap=round]
+				\coordinate (A) at (0,0);
+				\coordinate (B) at (4.4,0);
+				\coordinate (D) at (1.0,-1.3);
+				\coordinate (C) at (3.2,-1.3);
+				\coordinate (S) at (1.4,3.1);
+				\coordinate (O) at (intersection of A--C and B--D);
+				\coordinate (E) at ($(S)!0.6667!(D)$);
+				\draw[dashed] (A)--(B) (A)--(C) (B)--(D) (O)--(E);
+				\draw (S)--(A)--(D)--(C)--(B)--cycle (S)--(D) (S)--(C);
+				\draw ($(S)+(-1.4,0)$)--($(S)+(2.4,0)$) node[above]{$x$};
+				\foreach \p/\g in {S/90, A/180, B/0, C/-45, D/-135, O/-90, E/160}
+					\fill (\p) circle (1.2pt) node[shift={(\g:3mm)}]{$\p$};
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumerate}
+			\item[a)] Xét hai mặt phẳng $(SAB)$ và $(SCD)$:
+			\begin{itemize}
+				\item Có $S$ là điểm chung thứ nhất;
+				\item $AB \subset (SAB)$, $CD \subset (SCD)$ và $AB \parallel CD$.
+			\end{itemize}
+			Suy ra giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$ là đường thẳng $Sx$ đi qua $S$ và song song với $AB, CD$.
+			\item[b)] Trong mặt phẳng $(ABCD)$, vì $AB \parallel CD$ nên theo định lí Thales ta có
+			$$\dfrac{OD}{OB} = \dfrac{CD}{AB} = \dfrac{1}{2} \Rightarrow \dfrac{DO}{DB} = \dfrac{1}{3}.$$
+			Trên cạnh $SD$, vì $SE = 2ED$ nên $\dfrac{DE}{DS} = \dfrac{1}{3}$.\\
+			Xét tam giác $SBD$ có $\dfrac{DO}{DB} = \dfrac{DE}{DS} = \dfrac{1}{3}$ (với $O \in BD$ và $E \in SD$). Theo định lí Thales đảo, suy ra $OE \parallel SB$.\\
+			Lại có $SB \subset (SAB)$ và $OE \not\subset (SAB)$, suy ra $OE \parallel (SAB)$.
+		\end{enumerate}
+	}
+\end{ex}
+
+\Closesolutionfile{ans}

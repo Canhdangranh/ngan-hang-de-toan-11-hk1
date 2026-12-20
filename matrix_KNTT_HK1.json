@@ -1,0 +1,25 @@
+{
+  "name": "Ma trận kiểm tra cuối HK1 Toán 11 - KNTT (Chuẩn 2025)",
+  "total_questions": 22,
+  "scoring": {
+    "MC": 0.25,
+    "TF": 1.0,
+    "SA": 0.5
+  },
+  "slots": [
+    { "chapter": "1D1", "type": "MC", "count": 2, "label": "Chương I (Lượng giác) - Trắc nghiệm 4 phương án" },
+    { "chapter": "1D2", "type": "MC", "count": 2, "label": "Chương II (Dãy số, CSC, CSN) - Trắc nghiệm 4 phương án" },
+    { "chapter": "1D3", "type": "MC", "count": 2, "label": "Chương III (Thống kê ghép nhóm) - Trắc nghiệm 4 phương án" },
+    { "chapter": "1H4", "type": "MC", "count": 3, "label": "Chương IV (Quan hệ song song) - Trắc nghiệm 4 phương án" },
+    { "chapter": "1D5", "type": "MC", "count": 3, "label": "Chương V (Giới hạn, liên tục) - Trắc nghiệm 4 phương án" },
+    { "chapter": "1D1", "type": "TF", "count": 1, "label": "Chương I (Lượng giác) - Trắc nghiệm đúng sai" },
+    { "chapter": "1D2", "type": "TF", "count": 1, "label": "Chương II (Dãy số, CSC, CSN) - Trắc nghiệm đúng sai" },
+    { "chapter": "1H4", "type": "TF", "count": 1, "label": "Chương IV (Quan hệ song song) - Trắc nghiệm đúng sai" },
+    { "chapter": "1D5", "type": "TF", "count": 1, "label": "Chương V (Giới hạn, liên tục) - Trắc nghiệm đúng sai" },
+    { "chapter": "1D1", "type": "SA", "count": 1, "label": "Chương I (Lượng giác) - Trả lời ngắn" },
+    { "chapter": "1D2", "type": "SA", "count": 1, "label": "Chương II (Dãy số, CSC, CSN) - Trả lời ngắn" },
+    { "chapter": "1D3", "type": "SA", "count": 1, "label": "Chương III (Thống kê ghép nhóm) - Trả lời ngắn" },
+    { "chapter": "1H4", "type": "SA", "count": 1, "label": "Chương IV (Quan hệ song song) - Trả lời ngắn" },
+    { "chapter": "1D5", "type": "SA", "count": 2, "label": "Chương V (Giới hạn, liên tục) - Trả lời ngắn" }
+  ]
+}

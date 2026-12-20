@@ -1,0 +1,53 @@
+%=============================================================================
+% MẪU 2: PHIẾU BÀI TẬP / CHUYÊN ĐỀ LUYỆN THI TOÁN 11 HK1 (PDFLaTeX)
+%=============================================================================
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T5]{fontenc}
+\usepackage[vietnamese]{babel}
+\usepackage{mathptmx}
+\usepackage[top=1.5cm,bottom=1.8cm,left=1.6cm,right=1.6cm]{geometry}
+\usepackage{fancyhdr,lastpage}
+
+% ====== CÔNG TẮC CHẾ ĐỘ: đổi giữa [dethi], [dapan], [loigiai] ======
+\usepackage[loigiai]{templates/my_extest}
+
+% ====== THÔNG TIN PHIẾU CHUYÊN ĐỀ ======
+\newcommand{\TenGiaoVien}{GV: Nguyễn Đức Cảnh}
+\newcommand{\MonLop}{TOÁN 11 -- KẾT NỐI TRI THỨC VỚI CUỘC SỐNG}
+\newcommand{\TenChuong}{CHƯƠNG I. HÀM SỐ LƯỢNG GIÁC VÀ PHƯƠNG TRÌNH LƯỢNG GIÁC}
+\newcommand{\TenChuyenDe}{Bài 1. Giá trị lượng giác của góc lượng giác}
+\newcommand{\GhiChu}{Phiếu luyện tập theo dạng chuẩn cấu trúc mới GDPT 2018}
+
+% ====== ĐẦU / CHÂN TRANG ======
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+\lhead{\footnotesize\color{exPrimary}\textbf{\MonLop}}
+\rhead{\footnotesize\textit{\TenChuyenDe}}
+\lfoot{\footnotesize\textbf{\TenGiaoVien}}
+\rfoot{\footnotesize Trang \thepage/\pageref{LastPage}}
+
+\begin{document}
+	\begin{tcolorbox}[
+		enhanced,
+		colback=exSolBg,
+		colframe=exPrimary,
+		boxrule=1pt,
+		arc=4pt,
+		left=10pt, right=10pt, top=8pt, bottom=8pt
+	]
+		\centering
+		{\small\textbf{\color{exPrimary}\MonLop}}\\[2pt]
+		{\normalsize\textbf{\TenChuong}}\\[4pt]
+		{\Large\textbf{\color{exPrimary}\TenChuyenDe}}\\[4pt]
+		{\small\textit{\GhiChu} \quad|\quad \textbf{\TenGiaoVien}}
+	\end{tcolorbox}
+
+	\vspace{4pt}
+
+	\input{bank/C1_LuongGiac/B01_GiaTriLuongGiac.tex}
+
+	\printanswerkey
+\end{document}

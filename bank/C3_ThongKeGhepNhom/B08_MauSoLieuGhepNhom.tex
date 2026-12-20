@@ -1,0 +1,219 @@
+%=============================================================================
+% NGÂN HÀNG CÂU HỎI TOÁN 11 HK1 (KNTT) - Bài 8. Mẫu số liệu ghép nhóm
+% Tổng số câu: 9 (tự động cập nhật bởi scripts/bank_manager.py)
+%=============================================================================
+
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (9 câu) ----------
+\begin{ex}%[1D3N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
+Khảo sát về thời gian tập thể dục của một số học sinh khối 11 được cho ở bảng sau:
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+Thời gian (phút) & $[0; 20)$ & $[20; 40)$ & $[40; 60)$ & $[60; 80)$ & $[80; 100)$ \\
+\hline
+Số học sinh & $5$ & $9$ & $12$ & $10$ & $6$ \\
+\hline
+\end{tabular}
+\end{center}
+Giá trị đại diện của nhóm $[40; 60)$ là
+\choice
+{\True $50$}
+{$40$}
+{$30$}
+{$20$}
+\loigiai{
+Giá trị đại diện của nhóm $[40; 60)$ là $\dfrac{40 + 60}{2} = 50$.
+}
+\end{ex}
+
+\begin{ex}%[1D3N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
+Khảo sát về số tiền trả cho việc tiêu thụ điện của một số hộ gia đình được cho ở bảng sau:
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+Số tiền (nghìn đồng) & $[350; 400)$ & $[400; 450)$ & $[450; 500)$ & $[500; 550)$ & $[550; 600)$ \\
+\hline
+Số hộ gia đình & $6$ & $14$ & $21$ & $17$ & $2$ \\
+\hline
+\end{tabular}
+\end{center}
+Mẫu số liệu trên cho biết có bao nhiêu hộ gia đình được khảo sát?
+\choice
+{$350$}
+{\True $60$}
+{$250$}
+{$50$}
+\loigiai{
+Số hộ gia đình được khảo sát là cỡ mẫu:
+\[n = 6 + 14 + 21 + 17 + 2 = 60.\]
+}
+\end{ex}
+
+\begin{ex}%[1D3N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trung học Thực hành ĐHSP (TP.HCM)]
+Điều tra về chiều cao của học sinh khối lớp $11$, ta được mẫu số liệu sau:
+\begin{center}
+\begin{tabular}{|c|c|}
+\hline
+Chiều cao (cm) & Số học sinh \\
+\hline
+$[150; 152)$ & $5$ \\
+\hline
+$[152; 154)$ & $18$ \\
+\hline
+$[154; 156)$ & $40$ \\
+\hline
+$[156; 158)$ & $26$ \\
+\hline
+$[158; 160)$ & $8$ \\
+\hline
+$[160; 162)$ & $3$ \\
+\hline
+Tổng & $N = 100$ \\
+\hline
+\end{tabular}
+\end{center}
+Hỏi có bao nhiêu học sinh có chiều cao từ $156\text{ cm}$ trở lên?
+\choice
+{$5$}
+{\True $37$}
+{$7$}
+{$12$}
+\loigiai{
+Các học sinh có chiều cao từ $156\text{ cm}$ trở lên thuộc các nhóm $[156; 158)$, $[158; 160)$ và $[160; 162)$.\\
+Số học sinh thỏa mãn là $26 + 8 + 3 = 37$.
+}
+\end{ex}
+
+\begin{ex}%[1D3N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Hưng Hòa (TP.HCM)]
+	Kết quả khảo sát cân nặng của $20$ quả chanh (đơn vị: gam) được cho bởi bảng sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Cân nặng (gam) & $[100;110)$ & $[110;120)$ & $[120;130)$ & $[130;140)$ & $[140;150)$ \\
+			\hline
+			Số quả chanh & $1$ & $4$ & $5$ & $4$ & $6$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Giá trị đại diện của nhóm $[120;130)$ bằng
+	\choice
+	{\True $125$}
+	{$120$}
+	{$130$}
+	{$10$}
+	\loigiai{
+		Giá trị đại diện của nhóm $[120;130)$ là $\dfrac{120 + 130}{2} = 125$.
+	}
+\end{ex}
+
+\begin{ex}%[1D3N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Hưng Hòa (TP.HCM)]
+	Thời gian đọc sách trong ngày của một số học sinh khối $11$ được ghi lại trong mẫu số liệu sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[0;30)$ & $[30;60)$ & $[60;90)$ & $[90;120)$ & $[120;150)$ \\
+			\hline
+			Số học sinh & $2$ & $5$ & $12$ & $15$ & $6$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Độ dài mỗi nhóm trong mẫu số liệu đã cho bằng
+	\choice
+	{$150$}
+	{$40$}
+	{$15$}
+	{\True $30$}
+	\loigiai{
+		Độ dài mỗi nhóm trong mẫu số liệu đã cho là $30 - 0 = 30$.
+	}
+\end{ex}
+
+\begin{ex}%[1D3N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]
+	Điểm thi môn Toán (thang điểm $100$, điểm được làm tròn đến hàng đơn vị) của $60$ thí sinh được cho trong bảng sau:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|c|c|c|}
+			\hline
+			Điểm & $[20;30)$ & $[30;40)$ & $[40;50)$ & $[50;60)$ & $[60;70)$ & $[70;80)$ & $[80;90)$ & $[90;100]$ \\
+			\hline
+			Số thí sinh & $4$ & $6$ & $15$ & $12$ & $10$ & $6$ & $4$ & $3$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Có bao nhiêu học sinh đạt từ $50$ điểm trở lên?
+	\choice
+	{$34$}
+	{$36$}
+	{\True $35$}
+	{$37$}
+	\loigiai{
+		Số học sinh đạt từ $50$ điểm trở lên là tổng số thí sinh thuộc các nhóm $[50;60)$, $[60;70)$, $[70;80)$, $[80;90)$, $[90;100]$:
+		\[12 + 10 + 6 + 4 + 3 = 35 \text{ (học sinh).}\]
+	}
+\end{ex}
+
+\begin{ex}%[1D3N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Du (TP.HCM)]
+	Cho mẫu số liệu ghép nhóm về điểm thi và số người dự thi như sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|c|}
+			\hline
+			\textbf{Điểm thi} & $[2; 4)$ & $[4; 6)$ & $[6; 8)$ & $[8; 10)$ & $[10; 12)$ & $[12; 14)$ \\
+			\hline
+			\textbf{Số người dự thi} & $5$ & $18$ & $18$ & $19$ & $7$ & $11$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tính giá trị đại diện của nhóm $[6; 8)$.
+	\choice
+	{$3{,}5$}
+	{$6$}
+	{$8$}
+	{\True $7$}
+	\loigiai{
+		Giá trị đại diện của nhóm $[6; 8)$ là $\dfrac{6 + 8}{2} = 7$.
+	}
+\end{ex}
+
+\begin{ex}%[1D3N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]
+	Điểm thi môn Toán (thang điểm $100$, điểm được làm tròn đến $1$) của $60$ thí sinh được cho trong bảng sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|c|c|c|}
+			\hline
+			Điểm & $[20;30)$ & $[30;40)$ & $[40;50)$ & $[50;60)$ & $[60;70)$ & $[70;80)$ & $[80;90)$ & $[90;100]$ \\
+			\hline
+			Số thí sinh & $4$ & $6$ & $15$ & $12$ & $10$ & $6$ & $4$ & $3$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Có bao nhiêu học sinh dưới $50$ điểm?
+	\choice
+	{$35$}
+	{$10$}
+	{$23$}
+	{\True $25$}
+	\loigiai{
+		Số học sinh dưới $50$ điểm thuộc các nhóm $[20;30)$, $[30;40)$ và $[40;50)$.\\
+		Vậy số học sinh dưới $50$ điểm là $4 + 6 + 15 = 25$ (học sinh).
+	}
+\end{ex}
+
+\begin{ex}%[1D3N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Phú Lộc (Huế)]
+	Tìm hiểu thời gian hoàn thành một bài tập của một số học sinh thu được kết quả sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[0;4)$ & $[4;8)$ & $[8;12)$ & $[12;16)$ & $[16;20)$ \\
+			\hline
+			Số học sinh & $2$ & $4$ & $7$ & $4$ & $3$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Số học sinh hoàn thành một bài tập trước $12$ phút là:
+	\choice
+	{$6$}
+	{$7$}
+	{\True $13$}
+	{$17$}
+	\loigiai{
+		Số học sinh hoàn thành một bài tập trước $12$ phút thuộc các nhóm $[0;4)$, $[4;8)$ và $[8;12)$, do đó có tất cả $2 + 4 + 7 = 13$ học sinh.
+	}
+\end{ex}

@@ -1,0 +1,1303 @@
+%=============================================================================
+% NGÂN HÀNG CÂU HỎI TOÁN 11 HK1 (KNTT) - Bài 15. Giới hạn của dãy số
+% Tổng số câu: 78 (tự động cập nhật bởi scripts/bank_manager.py)
+%=============================================================================
+
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (50 câu) ----------
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
+	Tính giới hạn $\lim \dfrac{-5n + 5}{n + 2}$.
+	\choice
+	{$-2$}
+	{$-8$}
+	{\True $-5$}
+	{$-7$}
+	\loigiai{
+		Chia cả tử và mẫu cho $n$, ta được
+		$$\lim \dfrac{-5n + 5}{n + 2} = \lim \dfrac{-5 + \dfrac{5}{n}}{1 + \dfrac{2}{n}} = \dfrac{-5 + 0}{1 + 0} = -5.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
+Cho hai dãy số $(u_n)$ và $(v_n)$ có $\lim u_n = 8$ và $\lim v_n = -2$. Khi đó $\lim(u_n + v_n)$ bằng
+\choice
+{$-16$}
+{\True $6$}
+{$-10$}
+{$10$}
+\loigiai{
+Ta có $\lim(u_n + v_n) = \lim u_n + \lim v_n = 8 + (-2) = 6$.
+}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
+Cho dãy số $(u_n)$ thỏa mãn $\lim_{n \to +\infty}(u_n + 4) = 9$. Giá trị của $\lim_{n \to +\infty} u_n$ bằng
+\choice
+{$13$}
+{$9$}
+{$4$}
+{\True $5$}
+\loigiai{
+Ta có $\lim_{n \to +\infty} u_n = \lim_{n \to +\infty}\left[(u_n + 4) - 4\right] = 9 - 4 = 5$.
+}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trung học Thực hành Sài Gòn (TP.HCM)]
+Giá trị của $\lim \left[2025 + \dfrac{2n^2}{(n + 1)^3}\right]$ là
+\choice
+{$0$}
+{\True $2025$}
+{$2$}
+{$2027$}
+\loigiai{
+Ta có $\lim \dfrac{2n^2}{(n + 1)^3} = \lim \dfrac{\dfrac{2}{n}}{\left(1 + \dfrac{1}{n}\right)^3} = \dfrac{0}{1^3} = 0$.\\
+Do đó $\lim \left[2025 + \dfrac{2n^2}{(n + 1)^3}\right] = 2025 + 0 = 2025$.
+}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THCS-THPT Diên Hồng (TP.HCM)]
+	Tính giới hạn $\lim \dfrac{n+1}{2n+4}$.
+	\choice
+	{$-1$}
+	{\True $\dfrac{1}{2}$}
+	{$2$}
+	{$\dfrac{3}{2}$}
+	\loigiai{
+		Ta có $\lim \dfrac{n+1}{2n+4} = \lim \dfrac{1 + \dfrac{1}{n}}{2 + \dfrac{4}{n}} = \dfrac{1}{2}$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Chiểu (TP.HCM)]
+	Kết quả của $\lim \dfrac{2n^3 - 7n - 4}{3n^4 + 4}$ bằng
+	\choice
+	{$+\infty$}
+	{$-\infty$}
+	{\True $0$}
+	{$\dfrac{2}{3}$}
+	\loigiai{
+		Chia cả tử và mẫu cho $n^4$, ta có
+		$$\lim \dfrac{2n^3 - 7n - 4}{3n^4 + 4} = \lim \dfrac{\dfrac{2}{n} - \dfrac{7}{n^3} - \dfrac{4}{n^4}}{3 + \dfrac{4}{n^4}} = \dfrac{0}{3} = 0.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Hưng Hòa (TP.HCM)]
+	$\lim\left(\dfrac{1}{n}+2\right)$ bằng
+	\choice
+	{$1$}
+	{$0$}
+	{\True $2$}
+	{$+\infty$}
+	\loigiai{
+		Ta có $\lim \dfrac{1}{n} = 0$ và $\lim 2 = 2$, suy ra
+		$$\lim\left(\dfrac{1}{n}+2\right) = 0 + 2 = 2.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Dương Văn Dương (TP.HCM)]
+	Tính $L = \lim \dfrac{2n+1}{n^2+n+3}$.
+	\choice
+	{$L = \dfrac{2}{3}$}
+	{\True $L = 0$}
+	{$L = 2$}
+	{$L = \dfrac{1}{3}$}
+	\loigiai{
+		Ta có
+		$$L = \lim \dfrac{2n+1}{n^2+n+3} = \lim \dfrac{\dfrac{2}{n} + \dfrac{1}{n^2}}{1 + \dfrac{1}{n} + \dfrac{3}{n^2}} = \dfrac{0 + 0}{1 + 0 + 0} = 0.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Kiến An (Hải Phòng)]
+	Cho hai dãy số $(u_n)$ và $(v_n)$ với $u_n = 2n + 1$, $v_n = \dfrac{1}{1 - n}$. Khi đó $\lim\limits_{n \to +\infty} (u_n v_n)$ bằng
+	\choice
+	{$+\infty$}
+	{\True $-2$}
+	{$0$}
+	{$2$}
+	\loigiai{
+		Ta có:
+		$$\lim_{n \to +\infty} (u_n v_n) = \lim_{n \to +\infty} \dfrac{2n + 1}{1 - n} = \lim_{n \to +\infty} \dfrac{2 + \dfrac{1}{n}}{\dfrac{1}{n} - 1} = \dfrac{2 + 0}{0 - 1} = -2.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Krông Bông (Đắk Lắk)]
+Khẳng định nào sau đây là sai?
+\choice
+{\True $\lim\limits_{n\to +\infty} q^n = 0$, $q > 1$}
+{$\lim\limits_{n\to +\infty} n^k = +\infty$ ($k \in \mathbb{N}^*$)}
+{$\lim\limits_{n\to +\infty} q^n = 0$ với $|q| < 1$}
+{$\lim\limits_{n\to +\infty} \dfrac{1}{n} = 0$}
+\loigiai{
+Ta có các giới hạn cơ bản:
+\begin{itemize}
+	\item $\lim\limits_{n\to +\infty} \dfrac{1}{n} = 0$;
+	\item $\lim\limits_{n\to +\infty} q^n = 0$ nếu $|q| < 1$;
+	\item $\lim\limits_{n\to +\infty} q^n = +\infty$ nếu $q > 1$;
+	\item $\lim\limits_{n\to +\infty} n^k = +\infty$ với $k \in \mathbb{N}^*$.
+\end{itemize}
+Do đó khẳng định $\lim\limits_{n\to +\infty} q^n = 0$, $q > 1$ là sai.
+}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Krông Bông (Đắk Lắk)]
+Cho dãy số $(u_n)$ có $\lim\limits_{n\to +\infty} (u_n - 2025) = 0$. Tính $\lim\limits_{n\to +\infty} u_n$.
+\choice
+{$\lim\limits_{n\to +\infty} u_n = +\infty$}
+{\True $\lim\limits_{n\to +\infty} u_n = 2025$}
+{$\lim\limits_{n\to +\infty} u_n = -2025$}
+{$\lim\limits_{n\to +\infty} u_n = 0$}
+\loigiai{
+Theo định nghĩa giới hạn hữu hạn của dãy số, $\lim\limits_{n\to +\infty} (u_n - 2025) = 0 \Leftrightarrow \lim\limits_{n\to +\infty} u_n = 2025$.
+}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Krông Bông (Đắk Lắk)]
+Tính $L = \lim\limits_{n\to +\infty} \dfrac{2n+3}{n+2}$.
+\choice
+{\True $L = 2$}
+{$L = -\infty$}
+{$L = +\infty$}
+{$L = \dfrac{3}{2}$}
+\loigiai{
+Ta có $L = \lim\limits_{n\to +\infty} \dfrac{2n+3}{n+2} = \lim\limits_{n\to +\infty} \dfrac{2 + \dfrac{3}{n}}{1 + \dfrac{2}{n}} = 2$.
+}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Quý Đôn (Quảng Ngãi)]
+Cho dãy số $(u_n)$ và $(v_n)$ thoả $\lim\limits_{n\to+\infty} u_n = 2$ và $\lim\limits_{n\to+\infty} v_n = -4$. Tính $\lim\limits_{n\to+\infty} (u_n + v_n)$ bằng
+\choice
+{$2$}
+{$-6$}
+{\True $-2$}
+{$6$}
+\loigiai{
+Ta có $\lim\limits_{n\to+\infty} (u_n + v_n) = \lim\limits_{n\to+\infty} u_n + \lim\limits_{n\to+\infty} v_n = 2 + (-4) = -2$.
+}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]
+	Tìm $I = \lim \dfrac{7n^2 - 2n^3 + 1}{3n^3 + 2n^2 + 1}$.
+	\choice
+	{\True $-\dfrac{2}{3}$}
+	{$\dfrac{7}{3}$}
+	{$0$}
+	{$1$}
+	\loigiai{
+		Chia cả tử và mẫu cho $n^3$, ta được
+		$$I = \lim \dfrac{\dfrac{7}{n} - 2 + \dfrac{1}{n^3}}{3 + \dfrac{2}{n} + \dfrac{1}{n^3}} = -\dfrac{2}{3}.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lương Thế Vinh (TP.HCM)]
+	Giá trị của $\lim \dfrac{n^3 - an^2}{3n^3 + n^2 + 1}$ với $a \in \mathbb{R}$ có kết quả là
+	\choice
+	{$\dfrac{-1}{3}$}
+	{$\dfrac{1 - a}{3}$}
+	{\True $\dfrac{1}{3}$}
+	{$\dfrac{-a}{3}$}
+	\loigiai{
+		Chia cả tử và mẫu cho $n^3$, ta được
+		\[\lim \dfrac{n^3 - an^2}{3n^3 + n^2 + 1} = \lim \dfrac{1 - \dfrac{a}{n}}{3 + \dfrac{1}{n} + \dfrac{1}{n^3}} = \dfrac{1}{3}.\]
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Mạc Đĩnh Chi (TP.HCM)]
+Giới hạn $\lim \dfrac{3n-2}{n+3}$ bằng
+\choice
+{$\dfrac{3}{2}$}
+{$-\dfrac{2}{3}$}
+{$1$}
+{\True $3$}
+\loigiai{
+Ta có $\lim \dfrac{3n-2}{n+3} = \lim \dfrac{3 - \dfrac{2}{n}}{1 + \dfrac{3}{n}} = \dfrac{3 - 0}{1 + 0} = 3$.
+}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Marie Curie (TP.HCM)]
+Với $n$ là số tự nhiên dần tới dương vô cực, phát biểu nào sau đây là \textbf{sai}?
+\choice
+{$\lim \dfrac{1}{n} = 0$}
+{$\lim u_n = c$ (với $u_n = c$ là hằng số)}
+{\True $\lim q^n = 0$ ($|q| > 1$)}
+{$\lim \dfrac{1}{n^k} = 0$ ($k > 1$)}
+\loigiai{
+Theo định nghĩa giới hạn cơ bản của dãy số, $\lim q^n = 0$ khi và chỉ khi $|q| < 1$.\\
+Khi $|q| > 1$ thì $\lim |q|^n = +\infty$, không bằng $0$. Do đó phát biểu ``$\lim q^n = 0$ ($|q| > 1$)'' là sai.
+}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Ngô Gia Tự 1 (Đắk Lắk)]
+Giá trị của $\lim\limits_{n \to +\infty} \dfrac{3n+2}{2n}$ bằng
+\choice
+{\True $\dfrac{3}{2}$}
+{$2$}
+{$3$}
+{$+\infty$}
+\loigiai{
+Ta có $\lim\limits_{n \to +\infty} \dfrac{3n+2}{2n} = \lim\limits_{n \to +\infty} \dfrac{3 + \dfrac{2}{n}}{2} = \dfrac{3}{2}$.
+}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Ngô Gia Tự 1 (Đắk Lắk)]
+Cho $\lim\limits_{n \to +\infty} u_n = 2$, khi đó $\lim\limits_{n \to +\infty} (3u_n - 1)$ bằng
+\choice
+{$-\infty$}
+{$3$}
+{\True $5$}
+{$+\infty$}
+\loigiai{
+Ta có $\lim\limits_{n \to +\infty} (3u_n - 1) = 3 \lim\limits_{n \to +\infty} u_n - 1 = 3 \cdot 2 - 1 = 5$.
+}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Du (TP.HCM)]
+	Cho hai dãy số $(u_n)$ và $(v_n)$ có $\lim u_n = 8$ và $\lim v_n = 10$. Tính giới hạn $\lim (u_n - v_n)$.
+	\choice
+	{$2$}
+	{$18$}
+	{$80$}
+	{\True $-2$}
+	\loigiai{
+		Ta có $\lim (u_n - v_n) = \lim u_n - \lim v_n = 8 - 10 = -2$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thái Bình (TP.HCM)]
+Phát biểu nào sau đây là Sai?
+\choice
+{$\lim \dfrac{1}{n} = 0$ ($n \in \mathbb{N}^*$)}
+{$\lim \dfrac{1}{n^k} = 0$ ($k, n \in \mathbb{N}^*$)}
+{$\lim c = c$ ($c$ là hằng số)}
+{\True $\lim q^n = 0$ ($|q| > 1; n \in \mathbb{N}^*$)}
+\loigiai{
+Theo các giới hạn cơ bản của dãy số, ta có $\lim q^n = 0$ khi $|q| < 1$. Khi $|q| > 1$, dãy $(q^n)$ không hội tụ về $0$ (chẳng hạn $\lim |q|^n = +\infty$). Vậy phát biểu $\lim q^n = 0$ ($|q| > 1; n \in \mathbb{N}^*$) là sai.
+}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thị Minh Khai (Hà Tĩnh)]
+	Cho dãy $(u_n)$ có $\lim u_n = 3$, dãy $(v_n)$ có $\lim v_n = 5$. Khi đó, $\lim (u_n \cdot v_n)$ bằng:
+	\choice
+	{$8$}
+	{$3$}
+	{\True $15$}
+	{$5$}
+	\loigiai{
+		Theo quy tắc tính giới hạn của tích hai dãy số hội tụ, ta có:
+		\[\lim (u_n \cdot v_n) = \lim u_n \cdot \lim v_n = 3 \cdot 5 = 15.\]
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]
+	Tìm $\lim\limits_{n \to +\infty} \dfrac{2n+1}{2-n}$.
+	\choice
+	{$2$}
+	{$+\infty$}
+	{\True $-2$}
+	{$-\infty$}
+	\loigiai{
+		Ta có $\lim\limits_{n \to +\infty} \dfrac{2n+1}{2-n} = \lim\limits_{n \to +\infty} \dfrac{2 + \dfrac{1}{n}}{\dfrac{2}{n} - 1} = \dfrac{2 + 0}{0 - 1} = -2$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trường Chinh (TP.HCM)]
+	Giới hạn $\lim \dfrac{3n - 7}{2n^2 + 3n - 1}$ bằng
+	\choice
+	{$\dfrac{-3}{2}$}
+	{\True $0$}
+	{$3$}
+	{$\dfrac{3}{2}$}
+	\loigiai{
+		Chia cả tử và mẫu cho $n^2$, ta được
+		$$\lim \dfrac{3n - 7}{2n^2 + 3n - 1} = \lim \dfrac{\dfrac{3}{n} - \dfrac{7}{n^2}}{2 + \dfrac{3}{n} - \dfrac{1}{n^2}} = \dfrac{0 - 0}{2 + 0 - 0} = 0.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trương Vĩnh Ký (TP.HCM)]
+	Giới hạn $\lim \dfrac{2}{n^3}$ bằng
+	\choice
+	{$+\infty$}
+	{$2$}
+	{\True $0$}
+	{$\dfrac{2}{3}$}
+	\loigiai{
+		Ta có $\lim \dfrac{2}{n^3} = 2 \cdot \lim \dfrac{1}{n^3} = 2 \cdot 0 = 0$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	Mệnh đề nào sau đây là ĐÚNG?
+	\choice
+	{$\lim n^2 = 0$}
+	{$\lim \dfrac{1}{n^2} = +\infty$}
+	{\True $\lim \dfrac{1}{n^2} = 0$}
+	{$\lim n^2 = -\infty$}
+	\loigiai{
+		Theo các giới hạn cơ bản của dãy số, ta có $\lim \dfrac{1}{n^k} = 0$ với mọi số nguyên dương $k$, do đó $\lim \dfrac{1}{n^2} = 0$ là mệnh đề đúng.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Marie Curie (TP.HCM)]
+	Cho $a$ là số thực. Giá trị của $\lim\limits_{n \to +\infty} \dfrac{an - 1}{2n + 5}$ bằng
+	\choice
+	{\True $\dfrac{a}{2}$}
+	{$\dfrac{a}{2} - \dfrac{1}{5}$}
+	{$+\infty$}
+	{$\dfrac{a - 1}{2}$}
+	\loigiai{
+		Ta có $\lim\limits_{n \to +\infty} \dfrac{an - 1}{2n + 5} = \lim\limits_{n \to +\infty} \dfrac{a - \dfrac{1}{n}}{2 + \dfrac{5}{n}} = \dfrac{a}{2}$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Tính giới hạn $L = \lim\limits_{n\to +\infty}\dfrac{4n^5-3n+1}{n^5+5}$.
+\choice
+{$L = 0$}
+{$L = \dfrac{1}{5}$}
+{\True $L = 4$}
+{$L = +\infty$}
+\loigiai{
+Ta có $L = \lim\limits_{n\to +\infty}\dfrac{4n^5-3n+1}{n^5+5} = \lim\limits_{n\to +\infty}\dfrac{4 - \dfrac{3}{n^4} + \dfrac{1}{n^5}}{1 + \dfrac{5}{n^5}} = 4$.
+}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
+	$\lim\limits_{n\to+\infty}\dfrac{3n+2}{2n-1}$ bằng
+	\choice
+	{\True $\dfrac{3}{2}$}
+	{$-2$}
+	{$1$}
+	{$-3$}
+	\loigiai{
+		Ta có $\lim\limits_{n\to+\infty}\dfrac{3n+2}{2n-1} = \lim\limits_{n\to+\infty}\dfrac{3+\dfrac{2}{n}}{2-\dfrac{1}{n}} = \dfrac{3}{2}$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Việt Đức (Hà Nội)]
+	Tìm $\lim\limits_{n \to +\infty} \dfrac{3n^2 + 2n - 1}{n^2 - 4n}$.
+	\choice
+	{\True $3$}
+	{$\dfrac{1}{2}$}
+	{$\dfrac{1}{3}$}
+	{$0$}
+	\loigiai{
+		Chia cả tử và mẫu cho $n^2$, ta được
+		\[\lim\limits_{n \to +\infty} \dfrac{3n^2 + 2n - 1}{n^2 - 4n} = \lim\limits_{n \to +\infty} \dfrac{3 + \dfrac{2}{n} - \dfrac{1}{n^2}}{1 - \dfrac{4}{n}} = 3.\]
+	}
+\end{ex}
+
+\begin{ex}%[1D5H1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Hồng Phong 1 (Đắk Lắk)]
+Tìm $\lim\limits_{n \to +\infty} \dfrac{7n^2+5n+1954}{n^2+1}$?
+\choice
+{\True $7$}
+{$+\infty$}
+{$5$}
+{$1954$}
+\loigiai{
+Ta có:
+$$\lim_{n \to +\infty} \dfrac{7n^2+5n+1954}{n^2+1} = \lim_{n \to +\infty} \dfrac{7 + \dfrac{5}{n} + \dfrac{1954}{n^2}}{1 + \dfrac{1}{n^2}} = \dfrac{7}{1} = 7.$$
+}
+\end{ex}
+
+\begin{ex}%[1D5H1-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Việt Đức (Hà Nội)]
+	Cho dãy số $(u_n)$ với $u_n = \dfrac{an^3 - 2n^2 + 1}{3n^3 + 4}$, $n \ge 1$. Biết rằng $\lim\limits_{n \to +\infty} u_n = 6$, giá trị của $a$ bằng bao nhiêu?
+	\choice
+	{$a = 12$}
+	{\True $a = 18$}
+	{$a = 2$}
+	{$a = 9$}
+	\loigiai{
+		Ta có $\lim\limits_{n \to +\infty} u_n = \lim\limits_{n \to +\infty} \dfrac{a - \dfrac{2}{n} + \dfrac{1}{n^3}}{3 + \dfrac{4}{n^3}} = \dfrac{a}{3}$.\\
+		Theo giả thiết $\dfrac{a}{3} = 6 \Rightarrow a = 18$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5V1-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Cho dãy số $(u_n)$ thỏa mãn $u_n = \dfrac{1}{1\cdot 3} + \dfrac{1}{3\cdot 5} + \dfrac{1}{5\cdot 7} + \dots + \dfrac{1}{(2n-1)(2n+1)}$ với mọi $n \in \mathbb{N}^*$. Giá trị của $\lim\limits_{n\to +\infty}(3u_n+1)$ bằng
+\choice
+{$5$}
+{$2$}
+{$\dfrac{7}{2}$}
+{\True $\dfrac{5}{2}$}
+\loigiai{
+Với mọi $k \in \mathbb{N}^*$, ta có $\dfrac{1}{(2k-1)(2k+1)} = \dfrac{1}{2}\left(\dfrac{1}{2k-1} - \dfrac{1}{2k+1}\right)$.\\
+Do đó
+\[u_n = \dfrac{1}{2}\left(1 - \dfrac{1}{3} + \dfrac{1}{3} - \dfrac{1}{5} + \dots + \dfrac{1}{2n-1} - \dfrac{1}{2n+1}\right) = \dfrac{1}{2}\left(1 - \dfrac{1}{2n+1}\right) = \dfrac{n}{2n+1}.\]
+Suy ra
+\[\lim\limits_{n\to +\infty}(3u_n+1) = \lim\limits_{n\to +\infty}\left(\dfrac{3n}{2n+1}+1\right) = \lim\limits_{n\to +\infty}\left(\dfrac{3}{2+\dfrac{1}{n}}+1\right) = \dfrac{3}{2} + 1 = \dfrac{5}{2}.\]
+}
+\end{ex}
+
+\begin{ex}%[1D5N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - Sở GD&ĐT Hưng Yên]
+	Dãy số nào sau đây có giới hạn bằng $0$?
+	\choice
+	{\True $u_n = \left(-\dfrac{2}{3}\right)^n$}
+	{$u_n = 3^n - 2^n$}
+	{$u_n = \left(-\dfrac{3}{2}\right)^n$}
+	{$u_n = \left(\dfrac{3}{2}\right)^n$}
+	\loigiai{
+		Ta biết rằng $\lim q^n = 0$ khi $|q| < 1$.\\
+		Vì $\left|-\dfrac{2}{3}\right| = \dfrac{2}{3} < 1$ nên $\lim \left(-\dfrac{2}{3}\right)^n = 0$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trung học Thực hành ĐHSP (TP.HCM)]
+Tìm giới hạn $\lim \dfrac{2n + 3n^3}{4n^2 + 2n + 1}$ là:
+\choice
+{$\dfrac{3}{4}$}
+{\True $+\infty$}
+{$0$}
+{$\dfrac{5}{7}$}
+\loigiai{
+Chia cả tử và mẫu cho $n^2$, ta được:
+\[\lim \dfrac{2n + 3n^3}{4n^2 + 2n + 1} = \lim \dfrac{n\left(\dfrac{2}{n^2} + 3\right)}{4 + \dfrac{2}{n} + \dfrac{1}{n^2}} = +\infty,\]
+vì $\lim n = +\infty$ và $\lim \dfrac{\dfrac{2}{n^2} + 3}{4 + \dfrac{2}{n} + \dfrac{1}{n^2}} = \dfrac{3}{4} > 0$.
+}
+\end{ex}
+
+\begin{ex}%[1D5N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]
+	Trong các giới hạn sau, giới hạn nào bằng $0$?
+	\choice
+	{$\lim\limits_{n\to+\infty} 2^n$}
+	{\True $\lim\limits_{n\to+\infty} \left(\dfrac{4}{5}\right)^n$}
+	{$\lim\limits_{n\to+\infty} \dfrac{n}{n+1}$}
+	{$\lim\limits_{n\to+\infty} n^4$}
+	\loigiai{
+		Vì $\left|\dfrac{4}{5}\right| < 1$ nên $\lim\limits_{n\to+\infty} \left(\dfrac{4}{5}\right)^n = 0$.\\
+		Còn $\lim\limits_{n\to+\infty} 2^n = +\infty$, $\lim\limits_{n\to+\infty} \dfrac{n}{n+1} = 1$, $\lim\limits_{n\to+\infty} n^4 = +\infty$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Quý Đôn (Quảng Ngãi)]
+Kết quả của $\lim\limits_{n\to+\infty} \left(\dfrac{2}{3}\right)^n$ bằng
+\choice
+{\True $0$}
+{$-\infty$}
+{$\dfrac{2}{3}$}
+{$+\infty$}
+\loigiai{
+Vì $\left|\dfrac{2}{3}\right| < 1$ nên $\lim\limits_{n\to+\infty} \left(\dfrac{2}{3}\right)^n = 0$.
+}
+\end{ex}
+
+\begin{ex}%[1D5N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lương Thế Vinh (TP.HCM)]
+	Mệnh đề nào sau đây \textbf{sai}?
+	\choice
+	{Nếu $\lim u_n = +\infty$ thì $\lim \dfrac{1}{u_n} = 0$}
+	{$\lim \dfrac{(-1)^n}{n} = 0$}
+	{$\lim \dfrac{1}{n} = 0$}
+	{\True $\lim q^n = 0$ ($|q| > 1$)}
+	\loigiai{
+		Ta có $\lim q^n = 0$ khi và chỉ khi $|q| < 1$. Do đó mệnh đề ``$\lim q^n = 0$ ($|q| > 1$)'' là mệnh đề sai.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Phát biểu nào sau đây là \textbf{sai} về giới hạn dãy số?
+\choice
+{$\lim c = c$ ($c \in \mathbb{R}$)}
+{\True $\lim q^n = +\infty$ (với $|q| > 1$)}
+{$\lim \dfrac{1}{n} = 0$}
+{$\lim q^n = 0$ (với $|q| < 1$)}
+\loigiai{
+Ta có $\lim q^n = +\infty$ chỉ đúng khi $q > 1$. Với $|q| > 1$ mà $q < -1$ (chẳng hạn $q = -2$), dãy số $((-2)^n)$ đan dấu nên không có giới hạn là $+\infty$.\\
+Do đó phát biểu sai là $\lim q^n = +\infty$ (với $|q| > 1$).
+}
+\end{ex}
+
+\begin{ex}%[1D5N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thị Minh Khai (Hà Tĩnh)]
+	Kết quả của $\lim \dfrac{n^3 - 2n}{3n^2 + n - 2}$ là:
+	\choice
+	{$-\infty$}
+	{\True $+\infty$}
+	{$0$}
+	{$\dfrac{1}{3}$}
+	\loigiai{
+		Ta có:
+		\[\lim \dfrac{n^3 - 2n}{3n^2 + n - 2} = \lim \dfrac{n\left(1 - \dfrac{2}{n^2}\right)}{3 + \dfrac{1}{n} - \dfrac{2}{n^2}}.\]
+		Vì $\lim n = +\infty$ và $\lim \dfrac{1 - \dfrac{2}{n^2}}{3 + \dfrac{1}{n} - \dfrac{2}{n^2}} = \dfrac{1}{3} > 0$, nên $\lim \dfrac{n^3 - 2n}{3n^2 + n - 2} = +\infty$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thị Minh Khai (TP.HCM)]
+	Trong các khẳng định về giới hạn của dãy số sau, khẳng định nào là đúng?
+	\choice
+	{$\lim\limits_{n\to+\infty} 1^n = 0$}
+	{$\lim\limits_{n\to+\infty} \dfrac{1}{n} = 1$}
+	{$\lim\limits_{n\to+\infty} q^n = 0$, với $q > 1$}
+	{\True $\lim\limits_{n\to+\infty} q^n = 0$, với $|q| < 1$}
+	\loigiai{
+		Theo các giới hạn cơ bản của dãy số:
+		\begin{itemize}
+			\item $\lim\limits_{n\to+\infty} 1^n = \lim\limits_{n\to+\infty} 1 = 1$.
+			\item $\lim\limits_{n\to+\infty} \dfrac{1}{n} = 0$.
+			\item $\lim\limits_{n\to+\infty} q^n = +\infty$ với $q > 1$.
+			\item $\lim\limits_{n\to+\infty} q^n = 0$ với $|q| < 1$.
+		\end{itemize}
+		Vậy khẳng định đúng là $\lim\limits_{n\to+\infty} q^n = 0$, với $|q| < 1$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]
+	Mệnh đề nào sau đây \textbf{sai}?
+	\choice
+	{$\lim\limits_{n \to +\infty} \left(\dfrac{2026}{2025}\right)^n = +\infty$}
+	{$\lim\limits_{n \to +\infty} \left(\sqrt{3}\right)^n = +\infty$}
+	{$\lim\limits_{n \to +\infty} \left(\dfrac{1}{3}\right)^n = 0$}
+	{\True $\lim\limits_{n \to +\infty} \left(\dfrac{5}{3}\right)^n = 0$}
+	\loigiai{
+		Ta có $\lim\limits_{n \to +\infty} q^n = 0$ nếu $|q| < 1$ và $\lim\limits_{n \to +\infty} q^n = +\infty$ nếu $q > 1$.\\
+		Vì $\dfrac{5}{3} > 1$ nên $\lim\limits_{n \to +\infty} \left(\dfrac{5}{3}\right)^n = +\infty$. Do đó mệnh đề ở đáp án D sai.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Số 1 Lê Lợi (Quảng Trị)]
+	Dãy số nào sau đây có giới hạn bằng $0$?
+	\choice
+	{$\left(\dfrac{3}{2}\right)^n$}
+	{\True $\dfrac{1}{2^n}$}
+	{$\left(\dfrac{5}{4}\right)^n$}
+	{$\left(\dfrac{\pi}{3}\right)^n$}
+	\loigiai{
+		Ta biết $\lim\limits_{n \to +\infty} q^n = 0$ khi $|q| < 1$.\\
+		Vì $\left|\dfrac{1}{2}\right| < 1$ nên $\lim\limits_{n \to +\infty} \dfrac{1}{2^n} = \lim\limits_{n \to +\infty} \left(\dfrac{1}{2}\right)^n = 0$.\\
+		Các dãy số còn lại đều có cơ số lớn hơn $1$ nên có giới hạn bằng $+\infty$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Tây Thạnh (TP.HCM)]
+Khẳng định nào sau đây sai?
+\choice
+{\True $\lim (\sqrt{2})^n = 0$}
+{$\lim \left(\dfrac{1}{3}\right)^n = 0$}
+{$\lim \left(-\dfrac{1}{3}\right)^n = 0$}
+{$\lim \dfrac{2}{(\sqrt{2})^n} = 0$}
+\loigiai{
+Vì $\sqrt{2} > 1$ nên $\lim (\sqrt{2})^n = +\infty$. Do đó khẳng định $\lim (\sqrt{2})^n = 0$ là sai.
+}
+\end{ex}
+
+\begin{ex}%[1D5N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
+	Trong các giới hạn sau, giới hạn nào bằng $0$?
+	\choice
+	{$\lim (-3{,}02)^n$}
+	{\True $\lim \left(-\dfrac{1}{3}\right)^n$}
+	{$\lim \left(\sqrt{2}\right)^n$}
+	{$\lim \left(\dfrac{4}{3}\right)^n$}
+	\loigiai{
+		Ta biết $\lim q^n = 0$ khi $|q| < 1$.\\
+		Vì $\left|-\dfrac{1}{3}\right| = \dfrac{1}{3} < 1$ nên $\lim \left(-\dfrac{1}{3}\right)^n = 0$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trung học Thực hành ĐHSP (TP.HCM)]
+Tổng $S = 1 - \dfrac{1}{2} + \dfrac{1}{4} - \dfrac{1}{8} + \cdots + \left(-\dfrac{1}{2}\right)^{n-1} + \cdots$ bằng
+\choice
+{$2$}
+{\True $\dfrac{2}{3}$}
+{$\dfrac{3}{4}$}
+{$\dfrac{3}{2}$}
+\loigiai{
+$S$ là tổng của một cấp số nhân lùi vô hạn có số hạng đầu $u_1 = 1$ và công bội $q = -\dfrac{1}{2}$ (thỏa mãn $|q| < 1$).\\
+Do đó $S = \dfrac{u_1}{1 - q} = \dfrac{1}{1 - \left(-\dfrac{1}{2}\right)} = \dfrac{1}{\dfrac{3}{2}} = \dfrac{2}{3}$.
+}
+\end{ex}
+
+\begin{ex}%[1D5N1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Kiến An (Hải Phòng)]
+	Tổng $S = 1 + \dfrac{1}{2} + \dfrac{1}{4} + \dfrac{1}{8} + \cdots$ bằng
+	\choice
+	{$1$}
+	{$\dfrac{2}{3}$}
+	{\True $2$}
+	{$\dfrac{3}{2}$}
+	\loigiai{
+		Dãy số $1,\ \dfrac{1}{2},\ \dfrac{1}{4},\ \dfrac{1}{8},\ \ldots$ là một cấp số nhân lùi vô hạn có số hạng đầu $u_1 = 1$ và công bội $q = \dfrac{1}{2}$ (với $|q| < 1$).\\
+		Do đó $S = \dfrac{u_1}{1 - q} = \dfrac{1}{1 - \dfrac{1}{2}} = 2$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Cho cấp số nhân lùi vô hạn $(u_n)$ có số hạng đầu $u_1 = 2$ và công bội $q = \dfrac{3}{4}$. Tổng của cấp số nhân này bằng
+\choice
+{$\dfrac{8}{3}$}
+{\True $8$}
+{$\dfrac{8}{7}$}
+{$12$}
+\loigiai{
+Tổng của cấp số nhân lùi vô hạn đã cho là
+\[
+S = \dfrac{u_1}{1 - q} = \dfrac{2}{1 - \dfrac{3}{4}} = \dfrac{2}{\dfrac{1}{4}} = 8.
+\]
+}
+\end{ex}
+
+\begin{ex}%[1D5N1-3][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
+Cho cấp số nhân lùi vô hạn $(u_n)$ có số hạng đầu $u_1 = 3$ và công bội $q = \dfrac{1}{3}$. Khi đó tổng $S$ của cấp số nhân này bằng
+\choice
+{$9$}
+{$\dfrac{5}{2}$}
+{$\dfrac{3}{2}$}
+{\True $\dfrac{9}{2}$}
+\loigiai{
+Tổng của cấp số nhân lùi vô hạn là $S = \dfrac{u_1}{1-q} = \dfrac{3}{1 - \dfrac{1}{3}} = \dfrac{9}{2}$.
+}
+\end{ex}
+
+\begin{ex}%[1D5V1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Chiểu (TP.HCM)]
+	Một con lắc đồng hồ thực hiện các dao động. Lần quét đầu tiên (từ trái sang phải) dài $20\text{ cm}$. Do lực cản, kể từ lần quét thứ hai trở đi, quãng đường của mỗi lần quét bằng $95\%$ quãng đường của lần quét ngay trước đó. Tính tổng quãng đường ($\text{cm}$) con lắc đi được \textbf{từ trái sang phải} cho đến khi dừng hẳn (làm tròn đến hàng đơn vị).
+	\choice
+	{\True $S = 205$}
+	{$S = 400$}
+	{$S = 779$}
+	{$S = 820$}
+	\loigiai{
+		Gọi $u_n$ là quãng đường con lắc đi được ở lần quét thứ $n$. Ta có $(u_n)$ là cấp số nhân với $u_1 = 20$ và công bội $q = 95\% = 0{,}95$.\\
+		Các lần quét \textbf{từ trái sang phải} tương ứng với các lần quét có chỉ số lẻ: $u_1, u_3, u_5, \dots$, lập thành một cấp số nhân lùi vô hạn có số hạng đầu $v_1 = u_1 = 20$ và công bội $q' = q^2 = (0{,}95)^2 = 0{,}9025$ (với $|q'| < 1$).\\
+		Do đó tổng quãng đường con lắc đi được từ trái sang phải cho đến khi dừng hẳn là
+		$$S = \dfrac{v_1}{1 - q'} = \dfrac{20}{1 - 0{,}9025} = \dfrac{20}{0{,}0975} = \dfrac{8000}{39} \approx 205\text{ (cm)}.$$
+	}
+\end{ex}
+
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (3 câu) ----------
+\begin{ex}%[1D5H1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Thanh Miện (Hải Phòng)]
+	Cho dãy số $u_n = \dfrac{2n^2+1}{n^2+n-2025}$; $v_n = \left(\dfrac{1}{2}\right)^n$ có $\lim u_n = a$; $\lim v_n = b$. Xét tính đúng sai của các mệnh đề sau:
+	\choiceTF
+	{Giới hạn $\lim\limits_{x\to -\infty} \dfrac{\sqrt{4x^2+1}}{x-1} = a$}
+	{\True $a = 2$}
+	{\True $b < a$}
+	{\True Hàm số $f(x) = \dfrac{3x+2}{x^2-5x+6}$ liên tục tại $x = b$}
+	\loigiai{
+		Ta tính $a$ và $b$:
+		$$a = \lim u_n = \lim \dfrac{2n^2+1}{n^2+n-2025} = \lim \dfrac{2 + \dfrac{1}{n^2}}{1 + \dfrac{1}{n} - \dfrac{2025}{n^2}} = 2.$$
+		$$b = \lim v_n = \lim \left(\dfrac{1}{2}\right)^n = 0.$$
+		\begin{itemchoice}
+			\itemch \textbf{Sai.} Khi $x \to -\infty$ thì $x < 0$ nên $\sqrt{4x^2+1} = -x\sqrt{4 + \dfrac{1}{x^2}}$. Do đó:
+			$$\lim\limits_{x\to -\infty} \dfrac{\sqrt{4x^2+1}}{x-1} = \lim\limits_{x\to -\infty} \dfrac{-x\sqrt{4+\dfrac{1}{x^2}}}{x\left(1-\dfrac{1}{x}\right)} = \lim\limits_{x\to -\infty} \dfrac{-\sqrt{4+\dfrac{1}{x^2}}}{1-\dfrac{1}{x}} = -2 \ne a.$$
+			\itemch \textbf{Đúng.} Theo tính toán ở trên, $a = 2$.
+			\itemch \textbf{Đúng.} Vì $b = 0 < 2 = a$ nên $b < a$.
+			\itemch \textbf{Đúng.} Tập xác định của hàm phân thức hữu tỉ $f(x) = \dfrac{3x+2}{x^2-5x+6}$ là $\mathcal{D} = \mathbb{R}\setminus\{2;3\}$. Vì $b = 0 \in \mathcal{D}$ nên hàm số $f(x)$ liên tục tại $x = b$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[1D5H1-3][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Marie Curie (TP.HCM)]
+	Cho cấp số nhân $(u_n)$ có công bội $q$, biết $u_1 + u_3 = 10$ và $u_2 + u_4 = 5$.
+	\choiceTF
+	{\True Các số hạng của cấp số nhân thỏa mãn $u_2 + u_4 = q(u_1 + u_3)$}
+	{Công bội của cấp số nhân là $q = 2$}
+	{\True Số hạng đầu của cấp số nhân là $u_1 = 8$}
+	{\True Tổng của cấp số nhân lùi vô hạn $(u_n)$ là $S = u_1 + u_2 + u_3 + \cdots + u_n + \cdots = 16$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} Ta có $u_2 + u_4 = u_1 q + u_3 q = q(u_1 + u_3)$.
+			\itemch \textbf{Sai.} Từ $u_2 + u_4 = q(u_1 + u_3)$ suy ra $5 = 10q \Leftrightarrow q = \dfrac{1}{2}$.
+			\itemch \textbf{Đúng.} Ta có $u_1 + u_3 = 10 \Leftrightarrow u_1 + u_1 q^2 = 10 \Leftrightarrow u_1 \left(1 + \dfrac{1}{4}\right) = 10 \Leftrightarrow \dfrac{5}{4} u_1 = 10 \Leftrightarrow u_1 = 8$.
+			\itemch \textbf{Đúng.} Vì $|q| = \dfrac{1}{2} < 1$ nên $(u_n)$ là cấp số nhân lùi vô hạn và có tổng
+			\[S = \dfrac{u_1}{1 - q} = \dfrac{8}{1 - \dfrac{1}{2}} = 16.\]
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[1D5V1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lương Thế Vinh (TP.HCM)]
+	\immini{
+		Cho hình vuông $ABCD$ có độ dài cạnh bằng $1$. Nối các trung điểm của bốn cạnh hình vuông $ABCD$, ta được hình vuông thứ hai. Tiếp tục nối các trung điểm của bốn cạnh hình vuông thứ hai ta được hình vuông thứ ba, tiếp tục như thế ta được một dãy các hình vuông. Xét tính đúng sai của các phát biểu sau:
+	}{
+		\begin{tikzpicture}[scale=1.1]
+			\coordinate (A) at (-1,1);
+			\coordinate (B) at (1,1);
+			\coordinate (D) at (1,-1);
+			\coordinate (C) at (-1,-1);
+			\draw (A)--(B)--(D)--(C)--cycle;
+			\draw (0,1)--(1,0)--(0,-1)--(-1,0)--cycle;
+			\draw (0.5,0.5)--(0.5,-0.5)--(-0.5,-0.5)--(-0.5,0.5)--cycle;
+			\draw (0,0.5)--(0.5,0)--(0,-0.5)--(-0.5,0)--cycle;
+			\draw (0.25,0.25)--(0.25,-0.25)--(-0.25,-0.25)--(-0.25,0.25)--cycle;
+			\node at (0,0) {\tiny $\cdots$};
+			\node[above left] at (A) {$A$};
+			\node[above right] at (B) {$B$};
+			\node[below left] at (C) {$C$};
+			\node[below right] at (D) {$D$};
+		\end{tikzpicture}
+	}
+	\choiceTF
+	{\True Độ dài cạnh của hình vuông thứ $2$ bằng $\dfrac{\sqrt{2}}{2}$}
+	{Độ dài cạnh của hình vuông thứ $n$ bằng $\left(\dfrac{\sqrt{2}}{2}\right)^n$}
+	{\True Chu vi của hình vuông thứ $n$ bằng $u_n = 4\sqrt{2}\left(\dfrac{\sqrt{2}}{2}\right)^n$}
+	{\True Tổng chu vi của dãy hình vuông đó bằng $a + b\sqrt{2}$ ($a, b$ là các số nguyên), khi đó $a + b = 12$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Đúng}. Độ dài cạnh của hình vuông thứ nhất là $a_1 = 1$. Độ dài cạnh của hình vuông thứ hai là
+			\[a_2 = \sqrt{\left(\dfrac{1}{2}\right)^2 + \left(\dfrac{1}{2}\right)^2} = \dfrac{\sqrt{2}}{2}.\]
+			\itemch \textbf{Sai}. Dãy độ dài cạnh $(a_n)$ của các hình vuông lập thành một cấp số nhân với $a_1 = 1$ và công bội $q = \dfrac{\sqrt{2}}{2}$. Do đó độ dài cạnh của hình vuông thứ $n$ là
+			\[a_n = a_1 \cdot q^{n-1} = \left(\dfrac{\sqrt{2}}{2}\right)^{n-1}.\]
+			\itemch \textbf{Đúng}. Chu vi của hình vuông thứ $n$ là
+			\[u_n = 4a_n = 4\left(\dfrac{\sqrt{2}}{2}\right)^{n-1} = 4 \cdot \dfrac{2}{\sqrt{2}} \left(\dfrac{\sqrt{2}}{2}\right)^n = 4\sqrt{2}\left(\dfrac{\sqrt{2}}{2}\right)^n.\]
+			\itemch \textbf{Đúng}. Dãy chu vi $(u_n)$ là cấp số nhân lùi vô hạn có $u_1 = 4$ và công bội $q = \dfrac{\sqrt{2}}{2}$ ($|q| < 1$). Tổng chu vi của dãy hình vuông là
+			\[S = \dfrac{u_1}{1 - q} = \dfrac{4}{1 - \dfrac{\sqrt{2}}{2}} = \dfrac{8}{2 - \sqrt{2}} = 4(2 + \sqrt{2}) = 8 + 4\sqrt{2}.\]
+			Suy ra $a = 8$, $b = 4$, do đó $a + b = 12$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (15 câu) ----------
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
+	Tính $\lim \dfrac{3n^2 - 2n + 1}{4n^3 + 11n^2 - 5n - 13}$.
+	\shortans{0}
+	\loigiai{
+		Chia cả tử và mẫu cho $n^3$, ta được
+		$$\lim \dfrac{3n^2 - 2n + 1}{4n^3 + 11n^2 - 5n - 13} = \lim \dfrac{\dfrac{3}{n} - \dfrac{2}{n^2} + \dfrac{1}{n^3}}{4 + \dfrac{11}{n} - \dfrac{5}{n^2} - \dfrac{13}{n^3}} = \dfrac{0}{4} = 0.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D5H1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
+Biết rằng $\lim_{n \to +\infty} \dfrac{n^2 + 2n + 1}{3n^2 + 1} = \dfrac{a}{b}$ với $a, b$ là các số tự nhiên và $\dfrac{a}{b}$ là phân số tối giản. Tính $a + b$.
+\shortans{4}
+\loigiai{
+Ta có:
+\[\lim_{n \to +\infty} \dfrac{n^2 + 2n + 1}{3n^2 + 1} = \lim_{n \to +\infty} \dfrac{1 + \dfrac{2}{n} + \dfrac{1}{n^2}}{3 + \dfrac{1}{n^2}} = \dfrac{1}{3}.\]
+Vì $\dfrac{1}{3}$ là phân số tối giản với $a, b \in \mathbb{N}$ nên $a = 1$ và $b = 3$.\\
+Vậy $a + b = 1 + 3 = 4$.
+}
+\end{ex}
+
+\begin{ex}%[1D5H1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Quý Đôn (Quảng Ngãi)]
+Cho $\lim\limits_{n\to+\infty} \dfrac{bn+3}{2n+4} = 3$ với $b \in \mathbb{R}$. Tìm $b$.
+\shortans{6}
+\loigiai{
+Ta có $\lim\limits_{n\to+\infty} \dfrac{bn+3}{2n+4} = \lim\limits_{n\to+\infty} \dfrac{b + \frac{3}{n}}{2 + \frac{4}{n}} = \dfrac{b}{2}$.\\
+Theo đề bài, $\dfrac{b}{2} = 3 \Rightarrow b = 6$.
+}
+\end{ex}
+
+\begin{ex}%[1D5H1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Phú Lộc (Huế)]
+	Cho biết $\lim\limits_{n\to +\infty} \dfrac{n^2 + 6n - 2025}{7n^2 + 4} = \dfrac{1}{a}$. Giá trị $a$ bằng bao nhiêu?
+	\shortans{7}
+	\loigiai{
+		Ta có
+		$$\lim\limits_{n\to +\infty} \dfrac{n^2 + 6n - 2025}{7n^2 + 4} = \lim\limits_{n\to +\infty} \dfrac{1 + \dfrac{6}{n} - \dfrac{2025}{n^2}}{7 + \dfrac{4}{n^2}} = \dfrac{1}{7}.$$
+		Suy ra $a = 7$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5H1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Số 1 Lê Lợi (Quảng Trị)]
+	Biết $\lim\limits_{n \to +\infty}\left(\sqrt{n^2 + 2n} - \sqrt{n^2 + 5n + 1}\right) = \dfrac{a}{b}$; trong đó $\dfrac{a}{b}$ là phân số tối giản, $a \in \mathbb{Z}, b \in \mathbb{N}$. Tính giá trị của biểu thức $3a - 4b$.
+	\shortans{-17}
+	\loigiai{
+		Nhân và chia với biểu thức liên hợp, ta có
+		\begin{align*}
+			\lim\limits_{n \to +\infty}\left(\sqrt{n^2 + 2n} - \sqrt{n^2 + 5n + 1}\right)
+			&= \lim\limits_{n \to +\infty} \dfrac{(n^2 + 2n) - (n^2 + 5n + 1)}{\sqrt{n^2 + 2n} + \sqrt{n^2 + 5n + 1}} \\
+			&= \lim\limits_{n \to +\infty} \dfrac{-3n - 1}{\sqrt{n^2 + 2n} + \sqrt{n^2 + 5n + 1}} \\
+			&= \lim\limits_{n \to +\infty} \dfrac{-3 - \dfrac{1}{n}}{\sqrt{1 + \dfrac{2}{n}} + \sqrt{1 + \dfrac{5}{n} + \dfrac{1}{n^2}}} = -\dfrac{3}{2}.
+		\end{align*}
+		Vì $\dfrac{a}{b}$ là phân số tối giản với $a \in \mathbb{Z}, b \in \mathbb{N}$ nên $a = -3$ và $b = 2$.\\
+		Suy ra $3a - 4b = 3(-3) - 4 \cdot 2 = -9 - 8 = -17$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5H1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Thanh Miện (Hải Phòng)]
+	Biết $\lim \dfrac{\sqrt{3n^2+1}+n}{2n+1} = \dfrac{\sqrt{a}+1}{b}$, với $a, b \in \mathbb{N}^*$. Tìm $a+b$.
+	\shortans{5}
+	\loigiai{
+		Ta có:
+		$$\lim \dfrac{\sqrt{3n^2+1}+n}{2n+1} = \lim \dfrac{n\left(\sqrt{3+\dfrac{1}{n^2}}+1\right)}{n\left(2+\dfrac{1}{n}\right)} = \lim \dfrac{\sqrt{3+\dfrac{1}{n^2}}+1}{2+\dfrac{1}{n}} = \dfrac{\sqrt{3}+1}{2}.$$
+		Do đó $a = 3$, $b = 2$. Vậy $a + b = 3 + 2 = 5$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5V1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Ngô Gia Tự 1 (Đắk Lắk)]
+Tính $\lim\limits_{n \to +\infty} \dfrac{\sqrt{5n^2 + 1} - \sqrt{2n + 2}}{2n - 3}$ được kết quả là $\dfrac{\sqrt{a}}{b}$, với $a, b$ là các số nguyên tố. Tính $a + b$.
+\shortans{7}
+\loigiai{
+Ta có:
+\[
+\lim\limits_{n \to +\infty} \dfrac{\sqrt{5n^2 + 1} - \sqrt{2n + 2}}{2n - 3} = \lim\limits_{n \to +\infty} \dfrac{\sqrt{5 + \dfrac{1}{n^2}} - \sqrt{\dfrac{2}{n} + \dfrac{2}{n^2}}}{2 - \dfrac{3}{n}} = \dfrac{\sqrt{5} - 0}{2} = \dfrac{\sqrt{5}}{2}.
+\]
+Do $a, b$ là các số nguyên tố nên $a = 5$ và $b = 2$.\\
+Vậy $a + b = 5 + 2 = 7$.
+}
+\end{ex}
+
+\begin{ex}%[1D5H1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Mạc Đĩnh Chi (TP.HCM)]
+Biết $\lim \dfrac{2^{n+1} + 7 \cdot 4^n}{3^n + 4^{n+1}} = \dfrac{a}{b}$ với $a, b \in \mathbb{N}$ ($\dfrac{a}{b}$ là phân số tối giản). Tính $a^2 + b^2$.
+\shortans{65}
+\loigiai{
+Chia cả tử và mẫu cho $4^n$, ta được
+$$\lim \dfrac{2^{n+1} + 7 \cdot 4^n}{3^n + 4^{n+1}} = \lim \dfrac{2 \cdot \left(\dfrac{1}{2}\right)^n + 7}{\left(\dfrac{3}{4}\right)^n + 4} = \dfrac{0 + 7}{0 + 4} = \dfrac{7}{4}.$$
+Suy ra $a = 7$, $b = 4$. Vậy $a^2 + b^2 = 7^2 + 4^2 = 49 + 16 = 65$.
+}
+\end{ex}
+
+\begin{ex}%[1D5H1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Quý Đôn (Quảng Ngãi)]
+Cho $S = 1 - \dfrac{1}{3} + \dfrac{1}{9} - \dfrac{1}{27} + \cdots + \left(\dfrac{-1}{3}\right)^{n-1} + \cdots$. Tính giá trị $4S$.
+\shortans{3}
+\loigiai{
+Các số hạng $1, -\dfrac{1}{3}, \dfrac{1}{9}, -\dfrac{1}{27}, \ldots$ lập thành một cấp số nhân lùi vô hạn có số hạng đầu $u_1 = 1$ và công bội $q = -\dfrac{1}{3}$ (với $|q| < 1$).\\
+Tổng của cấp số nhân lùi vô hạn đó là
+\[
+S = \dfrac{u_1}{1-q} = \dfrac{1}{1 - \left(-\dfrac{1}{3}\right)} = \dfrac{3}{4} \Rightarrow 4S = 3.
+\]
+}
+\end{ex}
+
+\begin{ex}%[1D5H1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quảng Trị (Quảng Trị)]
+	Tính tổng vô hạn sau đây: $S = 2 + \dfrac{2}{3} + \dfrac{2}{3^2} + \dots + \dfrac{2}{3^n} + \dots$
+	\shortans{3}
+	\loigiai{
+		Tổng $S = 2 + \dfrac{2}{3} + \dfrac{2}{3^2} + \dots + \dfrac{2}{3^n} + \dots$ là tổng của một cấp số nhân lùi vô hạn có số hạng đầu $u_1 = 2$ và công bội $q = \dfrac{1}{3}$ (thỏa mãn $|q| < 1$).\\
+		Do đó
+		$$S = \dfrac{u_1}{1 - q} = \dfrac{2}{1 - \dfrac{1}{3}} = \dfrac{2}{\dfrac{2}{3}} = 3.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D5V1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Krông Bông (Đắk Lắk)]
+Viêm gan siêu vi B là bệnh do virus HBV (Hepatitis B virus) tấn công trực tiếp trên tế bào gan, gây nhiễm trùng gan cấp tính và mãn tính, hậu quả có thể dẫn đến các biến chứng xơ gan, ung thư tế bào gan. Để điều trị bệnh viêm gan B mãn tính, biệt dược Tenofovir Disoproxil $300\text{ mg}$ là một loại thuốc uống hàng ngày, với ít tác dụng phụ, dùng trong ít nhất một năm hoặc lâu hơn. Đây được xem là một điều trị đầu tay cho người bị viêm gan B mạn tính với tính kháng thuốc rất thấp. Bệnh nhân ngừng điều trị đến khi chỉ số HbsAg $< 1{,}0$. Một bệnh nhân bị viêm gan siêu vi B mãn tính được chỉ định dùng Tenofovir Disoproxil $300\text{ mg}$ với liều dùng $1$ viên mỗi ngày. Sau ngày đầu, trước mỗi lần uống tiếp theo, hàm lượng thuốc cũ trong cơ thể vẫn còn $2\%$. Ước tính lượng thuốc trong cơ thể nếu bệnh nhân sử dụng thuốc trong một thời gian dài (làm tròn đến hàng đơn vị).
+\shortans{306}
+\loigiai{
+Lượng thuốc uống mỗi ngày là $u_1 = 300\text{ (mg)}$, tỉ lệ thuốc cũ còn lại sau mỗi ngày là $q = 2\% = 0{,}02$.
+\begin{itemize}
+	\item Ngay sau lần uống thứ nhất, lượng thuốc trong cơ thể là $S_1 = 300\text{ (mg)}$.
+	\item Ngay sau lần uống thứ hai, lượng thuốc trong cơ thể là $S_2 = 300 + 300\cdot 0{,}02\text{ (mg)}$.
+	\item Tổng quát, ngay sau lần uống thứ $n$, lượng thuốc trong cơ thể là:
+	\[
+	S_n = 300 + 300\cdot 0{,}02 + 300\cdot (0{,}02)^2 + \dots + 300\cdot (0{,}02)^{n-1}.
+	\]
+\end{itemize}
+Khi bệnh nhân sử dụng thuốc trong một thời gian dài ($n \to +\infty$), lượng thuốc trong cơ thể tiến tới tổng của cấp số nhân lùi vô hạn có số hạng đầu $u_1 = 300$ và công bội $q = 0{,}02$:
+\[
+S = \dfrac{u_1}{1 - q} = \dfrac{300}{1 - 0{,}02} = \dfrac{15000}{49} \approx 306{,}12\text{ (mg)}.
+\]
+Làm tròn đến hàng đơn vị ta được $306$.
+}
+\end{ex}
+
+\begin{ex}%[1D5V1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Hồng Phong 1 (Đắk Lắk)]
+Cho tam giác $OMN$ vuông cân tại $O$, $OM = ON = 5$. Trong tam giác $OMN$, vẽ hình vuông $OA_1B_1C_1$ sao cho các đỉnh $A_1$, $B_1$, $C_1$ lần lượt nằm trên các cạnh $OM$, $MN$, $ON$. Trong tam giác $A_1MB_1$, vẽ hình vuông $A_1A_2B_2C_2$ sao cho các đỉnh $A_2$, $B_2$, $C_2$ lần lượt nằm trên các cạnh $A_1M$, $MB_1$, $A_1B_1$. Tiếp tục quá trình đó mãi mãi, ta được một dãy các hình vuông (tham khảo hình vẽ dưới đây). Tính tổng diện tích các hình vuông này (làm tròn đến hàng phần trăm).
+\begin{center}
+\begin{tikzpicture}[scale=0.85, line cap=round, line join=round]
+  \coordinate (O) at (0,0);
+  \coordinate (M) at (4.5,0);
+  \coordinate (N) at (0,4.5);
+  \coordinate (A1) at (2.25,0);
+  \coordinate (B1) at (2.25,2.25);
+  \coordinate (C1) at (0,2.25);
+  \coordinate (A2) at (3.375,0);
+  \coordinate (B2) at (3.375,1.125);
+  \coordinate (C2) at (2.25,1.125);
+  \coordinate (A3) at (3.9375,0);
+  \coordinate (B3) at (3.9375,0.5625);
+  \coordinate (C3) at (3.375,0.5625);
+  % Fill squares
+  \fill[gray!25] (O) rectangle (B1);
+  \fill[gray!25] (A1) rectangle (B2);
+  \fill[gray!25] (A2) rectangle (B3);
+  % Right angle mark at O
+  \draw (0.28,0) -- (0.28,0.28) -- (0,0.28);
+  % Outer triangle
+  \draw[thick] (O) -- (M) -- (N) -- cycle;
+  % Squares
+  \draw[thick] (C1) -- (B1) -- (A1);
+  \draw[thick] (C2) -- (B2) -- (A2);
+  \draw[thick] (C3) -- (B3) -- (A3);
+  % Dots
+  \node at (4.16,0.16) {\scriptsize $\dots$};
+  % Labels
+  \node[below left] at (O) {$O$};
+  \node[below right] at (M) {$M$};
+  \node[above] at (N) {$N$};
+  \node[below] at (A1) {$A_1$};
+  \node[below] at (A2) {$A_2$};
+  \node[below] at (A3) {$A_3$};
+  \node[left] at (C1) {$C_1$};
+  \node[left] at (C2) {$C_2$};
+  \node[left] at (C3) {$C_3$};
+  \node[above right] at (B1) {$B_1$};
+  \node[above right] at (B2) {$B_2$};
+  \node[above right] at (B3) {$B_3$};
+\end{tikzpicture}
+\end{center}
+\shortans{8,33}
+\loigiai{
+Đặt cạnh của hình vuông $OA_1B_1C_1$ là $a_1$. Vì $\triangle OMN$ vuông cân tại $O$ và $A_1B_1 \perp OM$ nên $\triangle A_1MB_1$ vuông cân tại $A_1$, suy ra $A_1M = A_1B_1 = a_1$.\\
+Ta có $OA_1 + A_1M = OM \Rightarrow a_1 + a_1 = 5 \Rightarrow a_1 = \dfrac{5}{2}$.\\
+Diện tích hình vuông thứ nhất là $S_1 = a_1^2 = \left(\dfrac{5}{2}\right)^2 = \dfrac{25}{4}$.\\
+Tương tự, cạnh hình vuông thứ hai là $a_2 = \dfrac{a_1}{2}$, diện tích $S_2 = a_2^2 = \dfrac{1}{4}S_1$.\\
+Tiếp tục quá trình trên, diện tích các hình vuông lập thành một cấp số nhân lùi vô hạn $(S_n)$ với số hạng đầu $S_1 = \dfrac{25}{4}$ và công bội $q = \dfrac{1}{4}$.\\
+Tổng diện tích của dãy các hình vuông là:
+$$S = \dfrac{S_1}{1-q} = \dfrac{\dfrac{25}{4}}{1 - \dfrac{1}{4}} = \dfrac{25}{3} \approx 8{,}33.$$
+}
+\end{ex}
+
+\begin{ex}%[1D5V1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]
+	Bạn An thả một quả bóng tennis từ tầng 2 của một tòa nhà có độ cao tương ứng $12\text{ m}$ theo phương thẳng đứng. Mỗi khi chạm đất nó lại nảy lên theo phương thẳng đứng với độ cao bằng $\dfrac{3}{4}$ độ cao trước đó. Tính tổng quãng đường bóng đi được đến khi bóng tennis dừng hẳn.
+	\shortans{84}
+	\loigiai{
+		Quãng đường bóng rơi lần đầu tiên là $h_0 = 12\text{ m}$.\\
+		Sau lần chạm đất thứ nhất, bóng nảy lên đến độ cao $h_1 = 12 \cdot \dfrac{3}{4} = 9\text{ m}$ rồi lại rơi xuống đất, đi được quãng đường $2h_1$.\\
+		Cứ tiếp tục như vậy, sau lần chạm đất thứ $n$, bóng nảy lên đến độ cao $h_n = 12 \cdot \left(\dfrac{3}{4}\right)^n$ rồi rơi xuống đất.\\
+		Tổng quãng đường bóng đi được đến khi dừng hẳn là
+		$$S = h_0 + 2(h_1 + h_2 + \cdots + h_n + \cdots) = 12 + 2 \cdot \dfrac{9}{1 - \dfrac{3}{4}} = 12 + 2 \cdot 36 = 84\text{ (m)}.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D5V1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)]
+Cho một hình vuông lớn có cạnh bằng $1$. Từ hình vuông này, ta thực hiện quá trình tô màu như sau:
+\begin{itemize}
+\item Bước 1: Tô màu tam giác vuông có $2$ cạnh là cạnh của hình vuông ban đầu (như hình vẽ).
+\item Bước 2: Ở tam giác vuông còn lại chưa được tô màu, ta dựng hình vuông mới có $3$ trong $4$ đỉnh là trung điểm của các cạnh của tam giác. Sau đó lặp lại như bước 1.
+\end{itemize}
+Bước 2 được lặp lại liên tục.
+\begin{center}
+\begin{tikzpicture}[scale=3.2, >=stealth]
+% Step 1
+\fill[yellow!80!orange] (0,0) -- (1,0) -- (0,1) -- cycle;
+% Step 2
+\fill[yellow!80!orange] (0.5,0.5) -- (1,0.5) -- (0.5,1) -- cycle;
+% Step 3
+\fill[yellow!80!orange] (0.75,0.75) -- (1,0.75) -- (0.75,1) -- cycle;
+% Step 4
+\fill[yellow!80!orange] (0.875,0.875) -- (1,0.875) -- (0.875,1) -- cycle;
+% Step 5
+\fill[yellow!80!orange] (0.9375,0.9375) -- (1,0.9375) -- (0.9375,1) -- cycle;
+% Outlines
+\draw (0,0) rectangle (1,1);
+\draw (0,1) -- (1,0);
+\draw (0.5,0.5) rectangle (1,1);
+\draw (0.5,1) -- (1,0.5);
+\draw (0.75,0.75) rectangle (1,1);
+\draw (0.75,1) -- (1,0.75);
+\draw (0.875,0.875) rectangle (1,1);
+\draw (0.875,1) -- (1,0.875);
+\draw[densely dotted] (0,0) -- (1,1);
+% Dimensions
+\draw[<->] (-0.08,0) -- (-0.08,1) node[midway, fill=white, inner sep=1pt] {$1$};
+\draw[<->] (0,-0.08) -- (1,-0.08) node[midway, fill=white, inner sep=1pt] {$1$};
+\end{tikzpicture}
+\end{center}
+Tính tổng diện tích phần tô màu. (làm tròn đến hàng phần trăm)
+\shortans{0,67}
+\loigiai{
+Hình vuông ban đầu có cạnh $a_1 = 1$. Diện tích tam giác vuông cân được tô màu ở bước 1 là:
+\[
+S_1 = \dfrac{1}{2} a_1^2 = \dfrac{1}{2}.
+\]
+Ở bước 2, hình vuông mới có cạnh bằng một nửa cạnh hình vuông ban đầu: $a_2 = \dfrac{1}{2}$. Diện tích tam giác được tô màu ở bước 2 là:
+\[
+S_2 = \dfrac{1}{2} a_2^2 = \dfrac{1}{2} \cdot \left(\dfrac{1}{2}\right)^2 = \dfrac{1}{2} \cdot \dfrac{1}{4}.
+\]
+Tương tự, diện tích tam giác được tô màu ở bước thứ $n$ là:
+\[
+S_n = \dfrac{1}{2} \cdot \left(\dfrac{1}{4}\right)^{n-1}.
+\]
+Dãy diện tích $(S_n)$ là một cấp số nhân lùi vô hạn có số hạng đầu $S_1 = \dfrac{1}{2}$ và công bội $q = \dfrac{1}{4}$.\\
+Tổng diện tích phần tô màu là:
+\[
+S = \dfrac{S_1}{1 - q} = \dfrac{\dfrac{1}{2}}{1 - \dfrac{1}{4}} = \dfrac{2}{3} \approx 0,67.
+\]
+}
+\end{ex}
+
+\begin{ex}%[1D5V1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Tây Thạnh (TP.HCM)]
+\immini{
+Bạn Nhi muốn trang trí một góc cầu thang bằng cách tô màu các hình vuông như hình vẽ bên. Biết góc cầu thang có dạng một tam giác vuông cân có cạnh góc vuông $8\text{ m}$ và bạn trang trí như sau:
+\begin{itemize}
+\item Lấy trung điểm cạnh huyền dựng $2$ đoạn thẳng song song hai cạnh góc vuông tạo hình vuông $(1)$ và tô màu nó.
+\item Phần trắng trên cùng và dưới cùng là $2$ tam giác vuông cân và bạn lại tiếp tục thực hiện như ban đầu dựng hai hình vuông $(2)$ và tô màu nó.
+\item Phần trắng trên cùng và dưới cùng là $2$ tam giác vuông cân và bạn lại tiếp tục thực hiện như ban đầu dựng hai hình vuông $(3)$ và tô màu nó.
+\end{itemize}
+Bạn Nhi tiếp tục quá trình như thế đến khi các hình vuông không thể tô được nữa thì tổng diện tích đã được tô màu là bao nhiêu mét vuông? (kết quả làm tròn đến hàng phần mười)
+}{
+\begin{tikzpicture}[scale=0.58, line join=round, line cap=round]
+% Tam giác vuông cân cạnh 8
+\fill[orange!15] (0,0) rectangle (4,4);
+\fill[orange!15] (0,4) rectangle (2,6);
+\fill[orange!15] (4,0) rectangle (6,2);
+\fill[orange!15] (0,6) rectangle (1,7);
+\fill[orange!15] (6,0) rectangle (7,1);
+\fill[orange!15] (0,7) rectangle (0.5,7.5);
+\fill[orange!15] (7,0) rectangle (7.5,0.5);
+\draw[thick] (0,0) -- (8,0) -- (0,8) -- cycle;
+\draw (0,4)--(4,4)--(4,0);
+\draw (0,6)--(2,6)--(2,4);
+\draw (4,2)--(6,2)--(6,0);
+\draw (0,7)--(1,7)--(1,6);
+\draw (6,1)--(7,1)--(7,0);
+\draw (0,7.5)--(0.5,7.5)--(0.5,7);
+\draw (7,0.5)--(7.5,0.5)--(7.5,0);
+\node at (2,2) {\footnotesize $(1)$};
+\node at (1,5) {\footnotesize $(2)$};
+\node at (5,1) {\footnotesize $(2)$};
+\node at (0.5,6.5) {\scriptsize $(3)$};
+\node at (6.5,0.5) {\scriptsize $(3)$};
+\node at (0.25,7.25) {\tiny $(4)$};
+\node at (7.25,0.25) {\tiny $(4)$};
+\end{tikzpicture}
+}
+\shortans{26,7}
+\loigiai{
+Cạnh của hình vuông $(1)$ bằng $\dfrac{8}{2} = 4\text{ m}$, nên diện tích hình vuông $(1)$ là $S_1 = 4^2 = 16\text{ m}^2$.\\
+Ở bước thứ $2$, hai tam giác vuông cân trên cùng và dưới cùng đều có cạnh góc vuông bằng $4\text{ m}$, nên hai hình vuông $(2)$ mỗi hình có cạnh $\dfrac{4}{2} = 2\text{ m}$. Tổng diện tích hai hình vuông $(2)$ là:
+\[S_2 = 2 \cdot 2^2 = 8\text{ m}^2.\]
+Ở bước thứ $3$, hai hình vuông $(3)$ mỗi hình có cạnh $\dfrac{2}{2} = 1\text{ m}$. Tổng diện tích hai hình vuông $(3)$ là:
+\[S_3 = 2 \cdot 1^2 = 2\text{ m}^2.\]
+Tương tự, ở bước thứ $n$ ($n \ge 2$), tổng diện tích hai hình vuông $(n)$ là $S_n = 2 \cdot \left(\dfrac{8}{2^n}\right)^2$, tạo thành một cấp số nhân lùi vô hạn bắt đầu từ $S_2 = 8$ với công bội $q = \dfrac{1}{4}$.\\
+Do đó tổng diện tích được tô màu là:
+\[S = S_1 + (S_2 + S_3 + S_4 + \cdots) = 16 + \dfrac{8}{1 - \dfrac{1}{4}} = 16 + \dfrac{32}{3} = \dfrac{80}{3} \approx 26{,}7\text{ m}^2.\]
+}
+\end{ex}
+
+%---------- PHẦN IV. Tự luận. (10 câu) ----------
+\begin{ex}%[1D5H1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Chiểu (TP.HCM)]
+	Tìm giới hạn của các dãy số:
+	\begin{enumerate}[label=\alph*)]
+		\item $\lim \dfrac{n^3 - 2n}{5n^3 + n - n^2}$;
+		\item $\lim \dfrac{6^n - 3^n}{2^n + 3\cdot 6^n}$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}[label=\alph*)]
+			\item Chia cả tử và mẫu cho $n^3$, ta có
+			$$\lim \dfrac{n^3 - 2n}{5n^3 + n - n^2} = \lim \dfrac{1 - \dfrac{2}{n^2}}{5 + \dfrac{1}{n^2} - \dfrac{1}{n}} = \dfrac{1}{5}.$$
+			\item Chia cả tử và mẫu cho $6^n$, ta có
+			$$\lim \dfrac{6^n - 3^n}{2^n + 3\cdot 6^n} = \lim \dfrac{1 - \left(\dfrac{1}{2}\right)^n}{\left(\dfrac{1}{3}\right)^n + 3} = \dfrac{1}{3}.$$
+		\end{enumerate}
+	}
+\end{ex}
+
+\begin{ex}%[1D5H1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]
+	Tính các giới hạn sau:
+	\begin{enumerate}
+		\item[a)] $\lim\limits_{n\to+\infty}\left(\dfrac{3n + \sqrt{9n^2 - 2n}}{2n + 1}\right)$.
+		\item[b)] $\lim\limits_{x\to 3^-}\dfrac{x - 5}{x - 3}$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item[a)] Ta có
+			\[
+				\lim\limits_{n\to+\infty}\left(\dfrac{3n + \sqrt{9n^2 - 2n}}{2n + 1}\right)
+				= \lim\limits_{n\to+\infty}\dfrac{3n + n\sqrt{9 - \dfrac{2}{n}}}{2n + 1}
+				= \lim\limits_{n\to+\infty}\dfrac{3 + \sqrt{9 - \dfrac{2}{n}}}{2 + \dfrac{1}{n}}
+				= \dfrac{3 + \sqrt{9}}{2} = 3.
+			\]
+			\item[b)] Vì $\begin{cases} \lim\limits_{x\to 3^-}(x - 5) = -2 < 0 \\ \lim\limits_{x\to 3^-}(x - 3) = 0 \\ x \to 3^- \Rightarrow x - 3 < 0 \end{cases}$ nên $\lim\limits_{x\to 3^-}\dfrac{x - 5}{x - 3} = +\infty$.
+		\end{enumerate}
+	}
+\end{ex}
+
+\begin{ex}%[1D5H1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Vạn Hạnh (TP.HCM)]
+	\textbf{(1,0 điểm)} Tính giới hạn của dãy số $\lim \dfrac{4n^2 - 3n + 1}{2n^2 + 5}$.
+	\loigiai{
+		Chia cả tử và mẫu cho $n^2$, ta có:
+		$$\lim \dfrac{4n^2 - 3n + 1}{2n^2 + 5} = \lim \dfrac{4 - \dfrac{3}{n} + \dfrac{1}{n^2}}{2 + \dfrac{5}{n^2}} = \dfrac{4 - 0 + 0}{2 + 0} = 2.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trung học Thực hành Sài Gòn (TP.HCM)]
+Tính giới hạn $\lim \dfrac{\dfrac{3^n}{5^n} + 2025}{2026}$.
+\loigiai{
+Ta có $\dfrac{3^n}{5^n} = \left(\dfrac{3}{5}\right)^n$. Vì $\left|\dfrac{3}{5}\right| < 1$ nên $\lim \left(\dfrac{3}{5}\right)^n = 0$.\\
+Do đó:
+$$\lim \dfrac{\dfrac{3^n}{5^n} + 2025}{2026} = \lim \dfrac{\left(\dfrac{3}{5}\right)^n + 2025}{2026} = \dfrac{0 + 2025}{2026} = \dfrac{2025}{2026}.$$
+}
+\end{ex}
+
+\begin{ex}%[1D5H1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trường Chinh (TP.HCM)]
+	Tính giới hạn: $\lim \dfrac{3^n - 5 \cdot 6^n + 1}{6^n + 2 \cdot 5^n}$.
+	\loigiai{
+		Chia cả tử và mẫu cho $6^n$, ta được
+		$$\lim \dfrac{3^n - 5 \cdot 6^n + 1}{6^n + 2 \cdot 5^n} = \lim \dfrac{\left(\dfrac{3}{6}\right)^n - 5 + \left(\dfrac{1}{6}\right)^n}{1 + 2 \cdot \left(\dfrac{5}{6}\right)^n} = \lim \dfrac{\left(\dfrac{1}{2}\right)^n - 5 + \left(\dfrac{1}{6}\right)^n}{1 + 2 \cdot \left(\dfrac{5}{6}\right)^n} = \dfrac{0 - 5 + 0}{1 + 2 \cdot 0} = -5.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D5V1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
+(1,0 điểm) Cho hình vuông cạnh bằng $4$. Chia hình vuông đó thành bốn hình vuông nhỏ bằng nhau, sau đó tô màu hình vuông nhỏ góc dưới bên trái (tham khảo hình bên dưới). Lặp lại các thao tác này với hình vuông nhỏ góc trên bên phải. Giả sử quá trình trên tiếp diễn vô hạn lần.
+\begin{center}
+\begin{tikzpicture}[scale=0.9]
+\fill[yellow!70!orange] (0,0) rectangle (2,2);
+\fill[yellow!70!orange] (2,2) rectangle (3,3);
+\fill[yellow!70!orange] (3,3) rectangle (3.5,3.5);
+\draw[thick] (0,0) rectangle (4,4);
+\draw (2,0)--(2,4) (0,2)--(4,2);
+\draw (3,2)--(3,4) (2,3)--(4,3);
+\draw (3.5,3)--(3.5,4) (3,3.5)--(4,3.5);
+\node[font=\footnotesize] at (1,1) {$S_1$};
+\node[font=\footnotesize] at (2.5,2.5) {$S_2$};
+\node[font=\scriptsize] at (3.25,3.25) {$S_3$};
+\draw[dashed] (0,0) to[bend left=18] node[left, font=\footnotesize] {$4$} (0,4);
+\end{tikzpicture}
+\end{center}
+Gọi $S_1, S_2, \ldots, S_n, \ldots$ lần lượt là diện tích các hình vuông được tô màu. Tính tổng $T = S_1 + S_2 + \ldots + S_n + \ldots$
+\loigiai{
+Diện tích hình vuông ban đầu có cạnh bằng $4$ là $S = 4^2 = 16$.\\
+Diện tích hình vuông thứ nhất được tô màu là $S_1 = \dfrac{S}{4}$.\\
+Diện tích hình vuông thứ hai được tô màu là $S_2 = \dfrac{1}{4}S_1 = \dfrac{S}{4^2}$.\\
+Cứ tiếp tục như thế, ta được $S_3 = \dfrac{S}{4^3}, \ldots, S_n = \dfrac{S}{4^n}, \ldots$\\
+Vậy tổng cần tính là:
+\[T = S \cdot \left(\dfrac{1}{4} + \dfrac{1}{4^2} + \dfrac{1}{4^3} + \ldots + \dfrac{1}{4^n} + \ldots\right).\]
+Dãy số $(u_n)$ với $u_n = \dfrac{1}{4^n}$ là một cấp số nhân lùi vô hạn có số hạng đầu $u_1 = \dfrac{1}{4}$ và công bội $q = \dfrac{1}{4}$ (thỏa mãn $|q| < 1$).\\
+Khi đó:
+\[\dfrac{1}{4} + \dfrac{1}{4^2} + \dfrac{1}{4^3} + \ldots + \dfrac{1}{4^n} + \ldots = \dfrac{\dfrac{1}{4}}{1 - \dfrac{1}{4}} = \dfrac{1}{3}.\]
+Vậy $T = 16 \cdot \dfrac{1}{3} = \dfrac{16}{3}$.
+}
+\end{ex}
+
+\begin{ex}%[1D5V1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Hưng Hòa (TP.HCM)]
+	\immini{
+		\textit{(1,0 điểm)} Cho tam giác đều $A_1B_1C_1$ nội tiếp đường tròn tâm $O$ bán kính là $R = 6\text{ cm}$. Người ta vẽ đường tròn nội tiếp tam giác $A_1B_1C_1$ rồi dựng tam giác đều $A_2B_2C_2$ nội tiếp đường tròn đó. Tiếp theo người ta vẽ đường tròn nội tiếp tam giác $A_2B_2C_2$ rồi dựng tam giác đều $A_3B_3C_3$ nội tiếp đường tròn đó. Cứ tiếp tục quá trình như vậy. Gọi $S_1, S_2, S_3, \dots, S_n, \dots$ lần lượt là diện tích các tam giác đều $A_1B_1C_1, A_2B_2C_2, A_3B_3C_3, \dots, A_nB_nC_n, \dots$. Tính $S = S_1 + S_2 + \dots + S_n + \dots$.
+	}{
+		\begin{tikzpicture}[scale=0.85]
+			\coordinate (O) at (0,0);
+			\draw[thick] (O) circle (2.0);
+			\coordinate (A1) at (100:2.0);
+			\coordinate (B1) at (-20:2.0);
+			\coordinate (C1) at (220:2.0);
+			\draw[thick] (A1) -- (B1) -- (C1) -- cycle;
+			\draw[thick] (O) circle (1.0);
+			\coordinate (A2) at (100:1.0);
+			\coordinate (B2) at (-20:1.0);
+			\coordinate (C2) at (220:1.0);
+			\draw[thick] (A2) -- (B2) -- (C2) -- cycle;
+			\draw[thick] (O) circle (0.5);
+			\coordinate (A3) at (100:0.5);
+			\coordinate (B3) at (-20:0.5);
+			\coordinate (C3) at (220:0.5);
+			\draw[thick] (A3) -- (B3) -- (C3) -- cycle;
+			\fill (O) circle (1.3pt) node[right] {\scriptsize $O$};
+			\node[above] at (A1) {\small $A_1$};
+			\node[right] at (B1) {\small $B_1$};
+			\node[below left] at (C1) {\small $C_1$};
+			\node[above] at (A2) {\scriptsize $A_2$};
+			\node[below right] at (B2) {\scriptsize $B_2$};
+			\node[left] at (C2) {\scriptsize $C_2$};
+			\node[above] at (A3) {\tiny $A_3$};
+			\node[right] at (B3) {\tiny $B_3$};
+			\node[left] at (C3) {\tiny $C_3$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Gọi $R_n$ là bán kính đường tròn ngoại tiếp tam giác đều $A_nB_nC_n$ ($n \ge 1$). Ta có $R_1 = R = 6\text{ cm}$.\\
+		Với tam giác đều $A_nB_nC_n$ nội tiếp đường tròn bán kính $R_n$:
+		\begin{itemize}
+			\item Độ dài cạnh của tam giác đều là $a_n = R_n\sqrt{3}$.
+			\item Chiều cao của tam giác đều là $h_n = \dfrac{a_n\sqrt{3}}{2} = \dfrac{3}{2}R_n$.
+			\item Bán kính đường tròn nội tiếp tam giác đều $A_nB_nC_n$ là $r_n = \dfrac{1}{3}h_n = \dfrac{1}{2}R_n$.
+		\end{itemize}
+		Vì tam giác đều $A_{n+1}B_{n+1}C_{n+1}$ nội tiếp đường tròn nội tiếp tam giác đều $A_nB_nC_n$ nên
+		$$R_{n+1} = r_n = \dfrac{1}{2}R_n.$$
+		Diện tích tam giác đều $A_nB_nC_n$ là
+		$$S_n = \dfrac{a_n^2\sqrt{3}}{4} = \dfrac{3\sqrt{3}}{4}R_n^2.$$
+		Với $n = 1$, ta có $S_1 = \dfrac{3\sqrt{3}}{4}\cdot 6^2 = 27\sqrt{3}\text{ (cm}^2\text{)}$.\\
+		Hơn nữa, với mọi $n \ge 1$:
+		$$\dfrac{S_{n+1}}{S_n} = \left(\dfrac{R_{n+1}}{R_n}\right)^2 = \left(\dfrac{1}{2}\right)^2 = \dfrac{1}{4}.$$
+		Do đó $(S_n)$ là một cấp số nhân lùi vô hạn có số hạng đầu $S_1 = 27\sqrt{3}$ và công bội $q = \dfrac{1}{4}$ ($|q| < 1$).\\
+		Vậy tổng diện tích cần tìm là
+		$$S = S_1 + S_2 + \dots + S_n + \dots = \dfrac{S_1}{1 - q} = \dfrac{27\sqrt{3}}{1 - \dfrac{1}{4}} = 36\sqrt{3}\text{ (cm}^2\text{)}.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D5V1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Phú Lộc (Huế)]
+	\textit{(0,5 điểm)} Một hòn đảo nhân tạo được thiết kế theo hình dạng bông tuyết Koch. Bắt đầu từ một tam giác đều cạnh $a = 100$ mét. Với quy luật: mỗi cạnh của bước trước được chia làm $3$, bỏ đoạn giữa và thay bằng $2$ đoạn bằng nó ghép thành một tam giác đều (hướng ra ngoài). Cho biết chi phí để lấp đất và trồng cỏ phủ kín hòn đảo là $5$ triệu đồng/$\text{m}^2$. Nếu quá trình xây dựng cứ tiếp diễn mãi mãi, hãy tính tổng chi phí lấp đất và trồng cỏ.
+	\begin{center}
+		\begin{tikzpicture}[scale=0.95]
+			% Bước 0: tam giác đều
+			\fill[green!55!black] (0,0) -- (1.8,0) -- (0.9,1.559) -- cycle;
+			% Bước 1: ngôi sao 6 cánh
+			\begin{scope}[xshift=3.2cm]
+				\fill[green!55!black] (0,0) -- (1.8,0) -- (0.9,1.559) -- cycle;
+				\fill[green!55!black] (0,1.039) -- (1.8,1.039) -- (0.9,-0.520) -- cycle;
+			\end{scope}
+			% Bước 2: xấp xỉ bước 2
+			\begin{scope}[xshift=6.4cm]
+				\fill[green!55!black] (0,0) -- (1.8,0) -- (0.9,1.559) -- cycle;
+				\fill[green!55!black] (0,1.039) -- (1.8,1.039) -- (0.9,-0.520) -- cycle;
+				\foreach \ang in {0,60,120,180,240,300} {
+					\begin{scope}[shift={(0.9,0.520)}, rotate=\ang]
+						\fill[green!55!black] (0.3,0.520) -- (0.5,0.520) -- (0.4,0.693) -- cycle;
+						\fill[green!55!black] (-0.3,0.520) -- (-0.5,0.520) -- (-0.4,0.693) -- cycle;
+					\end{scope}
+				}
+			\end{scope}
+		\end{tikzpicture}
+	\end{center}
+	\loigiai{
+		\textbf{Diện tích ban đầu (Bước 0):} Diện tích tam giác đều cạnh $a = 100\text{ m}$ là
+		$$S_0 = \dfrac{a^2\sqrt{3}}{4} = \dfrac{100^2\sqrt{3}}{4} = 2500\sqrt{3}\text{ (m}^2\text{)}.$$
+		\textbf{Diện tích thêm vào ở mỗi bước:}
+		\begin{itemize}
+			\item \textbf{Bước 1:} Ta thêm $3$ tam giác đều nhỏ, mỗi tam giác có cạnh bằng $\dfrac{a}{3}$ nên có diện tích bằng $\dfrac{1}{9}S_0$.\\
+			Tổng diện tích thêm vào ở bước 1 là $u_1 = 3 \cdot \dfrac{1}{9}S_0 = \dfrac{1}{3}S_0$.
+			\item \textbf{Bước 2:} Ở bước này số cạnh là $3 \cdot 4 = 12$, nên ta thêm $12$ tam giác đều nhỏ có cạnh bằng $\dfrac{a}{9}$, mỗi tam giác có diện tích bằng $\dfrac{1}{81}S_0$.\\
+			Tổng diện tích thêm vào ở bước 2 là $u_2 = 12 \cdot \dfrac{1}{81}S_0 = \dfrac{4}{27}S_0 = \dfrac{4}{9}u_1$.
+			\item \textbf{Tổng quát (Bước $n$, $n \ge 1$):} Diện tích được thêm vào ở bước $n$ lập thành một cấp số nhân lùi vô hạn với số hạng đầu $u_1 = \dfrac{1}{3}S_0$ và công bội $q = \dfrac{4}{9}$.
+		\end{itemize}
+		Tổng diện tích $S$ của hòn đảo khi quá trình xây dựng tiếp diễn mãi mãi là
+		$$S = S_0 + \left(\dfrac{1}{3}S_0 + \dfrac{4}{27}S_0 + \dfrac{16}{243}S_0 + \cdots\right) = S_0 + \dfrac{\dfrac{1}{3}S_0}{1 - \dfrac{4}{9}} = S_0 + \dfrac{3}{5}S_0 = \dfrac{8}{5}S_0 = 4000\sqrt{3}\text{ (m}^2\text{)}.$$
+		\textbf{Tính tổng chi phí:} Vì chi phí lấp đất và trồng cỏ là $5$ triệu đồng/$\text{m}^2$ nên tổng chi phí cần thiết là
+		$$5 \cdot 4000\sqrt{3} = 20000\sqrt{3}\text{ (triệu đồng)} = 20\sqrt{3}\text{ (tỉ đồng)} \approx 34{,}64\text{ tỉ đồng}.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D5V1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quế Sơn (Đà Nẵng)]
+	Bạn An thả một quả bóng cao su theo phương thẳng đứng từ độ cao $9\,\text{m}$ so với mặt đất, mỗi lần chạm đất bóng nảy lên độ cao bằng $\dfrac{2}{3}$ so với độ cao lần rơi trước. Biết quả bóng luôn chuyển động vuông góc với mặt đất. Tính tổng độ dài hành trình quả bóng di chuyển từ lúc được An thả ra đến khi nằm yên trên mặt đất.
+	\loigiai{
+		Tổng độ dài hành trình quả bóng di chuyển bằng tổng quãng đường bóng nảy lên và tổng quãng đường bóng rơi xuống.\\
+		Vì mỗi lần chạm đất bóng nảy lên bằng $\dfrac{2}{3}$ độ cao lần rơi trước nên tổng quãng đường bóng nảy lên là:
+		\[S_1 = 9\cdot\dfrac{2}{3} + 9\cdot\left(\dfrac{2}{3}\right)^2 + 9\cdot\left(\dfrac{2}{3}\right)^3 + \dots + 9\cdot\left(\dfrac{2}{3}\right)^n + \dots\]
+		Đây là tổng của một cấp số nhân lùi vô hạn có số hạng đầu $u_1 = 9\cdot\dfrac{2}{3} = 6$ và công bội $q = \dfrac{2}{3}$ (thỏa mãn $|q| < 1$).\\
+		Suy ra:
+		\[S_1 = \dfrac{u_1}{1 - q} = \dfrac{6}{1 - \dfrac{2}{3}} = 18 \text{ (m)}.\]
+		Tổng quãng đường bóng rơi xuống bằng độ cao ban đầu cộng với tổng quãng đường bóng nảy lên:
+		\[S_2 = 9 + S_1 = 9 + 18 = 27 \text{ (m)}.\]
+		Vậy tổng độ dài hành trình quả bóng di chuyển từ lúc thả ra đến khi nằm yên trên mặt đất là:
+		\[S = S_1 + S_2 = 18 + 27 = 45 \text{ (m)}.\]
+	}
+\end{ex}
+
+\begin{ex}%[1D5V1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Số 1 Lê Lợi (Quảng Trị)]
+	\immini{
+		Cho tam giác đều $\Delta A_1B_1C_1$. Với mỗi $n \ge 1$, từ tam giác đều $\Delta A_nB_nC_n$ ta dựng tam giác tiếp theo như sau:
+		\begin{itemize}
+			\item Trên cạnh $A_nB_n$ lấy điểm $A_{n+1}$ sao cho $A_nA_{n+1} = \dfrac{1}{3}A_nB_n$;
+			\item Trên cạnh $B_nC_n$ lấy điểm $B_{n+1}$ sao cho $B_nB_{n+1} = \dfrac{1}{3}B_nC_n$;
+			\item Trên cạnh $C_nA_n$ lấy điểm $C_{n+1}$ sao cho $C_nC_{n+1} = \dfrac{1}{3}C_nA_n$.
+		\end{itemize}
+		Ba điểm $A_{n+1}, B_{n+1}, C_{n+1}$ là ba đỉnh của tam giác đều tiếp theo. Gọi diện tích của các tam giác đó lần lượt là $S_1, S_2, \ldots, S_n, \ldots$. Biết $\Delta A_1B_1C_1$ có diện tích bằng $9\sqrt{3}$.\\
+		Tổng $S_1 + S_2 + \ldots + S_n + \ldots = \dfrac{a\sqrt{b}}{c}$ với $\dfrac{a}{c}$ là phân số tối giản, $a, b, c \in \mathbb{N}^*$. Tính $a + b + c$.
+	}{
+		\begin{tikzpicture}[scale=0.85, line join=round, line cap=round]
+			\coordinate (C1) at (0,0);
+			\coordinate (B1) at (4.2,0);
+			\coordinate (A1) at (2.1,3.637);
+			% Tam giác 2
+			\coordinate (A2) at ($(A1)!0.3333!(B1)$);
+			\coordinate (B2) at ($(B1)!0.3333!(C1)$);
+			\coordinate (C2) at ($(C1)!0.3333!(A1)$);
+			% Tam giác 3
+			\coordinate (A3) at ($(A2)!0.3333!(B2)$);
+			\coordinate (B3) at ($(B2)!0.3333!(C2)$);
+			\coordinate (C3) at ($(C2)!0.3333!(A2)$);
+			\draw[thick, red] (A1)--(B1)--(C1)--cycle;
+			\draw[thick, blue] (A2)--(B2)--(C2)--cycle;
+			\draw[thick, red] (A3)--(B3)--(C3)--cycle;
+			\node[above] at (A1) {$A_1$};
+			\node[below right] at (B1) {$B_1$};
+			\node[below left] at (C1) {$C_1$};
+			\node[above right] at (A2) {$A_2$};
+			\node[below] at (B2) {$B_2$};
+			\node[above left] at (C2) {$C_2$};
+			\node[right] at (A3) {$A_3$};
+			\node[below left] at (B3) {$B_3$};
+			\node[above] at (C3) {$C_3$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Với mỗi $n \ge 1$, xét tam giác đều $\Delta A_nB_nC_n$ có diện tích $S_n$.\\
+		Ta có $A_nA_{n+1} = \dfrac{1}{3}A_nB_n$ và $A_nC_{n+1} = A_nC_n - C_nC_{n+1} = \dfrac{2}{3}A_nC_n$.\\
+		Suy ra diện tích của $\Delta A_nA_{n+1}C_{n+1}$ là
+		\[S_{\Delta A_nA_{n+1}C_{n+1}} = \dfrac{1}{2} A_nA_{n+1} \cdot A_nC_{n+1} \sin 60^\circ = \dfrac{1}{3} \cdot \dfrac{2}{3} \cdot \left(\dfrac{1}{2} A_nB_n \cdot A_nC_n \sin 60^\circ\right) = \dfrac{2}{9} S_n.\]
+		Tương tự, ta cũng có $S_{\Delta B_nB_{n+1}A_{n+1}} = S_{\Delta C_nC_{n+1}B_{n+1}} = \dfrac{2}{9} S_n$.\\
+		Do đó, diện tích của $\Delta A_{n+1}B_{n+1}C_{n+1}$ là
+		\[S_{n+1} = S_n - 3 \cdot \dfrac{2}{9} S_n = S_n - \dfrac{2}{3} S_n = \dfrac{1}{3} S_n.\]
+		Như vậy, dãy số $(S_n)$ là một cấp số nhân lùi vô hạn có số hạng đầu $S_1 = 9\sqrt{3}$ và công bội $q = \dfrac{1}{3}$ (thỏa mãn $|q| < 1$).\\
+		Tổng của cấp số nhân lùi vô hạn này là
+		\[S = S_1 + S_2 + \ldots + S_n + \ldots = \dfrac{S_1}{1 - q} = \dfrac{9\sqrt{3}}{1 - \dfrac{1}{3}} = \dfrac{27\sqrt{3}}{2}.\]
+		Đối chiếu với giả thiết $S = \dfrac{a\sqrt{b}}{c}$ với $\dfrac{a}{c}$ tối giản, $a, b, c \in \mathbb{N}^*$, ta được $a = 27$, $b = 3$, $c = 2$.\\
+		Vậy $a + b + c = 27 + 3 + 2 = 32$.
+	}
+\end{ex}

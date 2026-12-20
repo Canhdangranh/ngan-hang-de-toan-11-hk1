@@ -1,0 +1,8 @@
+.DS_Store
+*.aux
+*.log
+*.out
+__pycache__/
+raw_exams/pdf/
+work_ocr/
+staging/

@@ -1,0 +1,554 @@
+\begin{center}
+	\textbf{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn (3,0 điểm)}
+\end{center}
+\Opensolutionfile{ans}[ans/2025-2026_THPT-NguyenTrai-DaNang_HK1_Toan11_P1]
+
+% Câu 1
+\begin{ex}%[1D5N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]
+	Mệnh đề nào sau đây \textbf{sai}?
+	\choice
+	{$\lim\limits_{n \to +\infty} \left(\dfrac{2026}{2025}\right)^n = +\infty$}
+	{$\lim\limits_{n \to +\infty} \left(\sqrt{3}\right)^n = +\infty$}
+	{$\lim\limits_{n \to +\infty} \left(\dfrac{1}{3}\right)^n = 0$}
+	{\True $\lim\limits_{n \to +\infty} \left(\dfrac{5}{3}\right)^n = 0$}
+	\loigiai{
+		Ta có $\lim\limits_{n \to +\infty} q^n = 0$ nếu $|q| < 1$ và $\lim\limits_{n \to +\infty} q^n = +\infty$ nếu $q > 1$.\\
+		Vì $\dfrac{5}{3} > 1$ nên $\lim\limits_{n \to +\infty} \left(\dfrac{5}{3}\right)^n = +\infty$. Do đó mệnh đề ở đáp án D sai.
+	}
+\end{ex}
+
+% Câu 2
+\begin{ex}%[1D1N3-4][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]
+	Đồ thị sau đây là đồ thị của hàm số nào?
+	\begin{center}
+		\begin{tikzpicture}[scale=0.8, >=stealth]
+			\draw[->] (-4.6,0) -- (6.8,0) node[below] {$x$};
+			\draw[->] (0,-1.6) -- (0,1.6) node[right] {$y$};
+			\node[below left] at (0,0) {$O$};
+			\draw[thick, smooth, samples=120, domain=-4.3:6.5] plot (\x, {cos(\x r)});
+			\draw[dashed] (-3.1416,0) node[above] {$-\pi$} -- (-3.1416,-1) -- (0,-1) node[left] {$-1$};
+			\draw[dashed] (3.1416,0) node[above] {$\pi$} -- (3.1416,-1) -- (0,-1);
+			\draw[dashed] (6.2832,0) node[below] {$2\pi$} -- (6.2832,1) -- (0,1) node[above left] {$1$};
+		\end{tikzpicture}
+	\end{center}
+	\choice
+	{$y = \cot x$}
+	{$y = \sin x$}
+	{$y = \tan x$}
+	{\True $y = \cos x$}
+	\loigiai{
+		Quan sát đồ thị, ta thấy đồ thị hàm số đối xứng qua trục $Oy$ (hàm số chẵn), đi qua các điểm $(0; 1)$, $(\pi; -1)$, $(2\pi; 1)$, $(-\pi; -1)$ và có tập giá trị là $[-1; 1]$.\\
+		Vậy đây là đồ thị của hàm số $y = \cos x$.
+	}
+\end{ex}
+
+% Câu 3
+\begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]
+	Tìm $\lim\limits_{n \to +\infty} \dfrac{2n+1}{2-n}$.
+	\choice
+	{$2$}
+	{$+\infty$}
+	{\True $-2$}
+	{$-\infty$}
+	\loigiai{
+		Ta có $\lim\limits_{n \to +\infty} \dfrac{2n+1}{2-n} = \lim\limits_{n \to +\infty} \dfrac{2 + \dfrac{1}{n}}{\dfrac{2}{n} - 1} = \dfrac{2 + 0}{0 - 1} = -2$.
+	}
+\end{ex}
+
+% Câu 4
+\begin{ex}%[1H4N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]
+	\immini{
+		Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Khẳng định nào sau đây \textbf{sai}?
+	}{
+		\begin{tikzpicture}[scale=0.65, line join=round, line cap=round]
+			\coordinate (D) at (0,0);
+			\coordinate (C) at (2.8,0);
+			\coordinate (A) at (0.9,1.1);
+			\coordinate (B) at (3.7,1.1);
+			\coordinate (S) at (0.6,3.5);
+			\draw[dashed] (S)--(A)--(D) (A)--(B);
+			\draw (S)--(D)--(C)--(B)--(S)--(C);
+			\foreach \p/\g in {S/90, A/160, B/20, C/-30, D/-150}
+				\fill (\p) circle (1.4pt) node[shift={(\g:2.8mm)}] {\footnotesize $\p$};
+		\end{tikzpicture}
+	}
+	\choice
+	{$SD$ và $BC$ chéo nhau}
+	{$AB$ song song với $CD$}
+	{$SA$ và $BC$ chéo nhau}
+	{\True $AB$ cắt $SC$}
+	\loigiai{
+		Vì $ABCD$ là hình bình hành nên $AB \parallel CD$.\\
+		Các cặp đường thẳng $(SD, BC)$, $(SA, BC)$ và $(AB, SC)$ đều không đồng phẳng nên chúng chéo nhau.\\
+		Do đó khẳng định ``$AB$ cắt $SC$'' là sai.
+	}
+\end{ex}
+
+% Câu 5
+\begin{ex}%[1H4N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]
+	\immini{
+		Cho hình vẽ bên. Mệnh đề nào sau đây \textbf{đúng}?
+	}{
+		\begin{tikzpicture}[scale=0.75, line join=round, line cap=round]
+			\coordinate (B) at (0,0);
+			\coordinate (C) at (2.4,0);
+			\coordinate (M) at (3.6,0);
+			\coordinate (A) at (1.3,1.6);
+			\draw (A)--(B)--(M) (A)--(C);
+			\foreach \p/\g in {A/90, B/-140, C/-90, M/0}
+				\fill (\p) circle (1.5pt) node[shift={(\g:2.6mm)}] {\footnotesize $\p$};
+		\end{tikzpicture}
+	}
+	\choice
+	{\True $M \in (ABC)$}
+	{$M \notin (ABC)$}
+	{$M \notin BC$}
+	{$M \subset (ABC)$}
+	\loigiai{
+		Từ hình vẽ ta thấy điểm $M$ thuộc đường thẳng $BC$, mà đường thẳng $BC$ nằm trong mặt phẳng $(ABC)$ nên $M \in (ABC)$.
+	}
+\end{ex}
+
+% Câu 6
+\begin{ex}%[1D3N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]
+	Điểm thi môn Toán (thang điểm $100$, điểm được làm tròn đến $1$) của $60$ thí sinh được cho trong bảng sau:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|c|c|c|}
+			\hline
+			Điểm & $[20;30)$ & $[30;40)$ & $[40;50)$ & $[50;60)$ & $[60;70)$ & $[70;80)$ & $[80;90)$ & $[90;100]$ \\
+			\hline
+			Số thí sinh & $4$ & $6$ & $15$ & $12$ & $10$ & $6$ & $4$ & $3$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Có bao nhiêu học sinh dưới $50$ điểm?
+	\choice
+	{$35$}
+	{$10$}
+	{$23$}
+	{\True $25$}
+	\loigiai{
+		Số học sinh dưới $50$ điểm thuộc các nhóm $[20;30)$, $[30;40)$ và $[40;50)$.\\
+		Vậy số học sinh dưới $50$ điểm là $4 + 6 + 15 = 25$ (học sinh).
+	}
+\end{ex}
+
+% Câu 7
+\begin{ex}%[1H4H2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]
+	\immini{
+		Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $\Delta$ là giao tuyến chung của hai mặt phẳng $(SAD)$ và $(SBC)$. Mệnh đề nào sau đây đúng?
+	}{
+		\begin{tikzpicture}[scale=0.65, line join=round, line cap=round]
+			\coordinate (D) at (0,0);
+			\coordinate (C) at (2.8,0);
+			\coordinate (A) at (0.9,1.1);
+			\coordinate (B) at (3.7,1.1);
+			\coordinate (S) at (0.6,3.5);
+			\draw[dashed] (S)--(A)--(D) (A)--(B);
+			\draw (S)--(D)--(C)--(B)--(S)--(C);
+			\foreach \p/\g in {S/90, A/160, B/20, C/-30, D/-150}
+				\fill (\p) circle (1.4pt) node[shift={(\g:2.8mm)}] {\footnotesize $\p$};
+		\end{tikzpicture}
+	}
+	\choice
+	{\True Đường thẳng $\Delta$ đi qua $S$ và song song với $AD$}
+	{Đường thẳng $\Delta$ đi qua $S$ và song song với $AB$}
+	{Đường thẳng $\Delta$ đi qua $S$ và song song với $SA$}
+	{Đường thẳng $\Delta$ đi qua $S$ và song song với $AC$}
+	\loigiai{
+		Ta có:
+		\begin{itemize}
+			\item $S \in (SAD) \cap (SBC)$.
+			\item $AD \subset (SAD)$, $BC \subset (SBC)$ và $AD \parallel BC$ (do $ABCD$ là hình bình hành).
+		\end{itemize}
+		Suy ra giao tuyến $\Delta$ của hai mặt phẳng $(SAD)$ và $(SBC)$ là đường thẳng đi qua $S$ và song song với $AD$ (và $BC$).
+	}
+\end{ex}
+
+% Câu 8
+\begin{ex}%[1H4N5-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]
+	Mệnh đề nào sau đây \textbf{sai}?
+	\choice
+	{Hình biểu diễn của hình thoi là hình bình hành}
+	{Hình biểu diễn của hình chữ nhật là hình bình hành}
+	{Hình biểu diễn của hình vuông là hình bình hành}
+	{\True Hình biểu diễn của hình thang là hình bình hành}
+	\loigiai{
+		Theo tính chất của phép chiếu song song, hình biểu diễn của hình bình hành (nói riêng là hình thoi, hình chữ nhật, hình vuông) là hình bình hành.\\
+		Hình biểu diễn của hình thang là một hình thang có tỉ số độ dài hai đáy bằng tỉ số độ dài hai đáy của hình thang ban đầu, không thể là hình bình hành.\\
+		Vậy mệnh đề sai là đáp án D.
+	}
+\end{ex}
+
+% Câu 9
+\begin{ex}%[1H4N3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]
+	\immini{
+		Cho tứ diện $ABCD$, gọi $M, N$ lần lượt là trung điểm các cạnh $AB$ và $BC$. Đường thẳng $MN$ song song với mặt phẳng nào sau đây?
+	}{
+		\begin{tikzpicture}[scale=0.7, line join=round, line cap=round]
+			\coordinate (A) at (0,0.8);
+			\coordinate (D) at (1.3,0);
+			\coordinate (C) at (3.4,0.8);
+			\coordinate (B) at (1.6,3.2);
+			\coordinate (M) at ($(A)!0.5!(B)$);
+			\coordinate (N) at ($(B)!0.5!(C)$);
+			\draw[dashed] (A)--(C) (M)--(N);
+			\draw (B)--(A)--(D)--(C)--(B)--(D);
+			\foreach \p/\g in {A/180, B/90, C/0, D/-90, M/150, N/30}
+				\fill (\p) circle (1.4pt) node[shift={(\g:2.6mm)}] {\footnotesize $\p$};
+		\end{tikzpicture}
+	}
+	\choice
+	{$(BCD)$}
+	{$(ABC)$}
+	{\True $(ACD)$}
+	{$(BAD)$}
+	\loigiai{
+		Trong $\triangle ABC$, vì $M, N$ lần lượt là trung điểm của $AB, BC$ nên $MN$ là đường trung bình của $\triangle ABC$, suy ra $MN \parallel AC$.\\
+		Mặt khác $AC \subset (ACD)$ và $MN \not\subset (ACD)$ nên $MN \parallel (ACD)$.
+	}
+\end{ex}
+
+% Câu 10
+\begin{ex}%[1H4H5-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]
+	\immini{
+		Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Hình chiếu song song của điểm $C$ lên $(SAB)$ theo phương của đường thẳng $AD$ là:
+	}{
+		\begin{tikzpicture}[scale=0.65, line join=round, line cap=round]
+			\coordinate (D) at (0,0);
+			\coordinate (C) at (2.8,0);
+			\coordinate (A) at (0.9,1.1);
+			\coordinate (B) at (3.7,1.1);
+			\coordinate (S) at (0.6,3.5);
+			\draw[dashed] (S)--(A)--(D) (A)--(B);
+			\draw (S)--(D)--(C)--(B)--(S)--(C);
+			\foreach \p/\g in {S/90, A/160, B/20, C/-30, D/-150}
+				\fill (\p) circle (1.4pt) node[shift={(\g:2.8mm)}] {\footnotesize $\p$};
+		\end{tikzpicture}
+	}
+	\choice
+	{\True Điểm $B$}
+	{Điểm $A$}
+	{Điểm $D$}
+	{Điểm $O$}
+	\loigiai{
+		Vì $ABCD$ là hình bình hành nên $CB \parallel AD$.\\
+		Hơn nữa $B \in (SAB)$ nên giao điểm của đường thẳng đi qua $C$ và song song với $AD$ với mặt phẳng $(SAB)$ chính là điểm $B$.\\
+		Vậy hình chiếu song song của điểm $C$ lên $(SAB)$ theo phương $AD$ là điểm $B$.
+	}
+\end{ex}
+
+% Câu 11
+\begin{ex}%[1D5N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]
+	Giới hạn $\lim\limits_{x \to 1} \dfrac{-2x+4}{x+1}$ bằng
+	\choice
+	{$+\infty$}
+	{\True $1$}
+	{$-\infty$}
+	{$-2$}
+	\loigiai{
+		Ta có $\lim\limits_{x \to 1} \dfrac{-2x+4}{x+1} = \dfrac{-2\cdot 1 + 4}{1 + 1} = \dfrac{2}{2} = 1$.
+	}
+\end{ex}
+
+% Câu 12
+\begin{ex}%[1H4N4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]
+	\immini{
+		Cho hình hộp $ABCD.A'B'C'D'$. Mặt phẳng $(ABB'A')$ song song với mặt phẳng:
+	}{
+		\begin{tikzpicture}[scale=0.65, line join=round, line cap=round]
+			\coordinate (A) at (0,0);
+			\coordinate (D) at (2.5,0);
+			\coordinate (B) at (0.8,0.8);
+			\coordinate (C) at (3.3,0.8);
+			\coordinate (A') at (0.4,2.4);
+			\coordinate (D') at (2.9,2.4);
+			\coordinate (B') at (1.2,3.2);
+			\coordinate (C') at (3.7,3.2);
+			\draw[dashed] (A)--(B)--(C) (B)--(B');
+			\draw (A)--(D)--(C)--(C')--(D')--(A')--(A) (D)--(D') (A')--(B')--(C');
+			\foreach \p/\g in {A/-140, D/-40, C/0, B/160, A'/160, D'/-30, C'/30, B'/90}
+				\fill (\p) circle (1.4pt) node[shift={(\g:2.6mm)}] {\footnotesize $\p$};
+		\end{tikzpicture}
+	}
+	\choice
+	{\True $(CC'D'D)$}
+	{$(ADD'A')$}
+	{$(BB'A'A)$}
+	{$(AA'C'C)$}
+	\loigiai{
+		Trong hình hộp $ABCD.A'B'C'D'$, hai mặt đối diện song song với nhau nên $(ABB'A') \parallel (CC'D'D)$.
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN II. Câu trắc nghiệm đúng sai (2,0 điểm)}
+\end{center}
+\Opensolutionfile{ans}[ans/2025-2026_THPT-NguyenTrai-DaNang_HK1_Toan11_P2]
+
+% Câu 1
+\begin{ex}%[1H4H4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]
+	\immini{
+		Cho hình hộp $ABCD.A'B'C'D'$. Gọi $M, N, P$ lần lượt là trung điểm các cạnh $AD, BC$ và $CC'$. Xét tính đúng sai của các khẳng định sau:
+	}{
+		\begin{tikzpicture}[scale=0.68, line join=round, line cap=round]
+			\coordinate (A) at (0,0);
+			\coordinate (B) at (2.6,0);
+			\coordinate (D) at (0.9,0.9);
+			\coordinate (C) at (3.5,0.9);
+			\coordinate (A') at (0.4,2.5);
+			\coordinate (B') at (3.0,2.5);
+			\coordinate (D') at (1.3,3.4);
+			\coordinate (C') at (3.9,3.4);
+			\draw[dashed] (A)--(D)--(C) (D)--(D');
+			\draw (A)--(B)--(C)--(C')--(B')--(A')--(A) (B)--(B') (A')--(D')--(C');
+			\foreach \p/\g in {A/-140, B/-40, C/0, D/150, A'/160, B'/-30, C'/30, D'/100}
+				\fill (\p) circle (1.4pt) node[shift={(\g:2.6mm)}] {\footnotesize $\p$};
+		\end{tikzpicture}
+	}
+	\choiceTF
+	{\True $(MNP)$ song song với $(BC'D')$}
+	{\True $MN$ song song với $C'D'$}
+	{$NP$ cắt $A'B'$}
+	{\True $NP$ song song với mặt phẳng $(ADD'A')$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} Vì $M, N$ lần lượt là trung điểm của $AD, BC$ nên $MNCD$ là hình bình hành, suy ra $MN \parallel CD \parallel C'D'$.\\
+			Vì $N, P$ lần lượt là trung điểm của $BC, CC'$ nên $NP$ là đường trung bình của $\triangle BCC'$, suy ra $NP \parallel BC'$.\\
+			Trong mặt phẳng $(MNP)$ có hai đường thẳng cắt nhau $MN, NP$ lần lượt song song với hai đường thẳng cắt nhau $C'D', BC'$ trong mặt phẳng $(BC'D')$. Do đó $(MNP) \parallel (BC'D')$.
+			\itemch \textbf{Đúng.} Như chứng minh ở trên, $MN \parallel CD$ và $CD \parallel C'D'$ nên $MN \parallel C'D'$.
+			\itemch \textbf{Sai.} Ta có $NP \subset (BCC'B')$ và $A'B' \cap (BCC'B') = B'$, mà $B' \notin NP$ (do $NP \parallel BC'$). Suy ra $NP$ và $A'B'$ chéo nhau, không cắt nhau.
+			\itemch \textbf{Đúng.} Ta có $NP \parallel BC'$ và $BC' \parallel AD'$ (vì $ABC'D'$ là hình bình hành), suy ra $NP \parallel AD'$.\\
+			Do $AD' \subset (ADD'A')$ và $NP \not\subset (ADD'A')$ nên $NP \parallel (ADD'A')$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+% Câu 2
+\begin{ex}%[1D2H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]
+	Cho cấp số cộng $(u_n)$ thoả mãn $\begin{cases} u_1 = -2 \\ u_{n+1} = u_n + 5 \end{cases}$ với $n \ge 1, n \in \mathbb{N}$. Khi đó:
+	\choiceTF
+	{\True Ba số hạng đầu tiên của cấp số cộng $(u_n)$ lần lượt là $-2; 3; 8$}
+	{$45$ là một số hạng của cấp số cộng đã cho}
+	{\True Tổng $20$ số hạng đầu của cấp số cộng $(u_n)$ bằng $910$}
+	{Công thức số hạng tổng quát của cấp số cộng $(u_n)$ là $u_n = 5n - 3$}
+	\loigiai{
+		Cấp số cộng $(u_n)$ có số hạng đầu $u_1 = -2$ và công sai $d = 5$.
+		\begin{itemchoice}
+			\itemch \textbf{Đúng.} Ta có $u_1 = -2$, $u_2 = u_1 + 5 = 3$, $u_3 = u_2 + 5 = 8$.
+			\itemch \textbf{Sai.} Số hạng tổng quát là $u_n = u_1 + (n-1)d = -2 + 5(n-1) = 5n - 7$.\\
+			Xét $5n - 7 = 45 \Leftrightarrow 5n = 52 \Leftrightarrow n = \dfrac{52}{5} \notin \mathbb{N}^*$. Vậy $45$ không phải là một số hạng của cấp số cộng đã cho.
+			\itemch \textbf{Đúng.} Tổng $20$ số hạng đầu của cấp số cộng là:
+			\[S_{20} = \dfrac{20}{2}\left(2u_1 + 19d\right) = 10\left(2\cdot(-2) + 19\cdot 5\right) = 10 \cdot 91 = 910.\]
+			\itemch \textbf{Sai.} Công thức số hạng tổng quát đúng là $u_n = 5n - 7 \ne 5n - 3$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN III. Câu trắc nghiệm trả lời ngắn (2,0 điểm)}
+\end{center}
+\Opensolutionfile{ans}[ans/2025-2026_THPT-NguyenTrai-DaNang_HK1_Toan11_P3]
+
+% Câu 1
+\begin{ex}%[1D3H2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]
+	Bảng số liệu ghép nhóm sau cho biết chiều cao ($\text{cm}$) của $50$ học sinh lớp $11A$:
+	\begin{center}
+		\begin{tabular}{|c|c|c|c|c|c|}
+			\hline
+			Khoảng chiều cao ($\text{cm}$) & $[145;150)$ & $[150;155)$ & $[155;160)$ & $[160;165)$ & $[165;170)$ \\
+			\hline
+			Số học sinh & $7$ & $14$ & $10$ & $10$ & $9$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Trung vị của mẫu số liệu ghép nhóm này bằng bao nhiêu?
+	\shortans{157}
+	\loigiai{
+		Cỡ mẫu là $n = 7 + 14 + 10 + 10 + 9 = 50$, suy ra $\dfrac{n}{2} = 25$.\\
+		Ta có tần số tích luỹ của hai nhóm đầu là $7 + 14 = 21 < 25$, và của ba nhóm đầu là $21 + 10 = 31 \ge 25$.\\
+		Do đó nhóm chứa trung vị là nhóm $[155;160)$ với $u_m = 155$, $n_m = 10$, $C = 21$ và độ dài nhóm $h = 160 - 155 = 5$.\\
+		Trung vị của mẫu số liệu ghép nhóm là:
+		\[M_e = 155 + \dfrac{25 - 21}{10} \cdot 5 = 155 + 2 = 157.\]
+	}
+\end{ex}
+
+% Câu 2
+\begin{ex}%[1D5V2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]
+	Cho biết $\lim\limits_{x \to -\infty} \left(\sqrt{x^2 + ax - 3} + x\right) = 3$, tính giá trị của $a$.
+	\shortans{-6}
+	\loigiai{
+		Ta có:
+		\[\lim_{x \to -\infty} \left(\sqrt{x^2 + ax - 3} + x\right) = \lim_{x \to -\infty} \dfrac{(x^2 + ax - 3) - x^2}{\sqrt{x^2 + ax - 3} - x} = \lim_{x \to -\infty} \dfrac{ax - 3}{\sqrt{x^2 + ax - 3} - x}.\]
+		Vì $x \to -\infty$ nên $x < 0$, do đó $\sqrt{x^2} = |x| = -x$. Chia cả tử và mẫu cho $x$, ta được:
+		\[\lim_{x \to -\infty} \dfrac{a - \dfrac{3}{x}}{-\sqrt{1 + \dfrac{a}{x} - \dfrac{3}{x^2}} - 1} = \dfrac{a}{-1 - 1} = -\dfrac{a}{2}.\]
+		Theo giả thiết: $-\dfrac{a}{2} = 3 \Leftrightarrow a = -6$.
+	}
+\end{ex}
+
+% Câu 3
+\begin{ex}%[1D1V2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]
+	\immini{
+		Một vận động viên bắn súng nằm trên mặt đất ở vị trí $A$ để ngắm các mục tiêu khác nhau trên một bức tường thẳng đứng. Vận động viên bắn trúng mục tiêu $B$ cách mặt đất $3\,\text{m}$ tại góc ngắm $\alpha^\circ$ (góc hợp bởi phương bắn với phương ngang). Nếu tăng thêm góc ngắm đó $15^\circ$ thì vận động viên bắn trúng mục tiêu $C$ cách mặt đất $9\,\text{m}$ (hình vẽ minh họa). Khi đó khoảng cách từ vận động viên đến bức tường lớn nhất bằng bao nhiêu $\text{m}$? (làm tròn đến hàng phần chục).
+	}{
+		\begin{tikzpicture}[scale=0.85, >=stealth, line join=round, line cap=round]
+			\coordinate (A) at (0,0);
+			\coordinate (H) at (3.6,0);
+			\coordinate (B) at (3.6,1.1);
+			\coordinate (C) at (3.6,3.0);
+			\draw (A)--(H)--(C)--(A)--(B);
+			\draw[<->] (4.3,0) -- (4.3,3.0) node[midway, right] {\footnotesize $9\,\text{m}$};
+			\node[right] at (3.6,0.55) {\footnotesize $3\,\text{m}$};
+			\draw (0.9,0) arc (0:17:0.9);
+			\node at (1.3,0.22) {\footnotesize $\alpha^\circ$};
+			\draw (1.25,0.38) arc (17:40:1.3);
+			\node at (1.65,0.85) {\footnotesize $15^\circ$};
+			\foreach \p/\g in {A/180, H/-45, B/15, C/45}
+				\fill (\p) circle (1.3pt) node[shift={(\g:2.4mm)}] {\footnotesize $\p$};
+		\end{tikzpicture}
+	}
+	\shortans{21,1}
+	\loigiai{
+		Đặt khoảng cách từ vận động viên đến bức tường là $AH = x$ ($\text{m}$, $x > 0$).\\
+		Trong các tam giác vuông $AHB$ và $AHC$ vuông tại $H$, ta có:
+		\[\tan \alpha^\circ = \dfrac{BH}{AH} = \dfrac{3}{x}, \qquad \tan(\alpha^\circ + 15^\circ) = \dfrac{CH}{AH} = \dfrac{9}{x}.\]
+		Áp dụng công thức cộng cho hàm số tang, ta có:
+		\[\tan 15^\circ = \tan\big((\alpha^\circ + 15^\circ) - \alpha^\circ\big) = \dfrac{\tan(\alpha^\circ + 15^\circ) - \tan \alpha^\circ}{1 + \tan(\alpha^\circ + 15^\circ)\tan \alpha^\circ} = \dfrac{\dfrac{9}{x} - \dfrac{3}{x}}{1 + \dfrac{27}{x^2}} = \dfrac{6x}{x^2 + 27}.\]
+		Mặt khác $\tan 15^\circ = \tan(45^\circ - 30^\circ) = \dfrac{1 - \dfrac{1}{\sqrt{3}}}{1 + \dfrac{1}{\sqrt{3}}} = 2 - \sqrt{3}$.\\
+		Suy ra:
+		\[(2 - \sqrt{3})(x^2 + 27) = 6x \Leftrightarrow x^2 - \dfrac{6}{2 - \sqrt{3}}x + 27 = 0 \Leftrightarrow x^2 - 6(2 + \sqrt{3})x + 27 = 0.\]
+		Ta có $\Delta' = \big(3(2 + \sqrt{3})\big)^2 - 27 = 9(7 + 4\sqrt{3}) - 27 = 36(1 + \sqrt{3}) > 0$.\\
+		Phương trình có hai nghiệm dương, trong đó nghiệm lớn nhất là:
+		\[x_{\max} = 3(2 + \sqrt{3}) + 6\sqrt{1 + \sqrt{3}} \approx 21{,}11\,\text{m}.\]
+		Làm tròn đến hàng phần chục, ta được khoảng cách lớn nhất là $21{,}1\,\text{m}$.
+	}
+\end{ex}
+
+% Câu 4
+\begin{ex}%[1H4V4-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]
+	\immini{
+		Anh Long có kệ sách cũ hình lăng trụ $ABC.A'B'C'$ và anh muốn cải tạo thành kệ sách như hình vẽ minh họa. Anh tiến hành làm như sau: nối dài $AA'$ một đoạn $A'H$, $A'H = \dfrac{1}{2}AA'$, từ $H$ anh dựng mặt phẳng $(\alpha)$ song song với mặt phẳng $(A'BC)$ cắt các cạnh $A'B', BB', CC', A'C'$ lần lượt tại các điểm $M, N, P, Q$ và từ đó cắt đi phần thừa. Diện tích của tứ giác $MNPQ$ bằng bao nhiêu $\text{m}^2$, biết $\triangle A'BC$ là tam giác đều có cạnh bằng $1\,\text{m}$. (Kết quả làm tròn đến hàng phần trăm).
+	}{
+		\begin{tikzpicture}[scale=0.72, line join=round, line cap=round]
+			\coordinate (A) at (0,0.6);
+			\coordinate (B) at (1.1,0);
+			\coordinate (C) at (2.8,0.6);
+			\coordinate (A') at (0,3.0);
+			\coordinate (B') at (1.1,2.4);
+			\coordinate (C') at (2.8,3.0);
+			\coordinate (H) at (0,4.2);
+			\draw[dashed] (A)--(C) (A')--(C);
+			\draw (A)--(B)--(C)--(C')--(B')--(A')--(A) (B)--(B') (A')--(C') (A')--(B) (A')--(H);
+			\foreach \p/\g in {A/180, B/-90, C/0, A'/180, B'/-10, C'/0, H/180}
+				\fill (\p) circle (1.3pt) node[shift={(\g:2.6mm)}] {\footnotesize $\p$};
+		\end{tikzpicture}
+	}
+	\shortans{0,32}
+	\loigiai{
+		Vì $(\alpha) \parallel (A'BC)$ và $H \in (\alpha)$ nên:
+		\begin{itemize}
+			\item Giao tuyến của $(\alpha)$ với $(ABB'A')$ là đường thẳng đi qua $H$ và song song với $A'B$, cắt $A'B'$ tại $M$ và $BB'$ tại $N$. Khi đó $H, M, N$ thẳng hàng và $HN \parallel A'B$.\\
+			Vì $A'H \parallel BN$ và $HN \parallel A'B$ nên tứ giác $HA'BN$ là hình bình hành, suy ra $BN = A'H = \dfrac{1}{2}AA' = \dfrac{1}{2}BB'$ và $HN = A'B$.\\
+			Do đó $N$ là trung điểm của $BB'$, suy ra $B'N = A'H$. Kết hợp với $A'H \parallel B'N$, ta được $M$ là trung điểm của $A'B'$ và $M$ cũng là trung điểm của $HN$.
+			\item Tương tự, trong mặt phẳng $(ACC'A')$, giao tuyến của $(\alpha)$ với $(ACC'A')$ là đường thẳng đi qua $H$ và song song với $A'C$, cắt $A'C'$ tại $Q$ và $CC'$ tại $P$.\\
+			Suy ra $P$ là trung điểm của $CC'$, $Q$ là trung điểm của $A'C'$ và $Q$ là trung điểm của $HP$, đồng thời $HP = A'C$.
+		\end{itemize}
+		Ta có $NP$ là đường trung bình của hình bình hành $BCC'B'$ nên $NP = BC$.\\
+		Xét $\triangle HNP$ có $HN = A'B = 1\,\text{m}$, $HP = A'C = 1\,\text{m}$ và $NP = BC = 1\,\text{m}$ nên $\triangle HNP$ là tam giác đều cạnh $1\,\text{m}$, có diện tích:
+		\[S_{\triangle HNP} = \dfrac{1^2 \sqrt{3}}{4} = \dfrac{\sqrt{3}}{4}\,\text{m}^2.\]
+		Vì $M, Q$ lần lượt là trung điểm của $HN, HP$ nên $\triangle HMQ \backsim \triangle HNP$ theo tỉ số $\dfrac{1}{2}$, suy ra $S_{\triangle HMQ} = \dfrac{1}{4} S_{\triangle HNP}$.\\
+		Vậy diện tích tứ giác $MNPQ$ là:
+		\[S_{MNPQ} = S_{\triangle HNP} - S_{\triangle HMQ} = \dfrac{3}{4} S_{\triangle HNP} = \dfrac{3}{4} \cdot \dfrac{\sqrt{3}}{4} = \dfrac{3\sqrt{3}}{16} \approx 0{,}32\,\text{m}^2.\]
+	}
+\end{ex}
+
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN IV. Tự luận (3,0 điểm)}
+\end{center}
+
+% Câu 1
+\begin{ex}%[1D1H4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]
+	(1,0 điểm) Giải các phương trình lượng giác sau:
+	\begin{enumerate}
+		\item[a)] $\cos\left(x + \dfrac{\pi}{3}\right) = \dfrac{\sqrt{3}}{2}$.
+		\item[b)] $\sqrt{3}\tan x + 1 = 0$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item[a)] Ta có:
+			\begin{align*}
+				\cos\left(x + \dfrac{\pi}{3}\right) = \dfrac{\sqrt{3}}{2}
+				&\Leftrightarrow \cos\left(x + \dfrac{\pi}{3}\right) = \cos\dfrac{\pi}{6} \\
+				&\Leftrightarrow \left[\begin{aligned}
+					x + \dfrac{\pi}{3} &= \dfrac{\pi}{6} + k2\pi \\
+					x + \dfrac{\pi}{3} &= -\dfrac{\pi}{6} + k2\pi
+				\end{aligned}\right. \quad (k \in \mathbb{Z}) \\
+				&\Leftrightarrow \left[\begin{aligned}
+					x &= -\dfrac{\pi}{6} + k2\pi \\
+					x &= -\dfrac{\pi}{2} + k2\pi
+				\end{aligned}\right. \quad (k \in \mathbb{Z}).
+			\end{align*}
+			\item[b)] Ta có:
+			\[\sqrt{3}\tan x + 1 = 0 \Leftrightarrow \tan x = -\dfrac{1}{\sqrt{3}} \Leftrightarrow \tan x = \tan\left(-\dfrac{\pi}{6}\right) \Leftrightarrow x = -\dfrac{\pi}{6} + k\pi \quad (k \in \mathbb{Z}).\]
+		\end{enumerate}
+	}
+\end{ex}
+
+% Câu 2
+\begin{ex}%[1H4H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]
+	(1,0 điểm) Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang, $AD$ là đáy lớn. $M, N$ lần lượt là trọng tâm của tam giác $ABC$ và $SBC$.
+	\begin{enumerate}
+		\item[a)] Xác định giao tuyến của mặt phẳng $(SAB)$ và mặt phẳng $(SCD)$.
+		\item[b)] Chứng minh $MN \parallel (SAB)$.
+	\end{enumerate}
+	\loigiai{
+		\begin{center}
+			\begin{tikzpicture}[scale=0.85, line join=round, line cap=round]
+				\coordinate (A) at (0,0);
+				\coordinate (D) at (5.0,0);
+				\coordinate (B) at (1.0,-1.2);
+				\coordinate (C) at (3.2,-1.2);
+				\coordinate (S) at (1.7,3.2);
+				\coordinate (I) at (intersection of A--B and D--C);
+				\coordinate (E) at ($(B)!0.5!(C)$);
+				\coordinate (M) at ($(E)!1/3!(A)$);
+				\coordinate (N) at ($(E)!1/3!(S)$);
+				\draw[dashed] (A)--(D) (A)--(C) (A)--(E) (S)--(E) (M)--(N);
+				\draw (S)--(A)--(I)--(D)--(S)--(B) (S)--(C) (S)--(I) (B)--(C);
+				\foreach \p/\g in {S/90, A/180, D/0, B/-140, C/-40, I/-90, E/-90, M/-130, N/20}
+					\fill (\p) circle (1.4pt) node[shift={(\g:2.6mm)}] {\footnotesize $\p$};
+			\end{tikzpicture}
+		\end{center}
+		\begin{enumerate}
+			\item[a)] Ta có $S$ là điểm chung thứ nhất của hai mặt phẳng $(SAB)$ và $(SCD)$: $S \in (SAB) \cap (SCD)$.\\
+			Trong mặt phẳng $(ABCD)$, vì $ABCD$ là hình thang có đáy lớn $AD$ nên hai cạnh bên $AB$ và $CD$ cắt nhau. Gọi $I = AB \cap CD$.\\
+			Ta có $\begin{cases} I \in AB \subset (SAB) \\ I \in CD \subset (SCD) \end{cases} \Rightarrow I \in (SAB) \cap (SCD)$.\\
+			Vậy giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$ là đường thẳng $SI$.
+			\item[b)] Gọi $E$ là trung điểm của $BC$.\\
+			Vì $M, N$ lần lượt là trọng tâm của $\triangle ABC$ và $\triangle SBC$ nên $M \in AE$, $N \in SE$ và:
+			\[\dfrac{EM}{EA} = \dfrac{EN}{ES} = \dfrac{1}{3}.\]
+			Áp dụng định lý Thalès đảo trong $\triangle ESA$, ta suy ra $MN \parallel SA$.\\
+			Mặt khác $SA \subset (SAB)$ và $MN \not\subset (SAB)$, do đó $MN \parallel (SAB)$.
+		\end{enumerate}
+	}
+\end{ex}
+
+% Câu 3
+\begin{ex}%[1D5H3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Trãi (Đà Nẵng)]
+	(1,0 điểm) Xét tính liên tục của hàm số $f(x) = \begin{cases} \dfrac{x^2 - x - 6}{x + 2} & \text{khi } x \ne -2 \\ 1 - 2x & \text{khi } x = -2 \end{cases}$ tại $x_0 = -2$.
+	\loigiai{
+		Tập xác định của hàm số là $\mathbb{R}$, nên hàm số xác định tại $x_0 = -2$.\\
+		Ta có:
+		\begin{itemize}
+			\item $f(-2) = 1 - 2\cdot(-2) = 5$.
+			\item $\lim\limits_{x \to -2} f(x) = \lim\limits_{x \to -2} \dfrac{x^2 - x - 6}{x + 2} = \lim\limits_{x \to -2} \dfrac{(x - 3)(x + 2)}{x + 2} = \lim\limits_{x \to -2} (x - 3) = -5$.
+		\end{itemize}
+		Vì $\lim\limits_{x \to -2} f(x) = -5 \ne 5 = f(-2)$ nên hàm số đã cho không liên tục tại $x_0 = -2$.
+	}
+\end{ex}
