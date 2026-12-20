@@ -262,12 +262,29 @@
 
 %--- Phần II Câu 1 ---
 \begin{ex}%[1H4H3-2][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]
-	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $I, J$ lần lượt là trung điểm của các đoạn thẳng $AB, SC$. Xét tính đúng sai của các mệnh đề sau.
+	\immini{
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $I, J$ lần lượt là trung điểm của các đoạn thẳng $AB, SC$. Xét tính đúng sai của các mệnh đề sau.
 	\choiceTF
 	{\True Giao tuyến của $(SAC)$ và $(SBD)$ là $SO$}
 	{\True Đường thẳng $OI$ song song với mặt phẳng $(SAD)$}
 	{Giao điểm của đường thẳng $AJ$ và mặt phẳng $(SBD)$ là điểm $J$}
 	{\True Gọi $(\alpha)$ là mặt phẳng qua $BD$ và song song với $SA$. Khi đó $OJ$ là giao tuyến của hai mặt phẳng $(\alpha)$ và $(SAC)$}
+	}{
+\begin{tikzpicture}[scale=0.92, >=stealth, font=\small, every node/.style={inner sep=2.5pt}]
+\coordinate (A) at (0,0);
+\coordinate (D) at (3.8,0);
+\coordinate (B) at (-1.6,-1.35);
+\coordinate (C) at (2.2,-1.35);
+\coordinate (S) at (-0.85,2.85);
+\coordinate (O) at ($(A)!0.5!(C)$);
+\coordinate (I) at ($(A)!0.5!(B)$);
+\coordinate (J) at ($(S)!0.5!(C)$);
+\draw[dashed] (S)--(A)--(D) (A)--(B) (A)--(C) (B)--(D) (O)--(I) (O)--(J);
+\draw (S)--(B)--(C)--(D)--(S) (S)--(C);
+\foreach \p/\pos in {S/above, A/above right, B/below left, C/below right, D/right, O/below, I/left, J/above right}
+  \fill (\p) circle (1.5pt) node[\pos] {$\p$};
+\end{tikzpicture}
+	}
 	\loigiai{
 		\begin{itemchoice}
 			\itemch \textbf{Đúng.} $S$ là điểm chung thứ nhất của $(SAC)$ và $(SBD)$. Vì $O = AC \cap BD$ nên $O$ là điểm chung thứ hai của $(SAC)$ và $(SBD)$. Vậy $(SAC) \cap (SBD) = SO$.

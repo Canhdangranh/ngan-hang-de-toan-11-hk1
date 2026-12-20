@@ -1,9 +1,9 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 11 HK1 (KNTT) - Bài 10. Đường thẳng và mặt phẳng trong không gian
-% Tổng số câu: 41 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 47 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (30 câu) ----------
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (36 câu) ----------
 \begin{ex}%[1H4N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Sở GD&ĐT Hưng Yên]
 	Số cạnh của một hình tứ diện là
 	\choice
@@ -407,6 +407,30 @@ Theo tính chất thừa nhận của hình học không gian: Có một và ch�
 	}
 \end{ex}
 
+\begin{ex}%[1H4N1-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 2]
+	Trong không gian, qua ba điểm không thẳng hàng xác định được bao nhiêu mặt phẳng?
+	\choice
+	{\True $1$}
+	{$2$}
+	{$3$}
+	{Vô số}
+	\loigiai{
+		Qua ba điểm không thẳng hàng xác định duy nhất $1$ mặt phẳng.
+	}
+\end{ex}
+
+\begin{ex}%[1H4N1-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 3]
+	Trong các khẳng định sau, khẳng định nào đúng?
+	\choice
+	{Qua $2$ điểm phân biệt có duy nhất một mặt phẳng}
+	{Qua $3$ điểm phân biệt bất kì có duy nhất một mặt phẳng}
+	{\True Qua $3$ điểm phân biệt không thẳng hàng có duy nhất một mặt phẳng}
+	{Qua $4$ điểm phân biệt bất kì có duy nhất một mặt phẳng}
+	\loigiai{
+		Theo tiên đề hình học không gian, qua $3$ điểm phân biệt không thẳng hàng xác định duy nhất một mặt phẳng.
+	}
+\end{ex}
+
 \begin{ex}%[1H4N1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
 Cho hình chóp $S.ABCD$ có đáy là hình bình hành tâm $O$ (tham khảo hình vẽ bên dưới). Giao tuyến mặt phẳng $(SAB)$ với mặt phẳng $(ABCD)$ là đường thẳng nào sau đây?
 \begin{center}
@@ -609,6 +633,71 @@ Xét hai mặt phẳng $(SAC)$ và $(SAD)$ có $S$ và $A$ là hai điểm chung
 	}
 \end{ex}
 
+\begin{ex}%[1H4N1-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]
+	\immini{
+		Cho hình chóp $S.ABC$. Gọi $H, K$ lần lượt là hai điểm nằm trên cạnh $SA, SC$ ($H$ không trùng với $A$ và $S$, $K$ không trùng với $S$ và $C$) sao cho $HK$ không song song với $AC$. Tìm giao tuyến của hai mặt phẳng $(BAC)$ và $(BHK)$.
+		\choice
+		{\True $BI$, với $I$ là giao điểm của $HK$ và $AC$}
+		{$BL$, với $L$ là giao điểm của $HK$ và $BC$}
+		{$BM$, với $M$ là giao điểm của $HK$ và $SB$}
+		{$BJ$, với $J$ là giao điểm của $HK$ và $AB$}
+	}{
+		\begin{tikzpicture}[scale=0.82, >=stealth, font=\small, every node/.style={inner sep=2pt}]
+			\coordinate (A) at (0,0);
+			\coordinate (C) at (3.6,0);
+			\coordinate (B) at (1.5,-1.4);
+			\coordinate (S) at (0.7,2.6);
+			\coordinate (H) at ($(S)!0.48!(A)$);
+			\coordinate (K) at ($(S)!0.32!(C)$);
+			\draw[dashed] (A)--(C) (H)--(K);
+			\draw (S)--(A)--(B)--(C)--(S) (S)--(B) (B)--(H) (B)--(K);
+			\foreach \p/\pos in {S/above, A/left, B/below, C/right, H/above left, K/above right}
+				\fill (\p) circle (1.4pt) node[\pos] {$\p$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		$B$ là điểm chung thứ nhất. Trong $(SAC)$, $HK \cap AC = I$ nên $I$ là điểm chung thứ hai. Do đó $(BAC) \cap (BHK) = BI$.
+	}
+\end{ex}
+
+\begin{ex}%[1H4N1-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 5]
+	Cho hình chóp $S.ABCD$ có đáy là hình thang $ABCD$ ($AB \parallel CD$). Khẳng định nào sau đây là \textbf{sai}?
+	\choice
+	{Hình chóp $S.ABCD$ có $4$ mặt bên}
+	{Giao tuyến của hai mặt phẳng $(SAC)$ và $(SBD)$ là $SO$ ($O$ là giao điểm của $AC$ và $BD$)}
+	{Giao tuyến của hai mặt phẳng $(SAD)$ và $(SBC)$ là $SI$ ($I$ là giao điểm của $AD$ và $BC$)}
+	{\True Giao tuyến của hai mặt phẳng $(SAB)$ và $(SAD)$ là đường trung bình của $ABCD$}
+	\loigiai{
+		Giao tuyến của $(SAB)$ và $(SAD)$ là cạnh bên $SA$, không phải đường trung bình của $ABCD$.
+	}
+\end{ex}
+
+\begin{ex}%[1H4N1-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]
+	\immini{
+		Cho hình chóp $S.ABCD$ có đáy $ABCD$ (như hình vẽ). Giao tuyến của $(SAC)$ và $(SAD)$ là
+		\choice
+		{$SC$}
+		{$SD$}
+		{\True $SA$}
+		{$SB$}
+	}{
+		\begin{tikzpicture}[scale=0.82, >=stealth, font=\small, every node/.style={inner sep=2pt}]
+			\coordinate (A) at (0,0);
+			\coordinate (D) at (3.5,0);
+			\coordinate (B) at (-1.4,-1.25);
+			\coordinate (C) at (2.1,-1.25);
+			\coordinate (S) at (-0.75,2.6);
+			\draw[dashed] (S)--(A)--(D) (A)--(B);
+			\draw (S)--(B)--(C)--(D)--(S) (S)--(C);
+			\foreach \p/\pos in {S/above, A/above right, B/below left, C/below right, D/right}
+				\fill (\p) circle (1.4pt) node[\pos] {$\p$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Hai mặt phẳng $(SAC)$ và $(SAD)$ có hai điểm chung là $S$ và $A$ nên giao tuyến là $SA$.
+	}
+\end{ex}
+
 \begin{ex}%[1H4H1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]
 	Cho tứ diện $ABCD$. Gọi $M$, $N$ lần lượt là trung điểm $AB$ và $CD$. Mặt phẳng $(\alpha)$ đi qua $MN$, cắt $AD$, $BC$ lần lượt tại $P$ và $Q$. Gọi $I$ là giao điểm của $MP$ và $NQ$. Ba điểm nào sau đây thẳng hàng?
 	\choice
@@ -695,6 +784,33 @@ Vì $H \in AF \subset (ACD)$ và $H \in EG$ nên $H = EG \cap (ACD)$.
 }
 \end{ex}
 
+\begin{ex}%[1H4H1-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 5]
+	\immini{
+		Cho tứ diện $ABCD$, gọi $M$ và $N$ lần lượt là trung điểm các cạnh $AB$ và $CD$. Gọi $G$ là trọng tâm tam giác $BCD$. Đường thẳng $AG$ cắt đường thẳng nào trong các đường thẳng dưới đây?
+		\choice
+		{\True Đường thẳng $MN$}
+		{Đường thẳng $CM$}
+		{Đường thẳng $DN$}
+		{Đường thẳng $CD$}
+	}{
+		\begin{tikzpicture}[scale=0.82, >=stealth, font=\small, every node/.style={inner sep=2pt}]
+			\coordinate (B) at (0,0);
+			\coordinate (D) at (3.6,0);
+			\coordinate (C) at (1.5,-1.35);
+			\coordinate (A) at (0.7,2.6);
+			\coordinate (M) at ($(A)!0.5!(B)$);
+			\coordinate (N) at ($(C)!0.5!(D)$);
+			\draw[dashed] (B)--(D);
+			\draw (A)--(B)--(C)--(D)--(A) (A)--(C);
+			\foreach \p/\pos in {A/above, B/left, C/below, D/right, M/above left, N/below right}
+				\fill (\p) circle (1.4pt) node[\pos] {$\p$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Trong mặt phẳng $(ABN)$, $G \in BN$ nên $AG$ và $MN$ cùng thuộc $(ABN)$ và cắt nhau.
+	}
+\end{ex}
+
 %---------- PHẦN II. Câu trắc nghiệm đúng sai. (4 câu) ----------
 \begin{ex}%[1H4H1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Quý Đôn (Quảng Ngãi)]
 Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $I$. Gọi $N$ là trung điểm $SC$.
@@ -729,12 +845,33 @@ Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $I$. Gọi 
 \end{ex}
 
 \begin{ex}%[1H4H1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
-	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là tứ giác có các cặp cạnh đối không song song biết $AB$ cắt $CD$ tại $E$, $AC$ cắt $BD$ tại $F$ trong mặt phẳng đáy $(ABCD)$.
+	\immini{
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là tứ giác có các cặp cạnh đối không song song biết $AB$ cắt $CD$ tại $E$, $AC$ cắt $BD$ tại $F$ trong mặt phẳng đáy $(ABCD)$.
 	\choiceTF
 	{\True $AC$ là giao tuyến của hai mặt phẳng $(SAC)$ và $(ABCD)$}
 	{Đường thẳng $EF$ không nằm trong mặt phẳng $(ABCD)$}
 	{$SF$ là giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$, $SE$ là giao tuyến của mặt phẳng $(SAC)$ và $(SBD)$}
 	{\True Gọi $G = EF \cap AD$. Khi đó, $SG$ là giao tuyến của mặt phẳng $(SEF)$ và mặt phẳng $(SAD)$}
+	}{
+\begin{tikzpicture}[scale=0.88, >=stealth, font=\small, every node/.style={inner sep=2.5pt}]
+\coordinate (A) at (0.1,0.1);
+\coordinate (D) at (3.6,0.2);
+\coordinate (B) at (0.6,-1.15);
+\coordinate (C) at (2.4,-1.25);
+\coordinate (S) at (1.35,2.8);
+\path[name path=AB] (A)--($(A)!2.6!(B)$);
+\path[name path=CD] (D)--($(D)!2.6!(C)$);
+\path[name intersections={of=AB and CD, by=E}];
+\path[name path=AC] (A)--(C);
+\path[name path=BD] (B)--(D);
+\path[name intersections={of=AC and BD, by=F}];
+\draw[dashed] (A)--(D) (A)--(C) (B)--(D);
+\draw (S)--(A)--(B)--(C)--(D)--(S) (S)--(B) (S)--(C);
+\draw (B)--(E)--(C);
+\foreach \p/\pos in {S/above, A/left, B/left, C/right, D/right, E/below, F/below}
+  \fill (\p) circle (1.5pt) node[\pos] {$\p$};
+\end{tikzpicture}
+	}
 	\loigiai{
 		\begin{itemchoice}
 			\itemch \textbf{Đúng.} Hai điểm phân biệt $A, C$ cùng thuộc hai mặt phẳng $(SAC)$ và $(ABCD)$ nên $(SAC) \cap (ABCD) = AC$.
@@ -789,12 +926,29 @@ Trong $(SAC)$, giao điểm $I = CM \cap SO$ chính là giao điểm của $CM$ 
 \end{ex}
 
 \begin{ex}%[1H4V1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]
-	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M$, $N$, $P$ theo thứ tự là trung điểm của các cạnh $SB$, $BC$ và $SD$. Xét tính đúng, sai của các mệnh đề sau:
+	\immini{
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M$, $N$, $P$ theo thứ tự là trung điểm của các cạnh $SB$, $BC$ và $SD$. Xét tính đúng, sai của các mệnh đề sau:
 	\choiceTF
 	{\True Đường thẳng $SA$ là giao tuyến của hai mặt phẳng $(SAB)$ và $(SAC)$}
 	{Hai đường thẳng $MP$ và $SC$ cắt nhau}
 	{\True Giao tuyến của mặt phẳng $(MNP)$ và mặt phẳng $(ABCD)$ là đường thẳng đi qua $N$ và song song với đường thẳng $BD$}
 	{Biết rằng đường thẳng $SA$ cắt mặt phẳng $(MNP)$ tại điểm $K$, khi đó $\dfrac{SK}{SA} = \dfrac{3}{4}$}
+	}{
+\begin{tikzpicture}[scale=0.92, >=stealth, font=\small, every node/.style={inner sep=2.5pt}]
+\coordinate (A) at (0,0);
+\coordinate (D) at (3.8,0);
+\coordinate (B) at (-1.6,-1.35);
+\coordinate (C) at (2.2,-1.35);
+\coordinate (S) at (-0.85,2.85);
+\coordinate (M) at ($(S)!0.5!(B)$);
+\coordinate (N) at ($(B)!0.5!(C)$);
+\coordinate (P) at ($(S)!0.5!(D)$);
+\draw[dashed] (S)--(A)--(D) (A)--(B) (M)--(P)--(N);
+\draw (S)--(B)--(C)--(D)--(S) (S)--(C) (M)--(N);
+\foreach \p/\pos in {S/above, A/above right, B/below left, C/below right, D/right, M/above left, N/below, P/above right}
+  \fill (\p) circle (1.5pt) node[\pos] {$\p$};
+\end{tikzpicture}
+	}
 	\loigiai{
 		\begin{itemchoice}
 			\itemch \textbf{Đúng.} Hai mặt phẳng $(SAB)$ và $(SAC)$ có hai điểm chung phân biệt là $S$ và $A$ nên $(SAB) \cap (SAC) = SA$.

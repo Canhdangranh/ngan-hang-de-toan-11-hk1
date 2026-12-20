@@ -231,12 +231,33 @@
 
 % Câu 1
 \begin{ex}%[1H4H1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
-	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là tứ giác có các cặp cạnh đối không song song biết $AB$ cắt $CD$ tại $E$, $AC$ cắt $BD$ tại $F$ trong mặt phẳng đáy $(ABCD)$.
+	\immini{
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là tứ giác có các cặp cạnh đối không song song biết $AB$ cắt $CD$ tại $E$, $AC$ cắt $BD$ tại $F$ trong mặt phẳng đáy $(ABCD)$.
 	\choiceTF
 	{\True $AC$ là giao tuyến của hai mặt phẳng $(SAC)$ và $(ABCD)$}
 	{Đường thẳng $EF$ không nằm trong mặt phẳng $(ABCD)$}
 	{$SF$ là giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$, $SE$ là giao tuyến của mặt phẳng $(SAC)$ và $(SBD)$}
 	{\True Gọi $G = EF \cap AD$. Khi đó, $SG$ là giao tuyến của mặt phẳng $(SEF)$ và mặt phẳng $(SAD)$}
+	}{
+\begin{tikzpicture}[scale=0.88, >=stealth, font=\small, every node/.style={inner sep=2.5pt}]
+\coordinate (A) at (0.1,0.1);
+\coordinate (D) at (3.6,0.2);
+\coordinate (B) at (0.6,-1.15);
+\coordinate (C) at (2.4,-1.25);
+\coordinate (S) at (1.35,2.8);
+\path[name path=AB] (A)--($(A)!2.6!(B)$);
+\path[name path=CD] (D)--($(D)!2.6!(C)$);
+\path[name intersections={of=AB and CD, by=E}];
+\path[name path=AC] (A)--(C);
+\path[name path=BD] (B)--(D);
+\path[name intersections={of=AC and BD, by=F}];
+\draw[dashed] (A)--(D) (A)--(C) (B)--(D);
+\draw (S)--(A)--(B)--(C)--(D)--(S) (S)--(B) (S)--(C);
+\draw (B)--(E)--(C);
+\foreach \p/\pos in {S/above, A/left, B/left, C/right, D/right, E/below, F/below}
+  \fill (\p) circle (1.5pt) node[\pos] {$\p$};
+\end{tikzpicture}
+	}
 	\loigiai{
 		\begin{itemchoice}
 			\itemch \textbf{Đúng.} Hai điểm phân biệt $A, C$ cùng thuộc hai mặt phẳng $(SAC)$ và $(ABCD)$ nên $(SAC) \cap (ABCD) = AC$.

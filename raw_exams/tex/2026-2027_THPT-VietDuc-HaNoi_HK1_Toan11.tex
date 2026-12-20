@@ -221,12 +221,29 @@
 \Opensolutionfile{ans}[ans/ans-2026-2027-THPT-VietDuc-HaNoi-II]
 
 \begin{ex}%[1H4H4-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Việt Đức (Hà Nội)]
-	Cho hình chóp $S.ABCD$, đáy là hình thang có $AB$ không song song với $CD$. Gọi $M, N, P$ lần lượt là trung điểm của $AC, CD$ và $SB$.
+	\immini{
+Cho hình chóp $S.ABCD$, đáy là hình thang có $AB$ không song song với $CD$. Gọi $M, N, P$ lần lượt là trung điểm của $AC, CD$ và $SB$.
 	\choiceTF
 	{Đường thẳng $MP$ song song với mặt phẳng $(SCD)$}
 	{Giao tuyến của hai mặt phẳng $(MNP)$ và $(SBC)$ là một đường thẳng song song với $SC$}
 	{\True Phép chiếu song song của đoạn thẳng $SB$ lên mặt phẳng $(SCD)$ theo phương $AD$ là đoạn thẳng $SC$}
 	{\True Hai mặt phẳng $(MNP)$ và $(SAD)$ song song với nhau}
+	}{
+\begin{tikzpicture}[scale=0.92, >=stealth, font=\small, every node/.style={inner sep=2.5pt}]
+\coordinate (A) at (0,0);
+\coordinate (D) at (3.9,0);
+\coordinate (B) at (-1.45,-1.35);
+\coordinate (C) at (1.65,-1.35);
+\coordinate (S) at (-0.75,2.85);
+\coordinate (M) at ($(A)!0.5!(C)$);
+\coordinate (N) at ($(C)!0.5!(D)$);
+\coordinate (P) at ($(S)!0.5!(B)$);
+\draw[dashed] (S)--(A)--(D) (A)--(B) (A)--(C) (M)--(N) (M)--(P) (N)--(P);
+\draw (S)--(B)--(C)--(D)--(S) (S)--(C);
+\foreach \p/\pos in {S/above, A/above right, B/below left, C/below, D/right, M/below, N/below right, P/above left}
+  \fill (\p) circle (1.5pt) node[\pos] {$\p$};
+\end{tikzpicture}
+	}
 	\loigiai{
 		\begin{itemchoice}
 			\itemch \textbf{Sai.} Gọi $I$ là trung điểm của $BC$. Khi đó $PI$ là đường trung bình của $\triangle SBC$ nên $PI \parallel SC$, suy ra $PI \parallel (SCD)$; đồng thời $MI$ là đường trung bình của $\triangle ABC$ nên $MI \parallel AB$.\\

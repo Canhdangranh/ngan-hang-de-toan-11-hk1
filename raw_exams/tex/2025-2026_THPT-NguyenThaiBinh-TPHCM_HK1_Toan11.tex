@@ -212,13 +212,31 @@ $$\begin{cases} u_3 = 18 \\ u_6 = 486 \end{cases} \Leftrightarrow \begin{cases} 
 
 % Câu 2
 \begin{ex}%[1H4H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thái Bình (TP.HCM)]
+	\immini{
 Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M, N$ lần lượt là trung điểm các cạnh $AB$ và $CD$, $P$ là trung điểm cạnh $SA$. Khi đó:
 \choiceTF
 {$(OMN) \parallel (SCD)$}
 {\True $(SAC) \cap (SBD) = SO$}
 {$SB$ cắt mặt phẳng $(MNP)$}
 {\True $OP \parallel (SBC)$}
-\loigiai{
+	}{
+\begin{tikzpicture}[scale=0.92, >=stealth, font=\small, every node/.style={inner sep=2.5pt}]
+\coordinate (A) at (0,0);
+\coordinate (D) at (3.8,0);
+\coordinate (B) at (-1.6,-1.35);
+\coordinate (C) at (2.2,-1.35);
+\coordinate (S) at (-0.85,2.85);
+\coordinate (O) at ($(A)!0.5!(C)$);
+\coordinate (M) at ($(A)!0.5!(B)$);
+\coordinate (N) at ($(C)!0.5!(D)$);
+\coordinate (P) at ($(S)!0.5!(A)$);
+\draw[dashed] (S)--(A)--(D) (A)--(B) (A)--(C) (B)--(D) (M)--(N)--(P)--(M);
+\draw (S)--(B)--(C)--(D)--(S) (S)--(C);
+\foreach \p/\pos in {S/above, A/below right, B/below left, C/below right, D/right, O/below, M/left, N/below right, P/above right}
+  \fill (\p) circle (1.5pt) node[\pos] {$\p$};
+\end{tikzpicture}
+	}
+	\loigiai{
 \begin{itemchoice}
 	\itemch Sai. Vì $M, N$ lần lượt là trung điểm hai cạnh đối $AB, CD$ của hình bình hành $ABCD$ tâm $O$ nên ba điểm $M, O, N$ thẳng hàng (không xác định duy nhất một mặt phẳng); hơn nữa điểm $N \in CD \subset (SCD)$ là điểm chung với mặt phẳng $(SCD)$ nên không thể song song với $(SCD)$.
 	\itemch Đúng. Ta có $S \in (SAC) \cap (SBD)$ và $O = AC \cap BD \Rightarrow O \in (SAC) \cap (SBD)$. Do đó $(SAC) \cap (SBD) = SO$.

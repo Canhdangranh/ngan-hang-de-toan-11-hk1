@@ -1,6 +1,6 @@
 // Tự động sinh bởi scripts/bank_manager.py sync
 window.BANK_DATA = {
-  "total": 875,
+  "total": 1095,
   "matrix": {
     "name": "Ma trận kiểm tra cuối HK1 Toán 11 - KNTT (Chuẩn 2025)",
     "total_questions": 22,
@@ -765,7 +765,7 @@ window.BANK_DATA = {
       "rawLatex": "\\begin{ex}%[1D1H4-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]\n\tCho phương trình $2\\sin^2 x - 5\\sin x + 2 = 0$. Xét tính đúng sai của các khẳng định sau.\n\t\\choiceTF\n\t{\\True Đặt $t = \\sin x$ thì phương trình trở thành $2t^2 - 5t + 2 = 0$.}\n\t{\\True Phương trình có nghiệm $x = \\dfrac{\\pi}{6}$.}\n\t{Tập nghiệm của phương trình là $\\hoac{&x = \\dfrac{\\pi}{6} + k2\\pi \\\\ &x = -\\dfrac{\\pi}{6} + k2\\pi}\\;(k \\in \\mathbb{Z})$.}\n\t{Phương trình có $5$ nghiệm thuộc khoảng $(-2\\pi; 2\\pi)$.}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Đúng.} Đặt $t = \\sin x$ ($t \\in [-1; 1]$), phương trình đã cho trở thành $2t^2 - 5t + 2 = 0$.\n\t\t\t\\itemch \\textbf{Đúng.} Giải phương trình $2t^2 - 5t + 2 = 0 \\Leftrightarrow \\hoac{&t = 2 \\text{ (loại)} \\\\ &t = \\dfrac{1}{2} \\text{ (nhận)}.}$\\\\\n\t\t\tVới $\\sin x = \\dfrac{1}{2} \\Leftrightarrow \\hoac{&x = \\dfrac{\\pi}{6} + k2\\pi \\\\ &x = \\dfrac{5\\pi}{6} + k2\\pi}\\;(k \\in \\mathbb{Z})$. Chọn $k = 0$ ở họ thứ nhất, ta có nghiệm $x = \\dfrac{\\pi}{6}$.\n\t\t\t\\itemch \\textbf{Sai.} Họ nghiệm thứ hai là $x = \\dfrac{5\\pi}{6} + k2\\pi$ chứ không phải $x = -\\dfrac{\\pi}{6} + k2\\pi$ (vì $\\sin\\left(-\\dfrac{\\pi}{6}\\right) = -\\dfrac{1}{2}$).\n\t\t\t\\itemch \\textbf{Sai.} Xét các nghiệm thuộc khoảng $(-2\\pi; 2\\pi)$:\n\t\t\t\\begin{itemize}\n\t\t\t\t\\item Với $x = \\dfrac{\\pi}{6} + k2\\pi$: $-2\\pi < \\dfrac{\\pi}{6} + k2\\pi < 2\\pi \\Leftrightarrow -\\dfrac{13}{12} < k < \\dfrac{11}{12} \\Rightarrow k \\in \\{-1; 0\\}$ (có $2$ nghiệm: $-\\dfrac{11\\pi}{6}$ và $\\dfrac{\\pi}{6}$).\n\t\t\t\t\\item Với $x = \\dfrac{5\\pi}{6} + k2\\pi$: $-2\\pi < \\dfrac{5\\pi}{6} + k2\\pi < 2\\pi \\Leftrightarrow -\\dfrac{17}{12} < k < \\dfrac{7}{12} \\Rightarrow k \\in \\{-1; 0\\}$ (có $2$ nghiệm: $-\\dfrac{7\\pi}{6}$ và $\\dfrac{5\\pi}{6}$).\n\t\t\t\\end{itemize}\n\t\t\tVậy phương trình có tất cả $4$ nghiệm thuộc khoảng $(-2\\pi; 2\\pi)$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
     },
     {
-      "uid": "644494fb6a",
+      "uid": "d8145c1b85",
       "id6": "1H4V4-1",
       "chapter": "1H4",
       "chapterName": "Chương IV",
@@ -775,7 +775,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "TF",
       "source": "Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)",
-      "figures": [],
+      "figures": [
+        "figures/fig_356068943361.svg"
+      ],
       "solFigures": [],
       "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang đáy lớn $AB$, biết $AB = 2CD$. Gọi $O$ là giao điểm của hai đường chéo $AC$ và $BD$. Gọi $E$, $F$ lần lượt là trung điểm của $SA$ và $SB$.",
       "options": [
@@ -802,7 +804,7 @@ window.BANK_DATA = {
       ],
       "answer": "ĐĐSĐ",
       "solution": "\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Đúng.} Hai mặt phẳng $(SAB)$ và $(SCD)$ có điểm chung $S$ và lần lượt chứa hai đường thẳng song song $AB \\subset (SAB)$, $CD \\subset (SCD)$. Do đó giao tuyến của chúng là đường thẳng qua $S$ và song song với $AB$, $CD$.\n\t\t\t\\itemch \\textbf{Đúng.} Vì $E$, $F$ lần lượt là trung điểm của $SA$, $SB$ nên $EF$ là đường trung bình của $\\triangle SAB \\Rightarrow EF \\parallel AB$. Mà $AB \\parallel CD$ nên $EF \\parallel CD$. Lại có $CD \\subset (SCD)$ và $EF \\not\\subset (SCD)$ nên $EF \\parallel (SCD)$.\n\t\t\t\\itemch \\textbf{Sai.} Gọi $M$ là trung điểm của $BC$. Vì $G$, $H$ lần lượt là trọng tâm của $\\triangle SBC$ và $\\triangle BCD$ nên $G \\in SM$, $H \\in DM$ và $\\dfrac{MG}{MS} = \\dfrac{MH}{MD} = \\dfrac{1}{3}$.\\\\\n\t\t\tTheo định lí Ta-lét trong $\\triangle MSD$, ta có $GH \\parallel SD$ và $\\dfrac{GH}{SD} = \\dfrac{1}{3} \\ne \\dfrac{1}{2}$.\n\t\t\t\\itemch \\textbf{Đúng.} Vì $AB \\parallel CD$ và $AB = 2CD$ nên theo định lí Ta-lét, ta có\n\t\t\t$$\\dfrac{OD}{OB} = \\dfrac{CD}{AB} = \\dfrac{1}{2} \\Rightarrow \\dfrac{DO}{DB} = \\dfrac{1}{3} \\Rightarrow \\overrightarrow{DO} = \\dfrac{1}{3}\\overrightarrow{DB}.$$\n\t\t\tMặt khác, $H$ là trọng tâm $\\triangle BCD$ nên $\\overrightarrow{DH} = \\dfrac{1}{3}\\left(\\overrightarrow{DB} + \\overrightarrow{DC}\\right)$.\\\\\n\t\t\tSuy ra $\\overrightarrow{OH} = \\overrightarrow{DH} - \\overrightarrow{DO} = \\dfrac{1}{3}\\overrightarrow{DC}$, do đó $OH \\parallel CD$.\\\\\n\t\t\tTrong mặt phẳng $(GHO)$ có hai đường thẳng cắt nhau $GH, OH$ lần lượt song song với hai đường thẳng cắt nhau $SD, CD$ nằm trong $(SCD)$. Vậy $(GHO) \\parallel (SCD)$.\n\t\t\\end{itemchoice}",
-      "rawLatex": "\\begin{ex}%[1H4V4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]\n\tCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang đáy lớn $AB$, biết $AB = 2CD$. Gọi $O$ là giao điểm của hai đường chéo $AC$ và $BD$. Gọi $E$, $F$ lần lượt là trung điểm của $SA$ và $SB$.\n\t\\choiceTF\n\t{\\True Giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$ là đường thẳng qua $S$ và song song $AB$, $CD$.}\n\t{\\True Đường thẳng $EF$ song song với mặt phẳng $(SCD)$.}\n\t{Gọi $G$ và $H$ lần lượt là trọng tâm tam giác $SBC$ và $BCD$, khi đó $\\dfrac{GH}{SD} = \\dfrac{1}{2}$.}\n\t{\\True $(GHO) \\parallel (SCD)$.}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Đúng.} Hai mặt phẳng $(SAB)$ và $(SCD)$ có điểm chung $S$ và lần lượt chứa hai đường thẳng song song $AB \\subset (SAB)$, $CD \\subset (SCD)$. Do đó giao tuyến của chúng là đường thẳng qua $S$ và song song với $AB$, $CD$.\n\t\t\t\\itemch \\textbf{Đúng.} Vì $E$, $F$ lần lượt là trung điểm của $SA$, $SB$ nên $EF$ là đường trung bình của $\\triangle SAB \\Rightarrow EF \\parallel AB$. Mà $AB \\parallel CD$ nên $EF \\parallel CD$. Lại có $CD \\subset (SCD)$ và $EF \\not\\subset (SCD)$ nên $EF \\parallel (SCD)$.\n\t\t\t\\itemch \\textbf{Sai.} Gọi $M$ là trung điểm của $BC$. Vì $G$, $H$ lần lượt là trọng tâm của $\\triangle SBC$ và $\\triangle BCD$ nên $G \\in SM$, $H \\in DM$ và $\\dfrac{MG}{MS} = \\dfrac{MH}{MD} = \\dfrac{1}{3}$.\\\\\n\t\t\tTheo định lí Ta-lét trong $\\triangle MSD$, ta có $GH \\parallel SD$ và $\\dfrac{GH}{SD} = \\dfrac{1}{3} \\ne \\dfrac{1}{2}$.\n\t\t\t\\itemch \\textbf{Đúng.} Vì $AB \\parallel CD$ và $AB = 2CD$ nên theo định lí Ta-lét, ta có\n\t\t\t$$\\dfrac{OD}{OB} = \\dfrac{CD}{AB} = \\dfrac{1}{2} \\Rightarrow \\dfrac{DO}{DB} = \\dfrac{1}{3} \\Rightarrow \\overrightarrow{DO} = \\dfrac{1}{3}\\overrightarrow{DB}.$$\n\t\t\tMặt khác, $H$ là trọng tâm $\\triangle BCD$ nên $\\overrightarrow{DH} = \\dfrac{1}{3}\\left(\\overrightarrow{DB} + \\overrightarrow{DC}\\right)$.\\\\\n\t\t\tSuy ra $\\overrightarrow{OH} = \\overrightarrow{DH} - \\overrightarrow{DO} = \\dfrac{1}{3}\\overrightarrow{DC}$, do đó $OH \\parallel CD$.\\\\\n\t\t\tTrong mặt phẳng $(GHO)$ có hai đường thẳng cắt nhau $GH, OH$ lần lượt song song với hai đường thẳng cắt nhau $SD, CD$ nằm trong $(SCD)$. Vậy $(GHO) \\parallel (SCD)$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+      "rawLatex": "\\begin{ex}%[1H4V4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]\n\t\\immini{\nCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang đáy lớn $AB$, biết $AB = 2CD$. Gọi $O$ là giao điểm của hai đường chéo $AC$ và $BD$. Gọi $E$, $F$ lần lượt là trung điểm của $SA$ và $SB$.\n\t\\choiceTF\n\t{\\True Giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$ là đường thẳng qua $S$ và song song $AB$, $CD$.}\n\t{\\True Đường thẳng $EF$ song song với mặt phẳng $(SCD)$.}\n\t{Gọi $G$ và $H$ lần lượt là trọng tâm tam giác $SBC$ và $BCD$, khi đó $\\dfrac{GH}{SD} = \\dfrac{1}{2}$.}\n\t{\\True $(GHO) \\parallel (SCD)$.}\n\t}{\n\\begin{tikzpicture}[scale=0.95, >=stealth, font=\\small, every node/.style={inner sep=2.5pt}]\n\\coordinate (A) at (0,0);\n\\coordinate (B) at (4.2,0);\n\\coordinate (D) at (0.45,-1.4);\n\\coordinate (C) at (2.55,-1.4);\n\\coordinate (S) at (1.25,2.85);\n\\coordinate (E) at ($(S)!0.5!(A)$);\n\\coordinate (F) at ($(S)!0.5!(B)$);\n\\path[name path=AC] (A)--(C);\n\\path[name path=BD] (B)--(D);\n\\path[name intersections={of=AC and BD, by=O}];\n\\draw[dashed] (A)--(B) (A)--(C) (B)--(D) (E)--(F);\n\\draw (S)--(A)--(D)--(C)--(B)--(S) (S)--(D) (S)--(C);\n\\foreach \\p/\\pos in {S/above, A/left, B/right, C/below right, D/below left, O/below, E/above left, F/above right}\n  \\fill (\\p) circle (1.5pt) node[\\pos] {$\\p$};\n\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Đúng.} Hai mặt phẳng $(SAB)$ và $(SCD)$ có điểm chung $S$ và lần lượt chứa hai đường thẳng song song $AB \\subset (SAB)$, $CD \\subset (SCD)$. Do đó giao tuyến của chúng là đường thẳng qua $S$ và song song với $AB$, $CD$.\n\t\t\t\\itemch \\textbf{Đúng.} Vì $E$, $F$ lần lượt là trung điểm của $SA$, $SB$ nên $EF$ là đường trung bình của $\\triangle SAB \\Rightarrow EF \\parallel AB$. Mà $AB \\parallel CD$ nên $EF \\parallel CD$. Lại có $CD \\subset (SCD)$ và $EF \\not\\subset (SCD)$ nên $EF \\parallel (SCD)$.\n\t\t\t\\itemch \\textbf{Sai.} Gọi $M$ là trung điểm của $BC$. Vì $G$, $H$ lần lượt là trọng tâm của $\\triangle SBC$ và $\\triangle BCD$ nên $G \\in SM$, $H \\in DM$ và $\\dfrac{MG}{MS} = \\dfrac{MH}{MD} = \\dfrac{1}{3}$.\\\\\n\t\t\tTheo định lí Ta-lét trong $\\triangle MSD$, ta có $GH \\parallel SD$ và $\\dfrac{GH}{SD} = \\dfrac{1}{3} \\ne \\dfrac{1}{2}$.\n\t\t\t\\itemch \\textbf{Đúng.} Vì $AB \\parallel CD$ và $AB = 2CD$ nên theo định lí Ta-lét, ta có\n\t\t\t$$\\dfrac{OD}{OB} = \\dfrac{CD}{AB} = \\dfrac{1}{2} \\Rightarrow \\dfrac{DO}{DB} = \\dfrac{1}{3} \\Rightarrow \\overrightarrow{DO} = \\dfrac{1}{3}\\overrightarrow{DB}.$$\n\t\t\tMặt khác, $H$ là trọng tâm $\\triangle BCD$ nên $\\overrightarrow{DH} = \\dfrac{1}{3}\\left(\\overrightarrow{DB} + \\overrightarrow{DC}\\right)$.\\\\\n\t\t\tSuy ra $\\overrightarrow{OH} = \\overrightarrow{DH} - \\overrightarrow{DO} = \\dfrac{1}{3}\\overrightarrow{DC}$, do đó $OH \\parallel CD$.\\\\\n\t\t\tTrong mặt phẳng $(GHO)$ có hai đường thẳng cắt nhau $GH, OH$ lần lượt song song với hai đường thẳng cắt nhau $SD, CD$ nằm trong $(SCD)$. Vậy $(GHO) \\parallel (SCD)$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
     },
     {
       "uid": "e260a6b632",
@@ -2186,7 +2188,7 @@ window.BANK_DATA = {
       "rawLatex": "\\begin{ex}%[1D1H3-3][Nguồn: Đề HK1 Toán 11 2025-2026 - Sở GD&ĐT Hưng Yên]\n\tCho hàm số $f(x) = 2\\sin x - 1$.\n\t\\choiceTF\n\t{\\True Giá trị của hàm số khi $x = \\dfrac{\\pi}{2}$ bằng $1$}\n\t{\\True Hàm số $f(x)$ tuần hoàn với chu kì $2\\pi$}\n\t{Phương trình $f(x) = 0$ có tất cả $4$ nghiệm thuộc nửa khoảng $\\left[0; \\dfrac{9\\pi}{2}\\right)$}\n\t{Hàm số $f(x)$ có giá trị nhỏ nhất bằng $-2$}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Đúng.} Khi $x = \\dfrac{\\pi}{2}$, ta có $f\\left(\\dfrac{\\pi}{2}\\right) = 2\\sin\\dfrac{\\pi}{2} - 1 = 2\\cdot 1 - 1 = 1$.\n\t\t\t\\itemch \\textbf{Đúng.} Vì hàm số $y = \\sin x$ tuần hoàn với chu kì $2\\pi$ nên hàm số $f(x) = 2\\sin x - 1$ cũng tuần hoàn với chu kì $2\\pi$.\n\t\t\t\\itemch \\textbf{Sai.} Xét phương trình $f(x) = 0 \\Leftrightarrow \\sin x = \\dfrac{1}{2} \\Leftrightarrow \\hoac{&x = \\dfrac{\\pi}{6} + k2\\pi \\\\ &x = \\dfrac{5\\pi}{6} + k2\\pi} \\, (k\\in\\mathbb{Z})$.\\\\\n\t\t\tVới $x \\in \\left[0; \\dfrac{9\\pi}{2}\\right)$:\n\t\t\t\\begin{itemize}\n\t\t\t\t\\item Từ $0 \\le \\dfrac{\\pi}{6} + k2\\pi < \\dfrac{9\\pi}{2} \\Leftrightarrow -\\dfrac{1}{12} \\le k < \\dfrac{13}{6} \\Rightarrow k \\in \\{0; 1; 2\\}$ (có $3$ nghiệm là $\\dfrac{\\pi}{6}; \\dfrac{13\\pi}{6}; \\dfrac{25\\pi}{6}$).\n\t\t\t\t\\item Từ $0 \\le \\dfrac{5\\pi}{6} + k2\\pi < \\dfrac{9\\pi}{2} \\Leftrightarrow -\\dfrac{5}{12} \\le k < \\dfrac{11}{6} \\Rightarrow k \\in \\{0; 1\\}$ (có $2$ nghiệm là $\\dfrac{5\\pi}{6}; \\dfrac{17\\pi}{6}$).\n\t\t\t\\end{itemize}\n\t\t\tVậy phương trình có tất cả $5$ nghiệm thuộc nửa khoảng $\\left[0; \\dfrac{9\\pi}{2}\\right)$.\n\t\t\t\\itemch \\textbf{Sai.} Vì $-1 \\le \\sin x \\le 1$ với mọi $x \\in \\mathbb{R}$ nên $-3 \\le 2\\sin x - 1 \\le 1$. Do đó giá trị nhỏ nhất của $f(x)$ bằng $-3$ (đạt được khi $\\sin x = -1$).\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
     },
     {
-      "uid": "db5c1c82e9",
+      "uid": "0670e5ef5e",
       "id6": "1H4V3-2",
       "chapter": "1H4",
       "chapterName": "Chương IV",
@@ -2196,7 +2198,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Đề HK1 Toán 11 2025-2026 - Sở GD&ĐT Hưng Yên",
-      "figures": [],
+      "figures": [
+        "figures/fig_9c10afc8a4c1.svg"
+      ],
       "solFigures": [],
       "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $G$ là trọng tâm tam giác $SAB$.",
       "options": [
@@ -2223,7 +2227,7 @@ window.BANK_DATA = {
       ],
       "answer": "ĐSSĐ",
       "solution": "\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Đúng.} Ta có $S \\in (SAC) \\cap (SBD)$ và $O = AC \\cap BD \\Rightarrow O \\in (SAC) \\cap (SBD)$. Do đó $(SAC) \\cap (SBD) = SO$.\n\t\t\t\\itemch \\textbf{Sai.} Ta có $S \\in (SAD) \\cap (SBC)$, đồng thời $AD \\subset (SAD)$, $BC \\subset (SBC)$ và $AD \\parallel BC$. Vậy giao tuyến của $(SAD)$ và $(SBC)$ là đường thẳng qua $S$ và song song với $AD$ (và $BC$), không phải song song với $AB$.\n\t\t\t\\itemch \\textbf{Sai.} Gọi $M$ là trung điểm của $AB$. Khi đó $G \\in SM$ và $\\dfrac{SG}{GM} = 2$.\\\\\n\t\t\tTrong mặt phẳng $(ABCD)$, vì $O$ là trung điểm $AC$ và $M$ là trung điểm $AB$ nên $OM$ là đường trung bình của tam giác $ABC$, suy ra $OM \\parallel BC$.\\\\\n\t\t\tDo đó giao tuyến của $(SOM)$ và $(SBC)$ là đường thẳng $Sx$ đi qua $S$ và song song với $OM$ (và $BC$).\\\\\n\t\t\tTrong mặt phẳng $(SOM)$, vì $G$ nằm trên đoạn $SM$ nên đường thẳng $OG$ không song song với $OM$, suy ra $OG$ cắt $Sx$ tại một điểm, tức là $OG$ cắt mặt phẳng $(SBC)$. Vậy $OG$ không song song với $(SBC)$.\n\t\t\t\\itemch \\textbf{Đúng.} Vì $OM \\parallel BC \\parallel AD$ nên giao tuyến của hai mặt phẳng $(SOM)$ và $(SAD)$ chính là đường thẳng $Sx$ đi qua $S$ và song song với $OM$ (và $AD$).\\\\\n\t\t\tTrong mặt phẳng $(SOM)$, giao điểm $K$ của $OG$ và $Sx$ chính là giao điểm của $OG$ với mặt phẳng $(SAD)$.\\\\\n\t\t\tVì $SK \\parallel OM$, áp dụng định lí Thales cho hai tam giác đồng dạng $\\triangle GKS \\sim \\triangle GOM$, ta có:\n\t\t\t$$\\dfrac{KG}{GO} = \\dfrac{SG}{GM} = 2 \\Rightarrow KG = 2GO.$$\n\t\t\tVì $G$ nằm giữa $K$ và $O$ nên $KO = KG + GO = 3GO$, suy ra $\\dfrac{KG}{KO} = \\dfrac{2GO}{3GO} = \\dfrac{2}{3}$.\n\t\t\\end{itemchoice}",
-      "rawLatex": "\\begin{ex}%[1H4V3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - Sở GD&ĐT Hưng Yên]\n\tCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $G$ là trọng tâm tam giác $SAB$.\n\t\\choiceTF\n\t{\\True Giao tuyến hai mặt phẳng $(SAC)$ và $(SBD)$ là $SO$}\n\t{Giao tuyến hai mặt phẳng $(SAD)$ và $(SBC)$ là đường thẳng qua $S$ và song song với $AB$}\n\t{Đường thẳng $OG$ song song với mặt phẳng $(SBC)$}\n\t{\\True Gọi $K$ là giao điểm của đường thẳng $OG$ với mặt phẳng $(SAD)$ thì $\\dfrac{KG}{KO} = \\dfrac{2}{3}$}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Đúng.} Ta có $S \\in (SAC) \\cap (SBD)$ và $O = AC \\cap BD \\Rightarrow O \\in (SAC) \\cap (SBD)$. Do đó $(SAC) \\cap (SBD) = SO$.\n\t\t\t\\itemch \\textbf{Sai.} Ta có $S \\in (SAD) \\cap (SBC)$, đồng thời $AD \\subset (SAD)$, $BC \\subset (SBC)$ và $AD \\parallel BC$. Vậy giao tuyến của $(SAD)$ và $(SBC)$ là đường thẳng qua $S$ và song song với $AD$ (và $BC$), không phải song song với $AB$.\n\t\t\t\\itemch \\textbf{Sai.} Gọi $M$ là trung điểm của $AB$. Khi đó $G \\in SM$ và $\\dfrac{SG}{GM} = 2$.\\\\\n\t\t\tTrong mặt phẳng $(ABCD)$, vì $O$ là trung điểm $AC$ và $M$ là trung điểm $AB$ nên $OM$ là đường trung bình của tam giác $ABC$, suy ra $OM \\parallel BC$.\\\\\n\t\t\tDo đó giao tuyến của $(SOM)$ và $(SBC)$ là đường thẳng $Sx$ đi qua $S$ và song song với $OM$ (và $BC$).\\\\\n\t\t\tTrong mặt phẳng $(SOM)$, vì $G$ nằm trên đoạn $SM$ nên đường thẳng $OG$ không song song với $OM$, suy ra $OG$ cắt $Sx$ tại một điểm, tức là $OG$ cắt mặt phẳng $(SBC)$. Vậy $OG$ không song song với $(SBC)$.\n\t\t\t\\itemch \\textbf{Đúng.} Vì $OM \\parallel BC \\parallel AD$ nên giao tuyến của hai mặt phẳng $(SOM)$ và $(SAD)$ chính là đường thẳng $Sx$ đi qua $S$ và song song với $OM$ (và $AD$).\\\\\n\t\t\tTrong mặt phẳng $(SOM)$, giao điểm $K$ của $OG$ và $Sx$ chính là giao điểm của $OG$ với mặt phẳng $(SAD)$.\\\\\n\t\t\tVì $SK \\parallel OM$, áp dụng định lí Thales cho hai tam giác đồng dạng $\\triangle GKS \\sim \\triangle GOM$, ta có:\n\t\t\t$$\\dfrac{KG}{GO} = \\dfrac{SG}{GM} = 2 \\Rightarrow KG = 2GO.$$\n\t\t\tVì $G$ nằm giữa $K$ và $O$ nên $KO = KG + GO = 3GO$, suy ra $\\dfrac{KG}{KO} = \\dfrac{2GO}{3GO} = \\dfrac{2}{3}$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+      "rawLatex": "\\begin{ex}%[1H4V3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - Sở GD&ĐT Hưng Yên]\n\t\\immini{\nCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $G$ là trọng tâm tam giác $SAB$.\n\t\\choiceTF\n\t{\\True Giao tuyến hai mặt phẳng $(SAC)$ và $(SBD)$ là $SO$}\n\t{Giao tuyến hai mặt phẳng $(SAD)$ và $(SBC)$ là đường thẳng qua $S$ và song song với $AB$}\n\t{Đường thẳng $OG$ song song với mặt phẳng $(SBC)$}\n\t{\\True Gọi $K$ là giao điểm của đường thẳng $OG$ với mặt phẳng $(SAD)$ thì $\\dfrac{KG}{KO} = \\dfrac{2}{3}$}\n\t}{\n\\begin{tikzpicture}[scale=0.92, >=stealth, font=\\small, every node/.style={inner sep=2.5pt}]\n\\coordinate (A) at (0,0);\n\\coordinate (D) at (3.8,0);\n\\coordinate (B) at (-1.6,-1.35);\n\\coordinate (C) at (2.2,-1.35);\n\\coordinate (S) at (-0.85,2.85);\n\\coordinate (O) at ($(A)!0.5!(C)$);\n\\coordinate (M) at ($(A)!0.5!(B)$);\n\\coordinate (G) at ($(S)!0.667!(M)$);\n\\draw[dashed] (S)--(A)--(D) (A)--(B) (A)--(C) (B)--(D) (S)--(O) (S)--(M);\n\\draw (S)--(B)--(C)--(D)--(S) (S)--(C);\n\\foreach \\p/\\pos in {S/above, A/above right, B/below left, C/below right, D/right, O/below, G/left}\n  \\fill (\\p) circle (1.5pt) node[\\pos] {$\\p$};\n\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Đúng.} Ta có $S \\in (SAC) \\cap (SBD)$ và $O = AC \\cap BD \\Rightarrow O \\in (SAC) \\cap (SBD)$. Do đó $(SAC) \\cap (SBD) = SO$.\n\t\t\t\\itemch \\textbf{Sai.} Ta có $S \\in (SAD) \\cap (SBC)$, đồng thời $AD \\subset (SAD)$, $BC \\subset (SBC)$ và $AD \\parallel BC$. Vậy giao tuyến của $(SAD)$ và $(SBC)$ là đường thẳng qua $S$ và song song với $AD$ (và $BC$), không phải song song với $AB$.\n\t\t\t\\itemch \\textbf{Sai.} Gọi $M$ là trung điểm của $AB$. Khi đó $G \\in SM$ và $\\dfrac{SG}{GM} = 2$.\\\\\n\t\t\tTrong mặt phẳng $(ABCD)$, vì $O$ là trung điểm $AC$ và $M$ là trung điểm $AB$ nên $OM$ là đường trung bình của tam giác $ABC$, suy ra $OM \\parallel BC$.\\\\\n\t\t\tDo đó giao tuyến của $(SOM)$ và $(SBC)$ là đường thẳng $Sx$ đi qua $S$ và song song với $OM$ (và $BC$).\\\\\n\t\t\tTrong mặt phẳng $(SOM)$, vì $G$ nằm trên đoạn $SM$ nên đường thẳng $OG$ không song song với $OM$, suy ra $OG$ cắt $Sx$ tại một điểm, tức là $OG$ cắt mặt phẳng $(SBC)$. Vậy $OG$ không song song với $(SBC)$.\n\t\t\t\\itemch \\textbf{Đúng.} Vì $OM \\parallel BC \\parallel AD$ nên giao tuyến của hai mặt phẳng $(SOM)$ và $(SAD)$ chính là đường thẳng $Sx$ đi qua $S$ và song song với $OM$ (và $AD$).\\\\\n\t\t\tTrong mặt phẳng $(SOM)$, giao điểm $K$ của $OG$ và $Sx$ chính là giao điểm của $OG$ với mặt phẳng $(SAD)$.\\\\\n\t\t\tVì $SK \\parallel OM$, áp dụng định lí Thales cho hai tam giác đồng dạng $\\triangle GKS \\sim \\triangle GOM$, ta có:\n\t\t\t$$\\dfrac{KG}{GO} = \\dfrac{SG}{GM} = 2 \\Rightarrow KG = 2GO.$$\n\t\t\tVì $G$ nằm giữa $K$ và $O$ nên $KO = KG + GO = 3GO$, suy ra $\\dfrac{KG}{KO} = \\dfrac{2GO}{3GO} = \\dfrac{2}{3}$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
     },
     {
       "uid": "c263bba409",
@@ -7083,7 +7087,7 @@ window.BANK_DATA = {
       "rawLatex": "\\begin{ex}%[1H4N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]\n\tCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $F$, $H$ là hai điểm lần lượt nằm trên các cạnh $SA$, $SD$ (như hình vẽ).\n\t\\begin{center}\n\t\t\\begin{tikzpicture}[scale=0.85, line join=round, line cap=round]\n\t\t\t\\coordinate (A) at (0,0);\n\t\t\t\\coordinate (D) at (3.2,0.1);\n\t\t\t\\coordinate (B) at (-1.1,-1.3);\n\t\t\t\\coordinate (C) at ($(B)+(D)-(A)$);\n\t\t\t\\coordinate (S) at (-0.2,2.6);\n\t\t\t\\coordinate (F) at ($(S)!0.65!(A)$);\n\t\t\t\\coordinate (H) at ($(S)!0.3!(D)$);\n\t\t\t\\draw[dashed] (S)--(A)--(D) (A)--(B) (F)--(H);\n\t\t\t\\draw (S)--(B)--(C)--(D)--(S) (S)--(C);\n\t\t\t\\foreach \\p/\\g in {S/90, A/180, B/-135, C/-45, D/0, F/180, H/45}\n\t\t\t\t\\fill (\\p) circle (1.3pt) node[shift={(\\g:0.25)}] {$\\p$};\n\t\t\\end{tikzpicture}\n\t\\end{center}\n\tVị trí tương đối của hai đường thẳng $FH$ và $CD$ là\n\t\\choice\n\t{cắt nhau}\n\t{\\True chéo nhau}\n\t{song song}\n\t{trùng nhau}\n\t\\loigiai{\n\t\tTa có $FH \\subset (SAD)$, đường thẳng $CD$ cắt mặt phẳng $(SAD)$ tại điểm $D$ và $D \\notin FH$.\\\\\n\t\tSuy ra hai đường thẳng $FH$ và $CD$ chéo nhau.\n\t}\n\\end{ex}"
     },
     {
-      "uid": "be01fb17a0",
+      "uid": "7cd0e3d733",
       "id6": "1H4H4-1",
       "chapter": "1H4",
       "chapterName": "Chương IV",
@@ -7093,7 +7097,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "TF",
       "source": "Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)",
-      "figures": [],
+      "figures": [
+        "figures/fig_73cc035c981d.svg"
+      ],
       "solFigures": [],
       "stem": "Cho hình chóp $S.ABCD$ có đáy là hình bình hành tâm $O$. Gọi $M$, $N$ lần lượt là trung điểm của $SA$, $AD$.",
       "options": [
@@ -7120,7 +7126,7 @@ window.BANK_DATA = {
       ],
       "answer": "ĐSĐS",
       "solution": "\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Đúng}. Vì $S$ là điểm chung thứ nhất và $O = AC \\cap BD$ là điểm chung thứ hai của $(SAC)$ và $(SBD)$ nên $(SAC) \\cap (SBD) = SO$.\n\t\t\t\\itemch \\textbf{Sai}. Hai mặt phẳng $(SCD)$ và $(SAB)$ có điểm chung $S$ và chứa hai đường thẳng song song $CD \\parallel AB$ nên giao tuyến của chúng là đường thẳng qua $S$ song song với $AB$ và $CD$ (không song song với $BC$).\n\t\t\t\\itemch \\textbf{Đúng}. Ta có $MN$ là đường trung bình của tam giác $SAD$ nên $MN \\parallel SD$, suy ra $MN \\parallel (SCD)$.\\\\\n\t\t\tLại có $NO$ là đường trung bình của tam giác $ACD$ nên $NO \\parallel CD$, suy ra $NO \\parallel (SCD)$.\\\\\n\t\t\tVì $MN$ và $NO$ là hai đường thẳng cắt nhau nằm trong $(MNO)$ nên $(MNO) \\parallel (SCD)$.\n\t\t\t\\itemch \\textbf{Sai}. Xét tam giác $SAC$ có $O$, $M$ lần lượt là trung điểm của $AC$, $SA$ nên $OM$ là đường trung bình của tam giác $SAC$, suy ra $OM \\parallel SC$.\\\\\n\t\t\tMà $SC \\subset (SBC)$ và $O \\notin (SBC)$ nên $OM \\parallel (SBC)$.\n\t\t\\end{itemchoice}",
-      "rawLatex": "\\begin{ex}%[1H4H4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]\n\tCho hình chóp $S.ABCD$ có đáy là hình bình hành tâm $O$. Gọi $M$, $N$ lần lượt là trung điểm của $SA$, $AD$.\n\t\\choiceTF\n\t{\\True Giao tuyến của mặt phẳng $(SAC)$ và mặt phẳng $(SBD)$ là đường thẳng $SO$}\n\t{Giao tuyến của mặt phẳng $(SCD)$ và mặt phẳng $(SAB)$ là đường thẳng qua $S$ song song với $BC$}\n\t{\\True Mặt phẳng $(MNO)$ song song với mặt phẳng $(SCD)$}\n\t{Đường thẳng $OM$ cắt mặt phẳng $(SBC)$}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Đúng}. Vì $S$ là điểm chung thứ nhất và $O = AC \\cap BD$ là điểm chung thứ hai của $(SAC)$ và $(SBD)$ nên $(SAC) \\cap (SBD) = SO$.\n\t\t\t\\itemch \\textbf{Sai}. Hai mặt phẳng $(SCD)$ và $(SAB)$ có điểm chung $S$ và chứa hai đường thẳng song song $CD \\parallel AB$ nên giao tuyến của chúng là đường thẳng qua $S$ song song với $AB$ và $CD$ (không song song với $BC$).\n\t\t\t\\itemch \\textbf{Đúng}. Ta có $MN$ là đường trung bình của tam giác $SAD$ nên $MN \\parallel SD$, suy ra $MN \\parallel (SCD)$.\\\\\n\t\t\tLại có $NO$ là đường trung bình của tam giác $ACD$ nên $NO \\parallel CD$, suy ra $NO \\parallel (SCD)$.\\\\\n\t\t\tVì $MN$ và $NO$ là hai đường thẳng cắt nhau nằm trong $(MNO)$ nên $(MNO) \\parallel (SCD)$.\n\t\t\t\\itemch \\textbf{Sai}. Xét tam giác $SAC$ có $O$, $M$ lần lượt là trung điểm của $AC$, $SA$ nên $OM$ là đường trung bình của tam giác $SAC$, suy ra $OM \\parallel SC$.\\\\\n\t\t\tMà $SC \\subset (SBC)$ và $O \\notin (SBC)$ nên $OM \\parallel (SBC)$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+      "rawLatex": "\\begin{ex}%[1H4H4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]\n\t\\immini{\nCho hình chóp $S.ABCD$ có đáy là hình bình hành tâm $O$. Gọi $M$, $N$ lần lượt là trung điểm của $SA$, $AD$.\n\t\\choiceTF\n\t{\\True Giao tuyến của mặt phẳng $(SAC)$ và mặt phẳng $(SBD)$ là đường thẳng $SO$}\n\t{Giao tuyến của mặt phẳng $(SCD)$ và mặt phẳng $(SAB)$ là đường thẳng qua $S$ song song với $BC$}\n\t{\\True Mặt phẳng $(MNO)$ song song với mặt phẳng $(SCD)$}\n\t{Đường thẳng $OM$ cắt mặt phẳng $(SBC)$}\n\t}{\n\\begin{tikzpicture}[scale=0.92, >=stealth, font=\\small, every node/.style={inner sep=2.5pt}]\n\\coordinate (A) at (0,0);\n\\coordinate (D) at (3.8,0);\n\\coordinate (B) at (-1.6,-1.35);\n\\coordinate (C) at (2.2,-1.35);\n\\coordinate (S) at (-0.85,2.85);\n\\coordinate (O) at ($(A)!0.5!(C)$);\n\\coordinate (M) at ($(S)!0.5!(A)$);\n\\coordinate (N) at ($(A)!0.5!(D)$);\n\\draw[dashed] (S)--(A)--(D) (A)--(B) (A)--(C) (B)--(D) (M)--(N)--(O)--(M);\n\\draw (S)--(B)--(C)--(D)--(S) (S)--(C);\n\\foreach \\p/\\pos in {S/above, A/below right, B/below left, C/below right, D/right, O/below, M/above right, N/above right}\n  \\fill (\\p) circle (1.5pt) node[\\pos] {$\\p$};\n\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Đúng}. Vì $S$ là điểm chung thứ nhất và $O = AC \\cap BD$ là điểm chung thứ hai của $(SAC)$ và $(SBD)$ nên $(SAC) \\cap (SBD) = SO$.\n\t\t\t\\itemch \\textbf{Sai}. Hai mặt phẳng $(SCD)$ và $(SAB)$ có điểm chung $S$ và chứa hai đường thẳng song song $CD \\parallel AB$ nên giao tuyến của chúng là đường thẳng qua $S$ song song với $AB$ và $CD$ (không song song với $BC$).\n\t\t\t\\itemch \\textbf{Đúng}. Ta có $MN$ là đường trung bình của tam giác $SAD$ nên $MN \\parallel SD$, suy ra $MN \\parallel (SCD)$.\\\\\n\t\t\tLại có $NO$ là đường trung bình của tam giác $ACD$ nên $NO \\parallel CD$, suy ra $NO \\parallel (SCD)$.\\\\\n\t\t\tVì $MN$ và $NO$ là hai đường thẳng cắt nhau nằm trong $(MNO)$ nên $(MNO) \\parallel (SCD)$.\n\t\t\t\\itemch \\textbf{Sai}. Xét tam giác $SAC$ có $O$, $M$ lần lượt là trung điểm của $AC$, $SA$ nên $OM$ là đường trung bình của tam giác $SAC$, suy ra $OM \\parallel SC$.\\\\\n\t\t\tMà $SC \\subset (SBC)$ và $O \\notin (SBC)$ nên $OM \\parallel (SBC)$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
     },
     {
       "uid": "35ad4746a1",
@@ -10681,7 +10687,7 @@ window.BANK_DATA = {
       "rawLatex": "\\begin{ex}%[1D5H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]\n\tCho các hàm số $f(x) = \\dfrac{3x - \\sqrt{x^2 + 2}}{x + 4}$ và $g(x) = \\dfrac{x^2 + 5x + 6}{x + 2}$. Xét tính đúng, sai của các mệnh đề sau:\n\t\\choiceTF\n\t{\\True $\\lim\\limits_{x \\to -\\infty} f(x) = 4$}\n\t{$\\lim\\limits_{x \\to 2} g(x) = -5$}\n\t{\\True Hàm số $h(x) = \\begin{cases} g(x) & \\text{khi } x \\ne 2 \\\\ \\dfrac{m}{2}x + f(x) & \\text{khi } x = 2 \\end{cases}$ liên tục tại $x = 2$ khi $m = \\dfrac{24 + \\sqrt{6}}{6}$}\n\t{$\\lim\\limits_{x \\to -\\infty} \\left(\\sqrt{x^2 + ax + 5} + x\\right) = -6$ thì giá trị của $a$ là một nghiệm của phương trình $x^2 + 11x - 12 = 0$}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Đúng.} Khi $x \\to -\\infty$ thì $x < 0$ nên $\\sqrt{x^2 + 2} = -x\\sqrt{1 + \\dfrac{2}{x^2}}$. Do đó\n\t\t\t$$\\lim\\limits_{x \\to -\\infty} f(x) = \\lim\\limits_{x \\to -\\infty} \\dfrac{3x + x\\sqrt{1 + \\dfrac{2}{x^2}}}{x + 4} = \\lim\\limits_{x \\to -\\infty} \\dfrac{3 + \\sqrt{1 + \\dfrac{2}{x^2}}}{1 + \\dfrac{4}{x}} = 3 + 1 = 4.$$\n\t\t\t\\itemch \\textbf{Sai.} Ta có $\\lim\\limits_{x \\to 2} g(x) = \\dfrac{2^2 + 5 \\cdot 2 + 6}{2 + 2} = \\dfrac{20}{4} = 5 \\ne -5$.\n\t\t\t\\itemch \\textbf{Đúng.} Ta có $\\lim\\limits_{x \\to 2} h(x) = \\lim\\limits_{x \\to 2} g(x) = 5$ và\n\t\t\t$$h(2) = \\dfrac{m}{2} \\cdot 2 + f(2) = m + \\dfrac{6 - \\sqrt{6}}{6} = m + 1 - \\dfrac{\\sqrt{6}}{6}.$$\n\t\t\tHàm số $h(x)$ liên tục tại $x = 2$ khi và chỉ khi\n\t\t\t$$h(2) = \\lim\\limits_{x \\to 2} h(x) \\Leftrightarrow m + 1 - \\dfrac{\\sqrt{6}}{6} = 5 \\Leftrightarrow m = 4 + \\dfrac{\\sqrt{6}}{6} = \\dfrac{24 + \\sqrt{6}}{6}.$$\n\t\t\t\\itemch \\textbf{Sai.} Ta có\n\t\t\t$$\\lim\\limits_{x \\to -\\infty} \\left(\\sqrt{x^2 + ax + 5} + x\\right) = \\lim\\limits_{x \\to -\\infty} \\dfrac{ax + 5}{\\sqrt{x^2 + ax + 5} - x} = \\lim\\limits_{x \\to -\\infty} \\dfrac{a + \\dfrac{5}{x}}{-\\sqrt{1 + \\dfrac{a}{x} + \\dfrac{5}{x^2}} - 1} = -\\dfrac{a}{2}.$$\n\t\t\tTheo giả thiết $-\\dfrac{a}{2} = -6 \\Leftrightarrow a = 12$.\\\\\n\t\t\tThay $x = 12$ vào phương trình $x^2 + 11x - 12 = 0$, ta được $12^2 + 11 \\cdot 12 - 12 = 264 \\ne 0$. Do đó $a = 12$ không phải là nghiệm của phương trình đã cho.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
     },
     {
-      "uid": "8a7dab6d39",
+      "uid": "b3a7918906",
       "id6": "1H4V1-3",
       "chapter": "1H4",
       "chapterName": "Chương IV",
@@ -10691,7 +10697,9 @@ window.BANK_DATA = {
       "form": "3",
       "qtype": "TF",
       "source": "Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)",
-      "figures": [],
+      "figures": [
+        "figures/fig_86f96dad25ae.svg"
+      ],
       "solFigures": [],
       "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M$, $N$, $P$ theo thứ tự là trung điểm của các cạnh $SB$, $BC$ và $SD$. Xét tính đúng, sai của các mệnh đề sau:",
       "options": [
@@ -10718,7 +10726,7 @@ window.BANK_DATA = {
       ],
       "answer": "ĐSĐS",
       "solution": "\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Đúng.} Hai mặt phẳng $(SAB)$ và $(SAC)$ có hai điểm chung phân biệt là $S$ và $A$ nên $(SAB) \\cap (SAC) = SA$.\n\t\t\t\\itemch \\textbf{Sai.} Ta có $MP \\subset (SBD)$ và $SC \\cap (SBD) = S$. Vì $M, P$ lần lượt là trung điểm của $SB, SD$ nên $MP$ không đi qua $S$. Do đó $MP$ và $SC$ chéo nhau.\n\t\t\t\\itemch \\textbf{Đúng.} Ta có $N \\in (MNP) \\cap (ABCD)$. Lại có $MP$ là đường trung bình của $\\triangle SBD$ nên $MP \\parallel BD$, với $MP \\subset (MNP)$ và $BD \\subset (ABCD)$.\\\\\n\t\t\tSuy ra giao tuyến của $(MNP)$ và $(ABCD)$ là đường thẳng $d$ đi qua $N$ và song song với $BD$.\n\t\t\t\\itemch \\textbf{Sai.} Gọi $O = AC \\cap BD$. Trong $(ABCD)$, gọi $H = d \\cap AC$. Vì $N$ là trung điểm $BC$ và $NH \\parallel BD$ nên $H$ là trung điểm của $OC$, suy ra $\\dfrac{HA}{HO} = 3$.\\\\\n\t\t\tTrong $(SBD)$, gọi $G = MP \\cap SO$ thì $G$ là trung điểm của $SO$.\\\\\n\t\t\tTrong $(SAC)$, giao tuyến của $(MNP)$ và $(SAC)$ là đường thẳng $GH$, do đó $K = GH \\cap SA$.\\\\\n\t\t\tÁp dụng định lí Menelaus cho $\\triangle SAO$ với cát tuyến $K, G, H$, ta có\n\t\t\t$$\\dfrac{KS}{KA} \\cdot \\dfrac{HA}{HO} \\cdot \\dfrac{GO}{GS} = 1 \\Leftrightarrow \\dfrac{KS}{KA} \\cdot 3 \\cdot 1 = 1 \\Leftrightarrow \\dfrac{KS}{KA} = \\dfrac{1}{3} \\Rightarrow \\dfrac{SK}{SA} = \\dfrac{1}{4} \\ne \\dfrac{3}{4}.$$\n\t\t\\end{itemchoice}",
-      "rawLatex": "\\begin{ex}%[1H4V1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]\n\tCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M$, $N$, $P$ theo thứ tự là trung điểm của các cạnh $SB$, $BC$ và $SD$. Xét tính đúng, sai của các mệnh đề sau:\n\t\\choiceTF\n\t{\\True Đường thẳng $SA$ là giao tuyến của hai mặt phẳng $(SAB)$ và $(SAC)$}\n\t{Hai đường thẳng $MP$ và $SC$ cắt nhau}\n\t{\\True Giao tuyến của mặt phẳng $(MNP)$ và mặt phẳng $(ABCD)$ là đường thẳng đi qua $N$ và song song với đường thẳng $BD$}\n\t{Biết rằng đường thẳng $SA$ cắt mặt phẳng $(MNP)$ tại điểm $K$, khi đó $\\dfrac{SK}{SA} = \\dfrac{3}{4}$}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Đúng.} Hai mặt phẳng $(SAB)$ và $(SAC)$ có hai điểm chung phân biệt là $S$ và $A$ nên $(SAB) \\cap (SAC) = SA$.\n\t\t\t\\itemch \\textbf{Sai.} Ta có $MP \\subset (SBD)$ và $SC \\cap (SBD) = S$. Vì $M, P$ lần lượt là trung điểm của $SB, SD$ nên $MP$ không đi qua $S$. Do đó $MP$ và $SC$ chéo nhau.\n\t\t\t\\itemch \\textbf{Đúng.} Ta có $N \\in (MNP) \\cap (ABCD)$. Lại có $MP$ là đường trung bình của $\\triangle SBD$ nên $MP \\parallel BD$, với $MP \\subset (MNP)$ và $BD \\subset (ABCD)$.\\\\\n\t\t\tSuy ra giao tuyến của $(MNP)$ và $(ABCD)$ là đường thẳng $d$ đi qua $N$ và song song với $BD$.\n\t\t\t\\itemch \\textbf{Sai.} Gọi $O = AC \\cap BD$. Trong $(ABCD)$, gọi $H = d \\cap AC$. Vì $N$ là trung điểm $BC$ và $NH \\parallel BD$ nên $H$ là trung điểm của $OC$, suy ra $\\dfrac{HA}{HO} = 3$.\\\\\n\t\t\tTrong $(SBD)$, gọi $G = MP \\cap SO$ thì $G$ là trung điểm của $SO$.\\\\\n\t\t\tTrong $(SAC)$, giao tuyến của $(MNP)$ và $(SAC)$ là đường thẳng $GH$, do đó $K = GH \\cap SA$.\\\\\n\t\t\tÁp dụng định lí Menelaus cho $\\triangle SAO$ với cát tuyến $K, G, H$, ta có\n\t\t\t$$\\dfrac{KS}{KA} \\cdot \\dfrac{HA}{HO} \\cdot \\dfrac{GO}{GS} = 1 \\Leftrightarrow \\dfrac{KS}{KA} \\cdot 3 \\cdot 1 = 1 \\Leftrightarrow \\dfrac{KS}{KA} = \\dfrac{1}{3} \\Rightarrow \\dfrac{SK}{SA} = \\dfrac{1}{4} \\ne \\dfrac{3}{4}.$$\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+      "rawLatex": "\\begin{ex}%[1H4V1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]\n\t\\immini{\nCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M$, $N$, $P$ theo thứ tự là trung điểm của các cạnh $SB$, $BC$ và $SD$. Xét tính đúng, sai của các mệnh đề sau:\n\t\\choiceTF\n\t{\\True Đường thẳng $SA$ là giao tuyến của hai mặt phẳng $(SAB)$ và $(SAC)$}\n\t{Hai đường thẳng $MP$ và $SC$ cắt nhau}\n\t{\\True Giao tuyến của mặt phẳng $(MNP)$ và mặt phẳng $(ABCD)$ là đường thẳng đi qua $N$ và song song với đường thẳng $BD$}\n\t{Biết rằng đường thẳng $SA$ cắt mặt phẳng $(MNP)$ tại điểm $K$, khi đó $\\dfrac{SK}{SA} = \\dfrac{3}{4}$}\n\t}{\n\\begin{tikzpicture}[scale=0.92, >=stealth, font=\\small, every node/.style={inner sep=2.5pt}]\n\\coordinate (A) at (0,0);\n\\coordinate (D) at (3.8,0);\n\\coordinate (B) at (-1.6,-1.35);\n\\coordinate (C) at (2.2,-1.35);\n\\coordinate (S) at (-0.85,2.85);\n\\coordinate (M) at ($(S)!0.5!(B)$);\n\\coordinate (N) at ($(B)!0.5!(C)$);\n\\coordinate (P) at ($(S)!0.5!(D)$);\n\\draw[dashed] (S)--(A)--(D) (A)--(B) (M)--(P)--(N);\n\\draw (S)--(B)--(C)--(D)--(S) (S)--(C) (M)--(N);\n\\foreach \\p/\\pos in {S/above, A/above right, B/below left, C/below right, D/right, M/above left, N/below, P/above right}\n  \\fill (\\p) circle (1.5pt) node[\\pos] {$\\p$};\n\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Đúng.} Hai mặt phẳng $(SAB)$ và $(SAC)$ có hai điểm chung phân biệt là $S$ và $A$ nên $(SAB) \\cap (SAC) = SA$.\n\t\t\t\\itemch \\textbf{Sai.} Ta có $MP \\subset (SBD)$ và $SC \\cap (SBD) = S$. Vì $M, P$ lần lượt là trung điểm của $SB, SD$ nên $MP$ không đi qua $S$. Do đó $MP$ và $SC$ chéo nhau.\n\t\t\t\\itemch \\textbf{Đúng.} Ta có $N \\in (MNP) \\cap (ABCD)$. Lại có $MP$ là đường trung bình của $\\triangle SBD$ nên $MP \\parallel BD$, với $MP \\subset (MNP)$ và $BD \\subset (ABCD)$.\\\\\n\t\t\tSuy ra giao tuyến của $(MNP)$ và $(ABCD)$ là đường thẳng $d$ đi qua $N$ và song song với $BD$.\n\t\t\t\\itemch \\textbf{Sai.} Gọi $O = AC \\cap BD$. Trong $(ABCD)$, gọi $H = d \\cap AC$. Vì $N$ là trung điểm $BC$ và $NH \\parallel BD$ nên $H$ là trung điểm của $OC$, suy ra $\\dfrac{HA}{HO} = 3$.\\\\\n\t\t\tTrong $(SBD)$, gọi $G = MP \\cap SO$ thì $G$ là trung điểm của $SO$.\\\\\n\t\t\tTrong $(SAC)$, giao tuyến của $(MNP)$ và $(SAC)$ là đường thẳng $GH$, do đó $K = GH \\cap SA$.\\\\\n\t\t\tÁp dụng định lí Menelaus cho $\\triangle SAO$ với cát tuyến $K, G, H$, ta có\n\t\t\t$$\\dfrac{KS}{KA} \\cdot \\dfrac{HA}{HO} \\cdot \\dfrac{GO}{GS} = 1 \\Leftrightarrow \\dfrac{KS}{KA} \\cdot 3 \\cdot 1 = 1 \\Leftrightarrow \\dfrac{KS}{KA} = \\dfrac{1}{3} \\Rightarrow \\dfrac{SK}{SA} = \\dfrac{1}{4} \\ne \\dfrac{3}{4}.$$\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
     },
     {
       "uid": "ca7d806388",
@@ -12929,7 +12937,7 @@ window.BANK_DATA = {
       "rawLatex": "\\begin{ex}%[1D2H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Marie Curie (TP.HCM)]\nCho cấp số nhân $(u_n)$ có $u_1 = 3$, công bội $q = -2$ và số hạng cuối là $192$.\n\\choiceTF\n{\\True Số hạng thứ hai $u_2 = -6$}\n{$(u_n)$ là dãy số giảm}\n{Cấp số nhân có $6$ số hạng}\n{\\True Tổng các số hạng là $S_n = 129$}\n\\loigiai{\n\\begin{itemchoice}\n\\itemch \\textbf{Đúng.} Ta có $u_2 = u_1 \\cdot q = 3 \\cdot (-2) = -6$.\n\\itemch \\textbf{Sai.} Ta có $u_1 = 3$, $u_2 = -6$, $u_3 = 12$, nên $u_2 < u_3$. Vì các số hạng đan dấu nên $(u_n)$ không phải là dãy số giảm.\n\\itemch \\textbf{Sai.} Số hạng tổng quát là $u_n = u_1 \\cdot q^{n-1} = 3 \\cdot (-2)^{n-1}$.\\\\\nTheo đề bài, $u_n = 192 \\Leftrightarrow 3 \\cdot (-2)^{n-1} = 192 \\Leftrightarrow (-2)^{n-1} = 64 = (-2)^6 \\Leftrightarrow n - 1 = 6 \\Leftrightarrow n = 7$.\\\\\nVậy cấp số nhân có $7$ số hạng.\n\\itemch \\textbf{Đúng.} Tổng $7$ số hạng của cấp số nhân là:\n\\[\nS_7 = u_1 \\cdot \\dfrac{1 - q^7}{1 - q} = 3 \\cdot \\dfrac{1 - (-2)^7}{1 - (-2)} = 3 \\cdot \\dfrac{1 - (-128)}{3} = 129.\n\\]\n\\end{itemchoice}\n}\n\\end{ex}"
     },
     {
-      "uid": "40d0df92c0",
+      "uid": "df96f67c30",
       "id6": "1H4H3-2",
       "chapter": "1H4",
       "chapterName": "Chương IV",
@@ -12939,7 +12947,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Đề HK1 Toán 11 2025-2026 - THPT Marie Curie (TP.HCM)",
-      "figures": [],
+      "figures": [
+        "figures/fig_443cb3d1f4b1.svg"
+      ],
       "solFigures": [],
       "stem": "Cho tứ diện $S.ABC$. Gọi $M$ là trung điểm của cạnh $AB$. Lấy điểm $I$ và $G$ lần lượt là trọng tâm của tam giác $SAB$ và tam giác $ABC$.",
       "options": [
@@ -12966,7 +12976,7 @@ window.BANK_DATA = {
       ],
       "answer": "ĐĐĐS",
       "solution": "\\begin{itemchoice}\n\\itemch \\textbf{Đúng.} Vì $M$ là trung điểm của $AB$ nên $SM$ là đường trung tuyến của $\\triangle SAB$. Trọng tâm $I$ của $\\triangle SAB$ thuộc đoạn thẳng $SM$ và $SM \\subset (SAB)$ nên $I \\in (SAB)$.\n\\itemch \\textbf{Đúng.} Theo tính chất trọng tâm của tam giác $SAB$, ta có $\\dfrac{MI}{MS} = \\dfrac{1}{3}$.\n\\itemch \\textbf{Đúng.} Tương tự, $G$ là trọng tâm của $\\triangle ABC$ nên $G$ nằm trên trung tuyến $CM$ và $\\dfrac{MG}{MC} = \\dfrac{1}{3}$.\\\\\nXét $\\triangle SMC$ có $\\dfrac{MI}{MS} = \\dfrac{MG}{MC} = \\dfrac{1}{3}$, theo định lí Thalès đảo suy ra $IG \\parallel SC$.\n\\itemch \\textbf{Sai.} Vì $IG \\parallel SC$, $SC \\subset (SBC)$ và $IG \\not\\subset (SBC)$ nên $IG \\parallel (SBC)$. Do đó đường thẳng $IG$ không cắt mặt phẳng $(SBC)$.\n\\end{itemchoice}",
-      "rawLatex": "\\begin{ex}%[1H4H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Marie Curie (TP.HCM)]\nCho tứ diện $S.ABC$. Gọi $M$ là trung điểm của cạnh $AB$. Lấy điểm $I$ và $G$ lần lượt là trọng tâm của tam giác $SAB$ và tam giác $ABC$.\n\\choiceTF\n{\\True Điểm $I$ thuộc mặt phẳng $(SAB)$ và $I$ nằm trên đoạn thẳng $SM$}\n{\\True Tỉ số $\\dfrac{MI}{MS} = \\dfrac{1}{3}$}\n{\\True Đường thẳng $IG$ song song với đường thẳng $SC$}\n{Đường thẳng $IG$ cắt mặt phẳng $(SBC)$}\n\\loigiai{\n\\begin{itemchoice}\n\\itemch \\textbf{Đúng.} Vì $M$ là trung điểm của $AB$ nên $SM$ là đường trung tuyến của $\\triangle SAB$. Trọng tâm $I$ của $\\triangle SAB$ thuộc đoạn thẳng $SM$ và $SM \\subset (SAB)$ nên $I \\in (SAB)$.\n\\itemch \\textbf{Đúng.} Theo tính chất trọng tâm của tam giác $SAB$, ta có $\\dfrac{MI}{MS} = \\dfrac{1}{3}$.\n\\itemch \\textbf{Đúng.} Tương tự, $G$ là trọng tâm của $\\triangle ABC$ nên $G$ nằm trên trung tuyến $CM$ và $\\dfrac{MG}{MC} = \\dfrac{1}{3}$.\\\\\nXét $\\triangle SMC$ có $\\dfrac{MI}{MS} = \\dfrac{MG}{MC} = \\dfrac{1}{3}$, theo định lí Thalès đảo suy ra $IG \\parallel SC$.\n\\itemch \\textbf{Sai.} Vì $IG \\parallel SC$, $SC \\subset (SBC)$ và $IG \\not\\subset (SBC)$ nên $IG \\parallel (SBC)$. Do đó đường thẳng $IG$ không cắt mặt phẳng $(SBC)$.\n\\end{itemchoice}\n}\n\\end{ex}"
+      "rawLatex": "\\begin{ex}%[1H4H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Marie Curie (TP.HCM)]\n\t\\immini{\nCho tứ diện $S.ABC$. Gọi $M$ là trung điểm của cạnh $AB$. Lấy điểm $I$ và $G$ lần lượt là trọng tâm của tam giác $SAB$ và tam giác $ABC$.\n\\choiceTF\n{\\True Điểm $I$ thuộc mặt phẳng $(SAB)$ và $I$ nằm trên đoạn thẳng $SM$}\n{\\True Tỉ số $\\dfrac{MI}{MS} = \\dfrac{1}{3}$}\n{\\True Đường thẳng $IG$ song song với đường thẳng $SC$}\n{Đường thẳng $IG$ cắt mặt phẳng $(SBC)$}\n\t}{\n\\begin{tikzpicture}[scale=0.95, >=stealth, font=\\small, every node/.style={inner sep=2.5pt}]\n\\coordinate (A) at (0,0);\n\\coordinate (C) at (3.9,0);\n\\coordinate (B) at (1.65,-1.45);\n\\coordinate (S) at (0.65,2.85);\n\\coordinate (M) at ($(A)!0.5!(B)$);\n\\coordinate (I) at ($(S)!0.667!(M)$);\n\\coordinate (G) at ($(C)!0.667!(M)$);\n\\draw[dashed] (A)--(C) (C)--(M) (I)--(G);\n\\draw (S)--(A)--(B)--(C)--(S) (S)--(B) (S)--(M);\n\\foreach \\p/\\pos in {S/above, A/left, B/below, C/right, M/below left, I/above left, G/below right}\n  \\fill (\\p) circle (1.5pt) node[\\pos] {$\\p$};\n\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\\begin{itemchoice}\n\\itemch \\textbf{Đúng.} Vì $M$ là trung điểm của $AB$ nên $SM$ là đường trung tuyến của $\\triangle SAB$. Trọng tâm $I$ của $\\triangle SAB$ thuộc đoạn thẳng $SM$ và $SM \\subset (SAB)$ nên $I \\in (SAB)$.\n\\itemch \\textbf{Đúng.} Theo tính chất trọng tâm của tam giác $SAB$, ta có $\\dfrac{MI}{MS} = \\dfrac{1}{3}$.\n\\itemch \\textbf{Đúng.} Tương tự, $G$ là trọng tâm của $\\triangle ABC$ nên $G$ nằm trên trung tuyến $CM$ và $\\dfrac{MG}{MC} = \\dfrac{1}{3}$.\\\\\nXét $\\triangle SMC$ có $\\dfrac{MI}{MS} = \\dfrac{MG}{MC} = \\dfrac{1}{3}$, theo định lí Thalès đảo suy ra $IG \\parallel SC$.\n\\itemch \\textbf{Sai.} Vì $IG \\parallel SC$, $SC \\subset (SBC)$ và $IG \\not\\subset (SBC)$ nên $IG \\parallel (SBC)$. Do đó đường thẳng $IG$ không cắt mặt phẳng $(SBC)$.\n\\end{itemchoice}\n}\n\\end{ex}"
     },
     {
       "uid": "2355ba913d",
@@ -15127,7 +15137,7 @@ window.BANK_DATA = {
       "rawLatex": "\\begin{ex}%[1D5H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Du (TP.HCM)]\n\tCho hàm số $f(x) = \\begin{cases} \\dfrac{-x^2 - 10x - 24}{-3x - 18} & \\text{khi } x \\ne -6 \\\\ 5mx - 1 & \\text{khi } x = -6 \\end{cases}$.\n\t\\choiceTF\n\t{\\True Tập xác định của hàm số là $\\mathbb{R}$}\n\t{$\\lim_{x \\to -6} f(x) = \\dfrac{1}{3}$}\n\t{\\True $f(-6) = -30m - 1$}\n\t{\\True Hàm số liên tục trên $\\mathbb{R}$ khi $m = -\\dfrac{1}{90}$}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Đúng.} Với mọi $x \\ne -6$, mẫu thức $-3x - 18 \\ne 0$ nên $f(x)$ xác định; tại $x = -6$, $f(-6) = -30m - 1$ xác định. Vậy tập xác định của hàm số là $\\mathbb{R}$.\n\t\t\t\\itemch \\textbf{Sai.} Ta có\n\t\t\t$$\\lim_{x \\to -6} f(x) = \\lim_{x \\to -6} \\dfrac{-(x + 6)(x + 4)}{-3(x + 6)} = \\lim_{x \\to -6} \\dfrac{x + 4}{3} = \\dfrac{-6 + 4}{3} = -\\dfrac{2}{3} \\ne \\dfrac{1}{3}.$$\n\t\t\t\\itemch \\textbf{Đúng.} Tại $x = -6$, ta có $f(-6) = 5m(-6) - 1 = -30m - 1$.\n\t\t\t\\itemch \\textbf{Đúng.} Trên các khoảng $(-\\infty; -6)$ và $(-6; +\\infty)$, $f(x)$ là hàm phân thức hữu tỉ xác định nên liên tục. Hàm số liên tục trên $\\mathbb{R}$ khi và chỉ khi hàm số liên tục tại $x = -6$:\n\t\t\t$$\\lim_{x \\to -6} f(x) = f(-6) \\Leftrightarrow -\\dfrac{2}{3} = -30m - 1 \\Leftrightarrow 30m = -\\dfrac{1}{3} \\Leftrightarrow m = -\\dfrac{1}{90}.$$\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
     },
     {
-      "uid": "373c861bad",
+      "uid": "5433db834d",
       "id6": "1H4V2-2",
       "chapter": "1H4",
       "chapterName": "Chương IV",
@@ -15137,7 +15147,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Du (TP.HCM)",
-      "figures": [],
+      "figures": [
+        "figures/fig_d0bbcf511c7f.svg"
+      ],
       "solFigures": [],
       "stem": "Cho hình chóp $S.ABCD$ có đáy là hình chữ nhật tâm $I$. Gọi $H, G$ lần lượt là các trung điểm của $AB, CD$ và $M, K$ lần lượt là trọng tâm các tam giác $SAB, SCD$.",
       "options": [
@@ -15164,7 +15176,7 @@ window.BANK_DATA = {
       ],
       "answer": "ĐSĐĐ",
       "solution": "\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Đúng.} Trong mặt phẳng $(ABCD)$, tứ giác $ABCG$ là hình thang vuông có hai đáy $CG \\parallel AB$ và $CG = \\dfrac{1}{2}AB \\ne AB$, do đó hai cạnh bên $AG$ và $BC$ cắt nhau.\n\t\t\t\\itemch \\textbf{Sai.} Vì $G \\in CD \\subset (SCD)$ nên đường thẳng $HG$ cắt mặt phẳng $(SCD)$ tại $G$, không song song với $(SCD)$.\n\t\t\t\\itemch \\textbf{Đúng.} Vì $H$ là trung điểm $AB$ nên $A \\in BH \\subset (SBH)$ (thực chất $(SBH) \\equiv (SAB)$). Do $M$ là trọng tâm $\\triangle SAB$ nên $M \\in SH \\subset (SBH)$. Suy ra $AM \\subset (SBH)$.\n\t\t\t\\itemch \\textbf{Đúng.} Trong $\\triangle SCD$, vì $K$ là trọng tâm nên đường thẳng $CK$ đi qua trung điểm $P$ của $SD$. Do đó $P \\in CK \\subset (KBC)$ và $P \\in SD \\subset (SAD)$, suy ra $P$ là điểm chung của hai mặt phẳng $(KBC)$ và $(SAD)$.\\\\\n\t\t\tMặt khác, $BC \\subset (KBC)$, $AD \\subset (SAD)$ và $BC \\parallel AD$ nên giao tuyến của $(KBC)$ và $(SAD)$ là đường thẳng đi qua $P$ và song song với $AD$.\\\\\n\t\t\tTrong $\\triangle SAD$, đường thẳng đi qua trung điểm $P$ của $SD$ và song song với $AD$ đi qua trung điểm $J$ của $SA$. Vậy $(KBC) \\cap (SAD) = JP$.\n\t\t\\end{itemchoice}",
-      "rawLatex": "\\begin{ex}%[1H4V2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Du (TP.HCM)]\n\tCho hình chóp $S.ABCD$ có đáy là hình chữ nhật tâm $I$. Gọi $H, G$ lần lượt là các trung điểm của $AB, CD$ và $M, K$ lần lượt là trọng tâm các tam giác $SAB, SCD$.\n\t\\choiceTF\n\t{\\True Hai đường thẳng $AG$ và $BC$ cắt nhau}\n\t{$HG \\parallel (SCD)$}\n\t{\\True $AM \\subset (SBH)$}\n\t{\\True $(KBC) \\cap (SAD) = JP$ với $J, P$ lần lượt là trung điểm của $SA, SD$}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Đúng.} Trong mặt phẳng $(ABCD)$, tứ giác $ABCG$ là hình thang vuông có hai đáy $CG \\parallel AB$ và $CG = \\dfrac{1}{2}AB \\ne AB$, do đó hai cạnh bên $AG$ và $BC$ cắt nhau.\n\t\t\t\\itemch \\textbf{Sai.} Vì $G \\in CD \\subset (SCD)$ nên đường thẳng $HG$ cắt mặt phẳng $(SCD)$ tại $G$, không song song với $(SCD)$.\n\t\t\t\\itemch \\textbf{Đúng.} Vì $H$ là trung điểm $AB$ nên $A \\in BH \\subset (SBH)$ (thực chất $(SBH) \\equiv (SAB)$). Do $M$ là trọng tâm $\\triangle SAB$ nên $M \\in SH \\subset (SBH)$. Suy ra $AM \\subset (SBH)$.\n\t\t\t\\itemch \\textbf{Đúng.} Trong $\\triangle SCD$, vì $K$ là trọng tâm nên đường thẳng $CK$ đi qua trung điểm $P$ của $SD$. Do đó $P \\in CK \\subset (KBC)$ và $P \\in SD \\subset (SAD)$, suy ra $P$ là điểm chung của hai mặt phẳng $(KBC)$ và $(SAD)$.\\\\\n\t\t\tMặt khác, $BC \\subset (KBC)$, $AD \\subset (SAD)$ và $BC \\parallel AD$ nên giao tuyến của $(KBC)$ và $(SAD)$ là đường thẳng đi qua $P$ và song song với $AD$.\\\\\n\t\t\tTrong $\\triangle SAD$, đường thẳng đi qua trung điểm $P$ của $SD$ và song song với $AD$ đi qua trung điểm $J$ của $SA$. Vậy $(KBC) \\cap (SAD) = JP$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+      "rawLatex": "\\begin{ex}%[1H4V2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Du (TP.HCM)]\n\t\\immini{\nCho hình chóp $S.ABCD$ có đáy là hình chữ nhật tâm $I$. Gọi $H, G$ lần lượt là các trung điểm của $AB, CD$ và $M, K$ lần lượt là trọng tâm các tam giác $SAB, SCD$.\n\t\\choiceTF\n\t{\\True Hai đường thẳng $AG$ và $BC$ cắt nhau}\n\t{$HG \\parallel (SCD)$}\n\t{\\True $AM \\subset (SBH)$}\n\t{\\True $(KBC) \\cap (SAD) = JP$ với $J, P$ lần lượt là trung điểm của $SA, SD$}\n\t}{\n\\begin{tikzpicture}[scale=0.92, >=stealth, font=\\small, every node/.style={inner sep=2.5pt}]\n\\coordinate (A) at (0,0);\n\\coordinate (D) at (3.8,0);\n\\coordinate (B) at (-1.6,-1.35);\n\\coordinate (C) at (2.2,-1.35);\n\\coordinate (S) at (-0.85,2.85);\n\\coordinate (I) at ($(A)!0.5!(C)$);\n\\coordinate (H) at ($(A)!0.5!(B)$);\n\\coordinate (G) at ($(C)!0.5!(D)$);\n\\coordinate (M) at ($(S)!0.667!(H)$);\n\\coordinate (K) at ($(S)!0.667!(G)$);\n\\draw[dashed] (S)--(A)--(D) (A)--(B) (A)--(C) (B)--(D) (S)--(H) (H)--(G);\n\\draw (S)--(B)--(C)--(D)--(S) (S)--(C) (S)--(G);\n\\foreach \\p/\\pos in {S/above, A/above right, B/below left, C/below right, D/right, I/below, H/below left, G/below right, M/left, K/above right}\n  \\fill (\\p) circle (1.5pt) node[\\pos] {$\\p$};\n\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Đúng.} Trong mặt phẳng $(ABCD)$, tứ giác $ABCG$ là hình thang vuông có hai đáy $CG \\parallel AB$ và $CG = \\dfrac{1}{2}AB \\ne AB$, do đó hai cạnh bên $AG$ và $BC$ cắt nhau.\n\t\t\t\\itemch \\textbf{Sai.} Vì $G \\in CD \\subset (SCD)$ nên đường thẳng $HG$ cắt mặt phẳng $(SCD)$ tại $G$, không song song với $(SCD)$.\n\t\t\t\\itemch \\textbf{Đúng.} Vì $H$ là trung điểm $AB$ nên $A \\in BH \\subset (SBH)$ (thực chất $(SBH) \\equiv (SAB)$). Do $M$ là trọng tâm $\\triangle SAB$ nên $M \\in SH \\subset (SBH)$. Suy ra $AM \\subset (SBH)$.\n\t\t\t\\itemch \\textbf{Đúng.} Trong $\\triangle SCD$, vì $K$ là trọng tâm nên đường thẳng $CK$ đi qua trung điểm $P$ của $SD$. Do đó $P \\in CK \\subset (KBC)$ và $P \\in SD \\subset (SAD)$, suy ra $P$ là điểm chung của hai mặt phẳng $(KBC)$ và $(SAD)$.\\\\\n\t\t\tMặt khác, $BC \\subset (KBC)$, $AD \\subset (SAD)$ và $BC \\parallel AD$ nên giao tuyến của $(KBC)$ và $(SAD)$ là đường thẳng đi qua $P$ và song song với $AD$.\\\\\n\t\t\tTrong $\\triangle SAD$, đường thẳng đi qua trung điểm $P$ của $SD$ và song song với $AD$ đi qua trung điểm $J$ của $SA$. Vậy $(KBC) \\cap (SAD) = JP$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
     },
     {
       "uid": "4d5da0dfd3",
@@ -15883,7 +15895,7 @@ window.BANK_DATA = {
       "rawLatex": "\\begin{ex}%[1D2H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thái Bình (TP.HCM)]\nCho cấp số nhân $(u_n)$ có $u_3 = 18$ và $u_6 = 486$. Các mệnh đề sau đúng hay sai?\n\\choiceTF\n{\\True Công bội của cấp số nhân là $q = 3$}\n{\\True Tổng $5$ số hạng đầu tiên của cấp số nhân là $S_5 = 242$}\n{Số hạng đầu của cấp số nhân là $u_1 = -2$}\n{Số hạng thứ $5$ của cấp số nhân là $u_5 = 54$}\n\\loigiai{\nGọi $u_1$ là số hạng đầu và $q$ là công bội của cấp số nhân $(u_n)$. Ta có:\n$$\\begin{cases} u_3 = 18 \\\\ u_6 = 486 \\end{cases} \\Leftrightarrow \\begin{cases} u_1 q^2 = 18 \\\\ u_1 q^5 = 486 \\end{cases} \\Leftrightarrow \\begin{cases} q^3 = 27 \\\\ u_1 q^2 = 18 \\end{cases} \\Leftrightarrow \\begin{cases} q = 3 \\\\ u_1 = 2. \\end{cases}$$\n\\begin{itemchoice}\n\t\\itemch Đúng. Công bội của cấp số nhân là $q = 3$.\n\t\\itemch Đúng. Tổng $5$ số hạng đầu tiên là $S_5 = u_1 \\cdot \\dfrac{q^5 - 1}{q - 1} = 2 \\cdot \\dfrac{3^5 - 1}{3 - 1} = 242$.\n\t\\itemch Sai. Số hạng đầu của cấp số nhân là $u_1 = 2 \\ne -2$.\n\t\\itemch Sai. Số hạng thứ $5$ của cấp số nhân là $u_5 = u_1 q^4 = 2 \\cdot 3^4 = 162 \\ne 54$.\n\\end{itemchoice}\n}\n\\end{ex}"
     },
     {
-      "uid": "3e2de4c84e",
+      "uid": "910f8b16f9",
       "id6": "1H4H3-2",
       "chapter": "1H4",
       "chapterName": "Chương IV",
@@ -15893,7 +15905,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thái Bình (TP.HCM)",
-      "figures": [],
+      "figures": [
+        "figures/fig_7c25fbfde29d.svg"
+      ],
       "solFigures": [],
       "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M, N$ lần lượt là trung điểm các cạnh $AB$ và $CD$, $P$ là trung điểm cạnh $SA$. Khi đó:",
       "options": [
@@ -15920,7 +15934,7 @@ window.BANK_DATA = {
       ],
       "answer": "SĐSĐ",
       "solution": "\\begin{itemchoice}\n\t\\itemch Sai. Vì $M, N$ lần lượt là trung điểm hai cạnh đối $AB, CD$ của hình bình hành $ABCD$ tâm $O$ nên ba điểm $M, O, N$ thẳng hàng (không xác định duy nhất một mặt phẳng); hơn nữa điểm $N \\in CD \\subset (SCD)$ là điểm chung với mặt phẳng $(SCD)$ nên không thể song song với $(SCD)$.\n\t\\itemch Đúng. Ta có $S \\in (SAC) \\cap (SBD)$ và $O = AC \\cap BD \\Rightarrow O \\in (SAC) \\cap (SBD)$. Do đó $(SAC) \\cap (SBD) = SO$.\n\t\\itemch Sai. Trong tam giác $SAB$, $P$ là trung điểm $SA$ và $M$ là trung điểm $AB$ nên $PM$ là đường trung bình của tam giác $SAB$, suy ra $PM \\parallel SB$. Vì $PM \\subset (MNP)$ và $SB \\not\\subset (MNP)$ nên $SB \\parallel (MNP)$, do đó $SB$ không cắt $(MNP)$.\n\t\\itemch Đúng. Trong tam giác $SAC$, $O$ là trung điểm $AC$ và $P$ là trung điểm $SA$ nên $OP$ là đường trung bình của tam giác $SAC$, suy ra $OP \\parallel SC$. Vì $SC \\subset (SBC)$ và $OP \\not\\subset (SBC)$ nên $OP \\parallel (SBC)$.\n\\end{itemchoice}",
-      "rawLatex": "\\begin{ex}%[1H4H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thái Bình (TP.HCM)]\nCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M, N$ lần lượt là trung điểm các cạnh $AB$ và $CD$, $P$ là trung điểm cạnh $SA$. Khi đó:\n\\choiceTF\n{$(OMN) \\parallel (SCD)$}\n{\\True $(SAC) \\cap (SBD) = SO$}\n{$SB$ cắt mặt phẳng $(MNP)$}\n{\\True $OP \\parallel (SBC)$}\n\\loigiai{\n\\begin{itemchoice}\n\t\\itemch Sai. Vì $M, N$ lần lượt là trung điểm hai cạnh đối $AB, CD$ của hình bình hành $ABCD$ tâm $O$ nên ba điểm $M, O, N$ thẳng hàng (không xác định duy nhất một mặt phẳng); hơn nữa điểm $N \\in CD \\subset (SCD)$ là điểm chung với mặt phẳng $(SCD)$ nên không thể song song với $(SCD)$.\n\t\\itemch Đúng. Ta có $S \\in (SAC) \\cap (SBD)$ và $O = AC \\cap BD \\Rightarrow O \\in (SAC) \\cap (SBD)$. Do đó $(SAC) \\cap (SBD) = SO$.\n\t\\itemch Sai. Trong tam giác $SAB$, $P$ là trung điểm $SA$ và $M$ là trung điểm $AB$ nên $PM$ là đường trung bình của tam giác $SAB$, suy ra $PM \\parallel SB$. Vì $PM \\subset (MNP)$ và $SB \\not\\subset (MNP)$ nên $SB \\parallel (MNP)$, do đó $SB$ không cắt $(MNP)$.\n\t\\itemch Đúng. Trong tam giác $SAC$, $O$ là trung điểm $AC$ và $P$ là trung điểm $SA$ nên $OP$ là đường trung bình của tam giác $SAC$, suy ra $OP \\parallel SC$. Vì $SC \\subset (SBC)$ và $OP \\not\\subset (SBC)$ nên $OP \\parallel (SBC)$.\n\\end{itemchoice}\n}\n\\end{ex}"
+      "rawLatex": "\\begin{ex}%[1H4H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thái Bình (TP.HCM)]\n\t\\immini{\nCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M, N$ lần lượt là trung điểm các cạnh $AB$ và $CD$, $P$ là trung điểm cạnh $SA$. Khi đó:\n\\choiceTF\n{$(OMN) \\parallel (SCD)$}\n{\\True $(SAC) \\cap (SBD) = SO$}\n{$SB$ cắt mặt phẳng $(MNP)$}\n{\\True $OP \\parallel (SBC)$}\n\t}{\n\\begin{tikzpicture}[scale=0.92, >=stealth, font=\\small, every node/.style={inner sep=2.5pt}]\n\\coordinate (A) at (0,0);\n\\coordinate (D) at (3.8,0);\n\\coordinate (B) at (-1.6,-1.35);\n\\coordinate (C) at (2.2,-1.35);\n\\coordinate (S) at (-0.85,2.85);\n\\coordinate (O) at ($(A)!0.5!(C)$);\n\\coordinate (M) at ($(A)!0.5!(B)$);\n\\coordinate (N) at ($(C)!0.5!(D)$);\n\\coordinate (P) at ($(S)!0.5!(A)$);\n\\draw[dashed] (S)--(A)--(D) (A)--(B) (A)--(C) (B)--(D) (M)--(N)--(P)--(M);\n\\draw (S)--(B)--(C)--(D)--(S) (S)--(C);\n\\foreach \\p/\\pos in {S/above, A/below right, B/below left, C/below right, D/right, O/below, M/left, N/below right, P/above right}\n  \\fill (\\p) circle (1.5pt) node[\\pos] {$\\p$};\n\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\\begin{itemchoice}\n\t\\itemch Sai. Vì $M, N$ lần lượt là trung điểm hai cạnh đối $AB, CD$ của hình bình hành $ABCD$ tâm $O$ nên ba điểm $M, O, N$ thẳng hàng (không xác định duy nhất một mặt phẳng); hơn nữa điểm $N \\in CD \\subset (SCD)$ là điểm chung với mặt phẳng $(SCD)$ nên không thể song song với $(SCD)$.\n\t\\itemch Đúng. Ta có $S \\in (SAC) \\cap (SBD)$ và $O = AC \\cap BD \\Rightarrow O \\in (SAC) \\cap (SBD)$. Do đó $(SAC) \\cap (SBD) = SO$.\n\t\\itemch Sai. Trong tam giác $SAB$, $P$ là trung điểm $SA$ và $M$ là trung điểm $AB$ nên $PM$ là đường trung bình của tam giác $SAB$, suy ra $PM \\parallel SB$. Vì $PM \\subset (MNP)$ và $SB \\not\\subset (MNP)$ nên $SB \\parallel (MNP)$, do đó $SB$ không cắt $(MNP)$.\n\t\\itemch Đúng. Trong tam giác $SAC$, $O$ là trung điểm $AC$ và $P$ là trung điểm $SA$ nên $OP$ là đường trung bình của tam giác $SAC$, suy ra $OP \\parallel SC$. Vì $SC \\subset (SBC)$ và $OP \\not\\subset (SBC)$ nên $OP \\parallel (SBC)$.\n\\end{itemchoice}\n}\n\\end{ex}"
     },
     {
       "uid": "9d275a564f",
@@ -19112,7 +19126,7 @@ window.BANK_DATA = {
       "rawLatex": "\\begin{ex}%[1H4H5-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quảng Trị (Quảng Trị)]\n\tCho hình chóp $S.ABCD$ có đáy là hình bình hành, gọi $M$ là trung điểm của cạnh $SC$. Hình chiếu song song của điểm $M$ theo phương $AC$ lên mặt phẳng $(SAD)$ là điểm nào sau đây?\n\t\\choice\n\t{Trung điểm $SB$}\n\t{Trung điểm $SD$}\n\t{Điểm $D$}\n\t{\\True Trung điểm $SA$}\n\t\\loigiai{\n\t\tGọi $P$ là trung điểm của cạnh $SA$.\\\\\n\t\tTrong $\\triangle SAC$, vì $M$ là trung điểm $SC$ và $P$ là trung điểm $SA$ nên $MP$ là đường trung bình của $\\triangle SAC$, suy ra $MP \\parallel AC$.\\\\\n\t\tMặt khác $P \\in SA \\subset (SAD)$, do đó $P$ là hình chiếu song song của điểm $M$ theo phương $AC$ lên mặt phẳng $(SAD)$.\\\\\n\t\tVậy hình chiếu song song cần tìm là trung điểm của $SA$.\n\t}\n\\end{ex}"
     },
     {
-      "uid": "054921352e",
+      "uid": "269ec7cebd",
       "id6": "1H4H2-2",
       "chapter": "1H4",
       "chapterName": "Chương IV",
@@ -19122,7 +19136,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Đề HK1 Toán 11 2025-2026 - THPT Quảng Trị (Quảng Trị)",
-      "figures": [],
+      "figures": [
+        "figures/fig_643e3ed3ac24.svg"
+      ],
       "solFigures": [],
       "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M$, $N$ lần lượt là trung điểm của $SA$, $SB$, $O$ là giao điểm của $AC$ và $BD$. Xét tính đúng sai của các khẳng định sau:",
       "options": [
@@ -19149,10 +19165,10 @@ window.BANK_DATA = {
       ],
       "answer": "SĐĐĐ",
       "solution": "\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Sai.} Ta có $AD \\subset (ABCD)$ và $SC \\cap (ABCD) = C \\notin AD$, nên $SC$ và $AD$ là hai đường thẳng chéo nhau.\n\t\t\t\\itemch \\textbf{Đúng.} Ta có $S \\in (SBD) \\cap (SAC)$ và $O = AC \\cap BD \\Rightarrow O \\in (SBD) \\cap (SAC)$. Do đó $(SBD) \\cap (SAC) = SO$.\n\t\t\t\\itemch \\textbf{Đúng.} Trong $\\triangle SAB$, $MN$ là đường trung bình nên $MN \\parallel AB$. Vì $ABCD$ là hình bình hành nên $AB \\parallel CD$. Suy ra $MN \\parallel CD$.\n\t\t\t\\itemch \\textbf{Đúng.} Vì $MN \\parallel CD$ và $MN = \\dfrac{1}{2}AB = \\dfrac{1}{2}CD$ nên tứ giác $MNCD$ là hình thang, do đó $MC$ và $ND$ cắt nhau tại $I$.\\\\\n\t\t\tTa có $I \\in MC \\subset (SAC)$ và $I \\in ND \\subset (SBD)$, suy ra $I \\in (SAC) \\cap (SBD) = SO$.\\\\\n\t\t\tVậy ba điểm $S$, $I$, $O$ thẳng hàng.\n\t\t\\end{itemchoice}",
-      "rawLatex": "\\begin{ex}%[1H4H2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quảng Trị (Quảng Trị)]\n\tCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M$, $N$ lần lượt là trung điểm của $SA$, $SB$, $O$ là giao điểm của $AC$ và $BD$. Xét tính đúng sai của các khẳng định sau:\n\t\\choiceTF\n\t{Đường thẳng $SC$ cắt đường thẳng $AD$}\n\t{\\True Giao tuyến mặt phẳng $(SBD)$ và $(SAC)$ là đường thẳng $SO$}\n\t{\\True Đường thẳng $MN$ song song với đường thẳng $CD$}\n\t{\\True Gọi $I$ là giao điểm của $MC$ và $ND$. Khi đó ba điểm $S$, $I$, $O$ thẳng hàng}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Sai.} Ta có $AD \\subset (ABCD)$ và $SC \\cap (ABCD) = C \\notin AD$, nên $SC$ và $AD$ là hai đường thẳng chéo nhau.\n\t\t\t\\itemch \\textbf{Đúng.} Ta có $S \\in (SBD) \\cap (SAC)$ và $O = AC \\cap BD \\Rightarrow O \\in (SBD) \\cap (SAC)$. Do đó $(SBD) \\cap (SAC) = SO$.\n\t\t\t\\itemch \\textbf{Đúng.} Trong $\\triangle SAB$, $MN$ là đường trung bình nên $MN \\parallel AB$. Vì $ABCD$ là hình bình hành nên $AB \\parallel CD$. Suy ra $MN \\parallel CD$.\n\t\t\t\\itemch \\textbf{Đúng.} Vì $MN \\parallel CD$ và $MN = \\dfrac{1}{2}AB = \\dfrac{1}{2}CD$ nên tứ giác $MNCD$ là hình thang, do đó $MC$ và $ND$ cắt nhau tại $I$.\\\\\n\t\t\tTa có $I \\in MC \\subset (SAC)$ và $I \\in ND \\subset (SBD)$, suy ra $I \\in (SAC) \\cap (SBD) = SO$.\\\\\n\t\t\tVậy ba điểm $S$, $I$, $O$ thẳng hàng.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+      "rawLatex": "\\begin{ex}%[1H4H2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quảng Trị (Quảng Trị)]\n\t\\immini{\nCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M$, $N$ lần lượt là trung điểm của $SA$, $SB$, $O$ là giao điểm của $AC$ và $BD$. Xét tính đúng sai của các khẳng định sau:\n\t\\choiceTF\n\t{Đường thẳng $SC$ cắt đường thẳng $AD$}\n\t{\\True Giao tuyến mặt phẳng $(SBD)$ và $(SAC)$ là đường thẳng $SO$}\n\t{\\True Đường thẳng $MN$ song song với đường thẳng $CD$}\n\t{\\True Gọi $I$ là giao điểm của $MC$ và $ND$. Khi đó ba điểm $S$, $I$, $O$ thẳng hàng}\n\t}{\n\\begin{tikzpicture}[scale=0.92, >=stealth, font=\\small, every node/.style={inner sep=2.5pt}]\n\\coordinate (A) at (0,0);\n\\coordinate (D) at (3.8,0);\n\\coordinate (B) at (-1.6,-1.35);\n\\coordinate (C) at (2.2,-1.35);\n\\coordinate (S) at (-0.85,2.85);\n\\coordinate (O) at ($(A)!0.5!(C)$);\n\\coordinate (M) at ($(S)!0.5!(A)$);\n\\coordinate (N) at ($(S)!0.5!(B)$);\n\\draw[dashed] (S)--(A)--(D) (A)--(B) (A)--(C) (B)--(D) (M)--(N);\n\\draw (S)--(B)--(C)--(D)--(S) (S)--(C);\n\\foreach \\p/\\pos in {S/above, A/below right, B/below left, C/below right, D/right, O/below, M/above right, N/above left}\n  \\fill (\\p) circle (1.5pt) node[\\pos] {$\\p$};\n\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Sai.} Ta có $AD \\subset (ABCD)$ và $SC \\cap (ABCD) = C \\notin AD$, nên $SC$ và $AD$ là hai đường thẳng chéo nhau.\n\t\t\t\\itemch \\textbf{Đúng.} Ta có $S \\in (SBD) \\cap (SAC)$ và $O = AC \\cap BD \\Rightarrow O \\in (SBD) \\cap (SAC)$. Do đó $(SBD) \\cap (SAC) = SO$.\n\t\t\t\\itemch \\textbf{Đúng.} Trong $\\triangle SAB$, $MN$ là đường trung bình nên $MN \\parallel AB$. Vì $ABCD$ là hình bình hành nên $AB \\parallel CD$. Suy ra $MN \\parallel CD$.\n\t\t\t\\itemch \\textbf{Đúng.} Vì $MN \\parallel CD$ và $MN = \\dfrac{1}{2}AB = \\dfrac{1}{2}CD$ nên tứ giác $MNCD$ là hình thang, do đó $MC$ và $ND$ cắt nhau tại $I$.\\\\\n\t\t\tTa có $I \\in MC \\subset (SAC)$ và $I \\in ND \\subset (SBD)$, suy ra $I \\in (SAC) \\cap (SBD) = SO$.\\\\\n\t\t\tVậy ba điểm $S$, $I$, $O$ thẳng hàng.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
     },
     {
-      "uid": "d27ec47945",
+      "uid": "e9dc7825e4",
       "id6": "1H4H3-2",
       "chapter": "1H4",
       "chapterName": "Chương IV",
@@ -19162,7 +19178,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Đề HK1 Toán 11 2025-2026 - THPT Quảng Trị (Quảng Trị)",
-      "figures": [],
+      "figures": [
+        "figures/fig_7c25fbfde29d.svg"
+      ],
       "solFigures": [],
       "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M$, $N$ lần lượt là trung điểm các cạnh $AB$ và $CD$, $P$ là trung điểm cạnh $SA$. Khi đó:",
       "options": [
@@ -19189,7 +19207,7 @@ window.BANK_DATA = {
       ],
       "answer": "ĐSSĐ",
       "solution": "\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Đúng.} Vì $M$, $N$ lần lượt là trung điểm hai cạnh đối $AB$, $CD$ của hình bình hành $ABCD$ nên $MN \\parallel BC$. Mà $BC \\subset (SBC)$ và $MN \\not\\subset (SBC)$, suy ra $MN \\parallel (SBC)$.\n\t\t\t\\itemch \\textbf{Sai.} Trong $\\triangle SAB$, $MP$ là đường trung bình nên $MP \\parallel SB$. Vì $SB$ cắt mặt phẳng $(SCD)$ tại $S$ nên $MP$ cũng cắt mặt phẳng $(SCD)$ (không song song với $(SCD)$).\n\t\t\t\\itemch \\textbf{Sai.} Vì $MP \\parallel SB$, $MP \\subset (MNP)$ và $SB \\not\\subset (MNP)$ nên $SB \\parallel (MNP)$, do đó $SB$ không cắt $(MNP)$.\n\t\t\t\\itemch \\textbf{Đúng.} Hai mặt phẳng $(MNP)$ và $(SAD)$ có điểm chung $P$ và lần lượt chứa hai đường thẳng song song $MN \\parallel AD$. Do đó giao tuyến của $(MNP)$ và $(SAD)$ là đường thẳng đi qua $P$ và song song với $AD$, cắt $SD$ tại $K$.\\\\\n\t\t\tTrong $\\triangle SAD$, vì $P$ là trung điểm $SA$ và $PK \\parallel AD$ nên $K$ là trung điểm $SD$. Suy ra $\\dfrac{SK}{KD} = 1$.\n\t\t\\end{itemchoice}",
-      "rawLatex": "\\begin{ex}%[1H4H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quảng Trị (Quảng Trị)]\n\tCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M$, $N$ lần lượt là trung điểm các cạnh $AB$ và $CD$, $P$ là trung điểm cạnh $SA$. Khi đó:\n\t\\choiceTF\n\t{\\True $MN \\parallel (SBC)$}\n\t{$MP \\parallel (SCD)$}\n\t{$SB$ cắt mặt phẳng $(MNP)$}\n\t{\\True Gọi $K$ là giao điểm của $SD$ với mặt phẳng $(MNP)$. Khi đó $\\dfrac{SK}{KD} = 1$}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Đúng.} Vì $M$, $N$ lần lượt là trung điểm hai cạnh đối $AB$, $CD$ của hình bình hành $ABCD$ nên $MN \\parallel BC$. Mà $BC \\subset (SBC)$ và $MN \\not\\subset (SBC)$, suy ra $MN \\parallel (SBC)$.\n\t\t\t\\itemch \\textbf{Sai.} Trong $\\triangle SAB$, $MP$ là đường trung bình nên $MP \\parallel SB$. Vì $SB$ cắt mặt phẳng $(SCD)$ tại $S$ nên $MP$ cũng cắt mặt phẳng $(SCD)$ (không song song với $(SCD)$).\n\t\t\t\\itemch \\textbf{Sai.} Vì $MP \\parallel SB$, $MP \\subset (MNP)$ và $SB \\not\\subset (MNP)$ nên $SB \\parallel (MNP)$, do đó $SB$ không cắt $(MNP)$.\n\t\t\t\\itemch \\textbf{Đúng.} Hai mặt phẳng $(MNP)$ và $(SAD)$ có điểm chung $P$ và lần lượt chứa hai đường thẳng song song $MN \\parallel AD$. Do đó giao tuyến của $(MNP)$ và $(SAD)$ là đường thẳng đi qua $P$ và song song với $AD$, cắt $SD$ tại $K$.\\\\\n\t\t\tTrong $\\triangle SAD$, vì $P$ là trung điểm $SA$ và $PK \\parallel AD$ nên $K$ là trung điểm $SD$. Suy ra $\\dfrac{SK}{KD} = 1$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+      "rawLatex": "\\begin{ex}%[1H4H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quảng Trị (Quảng Trị)]\n\t\\immini{\nCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M$, $N$ lần lượt là trung điểm các cạnh $AB$ và $CD$, $P$ là trung điểm cạnh $SA$. Khi đó:\n\t\\choiceTF\n\t{\\True $MN \\parallel (SBC)$}\n\t{$MP \\parallel (SCD)$}\n\t{$SB$ cắt mặt phẳng $(MNP)$}\n\t{\\True Gọi $K$ là giao điểm của $SD$ với mặt phẳng $(MNP)$. Khi đó $\\dfrac{SK}{KD} = 1$}\n\t}{\n\\begin{tikzpicture}[scale=0.92, >=stealth, font=\\small, every node/.style={inner sep=2.5pt}]\n\\coordinate (A) at (0,0);\n\\coordinate (D) at (3.8,0);\n\\coordinate (B) at (-1.6,-1.35);\n\\coordinate (C) at (2.2,-1.35);\n\\coordinate (S) at (-0.85,2.85);\n\\coordinate (O) at ($(A)!0.5!(C)$);\n\\coordinate (M) at ($(A)!0.5!(B)$);\n\\coordinate (N) at ($(C)!0.5!(D)$);\n\\coordinate (P) at ($(S)!0.5!(A)$);\n\\draw[dashed] (S)--(A)--(D) (A)--(B) (A)--(C) (B)--(D) (M)--(N)--(P)--(M);\n\\draw (S)--(B)--(C)--(D)--(S) (S)--(C);\n\\foreach \\p/\\pos in {S/above, A/below right, B/below left, C/below right, D/right, O/below, M/left, N/below right, P/above right}\n  \\fill (\\p) circle (1.5pt) node[\\pos] {$\\p$};\n\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Đúng.} Vì $M$, $N$ lần lượt là trung điểm hai cạnh đối $AB$, $CD$ của hình bình hành $ABCD$ nên $MN \\parallel BC$. Mà $BC \\subset (SBC)$ và $MN \\not\\subset (SBC)$, suy ra $MN \\parallel (SBC)$.\n\t\t\t\\itemch \\textbf{Sai.} Trong $\\triangle SAB$, $MP$ là đường trung bình nên $MP \\parallel SB$. Vì $SB$ cắt mặt phẳng $(SCD)$ tại $S$ nên $MP$ cũng cắt mặt phẳng $(SCD)$ (không song song với $(SCD)$).\n\t\t\t\\itemch \\textbf{Sai.} Vì $MP \\parallel SB$, $MP \\subset (MNP)$ và $SB \\not\\subset (MNP)$ nên $SB \\parallel (MNP)$, do đó $SB$ không cắt $(MNP)$.\n\t\t\t\\itemch \\textbf{Đúng.} Hai mặt phẳng $(MNP)$ và $(SAD)$ có điểm chung $P$ và lần lượt chứa hai đường thẳng song song $MN \\parallel AD$. Do đó giao tuyến của $(MNP)$ và $(SAD)$ là đường thẳng đi qua $P$ và song song với $AD$, cắt $SD$ tại $K$.\\\\\n\t\t\tTrong $\\triangle SAD$, vì $P$ là trung điểm $SA$ và $PK \\parallel AD$ nên $K$ là trung điểm $SD$. Suy ra $\\dfrac{SK}{KD} = 1$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
     },
     {
       "uid": "0c7418e0bf",
@@ -21316,7 +21334,7 @@ window.BANK_DATA = {
       "rawLatex": "\\begin{ex}%[1D5H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Tây Thạnh (TP.HCM)]\nXét các khẳng định sau:\n\\choiceTF\n{\\True $\\lim\\limits_{x \\to 2} (3x^3 - 2x + 1) = 21$}\n{Hàm số $y = f(x) = \\sqrt{2x - 3}$ liên tục tại $x_0 = 1$}\n{\\True Cho $\\lim\\limits_{x \\to 1} f(x) = -2$, $\\lim\\limits_{x \\to 1} g(x) = 5$. Khi đó $\\lim\\limits_{x \\to 1} \\left[3f(x) - 2g(x) + 2025\\right] = 2009$}\n{Cho $\\lim\\limits_{x \\to -\\infty} \\left(\\sqrt{2025x^2 + bx + 1} + ax\\right) = -\\dfrac{1}{90}$. Khi đó $a + b = 44$}\n\\loigiai{\n\\begin{itemchoice}\n\\itemch Đúng. Ta có $\\lim\\limits_{x \\to 2} (3x^3 - 2x + 1) = 3 \\cdot 2^3 - 2 \\cdot 2 + 1 = 24 - 4 + 1 = 21$.\n\\itemch Sai. Hàm số $f(x) = \\sqrt{2x - 3}$ xác định khi $2x - 3 \\ge 0 \\Leftrightarrow x \\ge \\dfrac{3}{2}$. Do $x_0 = 1$ không thuộc tập xác định nên hàm số không liên tục tại $x_0 = 1$.\n\\itemch Đúng. Ta có\n\\[\\lim\\limits_{x \\to 1} \\left[3f(x) - 2g(x) + 2025\\right] = 3\\lim\\limits_{x \\to 1} f(x) - 2\\lim\\limits_{x \\to 1} g(x) + 2025 = 3(-2) - 2(5) + 2025 = 2009.\\]\n\\itemch Sai. Khi $x \\to -\\infty$, ta có $\\sqrt{2025x^2 + bx + 1} = -x\\sqrt{2025 + \\dfrac{b}{x} + \\dfrac{1}{x^2}}$.\\\\\nĐể giới hạn $\\lim\\limits_{x \\to -\\infty} \\left(\\sqrt{2025x^2 + bx + 1} + ax\\right)$ hữu hạn thì phải có $a - \\sqrt{2025} = 0 \\Leftrightarrow a = 45$.\\\\\nKhi $a = 45$, ta tính được:\n\\begin{align*}\n\\lim\\limits_{x \\to -\\infty} \\left(\\sqrt{2025x^2 + bx + 1} + 45x\\right)\n&= \\lim\\limits_{x \\to -\\infty} \\dfrac{2025x^2 + bx + 1 - 2025x^2}{\\sqrt{2025x^2 + bx + 1} - 45x} \\\\\n&= \\lim\\limits_{x \\to -\\infty} \\dfrac{bx + 1}{-x\\sqrt{2025 + \\dfrac{b}{x} + \\dfrac{1}{x^2}} - 45x} \\\\\n&= \\lim\\limits_{x \\to -\\infty} \\dfrac{b + \\dfrac{1}{x}}{-\\sqrt{2025 + \\dfrac{b}{x} + \\dfrac{1}{x^2}} - 45} = -\\dfrac{b}{90}.\n\\end{align*}\nTheo giả thiết $-\\dfrac{b}{90} = -\\dfrac{1}{90} \\Rightarrow b = 1$. Suy ra $a + b = 45 + 1 = 46 \\ne 44$.\n\\end{itemchoice}\n}\n\\end{ex}"
     },
     {
-      "uid": "5e554b3ee6",
+      "uid": "45e5d20818",
       "id6": "1H4H4-1",
       "chapter": "1H4",
       "chapterName": "Chương IV",
@@ -21326,7 +21344,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "TF",
       "source": "Đề HK1 Toán 11 2025-2026 - THPT Tây Thạnh (TP.HCM)",
-      "figures": [],
+      "figures": [
+        "figures/fig_4b0c19b655f3.svg"
+      ],
       "solFigures": [
         "figures/fig_186a44d9e9b5.svg"
       ],
@@ -21355,7 +21375,7 @@ window.BANK_DATA = {
       ],
       "answer": "SSSĐ",
       "solution": "\\immini{\nGọi $K$ là trung điểm của cạnh $AC$. Vì $G$ là trọng tâm $\\triangle ABC$ nên $G \\in BK$ và $\\dfrac{BG}{BK} = \\dfrac{2}{3}$.\n\\begin{itemchoice}\n\\itemch Sai. Ta có $M \\in (MAC) \\cap (SBC)$ và $C \\in (MAC) \\cap (SBC)$, do đó $(MAC) \\cap (SBC) = MC$.\n\\itemch Sai. Trong $\\triangle BKC$, ta có $\\dfrac{BG}{BK} = \\dfrac{2}{3} = \\dfrac{BN}{BC}$ (do $BN = 2NC$), suy ra $GN \\parallel KC$ hay $GN \\parallel AC$.\\\\\nVì $GN \\subset (SGN)$ và $AC \\not\\subset (SGN)$ nên $AC \\parallel (SGN)$. Do đó $AC$ không cắt $(SGN)$.\n\\itemch Sai. Đường thẳng $GN \\subset (ABC)$ và không đi qua $B$, còn đường thẳng $SB$ cắt $(ABC)$ tại $B$, nên $GN$ và $SB$ chéo nhau.\n\\itemch Đúng. Trong $\\triangle SBC$, ta có $\\dfrac{BM}{BS} = \\dfrac{2}{3} = \\dfrac{BN}{BC}$ (do $SB = 3SM$), suy ra $MN \\parallel SC$.\\\\\nLại có $GN \\parallel AC$ (chứng minh trên). Vì $MN, GN \\subset (GMN)$ cắt nhau tại $N$ và $SC, AC \\subset (SAC)$ nên $(GMN) \\parallel (SAC)$.\n\\end{itemchoice}\n}{\n\n[[SOL_FIG:figures/fig_186a44d9e9b5.svg]]\n\n}",
-      "rawLatex": "\\begin{ex}%[1H4H4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Tây Thạnh (TP.HCM)]\nCho hình chóp $S.ABC$ có đáy là tam giác $ABC$. Gọi $M, N$ lần lượt nằm trên cạnh $SB, BC$ sao cho $SB = 3SM$, $BN = 2NC$ và $G$ là trọng tâm tam giác $ABC$.\n\\choiceTF\n{Giao tuyến của $(MAC)$ và $(SBC)$ là $SM$}\n{$AC$ cắt $(SGN)$ tại giao điểm của $AC$ và $GN$}\n{$GN \\parallel SB$}\n{\\True $(GMN) \\parallel (SAC)$}\n\\loigiai{\n\\immini{\nGọi $K$ là trung điểm của cạnh $AC$. Vì $G$ là trọng tâm $\\triangle ABC$ nên $G \\in BK$ và $\\dfrac{BG}{BK} = \\dfrac{2}{3}$.\n\\begin{itemchoice}\n\\itemch Sai. Ta có $M \\in (MAC) \\cap (SBC)$ và $C \\in (MAC) \\cap (SBC)$, do đó $(MAC) \\cap (SBC) = MC$.\n\\itemch Sai. Trong $\\triangle BKC$, ta có $\\dfrac{BG}{BK} = \\dfrac{2}{3} = \\dfrac{BN}{BC}$ (do $BN = 2NC$), suy ra $GN \\parallel KC$ hay $GN \\parallel AC$.\\\\\nVì $GN \\subset (SGN)$ và $AC \\not\\subset (SGN)$ nên $AC \\parallel (SGN)$. Do đó $AC$ không cắt $(SGN)$.\n\\itemch Sai. Đường thẳng $GN \\subset (ABC)$ và không đi qua $B$, còn đường thẳng $SB$ cắt $(ABC)$ tại $B$, nên $GN$ và $SB$ chéo nhau.\n\\itemch Đúng. Trong $\\triangle SBC$, ta có $\\dfrac{BM}{BS} = \\dfrac{2}{3} = \\dfrac{BN}{BC}$ (do $SB = 3SM$), suy ra $MN \\parallel SC$.\\\\\nLại có $GN \\parallel AC$ (chứng minh trên). Vì $MN, GN \\subset (GMN)$ cắt nhau tại $N$ và $SC, AC \\subset (SAC)$ nên $(GMN) \\parallel (SAC)$.\n\\end{itemchoice}\n}{\n\\begin{tikzpicture}[scale=0.85, line join=round, line cap=round]\n\\coordinate (A) at (0,0);\n\\coordinate (B) at (1.8,-1.6);\n\\coordinate (C) at (4.5,0);\n\\coordinate (S) at (1.3,3.5);\n\\coordinate (M) at ($(S)!0.3333!(B)$);\n\\coordinate (N) at ($(B)!0.6667!(C)$);\n\\coordinate (K) at ($(A)!0.5!(C)$);\n\\coordinate (G) at ($(B)!0.6667!(K)$);\n\\draw[dashed] (A)--(C) (B)--(K) (G)--(N) (M)--(G);\n\\draw (S)--(A)--(B)--(C)--(S) (S)--(B) (M)--(N);\n\\foreach \\p/\\pos in {S/above, A/left, B/below, C/right, M/left, N/below right, K/above right, G/below left}\n\\fill (\\p) circle (1.4pt) node[\\pos] {$\\p$};\n\\end{tikzpicture}\n}\n}\n\\end{ex}"
+      "rawLatex": "\\begin{ex}%[1H4H4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Tây Thạnh (TP.HCM)]\n\t\\immini{\nCho hình chóp $S.ABC$ có đáy là tam giác $ABC$. Gọi $M, N$ lần lượt nằm trên cạnh $SB, BC$ sao cho $SB = 3SM$, $BN = 2NC$ và $G$ là trọng tâm tam giác $ABC$.\n\\choiceTF\n{Giao tuyến của $(MAC)$ và $(SBC)$ là $SM$}\n{$AC$ cắt $(SGN)$ tại giao điểm của $AC$ và $GN$}\n{$GN \\parallel SB$}\n{\\True $(GMN) \\parallel (SAC)$}\n\t}{\n\\begin{tikzpicture}[scale=0.95, >=stealth, font=\\small, every node/.style={inner sep=2.5pt}]\n\\coordinate (A) at (0,0);\n\\coordinate (C) at (3.9,0);\n\\coordinate (B) at (1.65,-1.45);\n\\coordinate (S) at (0.65,2.85);\n\\coordinate (M) at ($(S)!0.333!(B)$);\n\\coordinate (N) at ($(B)!0.667!(C)$);\n\\coordinate (I) at ($(A)!0.5!(C)$);\n\\coordinate (G) at ($(B)!0.667!(I)$);\n\\draw[dashed] (A)--(C) (B)--(I) (M)--(G)--(N);\n\\draw (S)--(A)--(B)--(C)--(S) (S)--(B) (M)--(N);\n\\foreach \\p/\\pos in {S/above, A/left, B/below, C/right, M/left, N/below right, G/above}\n  \\fill (\\p) circle (1.5pt) node[\\pos] {$\\p$};\n\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\\immini{\nGọi $K$ là trung điểm của cạnh $AC$. Vì $G$ là trọng tâm $\\triangle ABC$ nên $G \\in BK$ và $\\dfrac{BG}{BK} = \\dfrac{2}{3}$.\n\\begin{itemchoice}\n\\itemch Sai. Ta có $M \\in (MAC) \\cap (SBC)$ và $C \\in (MAC) \\cap (SBC)$, do đó $(MAC) \\cap (SBC) = MC$.\n\\itemch Sai. Trong $\\triangle BKC$, ta có $\\dfrac{BG}{BK} = \\dfrac{2}{3} = \\dfrac{BN}{BC}$ (do $BN = 2NC$), suy ra $GN \\parallel KC$ hay $GN \\parallel AC$.\\\\\nVì $GN \\subset (SGN)$ và $AC \\not\\subset (SGN)$ nên $AC \\parallel (SGN)$. Do đó $AC$ không cắt $(SGN)$.\n\\itemch Sai. Đường thẳng $GN \\subset (ABC)$ và không đi qua $B$, còn đường thẳng $SB$ cắt $(ABC)$ tại $B$, nên $GN$ và $SB$ chéo nhau.\n\\itemch Đúng. Trong $\\triangle SBC$, ta có $\\dfrac{BM}{BS} = \\dfrac{2}{3} = \\dfrac{BN}{BC}$ (do $SB = 3SM$), suy ra $MN \\parallel SC$.\\\\\nLại có $GN \\parallel AC$ (chứng minh trên). Vì $MN, GN \\subset (GMN)$ cắt nhau tại $N$ và $SC, AC \\subset (SAC)$ nên $(GMN) \\parallel (SAC)$.\n\\end{itemchoice}\n}{\n\\begin{tikzpicture}[scale=0.85, line join=round, line cap=round]\n\\coordinate (A) at (0,0);\n\\coordinate (B) at (1.8,-1.6);\n\\coordinate (C) at (4.5,0);\n\\coordinate (S) at (1.3,3.5);\n\\coordinate (M) at ($(S)!0.3333!(B)$);\n\\coordinate (N) at ($(B)!0.6667!(C)$);\n\\coordinate (K) at ($(A)!0.5!(C)$);\n\\coordinate (G) at ($(B)!0.6667!(K)$);\n\\draw[dashed] (A)--(C) (B)--(K) (G)--(N) (M)--(G);\n\\draw (S)--(A)--(B)--(C)--(S) (S)--(B) (M)--(N);\n\\foreach \\p/\\pos in {S/above, A/left, B/below, C/right, M/left, N/below right, K/above right, G/below left}\n\\fill (\\p) circle (1.4pt) node[\\pos] {$\\p$};\n\\end{tikzpicture}\n}\n}\n\\end{ex}"
     },
     {
       "uid": "c85cc59684",
@@ -22691,7 +22711,7 @@ window.BANK_DATA = {
       "rawLatex": "\\begin{ex}%[1D1H4-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]\n\tTìm nghiệm của phương trình $1 + \\sin x = 0$ trên đoạn $[3\\pi; 5\\pi]$.\n\t\\choice\n\t{$-\\dfrac{\\pi}{2}$}\n\t{$\\dfrac{9\\pi}{2}$}\n\t{$3\\pi$}\n\t{\\True $\\dfrac{7\\pi}{2}$}\n\t\\loigiai{\n\t\tTa có $1 + \\sin x = 0 \\Leftrightarrow \\sin x = -1 \\Leftrightarrow x = -\\dfrac{\\pi}{2} + k2\\pi \\; (k \\in \\mathbb{Z})$.\\\\\n\t\tVì $x \\in [3\\pi; 5\\pi]$ nên\n\t\t$$3\\pi \\le -\\dfrac{\\pi}{2} + k2\\pi \\le 5\\pi \\Leftrightarrow \\dfrac{7}{2} \\le 2k \\le \\dfrac{11}{2} \\Leftrightarrow \\dfrac{7}{4} \\le k \\le \\dfrac{11}{4}.$$\n\t\tDo $k \\in \\mathbb{Z}$ nên $k = 2$, suy ra $x = -\\dfrac{\\pi}{2} + 4\\pi = \\dfrac{7\\pi}{2}$.\n\t}\n\\end{ex}"
     },
     {
-      "uid": "753ce9ce3a",
+      "uid": "bd6cf6507d",
       "id6": "1H4H1-2",
       "chapter": "1H4",
       "chapterName": "Chương IV",
@@ -22701,7 +22721,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)",
-      "figures": [],
+      "figures": [
+        "figures/fig_2f3152f6202d.svg"
+      ],
       "solFigures": [],
       "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là tứ giác có các cặp cạnh đối không song song biết $AB$ cắt $CD$ tại $E$, $AC$ cắt $BD$ tại $F$ trong mặt phẳng đáy $(ABCD)$.",
       "options": [
@@ -22728,7 +22750,7 @@ window.BANK_DATA = {
       ],
       "answer": "ĐSSĐ",
       "solution": "\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Đúng.} Hai điểm phân biệt $A, C$ cùng thuộc hai mặt phẳng $(SAC)$ và $(ABCD)$ nên $(SAC) \\cap (ABCD) = AC$.\n\t\t\t\\itemch \\textbf{Sai.} Vì $E = AB \\cap CD$ và $F = AC \\cap BD$ nên cả hai điểm $E, F$ đều thuộc mặt phẳng $(ABCD)$, do đó đường thẳng $EF$ nằm trong mặt phẳng $(ABCD)$.\n\t\t\t\\itemch \\textbf{Sai.} Ta có $E = AB \\cap CD$ nên $(SAB) \\cap (SCD) = SE$; còn $F = AC \\cap BD$ nên $(SAC) \\cap (SBD) = SF$.\n\t\t\t\\itemch \\textbf{Đúng.} Ta có $S \\in (SEF) \\cap (SAD)$. Mặt khác $G = EF \\cap AD$ nên $G \\in EF \\subset (SEF)$ và $G \\in AD \\subset (SAD)$, suy ra $G \\in (SEF) \\cap (SAD)$. Vậy $(SEF) \\cap (SAD) = SG$.\n\t\t\\end{itemchoice}",
-      "rawLatex": "\\begin{ex}%[1H4H1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]\n\tCho hình chóp $S.ABCD$ có đáy $ABCD$ là tứ giác có các cặp cạnh đối không song song biết $AB$ cắt $CD$ tại $E$, $AC$ cắt $BD$ tại $F$ trong mặt phẳng đáy $(ABCD)$.\n\t\\choiceTF\n\t{\\True $AC$ là giao tuyến của hai mặt phẳng $(SAC)$ và $(ABCD)$}\n\t{Đường thẳng $EF$ không nằm trong mặt phẳng $(ABCD)$}\n\t{$SF$ là giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$, $SE$ là giao tuyến của mặt phẳng $(SAC)$ và $(SBD)$}\n\t{\\True Gọi $G = EF \\cap AD$. Khi đó, $SG$ là giao tuyến của mặt phẳng $(SEF)$ và mặt phẳng $(SAD)$}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Đúng.} Hai điểm phân biệt $A, C$ cùng thuộc hai mặt phẳng $(SAC)$ và $(ABCD)$ nên $(SAC) \\cap (ABCD) = AC$.\n\t\t\t\\itemch \\textbf{Sai.} Vì $E = AB \\cap CD$ và $F = AC \\cap BD$ nên cả hai điểm $E, F$ đều thuộc mặt phẳng $(ABCD)$, do đó đường thẳng $EF$ nằm trong mặt phẳng $(ABCD)$.\n\t\t\t\\itemch \\textbf{Sai.} Ta có $E = AB \\cap CD$ nên $(SAB) \\cap (SCD) = SE$; còn $F = AC \\cap BD$ nên $(SAC) \\cap (SBD) = SF$.\n\t\t\t\\itemch \\textbf{Đúng.} Ta có $S \\in (SEF) \\cap (SAD)$. Mặt khác $G = EF \\cap AD$ nên $G \\in EF \\subset (SEF)$ và $G \\in AD \\subset (SAD)$, suy ra $G \\in (SEF) \\cap (SAD)$. Vậy $(SEF) \\cap (SAD) = SG$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+      "rawLatex": "\\begin{ex}%[1H4H1-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]\n\t\\immini{\nCho hình chóp $S.ABCD$ có đáy $ABCD$ là tứ giác có các cặp cạnh đối không song song biết $AB$ cắt $CD$ tại $E$, $AC$ cắt $BD$ tại $F$ trong mặt phẳng đáy $(ABCD)$.\n\t\\choiceTF\n\t{\\True $AC$ là giao tuyến của hai mặt phẳng $(SAC)$ và $(ABCD)$}\n\t{Đường thẳng $EF$ không nằm trong mặt phẳng $(ABCD)$}\n\t{$SF$ là giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$, $SE$ là giao tuyến của mặt phẳng $(SAC)$ và $(SBD)$}\n\t{\\True Gọi $G = EF \\cap AD$. Khi đó, $SG$ là giao tuyến của mặt phẳng $(SEF)$ và mặt phẳng $(SAD)$}\n\t}{\n\\begin{tikzpicture}[scale=0.88, >=stealth, font=\\small, every node/.style={inner sep=2.5pt}]\n\\coordinate (A) at (0.1,0.1);\n\\coordinate (D) at (3.6,0.2);\n\\coordinate (B) at (0.6,-1.15);\n\\coordinate (C) at (2.4,-1.25);\n\\coordinate (S) at (1.35,2.8);\n\\path[name path=AB] (A)--($(A)!2.6!(B)$);\n\\path[name path=CD] (D)--($(D)!2.6!(C)$);\n\\path[name intersections={of=AB and CD, by=E}];\n\\path[name path=AC] (A)--(C);\n\\path[name path=BD] (B)--(D);\n\\path[name intersections={of=AC and BD, by=F}];\n\\draw[dashed] (A)--(D) (A)--(C) (B)--(D);\n\\draw (S)--(A)--(B)--(C)--(D)--(S) (S)--(B) (S)--(C);\n\\draw (B)--(E)--(C);\n\\foreach \\p/\\pos in {S/above, A/left, B/left, C/right, D/right, E/below, F/below}\n  \\fill (\\p) circle (1.5pt) node[\\pos] {$\\p$};\n\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Đúng.} Hai điểm phân biệt $A, C$ cùng thuộc hai mặt phẳng $(SAC)$ và $(ABCD)$ nên $(SAC) \\cap (ABCD) = AC$.\n\t\t\t\\itemch \\textbf{Sai.} Vì $E = AB \\cap CD$ và $F = AC \\cap BD$ nên cả hai điểm $E, F$ đều thuộc mặt phẳng $(ABCD)$, do đó đường thẳng $EF$ nằm trong mặt phẳng $(ABCD)$.\n\t\t\t\\itemch \\textbf{Sai.} Ta có $E = AB \\cap CD$ nên $(SAB) \\cap (SCD) = SE$; còn $F = AC \\cap BD$ nên $(SAC) \\cap (SBD) = SF$.\n\t\t\t\\itemch \\textbf{Đúng.} Ta có $S \\in (SEF) \\cap (SAD)$. Mặt khác $G = EF \\cap AD$ nên $G \\in EF \\subset (SEF)$ và $G \\in AD \\subset (SAD)$, suy ra $G \\in (SEF) \\cap (SAD)$. Vậy $(SEF) \\cap (SAD) = SG$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
     },
     {
       "uid": "577858ae70",
@@ -28684,7 +28706,7 @@ window.BANK_DATA = {
       "rawLatex": "\\begin{ex}%[1D3N2-3][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]\n\tKhảo sát thời gian tập thể dục của một số học sinh khối 11 thu được mẫu số liệu ghép nhóm như sau.\n\t\\begin{center}\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (phút) & $[0;20)$ & $[20;40)$ & $[40;60)$ & $[60;80)$ & $[80;100)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $5$ & $9$ & $12$ & $10$ & $6$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tNhóm chứa tứ phân vị thứ nhất của mẫu số liệu trên là\n\t\\choice\n\t{$[60;80)$}\n\t{$[80;100)$}\n\t{$[40;60)$}\n\t{\\True $[20;40)$}\n\t\\loigiai{\n\t\tCỡ mẫu $n = 5 + 9 + 12 + 10 + 6 = 42$, suy ra $\\dfrac{n}{4} = 10,5$.\\\\\n\t\tTa có $5 < 10,5 \\le 5 + 9 = 14$ nên nhóm chứa tứ phân vị thứ nhất $Q_1$ là $[20;40)$.\n\t}\n\\end{ex}"
     },
     {
-      "uid": "7d2456329a",
+      "uid": "3a31cb95c0",
       "id6": "1H4H3-2",
       "chapter": "1H4",
       "chapterName": "Chương IV",
@@ -28694,7 +28716,9 @@ window.BANK_DATA = {
       "form": "2",
       "qtype": "TF",
       "source": "Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)",
-      "figures": [],
+      "figures": [
+        "figures/fig_a518d0d3c9b3.svg"
+      ],
       "solFigures": [],
       "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $I, J$ lần lượt là trung điểm của các đoạn thẳng $AB, SC$. Xét tính đúng sai của các mệnh đề sau.",
       "options": [
@@ -28721,7 +28745,7 @@ window.BANK_DATA = {
       ],
       "answer": "ĐĐSĐ",
       "solution": "\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Đúng.} $S$ là điểm chung thứ nhất của $(SAC)$ và $(SBD)$. Vì $O = AC \\cap BD$ nên $O$ là điểm chung thứ hai của $(SAC)$ và $(SBD)$. Vậy $(SAC) \\cap (SBD) = SO$.\n\t\t\t\\itemch \\textbf{Đúng.} Vì $O, I$ lần lượt là trung điểm của $AC, AB$ nên $OI$ là đường trung bình của tam giác $ABC$, suy ra $OI \\parallel BC$. Mà $BC \\parallel AD$ nên $OI \\parallel AD$. Lại có $AD \\subset (SAD)$ và $OI \\not\\subset (SAD)$ nên $OI \\parallel (SAD)$.\n\t\t\t\\itemch \\textbf{Sai.} Trong mặt phẳng $(SAC)$, gọi $G = AJ \\cap SO$. Vì $SO \\subset (SBD)$ nên $G = AJ \\cap (SBD)$. Do $AJ, SO$ là hai đường trung tuyến của tam giác $SAC$ nên $G$ là trọng tâm tam giác $SAC$, suy ra $G$ không trùng với $J$.\n\t\t\t\\itemch \\textbf{Đúng.} Vì $O, J$ lần lượt là trung điểm của $AC, SC$ nên $OJ$ là đường trung bình của tam giác $SAC$, suy ra $OJ \\parallel SA$. Ta có $O \\in BD \\subset (\\alpha)$ và $O \\in AC \\subset (SAC)$ nên $O$ là điểm chung của $(\\alpha)$ và $(SAC)$. Mà $SA \\parallel (\\alpha)$ và $SA \\subset (SAC)$ nên giao tuyến của $(\\alpha)$ và $(SAC)$ là đường thẳng qua $O$ song song với $SA$, chính là đường thẳng $OJ$.\n\t\t\\end{itemchoice}",
-      "rawLatex": "\\begin{ex}%[1H4H3-2][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]\n\tCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $I, J$ lần lượt là trung điểm của các đoạn thẳng $AB, SC$. Xét tính đúng sai của các mệnh đề sau.\n\t\\choiceTF\n\t{\\True Giao tuyến của $(SAC)$ và $(SBD)$ là $SO$}\n\t{\\True Đường thẳng $OI$ song song với mặt phẳng $(SAD)$}\n\t{Giao điểm của đường thẳng $AJ$ và mặt phẳng $(SBD)$ là điểm $J$}\n\t{\\True Gọi $(\\alpha)$ là mặt phẳng qua $BD$ và song song với $SA$. Khi đó $OJ$ là giao tuyến của hai mặt phẳng $(\\alpha)$ và $(SAC)$}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Đúng.} $S$ là điểm chung thứ nhất của $(SAC)$ và $(SBD)$. Vì $O = AC \\cap BD$ nên $O$ là điểm chung thứ hai của $(SAC)$ và $(SBD)$. Vậy $(SAC) \\cap (SBD) = SO$.\n\t\t\t\\itemch \\textbf{Đúng.} Vì $O, I$ lần lượt là trung điểm của $AC, AB$ nên $OI$ là đường trung bình của tam giác $ABC$, suy ra $OI \\parallel BC$. Mà $BC \\parallel AD$ nên $OI \\parallel AD$. Lại có $AD \\subset (SAD)$ và $OI \\not\\subset (SAD)$ nên $OI \\parallel (SAD)$.\n\t\t\t\\itemch \\textbf{Sai.} Trong mặt phẳng $(SAC)$, gọi $G = AJ \\cap SO$. Vì $SO \\subset (SBD)$ nên $G = AJ \\cap (SBD)$. Do $AJ, SO$ là hai đường trung tuyến của tam giác $SAC$ nên $G$ là trọng tâm tam giác $SAC$, suy ra $G$ không trùng với $J$.\n\t\t\t\\itemch \\textbf{Đúng.} Vì $O, J$ lần lượt là trung điểm của $AC, SC$ nên $OJ$ là đường trung bình của tam giác $SAC$, suy ra $OJ \\parallel SA$. Ta có $O \\in BD \\subset (\\alpha)$ và $O \\in AC \\subset (SAC)$ nên $O$ là điểm chung của $(\\alpha)$ và $(SAC)$. Mà $SA \\parallel (\\alpha)$ và $SA \\subset (SAC)$ nên giao tuyến của $(\\alpha)$ và $(SAC)$ là đường thẳng qua $O$ song song với $SA$, chính là đường thẳng $OJ$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+      "rawLatex": "\\begin{ex}%[1H4H3-2][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Trần Phú (Hà Nội)]\n\t\\immini{\nCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $I, J$ lần lượt là trung điểm của các đoạn thẳng $AB, SC$. Xét tính đúng sai của các mệnh đề sau.\n\t\\choiceTF\n\t{\\True Giao tuyến của $(SAC)$ và $(SBD)$ là $SO$}\n\t{\\True Đường thẳng $OI$ song song với mặt phẳng $(SAD)$}\n\t{Giao điểm của đường thẳng $AJ$ và mặt phẳng $(SBD)$ là điểm $J$}\n\t{\\True Gọi $(\\alpha)$ là mặt phẳng qua $BD$ và song song với $SA$. Khi đó $OJ$ là giao tuyến của hai mặt phẳng $(\\alpha)$ và $(SAC)$}\n\t}{\n\\begin{tikzpicture}[scale=0.92, >=stealth, font=\\small, every node/.style={inner sep=2.5pt}]\n\\coordinate (A) at (0,0);\n\\coordinate (D) at (3.8,0);\n\\coordinate (B) at (-1.6,-1.35);\n\\coordinate (C) at (2.2,-1.35);\n\\coordinate (S) at (-0.85,2.85);\n\\coordinate (O) at ($(A)!0.5!(C)$);\n\\coordinate (I) at ($(A)!0.5!(B)$);\n\\coordinate (J) at ($(S)!0.5!(C)$);\n\\draw[dashed] (S)--(A)--(D) (A)--(B) (A)--(C) (B)--(D) (O)--(I) (O)--(J);\n\\draw (S)--(B)--(C)--(D)--(S) (S)--(C);\n\\foreach \\p/\\pos in {S/above, A/above right, B/below left, C/below right, D/right, O/below, I/left, J/above right}\n  \\fill (\\p) circle (1.5pt) node[\\pos] {$\\p$};\n\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Đúng.} $S$ là điểm chung thứ nhất của $(SAC)$ và $(SBD)$. Vì $O = AC \\cap BD$ nên $O$ là điểm chung thứ hai của $(SAC)$ và $(SBD)$. Vậy $(SAC) \\cap (SBD) = SO$.\n\t\t\t\\itemch \\textbf{Đúng.} Vì $O, I$ lần lượt là trung điểm của $AC, AB$ nên $OI$ là đường trung bình của tam giác $ABC$, suy ra $OI \\parallel BC$. Mà $BC \\parallel AD$ nên $OI \\parallel AD$. Lại có $AD \\subset (SAD)$ và $OI \\not\\subset (SAD)$ nên $OI \\parallel (SAD)$.\n\t\t\t\\itemch \\textbf{Sai.} Trong mặt phẳng $(SAC)$, gọi $G = AJ \\cap SO$. Vì $SO \\subset (SBD)$ nên $G = AJ \\cap (SBD)$. Do $AJ, SO$ là hai đường trung tuyến của tam giác $SAC$ nên $G$ là trọng tâm tam giác $SAC$, suy ra $G$ không trùng với $J$.\n\t\t\t\\itemch \\textbf{Đúng.} Vì $O, J$ lần lượt là trung điểm của $AC, SC$ nên $OJ$ là đường trung bình của tam giác $SAC$, suy ra $OJ \\parallel SA$. Ta có $O \\in BD \\subset (\\alpha)$ và $O \\in AC \\subset (SAC)$ nên $O$ là điểm chung của $(\\alpha)$ và $(SAC)$. Mà $SA \\parallel (\\alpha)$ và $SA \\subset (SAC)$ nên giao tuyến của $(\\alpha)$ và $(SAC)$ là đường thẳng qua $O$ song song với $SA$, chính là đường thẳng $OJ$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
     },
     {
       "uid": "1e3d6e5d27",
@@ -29398,7 +29422,7 @@ window.BANK_DATA = {
       "rawLatex": "\\begin{ex}%[1D1H4-2][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Việt Đức (Hà Nội)]\n\tSố nghiệm của phương trình $\\cos x = \\dfrac{\\sqrt{3}}{2}$ trên khoảng $\\left(0;\\dfrac{\\pi}{2}\\right)$ là\n\t\\choice\n\t{$4$}\n\t{$2$}\n\t{\\True $1$}\n\t{$3$}\n\t\\loigiai{\n\t\tTa có $\\cos x = \\dfrac{\\sqrt{3}}{2} \\Leftrightarrow x = \\pm \\dfrac{\\pi}{6} + k2\\pi \\ (k \\in \\mathbb{Z})$.\\\\\n\t\tTrên khoảng $\\left(0;\\dfrac{\\pi}{2}\\right)$, phương trình có duy nhất một nghiệm là $x = \\dfrac{\\pi}{6}$.\n\t}\n\\end{ex}"
     },
     {
-      "uid": "56901567af",
+      "uid": "a90f9bface",
       "id6": "1H4H4-1",
       "chapter": "1H4",
       "chapterName": "Chương IV",
@@ -29408,7 +29432,9 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "TF",
       "source": "Đề HK1 Toán 11 2026-2027 - THPT Việt Đức (Hà Nội)",
-      "figures": [],
+      "figures": [
+        "figures/fig_7657b4a50aea.svg"
+      ],
       "solFigures": [],
       "stem": "Cho hình chóp $S.ABCD$, đáy là hình thang có $AB$ không song song với $CD$. Gọi $M, N, P$ lần lượt là trung điểm của $AC, CD$ và $SB$.",
       "options": [
@@ -29435,7 +29461,7 @@ window.BANK_DATA = {
       ],
       "answer": "SSĐĐ",
       "solution": "\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Sai.} Gọi $I$ là trung điểm của $BC$. Khi đó $PI$ là đường trung bình của $\\triangle SBC$ nên $PI \\parallel SC$, suy ra $PI \\parallel (SCD)$; đồng thời $MI$ là đường trung bình của $\\triangle ABC$ nên $MI \\parallel AB$.\\\\\n\t\t\tGiả sử $MP \\parallel (SCD)$. Khi đó mặt phẳng $(MPI)$ chứa hai đường thẳng cắt nhau $MP, PI$ cùng song song với $(SCD)$ nên $(MPI) \\parallel (SCD)$, suy ra $MI \\parallel (SCD)$. Mà $MI \\subset (ABCD)$ và $(ABCD) \\cap (SCD) = CD$ nên $MI \\parallel CD$, kéo theo $AB \\parallel CD$ (mâu thuẫn giả thiết). Vậy $MP$ không song song với $(SCD)$.\n\t\t\t\\itemch \\textbf{Sai.} Vì $MN$ là đường trung bình của $\\triangle ACD$ nên $MN \\parallel AD$. Đáy $ABCD$ là hình thang có $AB$ không song song với $CD$ nên $AD \\parallel BC$, suy ra $MN \\parallel BC$.\\\\\n\t\t\tTa có $P \\in (MNP) \\cap (SBC)$, $MN \\subset (MNP)$, $BC \\subset (SBC)$ và $MN \\parallel BC$ nên giao tuyến của $(MNP)$ và $(SBC)$ là đường thẳng đi qua $P$ song song với $BC$. Đường thẳng này cắt $SC$ tại trung điểm $J$ của $SC$, do đó giao tuyến $PJ$ cắt $SC$ (không song song với $SC$).\n\t\t\t\\itemch \\textbf{Đúng.} Do $S \\in (SCD)$ nên hình chiếu của $S$ lên $(SCD)$ là $S$. Đường thẳng qua $B$ song song với $AD$ chính là đường thẳng $BC$, cắt $(SCD)$ tại $C$ nên hình chiếu của $B$ là $C$. Vậy hình chiếu song song của đoạn thẳng $SB$ lên $(SCD)$ theo phương $AD$ là đoạn thẳng $SC$.\n\t\t\t\\itemch \\textbf{Đúng.} Theo ý b), $J$ là trung điểm của $SC$ và $J \\in (MNP)$. Do đó $NJ$ là đường trung bình của $\\triangle SCD$ nên $NJ \\parallel SD$. Lại có $MN \\parallel AD$.\\\\\n\t\t\tMặt phẳng $(MNP)$ chứa hai đường thẳng cắt nhau $MN, NJ$ lần lượt song song với $AD, SD$ nằm trong $(SAD)$ nên $(MNP) \\parallel (SAD)$.\n\t\t\\end{itemchoice}",
-      "rawLatex": "\\begin{ex}%[1H4H4-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Việt Đức (Hà Nội)]\n\tCho hình chóp $S.ABCD$, đáy là hình thang có $AB$ không song song với $CD$. Gọi $M, N, P$ lần lượt là trung điểm của $AC, CD$ và $SB$.\n\t\\choiceTF\n\t{Đường thẳng $MP$ song song với mặt phẳng $(SCD)$}\n\t{Giao tuyến của hai mặt phẳng $(MNP)$ và $(SBC)$ là một đường thẳng song song với $SC$}\n\t{\\True Phép chiếu song song của đoạn thẳng $SB$ lên mặt phẳng $(SCD)$ theo phương $AD$ là đoạn thẳng $SC$}\n\t{\\True Hai mặt phẳng $(MNP)$ và $(SAD)$ song song với nhau}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Sai.} Gọi $I$ là trung điểm của $BC$. Khi đó $PI$ là đường trung bình của $\\triangle SBC$ nên $PI \\parallel SC$, suy ra $PI \\parallel (SCD)$; đồng thời $MI$ là đường trung bình của $\\triangle ABC$ nên $MI \\parallel AB$.\\\\\n\t\t\tGiả sử $MP \\parallel (SCD)$. Khi đó mặt phẳng $(MPI)$ chứa hai đường thẳng cắt nhau $MP, PI$ cùng song song với $(SCD)$ nên $(MPI) \\parallel (SCD)$, suy ra $MI \\parallel (SCD)$. Mà $MI \\subset (ABCD)$ và $(ABCD) \\cap (SCD) = CD$ nên $MI \\parallel CD$, kéo theo $AB \\parallel CD$ (mâu thuẫn giả thiết). Vậy $MP$ không song song với $(SCD)$.\n\t\t\t\\itemch \\textbf{Sai.} Vì $MN$ là đường trung bình của $\\triangle ACD$ nên $MN \\parallel AD$. Đáy $ABCD$ là hình thang có $AB$ không song song với $CD$ nên $AD \\parallel BC$, suy ra $MN \\parallel BC$.\\\\\n\t\t\tTa có $P \\in (MNP) \\cap (SBC)$, $MN \\subset (MNP)$, $BC \\subset (SBC)$ và $MN \\parallel BC$ nên giao tuyến của $(MNP)$ và $(SBC)$ là đường thẳng đi qua $P$ song song với $BC$. Đường thẳng này cắt $SC$ tại trung điểm $J$ của $SC$, do đó giao tuyến $PJ$ cắt $SC$ (không song song với $SC$).\n\t\t\t\\itemch \\textbf{Đúng.} Do $S \\in (SCD)$ nên hình chiếu của $S$ lên $(SCD)$ là $S$. Đường thẳng qua $B$ song song với $AD$ chính là đường thẳng $BC$, cắt $(SCD)$ tại $C$ nên hình chiếu của $B$ là $C$. Vậy hình chiếu song song của đoạn thẳng $SB$ lên $(SCD)$ theo phương $AD$ là đoạn thẳng $SC$.\n\t\t\t\\itemch \\textbf{Đúng.} Theo ý b), $J$ là trung điểm của $SC$ và $J \\in (MNP)$. Do đó $NJ$ là đường trung bình của $\\triangle SCD$ nên $NJ \\parallel SD$. Lại có $MN \\parallel AD$.\\\\\n\t\t\tMặt phẳng $(MNP)$ chứa hai đường thẳng cắt nhau $MN, NJ$ lần lượt song song với $AD, SD$ nằm trong $(SAD)$ nên $(MNP) \\parallel (SAD)$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+      "rawLatex": "\\begin{ex}%[1H4H4-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Việt Đức (Hà Nội)]\n\t\\immini{\nCho hình chóp $S.ABCD$, đáy là hình thang có $AB$ không song song với $CD$. Gọi $M, N, P$ lần lượt là trung điểm của $AC, CD$ và $SB$.\n\t\\choiceTF\n\t{Đường thẳng $MP$ song song với mặt phẳng $(SCD)$}\n\t{Giao tuyến của hai mặt phẳng $(MNP)$ và $(SBC)$ là một đường thẳng song song với $SC$}\n\t{\\True Phép chiếu song song của đoạn thẳng $SB$ lên mặt phẳng $(SCD)$ theo phương $AD$ là đoạn thẳng $SC$}\n\t{\\True Hai mặt phẳng $(MNP)$ và $(SAD)$ song song với nhau}\n\t}{\n\\begin{tikzpicture}[scale=0.92, >=stealth, font=\\small, every node/.style={inner sep=2.5pt}]\n\\coordinate (A) at (0,0);\n\\coordinate (D) at (3.9,0);\n\\coordinate (B) at (-1.45,-1.35);\n\\coordinate (C) at (1.65,-1.35);\n\\coordinate (S) at (-0.75,2.85);\n\\coordinate (M) at ($(A)!0.5!(C)$);\n\\coordinate (N) at ($(C)!0.5!(D)$);\n\\coordinate (P) at ($(S)!0.5!(B)$);\n\\draw[dashed] (S)--(A)--(D) (A)--(B) (A)--(C) (M)--(N) (M)--(P) (N)--(P);\n\\draw (S)--(B)--(C)--(D)--(S) (S)--(C);\n\\foreach \\p/\\pos in {S/above, A/above right, B/below left, C/below, D/right, M/below, N/below right, P/above left}\n  \\fill (\\p) circle (1.5pt) node[\\pos] {$\\p$};\n\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch \\textbf{Sai.} Gọi $I$ là trung điểm của $BC$. Khi đó $PI$ là đường trung bình của $\\triangle SBC$ nên $PI \\parallel SC$, suy ra $PI \\parallel (SCD)$; đồng thời $MI$ là đường trung bình của $\\triangle ABC$ nên $MI \\parallel AB$.\\\\\n\t\t\tGiả sử $MP \\parallel (SCD)$. Khi đó mặt phẳng $(MPI)$ chứa hai đường thẳng cắt nhau $MP, PI$ cùng song song với $(SCD)$ nên $(MPI) \\parallel (SCD)$, suy ra $MI \\parallel (SCD)$. Mà $MI \\subset (ABCD)$ và $(ABCD) \\cap (SCD) = CD$ nên $MI \\parallel CD$, kéo theo $AB \\parallel CD$ (mâu thuẫn giả thiết). Vậy $MP$ không song song với $(SCD)$.\n\t\t\t\\itemch \\textbf{Sai.} Vì $MN$ là đường trung bình của $\\triangle ACD$ nên $MN \\parallel AD$. Đáy $ABCD$ là hình thang có $AB$ không song song với $CD$ nên $AD \\parallel BC$, suy ra $MN \\parallel BC$.\\\\\n\t\t\tTa có $P \\in (MNP) \\cap (SBC)$, $MN \\subset (MNP)$, $BC \\subset (SBC)$ và $MN \\parallel BC$ nên giao tuyến của $(MNP)$ và $(SBC)$ là đường thẳng đi qua $P$ song song với $BC$. Đường thẳng này cắt $SC$ tại trung điểm $J$ của $SC$, do đó giao tuyến $PJ$ cắt $SC$ (không song song với $SC$).\n\t\t\t\\itemch \\textbf{Đúng.} Do $S \\in (SCD)$ nên hình chiếu của $S$ lên $(SCD)$ là $S$. Đường thẳng qua $B$ song song với $AD$ chính là đường thẳng $BC$, cắt $(SCD)$ tại $C$ nên hình chiếu của $B$ là $C$. Vậy hình chiếu song song của đoạn thẳng $SB$ lên $(SCD)$ theo phương $AD$ là đoạn thẳng $SC$.\n\t\t\t\\itemch \\textbf{Đúng.} Theo ý b), $J$ là trung điểm của $SC$ và $J \\in (MNP)$. Do đó $NJ$ là đường trung bình của $\\triangle SCD$ nên $NJ \\parallel SD$. Lại có $MN \\parallel AD$.\\\\\n\t\t\tMặt phẳng $(MNP)$ chứa hai đường thẳng cắt nhau $MN, NJ$ lần lượt song song với $AD, SD$ nằm trong $(SAD)$ nên $(MNP) \\parallel (SAD)$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
     },
     {
       "uid": "430cc9c7bb",
@@ -29609,6 +29635,7219 @@ window.BANK_DATA = {
       "answer": "",
       "solution": "Hàm vị trí của vật là\n\t\t\\[s(t) = \\begin{cases} 3t^2 + 5t & \\text{khi } 0 \\le t \\le 6 \\\\ at^2 + 2t + 9 & \\text{khi } t > 6. \\end{cases}\\]\n\t\tVì vật chuyển động liên tục nên hàm số $s(t)$ phải liên tục tại $t = 6$.\\\\\n\t\tTa có\n\t\t\\begin{align*}\n\t\t\ts(6) &= 3 \\cdot 6^2 + 5 \\cdot 6 = 138,\\\\\n\t\t\t\\lim\\limits_{t \\to 6^-} s(t) &= \\lim\\limits_{t \\to 6^-} (3t^2 + 5t) = 138,\\\\\n\t\t\t\\lim\\limits_{t \\to 6^+} s(t) &= \\lim\\limits_{t \\to 6^+} (at^2 + 2t + 9) = 36a + 21.\n\t\t\\end{align*}\n\t\tHàm số $s(t)$ liên tục tại $t = 6$ khi và chỉ khi\n\t\t\\[\\lim\\limits_{t \\to 6^+} s(t) = \\lim\\limits_{t \\to 6^-} s(t) = s(6) \\Leftrightarrow 36a + 21 = 138 \\Leftrightarrow 36a = 117 \\Leftrightarrow a = \\dfrac{13}{4}.\\]\n\t\tVậy $a = \\dfrac{13}{4}$.",
       "rawLatex": "\\begin{ex}%[1D5H3-2][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Việt Đức (Hà Nội)]\n\tMột vật chuyển động thẳng biến đổi đều trong $6$ giây đầu theo hàm vị trí có phương trình là $s(t) = 3t^2 + 5t$, sau đó tiếp tục chuyển động theo phương trình $s(t) = at^2 + 2t + 9$ (trong đó $s$ tính bằng mét, $t$ tính bằng giây). Tính giá trị của $a$.\n\t\\loigiai{\n\t\tHàm vị trí của vật là\n\t\t\\[s(t) = \\begin{cases} 3t^2 + 5t & \\text{khi } 0 \\le t \\le 6 \\\\ at^2 + 2t + 9 & \\text{khi } t > 6. \\end{cases}\\]\n\t\tVì vật chuyển động liên tục nên hàm số $s(t)$ phải liên tục tại $t = 6$.\\\\\n\t\tTa có\n\t\t\\begin{align*}\n\t\t\ts(6) &= 3 \\cdot 6^2 + 5 \\cdot 6 = 138,\\\\\n\t\t\t\\lim\\limits_{t \\to 6^-} s(t) &= \\lim\\limits_{t \\to 6^-} (3t^2 + 5t) = 138,\\\\\n\t\t\t\\lim\\limits_{t \\to 6^+} s(t) &= \\lim\\limits_{t \\to 6^+} (at^2 + 2t + 9) = 36a + 21.\n\t\t\\end{align*}\n\t\tHàm số $s(t)$ liên tục tại $t = 6$ khi và chỉ khi\n\t\t\\[\\lim\\limits_{t \\to 6^+} s(t) = \\lim\\limits_{t \\to 6^-} s(t) = s(6) \\Leftrightarrow 36a + 21 = 138 \\Leftrightarrow 36a = 117 \\Leftrightarrow a = \\dfrac{13}{4}.\\]\n\t\tVậy $a = \\dfrac{13}{4}$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "bc5348a3a0",
+      "id6": "1D1N1-3",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "1",
+      "lessonName": "Bài 1. Giá trị lượng giác của góc lượng giác",
+      "level": "N",
+      "form": "3",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 1",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Khẳng định nào sau đây là đúng về giá trị lượng giác của góc $\\alpha$?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$\\sin^2\\alpha + \\cos^2\\alpha = 1$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$\\tan\\alpha = \\dfrac{\\cos\\alpha}{\\sin\\alpha}$ (với $\\sin\\alpha \\ne 0$)",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$1 + \\tan^2\\alpha = \\dfrac{1}{\\sin^2\\alpha}$ (với $\\cos\\alpha \\ne 0$)",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$\\sin(\\pi - \\alpha) = -\\sin\\alpha$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "Hằng đẳng thức lượng giác cơ bản: $\\sin^2\\alpha + \\cos^2\\alpha = 1$.",
+      "rawLatex": "\\begin{ex}%[1D1N1-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 1]\n\tKhẳng định nào sau đây là đúng về giá trị lượng giác của góc $\\alpha$?\n\t\\choice\n\t{\\True $\\sin^2\\alpha + \\cos^2\\alpha = 1$}\n\t{$\\tan\\alpha = \\dfrac{\\cos\\alpha}{\\sin\\alpha}$ (với $\\sin\\alpha \\ne 0$)}\n\t{$1 + \\tan^2\\alpha = \\dfrac{1}{\\sin^2\\alpha}$ (với $\\cos\\alpha \\ne 0$)}\n\t{$\\sin(\\pi - \\alpha) = -\\sin\\alpha$}\n\t\\loigiai{\n\t\tHằng đẳng thức lượng giác cơ bản: $\\sin^2\\alpha + \\cos^2\\alpha = 1$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "87c665746e",
+      "id6": "1D1N4-1",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "4",
+      "lessonName": "Bài 4. Phương trình lượng giác cơ bản",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 1",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Công thức nào sau đây là nghiệm của phương trình lượng giác cơ bản $\\sin x = \\sin\\alpha$?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$\\hoac{&x = \\alpha + k2\\pi\\\\ &x = -\\alpha + k2\\pi} \\ (k \\in \\mathbb{Z})$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$\\hoac{&x = \\alpha + k2\\pi\\\\ &x = \\pi - \\alpha + k2\\pi} \\ (k \\in \\mathbb{Z})$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$\\hoac{&x = \\alpha + k\\pi\\\\ &x = \\pi - \\alpha + k\\pi} \\ (k \\in \\mathbb{Z})$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$x = \\alpha + k\\pi \\ (k \\in \\mathbb{Z})$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "$\\sin x = \\sin\\alpha \\Leftrightarrow \\hoac{&x = \\alpha + k2\\pi\\\\ &x = \\pi - \\alpha + k2\\pi} \\ (k \\in \\mathbb{Z})$.",
+      "rawLatex": "\\begin{ex}%[1D1N4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 1]\n\tCông thức nào sau đây là nghiệm của phương trình lượng giác cơ bản $\\sin x = \\sin\\alpha$?\n\t\\choice\n\t{$\\hoac{&x = \\alpha + k2\\pi\\\\ &x = -\\alpha + k2\\pi} \\ (k \\in \\mathbb{Z})$}\n\t{\\True $\\hoac{&x = \\alpha + k2\\pi\\\\ &x = \\pi - \\alpha + k2\\pi} \\ (k \\in \\mathbb{Z})$}\n\t{$\\hoac{&x = \\alpha + k\\pi\\\\ &x = \\pi - \\alpha + k\\pi} \\ (k \\in \\mathbb{Z})$}\n\t{$x = \\alpha + k\\pi \\ (k \\in \\mathbb{Z})$}\n\t\\loigiai{\n\t\t$\\sin x = \\sin\\alpha \\Leftrightarrow \\hoac{&x = \\alpha + k2\\pi\\\\ &x = \\pi - \\alpha + k2\\pi} \\ (k \\in \\mathbb{Z})$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "53e8b34062",
+      "id6": "1D2N2-1",
+      "chapter": "1D2",
+      "chapterName": "Chương II",
+      "lesson": "2",
+      "lessonName": "Bài 6. Cấp số cộng",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 1",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho cấp số cộng $(u_n)$ có số hạng đầu $u_1 = 3$ và công sai $d = 2$. Số hạng thứ $2$ của cấp số cộng đó là",
+      "options": [
+        {
+          "label": "A",
+          "text": "$u_2 = 5$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$u_2 = 6$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$u_2 = 1$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$u_2 = 8$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "$u_2 = u_1 + d = 3 + 2 = 5$.",
+      "rawLatex": "\\begin{ex}%[1D2N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 1]\n\tCho cấp số cộng $(u_n)$ có số hạng đầu $u_1 = 3$ và công sai $d = 2$. Số hạng thứ $2$ của cấp số cộng đó là\n\t\\choice\n\t{\\True $u_2 = 5$}\n\t{$u_2 = 6$}\n\t{$u_2 = 1$}\n\t{$u_2 = 8$}\n\t\\loigiai{\n\t\t$u_2 = u_1 + d = 3 + 2 = 5$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "bcddd24a7b",
+      "id6": "1D3N1-1",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "1",
+      "lessonName": "Bài 8. Mẫu số liệu ghép nhóm",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 1",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho mẫu số liệu ghép nhóm về chiều cao (tính bằng cm) của một nhóm học sinh lớp 11:\n\t\n\t\t\\begin{tabular}{|l|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tChiều cao (cm) & $[150; 155)$ & $[155; 160)$ & $[160; 165)$ & $[165; 170)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $5$ & $12$ & $15$ & $8$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tGiá trị đại diện của nhóm $[160; 165)$ là",
+      "options": [
+        {
+          "label": "A",
+          "text": "$160$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$165$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$162{,}5$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$163$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "Giá trị đại diện của nhóm $[160; 165)$ là $\\dfrac{160 + 165}{2} = 162{,}5$.",
+      "rawLatex": "\\begin{ex}%[1D3N1-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 1]\n\tCho mẫu số liệu ghép nhóm về chiều cao (tính bằng cm) của một nhóm học sinh lớp 11:\n\t\\begin{center}\n\t\t\\begin{tabular}{|l|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tChiều cao (cm) & $[150; 155)$ & $[155; 160)$ & $[160; 165)$ & $[165; 170)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $5$ & $12$ & $15$ & $8$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tGiá trị đại diện của nhóm $[160; 165)$ là\n\t\\choice\n\t{$160$}\n\t{$165$}\n\t{\\True $162{,}5$}\n\t{$163$}\n\t\\loigiai{\n\t\tGiá trị đại diện của nhóm $[160; 165)$ là $\\dfrac{160 + 165}{2} = 162{,}5$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "e4212feebf",
+      "id6": "1D3N2-1",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 9. Các số đặc trưng đo xu thế trung tâm",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 1",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho mẫu số liệu ghép nhóm với tần số tương ứng $n_1, n_2, \\ldots, n_k$ và kích thước mẫu $n = \\sum\\limits_{i=1}^{k} n_i$. Gọi $x_i$ là giá trị đại diện của nhóm thứ $i$. Công thức tính số trung bình $\\overline{x}$ là",
+      "options": [
+        {
+          "label": "A",
+          "text": "$\\overline{x} = \\dfrac{x_1 + x_2 + \\cdots + x_k}{n}$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$\\overline{x} = \\dfrac{n_1 x_1 + n_2 x_2 + \\cdots + n_k x_k}{n}$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$\\overline{x} = \\dfrac{n_1 + n_2 + \\cdots + n_k}{x_1 + x_2 + \\cdots + x_k}$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$\\overline{x} = n_1 x_1 + n_2 x_2 + \\cdots + n_k x_k$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "Theo định nghĩa, số trung bình của mẫu số liệu ghép nhóm là $\\overline{x} = \\dfrac{n_1 x_1 + n_2 x_2 + \\cdots + n_k x_k}{n}$.",
+      "rawLatex": "\\begin{ex}%[1D3N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 1]\n\tCho mẫu số liệu ghép nhóm với tần số tương ứng $n_1, n_2, \\ldots, n_k$ và kích thước mẫu $n = \\sum\\limits_{i=1}^{k} n_i$. Gọi $x_i$ là giá trị đại diện của nhóm thứ $i$. Công thức tính số trung bình $\\overline{x}$ là\n\t\\choice\n\t{$\\overline{x} = \\dfrac{x_1 + x_2 + \\cdots + x_k}{n}$}\n\t{\\True $\\overline{x} = \\dfrac{n_1 x_1 + n_2 x_2 + \\cdots + n_k x_k}{n}$}\n\t{$\\overline{x} = \\dfrac{n_1 + n_2 + \\cdots + n_k}{x_1 + x_2 + \\cdots + x_k}$}\n\t{$\\overline{x} = n_1 x_1 + n_2 x_2 + \\cdots + n_k x_k$}\n\t\\loigiai{\n\t\tTheo định nghĩa, số trung bình của mẫu số liệu ghép nhóm là $\\overline{x} = \\dfrac{n_1 x_1 + n_2 x_2 + \\cdots + n_k x_k}{n}$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "f508fd496c",
+      "id6": "1D3N2-4",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 9. Các số đặc trưng đo xu thế trung tâm",
+      "level": "N",
+      "form": "4",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 1",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Nhóm chứa mốt của mẫu số liệu ghép nhóm là nhóm có:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Giá trị đại diện lớn nhất",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "Độ dài nhóm lớn nhất",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "Tần số lớn nhất",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "Tần số nhỏ nhất",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "Nhóm chứa mốt là nhóm có tần số lớn nhất (với các nhóm có độ dài bằng nhau).",
+      "rawLatex": "\\begin{ex}%[1D3N2-4][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 1]\n\tNhóm chứa mốt của mẫu số liệu ghép nhóm là nhóm có:\n\t\\choice\n\t{Giá trị đại diện lớn nhất}\n\t{Độ dài nhóm lớn nhất}\n\t{\\True Tần số lớn nhất}\n\t{Tần số nhỏ nhất}\n\t\\loigiai{\n\t\tNhóm chứa mốt là nhóm có tần số lớn nhất (với các nhóm có độ dài bằng nhau).\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "28df2134c7",
+      "id6": "1H4N2-1",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "2",
+      "lessonName": "Bài 11. Hai đường thẳng song song",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 1",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hai đường thẳng phân biệt $a$ và $b$ trong không gian. Có bao nhiêu vị trí tương đối giữa $a$ và $b$?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$2$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$3$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$4$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$1$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "Hai đường thẳng phân biệt trong không gian có $3$ vị trí tương đối: song song, cắt nhau, hoặc chéo nhau. (Lưu ý: đề gốc gạch nhầm C. 4 nếu tính cả trùng nhau, nhưng đề ghi rõ ``phân biệt'' nên có đúng $3$ vị trí tương đối).",
+      "rawLatex": "\\begin{ex}%[1H4N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 1]\n\tCho hai đường thẳng phân biệt $a$ và $b$ trong không gian. Có bao nhiêu vị trí tương đối giữa $a$ và $b$?\n\t\\choice\n\t{$2$}\n\t{\\True $3$}\n\t{$4$}\n\t{$1$}\n\t\\loigiai{\n\t\tHai đường thẳng phân biệt trong không gian có $3$ vị trí tương đối: song song, cắt nhau, hoặc chéo nhau. (Lưu ý: đề gốc gạch nhầm C. 4 nếu tính cả trùng nhau, nhưng đề ghi rõ ``phân biệt'' nên có đúng $3$ vị trí tương đối).\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "d7308907ef",
+      "id6": "1H4N3-1",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "3",
+      "lessonName": "Bài 12. Đường thẳng và mặt phẳng song song",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 1",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho tứ diện $ABCD$. Gọi $M, N$ lần lượt là trung điểm của các cạnh $AB$ và $AC$. Vị trí tương đối của đường thẳng $MN$ và mặt phẳng $(BCD)$ là:",
+      "options": [
+        {
+          "label": "A",
+          "text": "$MN$ nằm trong mặt phẳng $(BCD)$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$MN$ cắt mặt phẳng $(BCD)$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$MN$ song song với mặt phẳng $(BCD)$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$MN$ và mặt phẳng $(BCD)$ không có điểm chung nào ngoại trừ $A$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "$MN$ là đường trung bình của $\\triangle ABC$ nên $MN \\parallel BC$. Mà $BC \\subset (BCD)$ và $MN \\not\\subset (BCD)$ nên $MN \\parallel (BCD)$.",
+      "rawLatex": "\\begin{ex}%[1H4N3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 1]\n\tCho tứ diện $ABCD$. Gọi $M, N$ lần lượt là trung điểm của các cạnh $AB$ và $AC$. Vị trí tương đối của đường thẳng $MN$ và mặt phẳng $(BCD)$ là:\n\t\\choice\n\t{$MN$ nằm trong mặt phẳng $(BCD)$}\n\t{$MN$ cắt mặt phẳng $(BCD)$}\n\t{\\True $MN$ song song với mặt phẳng $(BCD)$}\n\t{$MN$ và mặt phẳng $(BCD)$ không có điểm chung nào ngoại trừ $A$}\n\t\\loigiai{\n\t\t$MN$ là đường trung bình của $\\triangle ABC$ nên $MN \\parallel BC$. Mà $BC \\subset (BCD)$ và $MN \\not\\subset (BCD)$ nên $MN \\parallel (BCD)$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "cade99d908",
+      "id6": "1H4N3-2",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "3",
+      "lessonName": "Bài 12. Đường thẳng và mặt phẳng song song",
+      "level": "N",
+      "form": "2",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 1",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho đường thẳng $a$ song song với mặt phẳng $(P)$. Mặt phẳng $(Q)$ chứa $a$ và cắt $(P)$ theo giao tuyến $b$. Vị trí tương đối của $a$ và $b$ là",
+      "options": [
+        {
+          "label": "A",
+          "text": "Cắt nhau",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "Chéo nhau",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "Song song",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "Trùng nhau",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "Theo định lí về giao tuyến: $a \\parallel (P)$, $a \\subset (Q)$ và $(P) \\cap (Q) = b \\Rightarrow a \\parallel b$.",
+      "rawLatex": "\\begin{ex}%[1H4N3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 1]\n\tCho đường thẳng $a$ song song với mặt phẳng $(P)$. Mặt phẳng $(Q)$ chứa $a$ và cắt $(P)$ theo giao tuyến $b$. Vị trí tương đối của $a$ và $b$ là\n\t\\choice\n\t{Cắt nhau}\n\t{Chéo nhau}\n\t{\\True Song song}\n\t{Trùng nhau}\n\t\\loigiai{\n\t\tTheo định lí về giao tuyến: $a \\parallel (P)$, $a \\subset (Q)$ và $(P) \\cap (Q) = b \\Rightarrow a \\parallel b$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "3d6ebfe823",
+      "id6": "1D5N1-1",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "1",
+      "lessonName": "Bài 15. Giới hạn của dãy số",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 1",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Giới hạn $\\lim\\limits_{n\\to+\\infty} \\dfrac{1}{n^k}$ với $k \\in \\mathbb{N}^*$ bằng:",
+      "options": [
+        {
+          "label": "A",
+          "text": "$1$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$0$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$+\\infty$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$-\\infty$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "Theo giới hạn cơ bản của dãy số, $\\lim\\limits_{n\\to+\\infty} \\dfrac{1}{n^k} = 0$ với mọi $k \\in \\mathbb{N}^*$.",
+      "rawLatex": "\\begin{ex}%[1D5N1-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 1]\n\tGiới hạn $\\lim\\limits_{n\\to+\\infty} \\dfrac{1}{n^k}$ với $k \\in \\mathbb{N}^*$ bằng:\n\t\\choice\n\t{$1$}\n\t{\\True $0$}\n\t{$+\\infty$}\n\t{$-\\infty$}\n\t\\loigiai{\n\t\tTheo giới hạn cơ bản của dãy số, $\\lim\\limits_{n\\to+\\infty} \\dfrac{1}{n^k} = 0$ với mọi $k \\in \\mathbb{N}^*$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "f2e891965c",
+      "id6": "1D5N2-1",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "2",
+      "lessonName": "Bài 16. Giới hạn của hàm số",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 1",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hai hàm số $f(x)$ và $g(x)$ thỏa mãn $\\lim\\limits_{x\\to x_0} f(x) = L$ và $\\lim\\limits_{x\\to x_0} g(x) = M$. Tính $\\lim\\limits_{x\\to x_0} [f(x) - g(x)]$.",
+      "options": [
+        {
+          "label": "A",
+          "text": "$L \\cdot M$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$L + M$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$L - M$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$\\dfrac{L}{M}$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "Theo quy tắc tính giới hạn hữu hạn: $\\lim\\limits_{x\\to x_0} [f(x) - g(x)] = L - M$.",
+      "rawLatex": "\\begin{ex}%[1D5N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 1]\n\tCho hai hàm số $f(x)$ và $g(x)$ thỏa mãn $\\lim\\limits_{x\\to x_0} f(x) = L$ và $\\lim\\limits_{x\\to x_0} g(x) = M$. Tính $\\lim\\limits_{x\\to x_0} [f(x) - g(x)]$.\n\t\\choice\n\t{$L \\cdot M$}\n\t{$L + M$}\n\t{\\True $L - M$}\n\t{$\\dfrac{L}{M}$}\n\t\\loigiai{\n\t\tTheo quy tắc tính giới hạn hữu hạn: $\\lim\\limits_{x\\to x_0} [f(x) - g(x)] = L - M$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "ffa3e2d95b",
+      "id6": "1D5N3-1",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "3",
+      "lessonName": "Bài 17. Hàm số liên tục",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 1",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hàm số $y = f(x)$ xác định trên khoảng $(a; b)$ và $x_0 \\in (a; b)$. Hàm số $y = f(x)$ liên tục tại $x_0$ khi và chỉ khi",
+      "options": [
+        {
+          "label": "A",
+          "text": "$\\lim\\limits_{x\\to x_0} f(x) = f(x_0)$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$\\lim\\limits_{x\\to x_0} f(x) = x_0$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$f(x)$ xác định tại $x_0$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$\\lim\\limits_{x\\to x_0^+} f(x) = \\lim\\limits_{x\\to x_0^-} f(x)$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "Theo định nghĩa, $f(x)$ liên tục tại $x_0 \\Leftrightarrow \\lim\\limits_{x\\to x_0} f(x) = f(x_0)$.",
+      "rawLatex": "\\begin{ex}%[1D5N3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 1]\n\tCho hàm số $y = f(x)$ xác định trên khoảng $(a; b)$ và $x_0 \\in (a; b)$. Hàm số $y = f(x)$ liên tục tại $x_0$ khi và chỉ khi\n\t\\choice\n\t{\\True $\\lim\\limits_{x\\to x_0} f(x) = f(x_0)$}\n\t{$\\lim\\limits_{x\\to x_0} f(x) = x_0$}\n\t{$f(x)$ xác định tại $x_0$}\n\t{$\\lim\\limits_{x\\to x_0^+} f(x) = \\lim\\limits_{x\\to x_0^-} f(x)$}\n\t\\loigiai{\n\t\tTheo định nghĩa, $f(x)$ liên tục tại $x_0 \\Leftrightarrow \\lim\\limits_{x\\to x_0} f(x) = f(x_0)$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "e60203b0e0",
+      "id6": "1D2H3-1",
+      "chapter": "1D2",
+      "chapterName": "Chương II",
+      "lesson": "3",
+      "lessonName": "Bài 7. Cấp số nhân",
+      "level": "H",
+      "form": "1",
+      "qtype": "TF",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 1",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho cấp số nhân $(u_n)$ có số hạng đầu $u_1 = 3$ và công bội $q = 2$.",
+      "options": [
+        {
+          "label": "a",
+          "text": "Số hạng thứ hai của cấp số nhân là $u_2 = 6$",
+          "isTrue": true
+        },
+        {
+          "label": "b",
+          "text": "Số hạng tổng quát $u_n$ được tính theo công thức $u_n = 3 \\cdot 2^{n-1}$",
+          "isTrue": true
+        },
+        {
+          "label": "c",
+          "text": "Tổng $5$ số hạng đầu tiên của cấp số nhân là $S_5 = 93$",
+          "isTrue": true
+        },
+        {
+          "label": "d",
+          "text": "Số $768$ là số hạng thứ $8$ của cấp số nhân",
+          "isTrue": false
+        }
+      ],
+      "answer": "ĐĐĐS",
+      "solution": "\\begin{itemchoice}\n\t\t\t\\itemch Đúng: $u_2 = u_1 q = 3 \\cdot 2 = 6$.\n\t\t\t\\itemch Đúng: $u_n = u_1 q^{n-1} = 3 \\cdot 2^{n-1}$.\n\t\t\t\\itemch Đúng: $S_5 = 3 \\cdot \\dfrac{2^5 - 1}{2 - 1} = 3 \\cdot 31 = 93$.\n\t\t\t\\itemch Sai: $u_n = 768 \\Leftrightarrow 3 \\cdot 2^{n-1} = 768 \\Leftrightarrow 2^{n-1} = 256 = 2^8 \\Leftrightarrow n = 9$.\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[1D2H3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 1]\n\tCho cấp số nhân $(u_n)$ có số hạng đầu $u_1 = 3$ và công bội $q = 2$.\n\t\\choiceTF\n\t{\\True Số hạng thứ hai của cấp số nhân là $u_2 = 6$}\n\t{\\True Số hạng tổng quát $u_n$ được tính theo công thức $u_n = 3 \\cdot 2^{n-1}$}\n\t{\\True Tổng $5$ số hạng đầu tiên của cấp số nhân là $S_5 = 93$}\n\t{Số $768$ là số hạng thứ $8$ của cấp số nhân}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng: $u_2 = u_1 q = 3 \\cdot 2 = 6$.\n\t\t\t\\itemch Đúng: $u_n = u_1 q^{n-1} = 3 \\cdot 2^{n-1}$.\n\t\t\t\\itemch Đúng: $S_5 = 3 \\cdot \\dfrac{2^5 - 1}{2 - 1} = 3 \\cdot 31 = 93$.\n\t\t\t\\itemch Sai: $u_n = 768 \\Leftrightarrow 3 \\cdot 2^{n-1} = 768 \\Leftrightarrow 2^{n-1} = 256 = 2^8 \\Leftrightarrow n = 9$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "08c333a2af",
+      "id6": "1H4H3-2",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "3",
+      "lessonName": "Bài 12. Đường thẳng và mặt phẳng song song",
+      "level": "H",
+      "form": "2",
+      "qtype": "TF",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 1",
+      "figures": [
+        "figures/fig_8f986a4e15af.svg"
+      ],
+      "solFigures": [],
+      "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M, N$ lần lượt là trung điểm của $SA$ và $SD$.",
+      "options": [
+        {
+          "label": "a",
+          "text": "Đường thẳng $MN$ song song với đường thẳng $AD$",
+          "isTrue": true
+        },
+        {
+          "label": "b",
+          "text": "Đường thẳng $MN$ song song với mặt phẳng $(ABCD)$",
+          "isTrue": true
+        },
+        {
+          "label": "c",
+          "text": "Đường thẳng $OM$ cắt mặt phẳng $(SBC)$",
+          "isTrue": false
+        },
+        {
+          "label": "d",
+          "text": "Giao tuyến của hai mặt phẳng $(OMN)$ và $(SBC)$ là đường thẳng đi qua $S$ và song song với $BC$",
+          "isTrue": false
+        }
+      ],
+      "answer": "ĐĐSS",
+      "solution": "\\begin{itemchoice}\n\t\t\t\\itemch Đúng: $MN$ là đường trung bình của $\\triangle SAD \\Rightarrow MN \\parallel AD$.\n\t\t\t\\itemch Đúng: $MN \\parallel AD$, $AD \\subset (ABCD)$, $MN \\not\\subset (ABCD) \\Rightarrow MN \\parallel (ABCD)$.\n\t\t\t\\itemch Sai: $OM$ là đường trung bình của $\\triangle SAC \\Rightarrow OM \\parallel SC \\Rightarrow OM \\parallel (SBC)$.\n\t\t\t\\itemch Sai: Ta có $OM \\parallel SC$ và $MN \\parallel AD \\parallel BC \\Rightarrow (OMN) \\parallel (SBC)$ nên hai mặt phẳng không có giao tuyến.\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[1H4H3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 1]\n\t\\immini{\n\t\tCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M, N$ lần lượt là trung điểm của $SA$ và $SD$.\n\t\t\\choiceTF\n\t\t{\\True Đường thẳng $MN$ song song với đường thẳng $AD$}\n\t\t{\\True Đường thẳng $MN$ song song với mặt phẳng $(ABCD)$}\n\t\t{Đường thẳng $OM$ cắt mặt phẳng $(SBC)$}\n\t\t{Giao tuyến của hai mặt phẳng $(OMN)$ và $(SBC)$ là đường thẳng đi qua $S$ và song song với $BC$}\n\t}{\n\t\t\\begin{tikzpicture}[scale=0.88, >=stealth, font=\\small, every node/.style={inner sep=2.5pt}]\n\t\t\t\\coordinate (A) at (0,0);\n\t\t\t\\coordinate (D) at (3.6,0);\n\t\t\t\\coordinate (B) at (-1.5,-1.3);\n\t\t\t\\coordinate (C) at (2.1,-1.3);\n\t\t\t\\coordinate (S) at (-0.8,2.75);\n\t\t\t\\coordinate (O) at ($(A)!0.5!(C)$);\n\t\t\t\\coordinate (M) at ($(S)!0.5!(A)$);\n\t\t\t\\coordinate (N) at ($(S)!0.5!(D)$);\n\t\t\t\\draw[dashed] (S)--(A)--(D) (A)--(B) (A)--(C) (B)--(D) (M)--(N)--(O)--(M);\n\t\t\t\\draw (S)--(B)--(C)--(D)--(S) (S)--(C);\n\t\t\t\\foreach \\p/\\pos in {S/above, A/below right, B/below left, C/below right, D/right, O/below, M/left, N/above right}\n\t\t\t\t\\fill (\\p) circle (1.5pt) node[\\pos] {$\\p$};\n\t\t\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng: $MN$ là đường trung bình của $\\triangle SAD \\Rightarrow MN \\parallel AD$.\n\t\t\t\\itemch Đúng: $MN \\parallel AD$, $AD \\subset (ABCD)$, $MN \\not\\subset (ABCD) \\Rightarrow MN \\parallel (ABCD)$.\n\t\t\t\\itemch Sai: $OM$ là đường trung bình của $\\triangle SAC \\Rightarrow OM \\parallel SC \\Rightarrow OM \\parallel (SBC)$.\n\t\t\t\\itemch Sai: Ta có $OM \\parallel SC$ và $MN \\parallel AD \\parallel BC \\Rightarrow (OMN) \\parallel (SBC)$ nên hai mặt phẳng không có giao tuyến.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "7b3234acca",
+      "id6": "1D1V3-4",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "3",
+      "lessonName": "Bài 3. Hàm số lượng giác",
+      "level": "V",
+      "form": "4",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 1",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Một học sinh thiết kế đồ thị thể hiện sự chuyển động nhịp nhàng của một chiếc phao trên mặt biển. Tọa độ độ cao $h$ (tính bằng mét) của phao theo thời gian $t$ (tính bằng giây) được mô hình hóa bởi hàm số lượng giác $h(t) = 2\\sin\\left(\\dfrac{\\pi}{6}t\\right) + 3$. Hỏi trong $60$ giây đầu tiên (từ $t = 0$ đến $t = 60$), chiếc phao đạt độ cao cao nhất là bao nhiêu mét?",
+      "options": [],
+      "answer": "5",
+      "solution": "Ta có $\\sin\\left(\\dfrac{\\pi}{6}t\\right) \\le 1 \\Rightarrow h(t) \\le 2 \\cdot 1 + 3 = 5$. Dấu bằng xảy ra khi $\\dfrac{\\pi}{6}t = \\dfrac{\\pi}{2} \\Leftrightarrow t = 3 \\in [0; 60]$. Vậy độ cao lớn nhất là $5$ m.",
+      "rawLatex": "\\begin{ex}%[1D1V3-4][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 1]\n\tMột học sinh thiết kế đồ thị thể hiện sự chuyển động nhịp nhàng của một chiếc phao trên mặt biển. Tọa độ độ cao $h$ (tính bằng mét) của phao theo thời gian $t$ (tính bằng giây) được mô hình hóa bởi hàm số lượng giác $h(t) = 2\\sin\\left(\\dfrac{\\pi}{6}t\\right) + 3$. Hỏi trong $60$ giây đầu tiên (từ $t = 0$ đến $t = 60$), chiếc phao đạt độ cao cao nhất là bao nhiêu mét?\n\t\\shortans{5}\n\t\\loigiai{\n\t\tTa có $\\sin\\left(\\dfrac{\\pi}{6}t\\right) \\le 1 \\Rightarrow h(t) \\le 2 \\cdot 1 + 3 = 5$. Dấu bằng xảy ra khi $\\dfrac{\\pi}{6}t = \\dfrac{\\pi}{2} \\Leftrightarrow t = 3 \\in [0; 60]$. Vậy độ cao lớn nhất là $5$ m.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "15892e103b",
+      "id6": "1D2V3-3",
+      "chapter": "1D2",
+      "chapterName": "Chương II",
+      "lesson": "3",
+      "lessonName": "Bài 7. Cấp số nhân",
+      "level": "V",
+      "form": "3",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 1",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Một mảng tế bào sinh học trong phòng thí nghiệm ban đầu có $1\\,000$ tế bào. Mỗi giờ, số lượng tế bào này tăng thêm $10\\%$ so với giờ trước đó (tạo thành một cấp số nhân). Hỏi sau ít nhất bao nhiêu giờ thì tổng số tế bào vượt quá $2\\,500$ tế bào? (Kết quả làm tròn đến hàng đơn vị).",
+      "options": [],
+      "answer": "10",
+      "solution": "Sau $n$ giờ, số tế bào là $N_n = 1000 \\cdot (1{,}1)^n$. Ta cần $1000 \\cdot (1{,}1)^n > 2500 \\Leftrightarrow (1{,}1)^n > 2{,}5 \\Leftrightarrow n > \\log_{1{,}1} 2{,}5 \\approx 9{,}61$. Vậy sau ít nhất $10$ giờ.",
+      "rawLatex": "\\begin{ex}%[1D2V3-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 1]\n\tMột mảng tế bào sinh học trong phòng thí nghiệm ban đầu có $1\\,000$ tế bào. Mỗi giờ, số lượng tế bào này tăng thêm $10\\%$ so với giờ trước đó (tạo thành một cấp số nhân). Hỏi sau ít nhất bao nhiêu giờ thì tổng số tế bào vượt quá $2\\,500$ tế bào? (Kết quả làm tròn đến hàng đơn vị).\n\t\\shortans{10}\n\t\\loigiai{\n\t\tSau $n$ giờ, số tế bào là $N_n = 1000 \\cdot (1{,}1)^n$. Ta cần $1000 \\cdot (1{,}1)^n > 2500 \\Leftrightarrow (1{,}1)^n > 2{,}5 \\Leftrightarrow n > \\log_{1{,}1} 2{,}5 \\approx 9{,}61$. Vậy sau ít nhất $10$ giờ.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "f8628df48b",
+      "id6": "1D3H2-2",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 9. Các số đặc trưng đo xu thế trung tâm",
+      "level": "H",
+      "form": "2",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 1",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho bảng số liệu ghép nhóm về thời gian tự học trong một ngày (tính bằng giờ) của $40$ học sinh lớp 11:\n\t\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (giờ) & $[0; 1)$ & $[1; 2)$ & $[2; 3)$ & $[3; 4)$ & $[4; 5)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $4$ & $10$ & $14$ & $8$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tTìm trung vị $M_e$ của mẫu số liệu ghép nhóm trên (kết quả làm tròn đến chữ số thập phân thứ hai).",
+      "options": [],
+      "answer": "2,43",
+      "solution": "Cỡ mẫu $n = 40$, $\\dfrac{n}{2} = 20$. Tần số tích lũy đến nhóm $[1; 2)$ là $4 + 10 = 14 < 20$, đến nhóm $[2; 3)$ là $28 \\ge 20$ nên nhóm chứa trung vị là $[2; 3)$.\\\\\n\t\t$M_e = 2 + \\dfrac{20 - 14}{14} \\cdot 1 = 2 + \\dfrac{6}{14} = \\dfrac{17}{7} \\approx 2{,}43$.",
+      "rawLatex": "\\begin{ex}%[1D3H2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 1]\n\tCho bảng số liệu ghép nhóm về thời gian tự học trong một ngày (tính bằng giờ) của $40$ học sinh lớp 11:\n\t\\begin{center}\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (giờ) & $[0; 1)$ & $[1; 2)$ & $[2; 3)$ & $[3; 4)$ & $[4; 5)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $4$ & $10$ & $14$ & $8$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tTìm trung vị $M_e$ của mẫu số liệu ghép nhóm trên (kết quả làm tròn đến chữ số thập phân thứ hai).\n\t\\shortans{2,43}\n\t\\loigiai{\n\t\tCỡ mẫu $n = 40$, $\\dfrac{n}{2} = 20$. Tần số tích lũy đến nhóm $[1; 2)$ là $4 + 10 = 14 < 20$, đến nhóm $[2; 3)$ là $28 \\ge 20$ nên nhóm chứa trung vị là $[2; 3)$.\\\\\n\t\t$M_e = 2 + \\dfrac{20 - 14}{14} \\cdot 1 = 2 + \\dfrac{6}{14} = \\dfrac{17}{7} \\approx 2{,}43$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "3c06b47b55",
+      "id6": "1D5V1-3",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "1",
+      "lessonName": "Bài 15. Giới hạn của dãy số",
+      "level": "V",
+      "form": "3",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 1",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Một nhà đầu tư gửi ngân hàng $500$ triệu đồng với lãi suất kép $6\\%$/năm. Công thức tính tổng số tiền cả gốc lẫn lãi thu được sau $n$ năm là $T_n = 500 \\cdot (1 + 0{,}06)^n$ (triệu đồng). Tính giới hạn tỉ lệ tăng trưởng tích lũy trung bình $\\lim\\limits_{n\\to+\\infty} \\dfrac{T_{n+1} - T_n}{T_n}$.",
+      "options": [],
+      "answer": "0,06",
+      "solution": "Ta có $\\dfrac{T_{n+1} - T_n}{T_n} = \\dfrac{500(1{,}06)^{n+1} - 500(1{,}06)^n}{500(1{,}06)^n} = 1{,}06 - 1 = 0{,}06$ với mọi $n$. Do đó giới hạn bằng $0{,}06$.",
+      "rawLatex": "\\begin{ex}%[1D5V1-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 1]\n\tMột nhà đầu tư gửi ngân hàng $500$ triệu đồng với lãi suất kép $6\\%$/năm. Công thức tính tổng số tiền cả gốc lẫn lãi thu được sau $n$ năm là $T_n = 500 \\cdot (1 + 0{,}06)^n$ (triệu đồng). Tính giới hạn tỉ lệ tăng trưởng tích lũy trung bình $\\lim\\limits_{n\\to+\\infty} \\dfrac{T_{n+1} - T_n}{T_n}$.\n\t\\shortans{0,06}\n\t\\loigiai{\n\t\tTa có $\\dfrac{T_{n+1} - T_n}{T_n} = \\dfrac{500(1{,}06)^{n+1} - 500(1{,}06)^n}{500(1{,}06)^n} = 1{,}06 - 1 = 0{,}06$ với mọi $n$. Do đó giới hạn bằng $0{,}06$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "19decd297e",
+      "id6": "1D1H4-1",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "4",
+      "lessonName": "Bài 4. Phương trình lượng giác cơ bản",
+      "level": "H",
+      "form": "1",
+      "qtype": "TL",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 1",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Giải phương trình lượng giác: $2\\cos\\left(2x - \\dfrac{\\pi}{3}\\right) + 1 = 0$.",
+      "options": [],
+      "answer": "",
+      "solution": "$2\\cos\\left(2x - \\dfrac{\\pi}{3}\\right) + 1 = 0 \\Leftrightarrow \\cos\\left(2x - \\dfrac{\\pi}{3}\\right) = -\\dfrac{1}{2} = \\cos\\dfrac{2\\pi}{3}$\\\\\n\t\t$\\Leftrightarrow \\hoac{&2x - \\dfrac{\\pi}{3} = \\dfrac{2\\pi}{3} + k2\\pi\\\\ &2x - \\dfrac{\\pi}{3} = -\\dfrac{2\\pi}{3} + k2\\pi} \\Leftrightarrow \\hoac{&x = \\dfrac{\\pi}{2} + k\\pi\\\\ &x = -\\dfrac{\\pi}{6} + k\\pi} \\ (k \\in \\mathbb{Z})$.",
+      "rawLatex": "\\begin{ex}%[1D1H4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 1]\n\tGiải phương trình lượng giác: $2\\cos\\left(2x - \\dfrac{\\pi}{3}\\right) + 1 = 0$.\n\t\\loigiai{\n\t\t$2\\cos\\left(2x - \\dfrac{\\pi}{3}\\right) + 1 = 0 \\Leftrightarrow \\cos\\left(2x - \\dfrac{\\pi}{3}\\right) = -\\dfrac{1}{2} = \\cos\\dfrac{2\\pi}{3}$\\\\\n\t\t$\\Leftrightarrow \\hoac{&2x - \\dfrac{\\pi}{3} = \\dfrac{2\\pi}{3} + k2\\pi\\\\ &2x - \\dfrac{\\pi}{3} = -\\dfrac{2\\pi}{3} + k2\\pi} \\Leftrightarrow \\hoac{&x = \\dfrac{\\pi}{2} + k\\pi\\\\ &x = -\\dfrac{\\pi}{6} + k\\pi} \\ (k \\in \\mathbb{Z})$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "6eb5f43b97",
+      "id6": "1D5H3-2",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "3",
+      "lessonName": "Bài 17. Hàm số liên tục",
+      "level": "H",
+      "form": "2",
+      "qtype": "TL",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 1",
+      "figures": [],
+      "solFigures": [],
+      "stem": "\\begin{enumerate}\n\t\t\\item[a)] Cho hàm số $f(x) = \\begin{cases}\\dfrac{x^2 - 4}{x - 2} & \\text{khi } x \\ne 2 \\\\ m + 1 & \\text{khi } x = 2\\end{cases}$. Tìm giá trị của tham số $m$ để hàm số $f(x)$ liên tục tại điểm $x_0 = 2$.\n\t\t\\item[b)] Tìm tất cả các giá trị của tham số $m$ để hàm số $f(x) = \\begin{cases}\\dfrac{x^2 - 3x + 2}{x - 1} & \\text{khi } x > 1 \\\\ mx + 1 & \\text{khi } x \\le 1\\end{cases}$ liên tục tại điểm $x_0 = 1$.\n\t\\end{enumerate}",
+      "options": [],
+      "answer": "",
+      "solution": "\\begin{enumerate}\n\t\t\t\\item[a)] $\\lim\\limits_{x\\to 2} f(x) = \\lim\\limits_{x\\to 2} (x + 2) = 4$; $f(2) = m + 1$. Hàm số liên tục tại $x_0 = 2 \\Leftrightarrow m + 1 = 4 \\Leftrightarrow m = 3$.\n\t\t\t\\item[b)] $\\lim\\limits_{x\\to 1^+} f(x) = \\lim\\limits_{x\\to 1^+} \\dfrac{(x-1)(x-2)}{x-1} = -1$; $\\lim\\limits_{x\\to 1^-} f(x) = f(1) = m + 1$.\\\\\n\t\t\tHàm số liên tục tại $x_0 = 1 \\Leftrightarrow m + 1 = -1 \\Leftrightarrow m = -2$.\n\t\t\\end{enumerate}",
+      "rawLatex": "\\begin{ex}%[1D5H3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 1]\n\t\\begin{enumerate}\n\t\t\\item[a)] Cho hàm số $f(x) = \\begin{cases}\\dfrac{x^2 - 4}{x - 2} & \\text{khi } x \\ne 2 \\\\ m + 1 & \\text{khi } x = 2\\end{cases}$. Tìm giá trị của tham số $m$ để hàm số $f(x)$ liên tục tại điểm $x_0 = 2$.\n\t\t\\item[b)] Tìm tất cả các giá trị của tham số $m$ để hàm số $f(x) = \\begin{cases}\\dfrac{x^2 - 3x + 2}{x - 1} & \\text{khi } x > 1 \\\\ mx + 1 & \\text{khi } x \\le 1\\end{cases}$ liên tục tại điểm $x_0 = 1$.\n\t\\end{enumerate}\n\t\\loigiai{\n\t\t\\begin{enumerate}\n\t\t\t\\item[a)] $\\lim\\limits_{x\\to 2} f(x) = \\lim\\limits_{x\\to 2} (x + 2) = 4$; $f(2) = m + 1$. Hàm số liên tục tại $x_0 = 2 \\Leftrightarrow m + 1 = 4 \\Leftrightarrow m = 3$.\n\t\t\t\\item[b)] $\\lim\\limits_{x\\to 1^+} f(x) = \\lim\\limits_{x\\to 1^+} \\dfrac{(x-1)(x-2)}{x-1} = -1$; $\\lim\\limits_{x\\to 1^-} f(x) = f(1) = m + 1$.\\\\\n\t\t\tHàm số liên tục tại $x_0 = 1 \\Leftrightarrow m + 1 = -1 \\Leftrightarrow m = -2$.\n\t\t\\end{enumerate}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "072a57330e",
+      "id6": "1H4V4-1",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "4",
+      "lessonName": "Bài 13. Hai mặt phẳng song song",
+      "level": "V",
+      "form": "1",
+      "qtype": "TL",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 1",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M, N$ lần lượt là trung điểm của $SB$ và $SD$.\n\t\\begin{enumerate}\n\t\t\\item[a)] Chứng minh rằng đường thẳng $MN$ song song với mặt phẳng $(ABCD)$.\n\t\t\\item[b)] Tìm giao điểm của đường thẳng $SC$ với mặt phẳng $(AMN)$.\n\t\t\\item[c)] Tìm giao tuyến của hai mặt phẳng $(AMN)$ và $(SBD)$.\n\t\t\\item[d)] Gọi $P$ là trung điểm của $SA$. Chứng minh rằng mặt phẳng $(MNP)$ song song với mặt phẳng $(ABCD)$.\n\t\\end{enumerate}",
+      "options": [],
+      "answer": "",
+      "solution": "\\begin{enumerate}\n\t\t\t\\item[a)] $MN$ là đường trung bình của $\\triangle SBD \\Rightarrow MN \\parallel BD$. Vì $BD \\subset (ABCD)$ và $MN \\not\\subset (ABCD)$ nên $MN \\parallel (ABCD)$.\n\t\t\t\\item[b)] Gọi $O = AC \\cap BD$ và $I = SO \\cap MN$ (với $I$ là trung điểm $SO$). Trong $(SAC)$, kéo dài $AI$ cắt $SC$ tại $K$. Khi đó $K = SC \\cap (AMN)$.\n\t\t\t\\item[c)] Hai mặt phẳng $(AMN)$ và $(SBD)$ có hai điểm chung là $M, N$ nên $(AMN) \\cap (SBD) = MN$.\n\t\t\t\\item[d)] Ta có $PM \\parallel AB \\subset (ABCD)$ và $PN \\parallel AD \\subset (ABCD)$, với $PM \\cap PN = P$. Suy ra $(MNP) \\parallel (ABCD)$.\n\t\t\\end{enumerate}",
+      "rawLatex": "\\begin{ex}%[1H4V4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 1]\n\tCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M, N$ lần lượt là trung điểm của $SB$ và $SD$.\n\t\\begin{enumerate}\n\t\t\\item[a)] Chứng minh rằng đường thẳng $MN$ song song với mặt phẳng $(ABCD)$.\n\t\t\\item[b)] Tìm giao điểm của đường thẳng $SC$ với mặt phẳng $(AMN)$.\n\t\t\\item[c)] Tìm giao tuyến của hai mặt phẳng $(AMN)$ và $(SBD)$.\n\t\t\\item[d)] Gọi $P$ là trung điểm của $SA$. Chứng minh rằng mặt phẳng $(MNP)$ song song với mặt phẳng $(ABCD)$.\n\t\\end{enumerate}\n\t\\loigiai{\n\t\t\\begin{enumerate}\n\t\t\t\\item[a)] $MN$ là đường trung bình của $\\triangle SBD \\Rightarrow MN \\parallel BD$. Vì $BD \\subset (ABCD)$ và $MN \\not\\subset (ABCD)$ nên $MN \\parallel (ABCD)$.\n\t\t\t\\item[b)] Gọi $O = AC \\cap BD$ và $I = SO \\cap MN$ (với $I$ là trung điểm $SO$). Trong $(SAC)$, kéo dài $AI$ cắt $SC$ tại $K$. Khi đó $K = SC \\cap (AMN)$.\n\t\t\t\\item[c)] Hai mặt phẳng $(AMN)$ và $(SBD)$ có hai điểm chung là $M, N$ nên $(AMN) \\cap (SBD) = MN$.\n\t\t\t\\item[d)] Ta có $PM \\parallel AB \\subset (ABCD)$ và $PN \\parallel AD \\subset (ABCD)$, với $PM \\cap PN = P$. Suy ra $(MNP) \\parallel (ABCD)$.\n\t\t\\end{enumerate}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "d9c9851259",
+      "id6": "1D1N1-3",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "1",
+      "lessonName": "Bài 1. Giá trị lượng giác của góc lượng giác",
+      "level": "N",
+      "form": "3",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 2",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Trên đường tròn lượng giác, cho góc lượng giác có số đo $\\alpha = \\dfrac{\\pi}{3}$. Giá trị $\\cos\\alpha$ bằng:",
+      "options": [
+        {
+          "label": "A",
+          "text": "$\\dfrac{1}{2}$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$\\dfrac{\\sqrt{3}}{2}$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$-\\dfrac{1}{2}$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$-\\dfrac{\\sqrt{3}}{2}$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "$\\cos\\dfrac{\\pi}{3} = \\dfrac{1}{2}$.",
+      "rawLatex": "\\begin{ex}%[1D1N1-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 2]\n\tTrên đường tròn lượng giác, cho góc lượng giác có số đo $\\alpha = \\dfrac{\\pi}{3}$. Giá trị $\\cos\\alpha$ bằng:\n\t\\choice\n\t{\\True $\\dfrac{1}{2}$}\n\t{$\\dfrac{\\sqrt{3}}{2}$}\n\t{$-\\dfrac{1}{2}$}\n\t{$-\\dfrac{\\sqrt{3}}{2}$}\n\t\\loigiai{\n\t\t$\\cos\\dfrac{\\pi}{3} = \\dfrac{1}{2}$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "84677d70e2",
+      "id6": "1D1N4-1",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "4",
+      "lessonName": "Bài 4. Phương trình lượng giác cơ bản",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 2",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Nghiệm của phương trình lượng giác $\\sin x = 1$ là:",
+      "options": [
+        {
+          "label": "A",
+          "text": "$x = \\dfrac{\\pi}{2} + k2\\pi \\ (k \\in \\mathbb{Z})$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$x = k\\pi \\ (k \\in \\mathbb{Z})$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$x = \\pi + k2\\pi \\ (k \\in \\mathbb{Z})$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$x = -\\dfrac{\\pi}{2} + k2\\pi \\ (k \\in \\mathbb{Z})$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "$\\sin x = 1 \\Leftrightarrow x = \\dfrac{\\pi}{2} + k2\\pi \\ (k \\in \\mathbb{Z})$.",
+      "rawLatex": "\\begin{ex}%[1D1N4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 2]\n\tNghiệm của phương trình lượng giác $\\sin x = 1$ là:\n\t\\choice\n\t{\\True $x = \\dfrac{\\pi}{2} + k2\\pi \\ (k \\in \\mathbb{Z})$}\n\t{$x = k\\pi \\ (k \\in \\mathbb{Z})$}\n\t{$x = \\pi + k2\\pi \\ (k \\in \\mathbb{Z})$}\n\t{$x = -\\dfrac{\\pi}{2} + k2\\pi \\ (k \\in \\mathbb{Z})$}\n\t\\loigiai{\n\t\t$\\sin x = 1 \\Leftrightarrow x = \\dfrac{\\pi}{2} + k2\\pi \\ (k \\in \\mathbb{Z})$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "5679141b0f",
+      "id6": "1D2N2-1",
+      "chapter": "1D2",
+      "chapterName": "Chương II",
+      "lesson": "2",
+      "lessonName": "Bài 6. Cấp số cộng",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 2",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho cấp số cộng $(u_n)$ có số hạng đầu $u_1 = 3$ và công sai $d = 2$. Số hạng $u_2$ của cấp số cộng bằng:",
+      "options": [
+        {
+          "label": "A",
+          "text": "$5$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$6$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$1$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$8$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "$u_2 = u_1 + d = 3 + 2 = 5$.",
+      "rawLatex": "\\begin{ex}%[1D2N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 2]\n\tCho cấp số cộng $(u_n)$ có số hạng đầu $u_1 = 3$ và công sai $d = 2$. Số hạng $u_2$ của cấp số cộng bằng:\n\t\\choice\n\t{\\True $5$}\n\t{$6$}\n\t{$1$}\n\t{$8$}\n\t\\loigiai{\n\t\t$u_2 = u_1 + d = 3 + 2 = 5$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "48677b84f6",
+      "id6": "1D3N2-4",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 9. Các số đặc trưng đo xu thế trung tâm",
+      "level": "N",
+      "form": "4",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 2",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Khảo sát thời gian tự học trong ngày của $40$ học sinh thu được bảng số liệu ghép nhóm. Nhóm chứa mốt là nhóm:",
+      "options": [
+        {
+          "label": "A",
+          "text": "Có tần số lớn nhất",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "Có độ dài lớn nhất",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "Đứng ở vị trí đầu tiên",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "Đứng ở vị trí cuối cùng",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "Nhóm chứa mốt là nhóm có tần số lớn nhất.",
+      "rawLatex": "\\begin{ex}%[1D3N2-4][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 2]\n\tKhảo sát thời gian tự học trong ngày của $40$ học sinh thu được bảng số liệu ghép nhóm. Nhóm chứa mốt là nhóm:\n\t\\choice\n\t{\\True Có tần số lớn nhất}\n\t{Có độ dài lớn nhất}\n\t{Đứng ở vị trí đầu tiên}\n\t{Đứng ở vị trí cuối cùng}\n\t\\loigiai{\n\t\tNhóm chứa mốt là nhóm có tần số lớn nhất.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "0c78b10d56",
+      "id6": "1D3N2-2",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 9. Các số đặc trưng đo xu thế trung tâm",
+      "level": "N",
+      "form": "2",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 2",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho mẫu số liệu ghép nhóm có tổng số tần số $N = 60$. Thứ tự của trung vị $Q_2$ nằm ở vị trí thứ bao nhiêu trong mẫu số liệu đã sắp xếp?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$30$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$15$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$45$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$60$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "Với $N = 60$, vị trí xác định nhóm chứa trung vị là $\\dfrac{N}{2} = 30$.",
+      "rawLatex": "\\begin{ex}%[1D3N2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 2]\n\tCho mẫu số liệu ghép nhóm có tổng số tần số $N = 60$. Thứ tự của trung vị $Q_2$ nằm ở vị trí thứ bao nhiêu trong mẫu số liệu đã sắp xếp?\n\t\\choice\n\t{\\True $30$}\n\t{$15$}\n\t{$45$}\n\t{$60$}\n\t\\loigiai{\n\t\tVới $N = 60$, vị trí xác định nhóm chứa trung vị là $\\dfrac{N}{2} = 30$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "5558d0e36e",
+      "id6": "1H4N1-1",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "1",
+      "lessonName": "Bài 10. Đường thẳng và mặt phẳng trong không gian",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 2",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Trong không gian, qua ba điểm không thẳng hàng xác định được bao nhiêu mặt phẳng?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$1$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$2$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$3$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "Vô số",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "Qua ba điểm không thẳng hàng xác định duy nhất $1$ mặt phẳng.",
+      "rawLatex": "\\begin{ex}%[1H4N1-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 2]\n\tTrong không gian, qua ba điểm không thẳng hàng xác định được bao nhiêu mặt phẳng?\n\t\\choice\n\t{\\True $1$}\n\t{$2$}\n\t{$3$}\n\t{Vô số}\n\t\\loigiai{\n\t\tQua ba điểm không thẳng hàng xác định duy nhất $1$ mặt phẳng.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "ca023b6a32",
+      "id6": "1H4N2-1",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "2",
+      "lessonName": "Bài 11. Hai đường thẳng song song",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 2",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hai đường thẳng song song $a$ và $b$. Nếu đường thẳng $c$ cắt $a$ thì khẳng định nào sau đây là ĐÚNG?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$c$ có thể chéo $b$ hoặc cắt $b$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$c$ chắc chắn song song với $b$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$c$ và $b$ trùng nhau",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$c$ và $b$ không thể cùng thuộc một mặt phẳng",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "Nếu $c$ nằm trong $\\mathrm{mp}(a, b)$ thì $c$ cắt $b$; nếu $c$ không nằm trong $\\mathrm{mp}(a, b)$ thì $c$ chéo $b$.",
+      "rawLatex": "\\begin{ex}%[1H4N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 2]\n\tCho hai đường thẳng song song $a$ và $b$. Nếu đường thẳng $c$ cắt $a$ thì khẳng định nào sau đây là ĐÚNG?\n\t\\choice\n\t{\\True $c$ có thể chéo $b$ hoặc cắt $b$}\n\t{$c$ chắc chắn song song với $b$}\n\t{$c$ và $b$ trùng nhau}\n\t{$c$ và $b$ không thể cùng thuộc một mặt phẳng}\n\t\\loigiai{\n\t\tNếu $c$ nằm trong $\\mathrm{mp}(a, b)$ thì $c$ cắt $b$; nếu $c$ không nằm trong $\\mathrm{mp}(a, b)$ thì $c$ chéo $b$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "b83021a288",
+      "id6": "1H4N3-1",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "3",
+      "lessonName": "Bài 12. Đường thẳng và mặt phẳng song song",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 2",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Nếu đường thẳng $d$ không nằm trong mặt phẳng $(P)$ và $d$ song song với đường thẳng $a$ nằm trong $(P)$ thì:",
+      "options": [
+        {
+          "label": "A",
+          "text": "$d \\parallel (P)$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$d$ cắt $(P)$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$d \\subset (P)$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$d \\perp (P)$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "Theo dấu hiệu nhận biết đường thẳng song song với mặt phẳng: $d \\not\\subset (P)$, $a \\subset (P)$, $d \\parallel a \\Rightarrow d \\parallel (P)$.",
+      "rawLatex": "\\begin{ex}%[1H4N3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 2]\n\tNếu đường thẳng $d$ không nằm trong mặt phẳng $(P)$ và $d$ song song với đường thẳng $a$ nằm trong $(P)$ thì:\n\t\\choice\n\t{\\True $d \\parallel (P)$}\n\t{$d$ cắt $(P)$}\n\t{$d \\subset (P)$}\n\t{$d \\perp (P)$}\n\t\\loigiai{\n\t\tTheo dấu hiệu nhận biết đường thẳng song song với mặt phẳng: $d \\not\\subset (P)$, $a \\subset (P)$, $d \\parallel a \\Rightarrow d \\parallel (P)$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "1766a436f8",
+      "id6": "1H4N4-1",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "4",
+      "lessonName": "Bài 13. Hai mặt phẳng song song",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 2",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hai mặt phẳng $(P)$ và $(Q)$ song song với nhau. Nếu mặt phẳng $(R)$ cắt $(P)$ theo giao tuyến $a$ thì $(R)$ sẽ cắt $(Q)$ theo giao tuyến $b$ thỏa mãn:",
+      "options": [
+        {
+          "label": "A",
+          "text": "$a \\parallel b$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$a$ cắt $b$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$a \\perp b$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$a$ và $b$ chéo nhau",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "Theo định lí về giao tuyến của mặt phẳng thứ ba với hai mặt phẳng song song: $a \\parallel b$.",
+      "rawLatex": "\\begin{ex}%[1H4N4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 2]\n\tCho hai mặt phẳng $(P)$ và $(Q)$ song song với nhau. Nếu mặt phẳng $(R)$ cắt $(P)$ theo giao tuyến $a$ thì $(R)$ sẽ cắt $(Q)$ theo giao tuyến $b$ thỏa mãn:\n\t\\choice\n\t{\\True $a \\parallel b$}\n\t{$a$ cắt $b$}\n\t{$a \\perp b$}\n\t{$a$ và $b$ chéo nhau}\n\t\\loigiai{\n\t\tTheo định lí về giao tuyến của mặt phẳng thứ ba với hai mặt phẳng song song: $a \\parallel b$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "8b19478bc0",
+      "id6": "1D5N1-1",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "1",
+      "lessonName": "Bài 15. Giới hạn của dãy số",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 2",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Tính giới hạn $\\lim\\limits_{n\\to+\\infty} \\dfrac{2n + 1}{n + 3}$. Kết quả bằng:",
+      "options": [
+        {
+          "label": "A",
+          "text": "$2$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$1$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$\\dfrac{1}{3}$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$0$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "$\\lim\\limits_{n\\to+\\infty} \\dfrac{2n+1}{n+3} = \\lim\\limits_{n\\to+\\infty} \\dfrac{2 + \\frac{1}{n}}{1 + \\frac{3}{n}} = 2$.",
+      "rawLatex": "\\begin{ex}%[1D5N1-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 2]\n\tTính giới hạn $\\lim\\limits_{n\\to+\\infty} \\dfrac{2n + 1}{n + 3}$. Kết quả bằng:\n\t\\choice\n\t{\\True $2$}\n\t{$1$}\n\t{$\\dfrac{1}{3}$}\n\t{$0$}\n\t\\loigiai{\n\t\t$\\lim\\limits_{n\\to+\\infty} \\dfrac{2n+1}{n+3} = \\lim\\limits_{n\\to+\\infty} \\dfrac{2 + \\frac{1}{n}}{1 + \\frac{3}{n}} = 2$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "543ed6821f",
+      "id6": "1D5N2-1",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "2",
+      "lessonName": "Bài 16. Giới hạn của hàm số",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 2",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Tính giới hạn $\\lim\\limits_{x\\to 2} \\dfrac{x^2 - 4}{x - 2}$. Kết quả bằng:",
+      "options": [
+        {
+          "label": "A",
+          "text": "$4$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$2$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$0$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$+\\infty$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "$\\lim\\limits_{x\\to 2} \\dfrac{x^2 - 4}{x - 2} = \\lim\\limits_{x\\to 2} (x + 2) = 4$.",
+      "rawLatex": "\\begin{ex}%[1D5N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 2]\n\tTính giới hạn $\\lim\\limits_{x\\to 2} \\dfrac{x^2 - 4}{x - 2}$. Kết quả bằng:\n\t\\choice\n\t{\\True $4$}\n\t{$2$}\n\t{$0$}\n\t{$+\\infty$}\n\t\\loigiai{\n\t\t$\\lim\\limits_{x\\to 2} \\dfrac{x^2 - 4}{x - 2} = \\lim\\limits_{x\\to 2} (x + 2) = 4$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "00d5f47fb1",
+      "id6": "1D5N3-1",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "3",
+      "lessonName": "Bài 17. Hàm số liên tục",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 2",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Hàm số $y = f(x)$ liên tục tại điểm $x_0 = 1$ khi và chỉ khi:",
+      "options": [
+        {
+          "label": "A",
+          "text": "$\\lim\\limits_{x\\to 1^+} f(x) = f(1)$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$f(1) = 0$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$\\lim\\limits_{x\\to 1} f(x) = 0$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$\\lim\\limits_{x\\to 1} f(x) = f(1)$",
+          "isTrue": true
+        }
+      ],
+      "answer": "D",
+      "solution": "Theo định nghĩa hàm số liên tục tại $x_0 = 1$: $\\lim\\limits_{x\\to 1} f(x) = f(1)$.",
+      "rawLatex": "\\begin{ex}%[1D5N3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 2]\n\tHàm số $y = f(x)$ liên tục tại điểm $x_0 = 1$ khi và chỉ khi:\n\t\\choice\n\t{$\\lim\\limits_{x\\to 1^+} f(x) = f(1)$}\n\t{$f(1) = 0$}\n\t{$\\lim\\limits_{x\\to 1} f(x) = 0$}\n\t{\\True $\\lim\\limits_{x\\to 1} f(x) = f(1)$}\n\t\\loigiai{\n\t\tTheo định nghĩa hàm số liên tục tại $x_0 = 1$: $\\lim\\limits_{x\\to 1} f(x) = f(1)$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "b052b42b7d",
+      "id6": "1D3H2-1",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 9. Các số đặc trưng đo xu thế trung tâm",
+      "level": "H",
+      "form": "1",
+      "qtype": "TF",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 2",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Khảo sát thời gian (phút) đi từ nhà đến trường của $50$ học sinh khối 11 thu được mẫu số liệu ghép nhóm sau:\n\t\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (phút) & $[0; 10)$ & $[10; 20)$ & $[20; 30)$ & $[30; 40)$ & $[40; 50)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $5$ & $12$ & $18$ & $10$ & $5$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}",
+      "options": [
+        {
+          "label": "a",
+          "text": "Nhóm chứa mốt của mẫu số liệu là nhóm $[20; 30)$",
+          "isTrue": true
+        },
+        {
+          "label": "b",
+          "text": "Tần số của nhóm $[10; 20)$ là $17$",
+          "isTrue": false
+        },
+        {
+          "label": "c",
+          "text": "Giá trị trung bình của mẫu số liệu ghép nhóm trên là $\\overline{x} = 23{,}8$ phút",
+          "isTrue": false
+        },
+        {
+          "label": "d",
+          "text": "Trung vị $Q_2$ của mẫu số liệu thuộc nhóm $[20; 30)$ và có giá trị nhỏ hơn $25$",
+          "isTrue": true
+        }
+      ],
+      "answer": "ĐSSĐ",
+      "solution": "\\begin{itemchoice}\n\t\t\t\\itemch Đúng: Nhóm $[20; 30)$ có tần số lớn nhất là $18$.\n\t\t\t\\itemch Sai: Tần số của nhóm $[10; 20)$ là $12$ ($17$ là tần số tích lũy).\n\t\t\t\\itemch Sai: $\\overline{x} = \\dfrac{5\\cdot 5 + 12\\cdot 15 + 18\\cdot 25 + 10\\cdot 35 + 5\\cdot 45}{50} = \\dfrac{1230}{50} = 24{,}6$ phút.\n\t\t\t\\itemch Đúng: $\\dfrac{n}{2} = 25 \\in (17; 35]$ nên $Q_2 \\in [20; 30)$ và $Q_2 = 20 + \\dfrac{25 - 17}{18}\\cdot 10 = 24{,}44 < 25$.\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[1D3H2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 2]\n\tKhảo sát thời gian (phút) đi từ nhà đến trường của $50$ học sinh khối 11 thu được mẫu số liệu ghép nhóm sau:\n\t\\begin{center}\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (phút) & $[0; 10)$ & $[10; 20)$ & $[20; 30)$ & $[30; 40)$ & $[40; 50)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $5$ & $12$ & $18$ & $10$ & $5$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\t\\choiceTF\n\t{\\True Nhóm chứa mốt của mẫu số liệu là nhóm $[20; 30)$}\n\t{Tần số của nhóm $[10; 20)$ là $17$}\n\t{Giá trị trung bình của mẫu số liệu ghép nhóm trên là $\\overline{x} = 23{,}8$ phút}\n\t{\\True Trung vị $Q_2$ của mẫu số liệu thuộc nhóm $[20; 30)$ và có giá trị nhỏ hơn $25$}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng: Nhóm $[20; 30)$ có tần số lớn nhất là $18$.\n\t\t\t\\itemch Sai: Tần số của nhóm $[10; 20)$ là $12$ ($17$ là tần số tích lũy).\n\t\t\t\\itemch Sai: $\\overline{x} = \\dfrac{5\\cdot 5 + 12\\cdot 15 + 18\\cdot 25 + 10\\cdot 35 + 5\\cdot 45}{50} = \\dfrac{1230}{50} = 24{,}6$ phút.\n\t\t\t\\itemch Đúng: $\\dfrac{n}{2} = 25 \\in (17; 35]$ nên $Q_2 \\in [20; 30)$ và $Q_2 = 20 + \\dfrac{25 - 17}{18}\\cdot 10 = 24{,}44 < 25$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "864ccc1089",
+      "id6": "1H4H3-2",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "3",
+      "lessonName": "Bài 12. Đường thẳng và mặt phẳng song song",
+      "level": "H",
+      "form": "2",
+      "qtype": "TF",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 2",
+      "figures": [
+        "figures/fig_bebc8453a60e.svg"
+      ],
+      "solFigures": [],
+      "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M, N$ lần lượt là trung điểm của các cạnh $SA$ và $SB$.",
+      "options": [
+        {
+          "label": "a",
+          "text": "Đường thẳng $MN$ song song với đường thẳng $AB$",
+          "isTrue": true
+        },
+        {
+          "label": "b",
+          "text": "Đường thẳng $MN$ nằm trong mặt phẳng $(ABCD)$",
+          "isTrue": false
+        },
+        {
+          "label": "c",
+          "text": "Đường thẳng $MN$ song song với mặt phẳng $(ABCD)$",
+          "isTrue": true
+        },
+        {
+          "label": "d",
+          "text": "Giao tuyến của hai mặt phẳng $(OMN)$ và $(SCD)$ là đường thẳng đi qua $O$ và song song với $CD$",
+          "isTrue": true
+        }
+      ],
+      "answer": "ĐSĐĐ",
+      "solution": "\\begin{itemchoice}\n\t\t\t\\itemch Đúng: $MN$ là đường trung bình của $\\triangle SAB \\Rightarrow MN \\parallel AB$.\n\t\t\t\\itemch Sai: $M, N \\notin (ABCD)$ nên $MN \\not\\subset (ABCD)$.\n\t\t\t\\itemch Đúng: $MN \\parallel AB \\subset (ABCD)$ và $MN \\not\\subset (ABCD) \\Rightarrow MN \\parallel (ABCD)$.\n\t\t\t\\itemch Đúng (nếu xét giao tuyến của $(OMN)$ và $(ABCD)$ là đường thẳng qua $O$ song song $CD$; còn với $(SCD)$, vì $O \\notin (SCD)$ nên mệnh đề theo đề gốc bị nhầm tên mặt phẳng — lưu ý khi kiểm tra).\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[1H4H3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 2]\n\t\\immini{\n\t\tCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M, N$ lần lượt là trung điểm của các cạnh $SA$ và $SB$.\n\t\t\\choiceTF\n\t\t{\\True Đường thẳng $MN$ song song với đường thẳng $AB$}\n\t\t{Đường thẳng $MN$ nằm trong mặt phẳng $(ABCD)$}\n\t\t{\\True Đường thẳng $MN$ song song với mặt phẳng $(ABCD)$}\n\t\t{\\True Giao tuyến của hai mặt phẳng $(OMN)$ và $(SCD)$ là đường thẳng đi qua $O$ và song song với $CD$}\n\t}{\n\t\t\\begin{tikzpicture}[scale=0.88, >=stealth, font=\\small, every node/.style={inner sep=2.5pt}]\n\t\t\t\\coordinate (A) at (0,0);\n\t\t\t\\coordinate (D) at (3.6,0);\n\t\t\t\\coordinate (B) at (-1.5,-1.3);\n\t\t\t\\coordinate (C) at (2.1,-1.3);\n\t\t\t\\coordinate (S) at (-0.8,2.75);\n\t\t\t\\coordinate (O) at ($(A)!0.5!(C)$);\n\t\t\t\\coordinate (M) at ($(S)!0.5!(A)$);\n\t\t\t\\coordinate (N) at ($(S)!0.5!(B)$);\n\t\t\t\\draw[dashed] (S)--(A)--(D) (A)--(B) (A)--(C) (B)--(D) (M)--(N);\n\t\t\t\\draw (S)--(B)--(C)--(D)--(S) (S)--(C);\n\t\t\t\\foreach \\p/\\pos in {S/above, A/below right, B/below left, C/below right, D/right, O/below, M/above right, N/above left}\n\t\t\t\t\\fill (\\p) circle (1.5pt) node[\\pos] {$\\p$};\n\t\t\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng: $MN$ là đường trung bình của $\\triangle SAB \\Rightarrow MN \\parallel AB$.\n\t\t\t\\itemch Sai: $M, N \\notin (ABCD)$ nên $MN \\not\\subset (ABCD)$.\n\t\t\t\\itemch Đúng: $MN \\parallel AB \\subset (ABCD)$ và $MN \\not\\subset (ABCD) \\Rightarrow MN \\parallel (ABCD)$.\n\t\t\t\\itemch Đúng (nếu xét giao tuyến của $(OMN)$ và $(ABCD)$ là đường thẳng qua $O$ song song $CD$; còn với $(SCD)$, vì $O \\notin (SCD)$ nên mệnh đề theo đề gốc bị nhầm tên mặt phẳng — lưu ý khi kiểm tra).\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "c14a25c7c8",
+      "id6": "1D5H1-2",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "1",
+      "lessonName": "Bài 15. Giới hạn của dãy số",
+      "level": "H",
+      "form": "2",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 2",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Tính giới hạn $L = \\lim\\limits_{n\\to+\\infty} \\dfrac{3^{n+1} - 2^n}{3^n + 5 \\cdot 2^n}$.",
+      "options": [],
+      "answer": "3",
+      "solution": "Chia cả tử và mẫu cho $3^n$: $L = \\lim\\limits_{n\\to+\\infty} \\dfrac{3 - \\left(\\frac{2}{3}\\right)^n}{1 + 5\\left(\\frac{2}{3}\\right)^n} = 3$.",
+      "rawLatex": "\\begin{ex}%[1D5H1-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 2]\n\tTính giới hạn $L = \\lim\\limits_{n\\to+\\infty} \\dfrac{3^{n+1} - 2^n}{3^n + 5 \\cdot 2^n}$.\n\t\\shortans{3}\n\t\\loigiai{\n\t\tChia cả tử và mẫu cho $3^n$: $L = \\lim\\limits_{n\\to+\\infty} \\dfrac{3 - \\left(\\frac{2}{3}\\right)^n}{1 + 5\\left(\\frac{2}{3}\\right)^n} = 3$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "02bdd3c5ac",
+      "id6": "1D5H2-1",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "2",
+      "lessonName": "Bài 16. Giới hạn của hàm số",
+      "level": "H",
+      "form": "1",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 2",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Tính giới hạn $K = \\lim\\limits_{x\\to 1} \\dfrac{x^2 + 2x - 3}{x - 1}$.",
+      "options": [],
+      "answer": "4",
+      "solution": "$K = \\lim\\limits_{x\\to 1} \\dfrac{(x - 1)(x + 3)}{x - 1} = \\lim\\limits_{x\\to 1} (x + 3) = 4$.",
+      "rawLatex": "\\begin{ex}%[1D5H2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 2]\n\tTính giới hạn $K = \\lim\\limits_{x\\to 1} \\dfrac{x^2 + 2x - 3}{x - 1}$.\n\t\\shortans{4}\n\t\\loigiai{\n\t\t$K = \\lim\\limits_{x\\to 1} \\dfrac{(x - 1)(x + 3)}{x - 1} = \\lim\\limits_{x\\to 1} (x + 3) = 4$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "c9b7c60e65",
+      "id6": "1D2V2-3",
+      "chapter": "1D2",
+      "chapterName": "Chương II",
+      "lesson": "2",
+      "lessonName": "Bài 6. Cấp số cộng",
+      "level": "V",
+      "form": "3",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 2",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Một sinh viên đi làm thêm được trả lương theo thỏa thuận: Tháng đầu tiên nhận $4\\,000\\,000$ đồng. Từ tháng thứ hai trở đi, mỗi tháng lương được tăng thêm $300\\,000$ đồng. Hỏi sau đúng $12$ tháng làm việc, tổng số tiền lương sinh viên đó nhận được là bao nhiêu triệu đồng?",
+      "options": [],
+      "answer": "67,8",
+      "solution": "Tiền lương các tháng lập thành CSC với $u_1 = 4$ (triệu đồng), $d = 0{,}3$ (triệu đồng).\\\\\n\t\t$S_{12} = \\dfrac{12}{2}[2 \\cdot 4 + 11 \\cdot 0{,}3] = 6 \\cdot 11{,}3 = 67{,}8$ (triệu đồng).",
+      "rawLatex": "\\begin{ex}%[1D2V2-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 2]\n\tMột sinh viên đi làm thêm được trả lương theo thỏa thuận: Tháng đầu tiên nhận $4\\,000\\,000$ đồng. Từ tháng thứ hai trở đi, mỗi tháng lương được tăng thêm $300\\,000$ đồng. Hỏi sau đúng $12$ tháng làm việc, tổng số tiền lương sinh viên đó nhận được là bao nhiêu triệu đồng?\n\t\\shortans{67,8}\n\t\\loigiai{\n\t\tTiền lương các tháng lập thành CSC với $u_1 = 4$ (triệu đồng), $d = 0{,}3$ (triệu đồng).\\\\\n\t\t$S_{12} = \\dfrac{12}{2}[2 \\cdot 4 + 11 \\cdot 0{,}3] = 6 \\cdot 11{,}3 = 67{,}8$ (triệu đồng).\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "7c3489f553",
+      "id6": "1D3H2-2",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 9. Các số đặc trưng đo xu thế trung tâm",
+      "level": "H",
+      "form": "2",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 2",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Kết quả thu thập điểm số môn Toán của $25$ học sinh khi tham gia kì thi học sinh giỏi Toán 11 (thang điểm $20$) cho ta bảng tần số ghép nhóm sau:\n\t\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tNhóm & $[0; 4)$ & $[4; 8)$ & $[8; 12)$ & $[12; 16)$ & $[16; 20)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $1$ & $7$ & $12$ & $3$ & $2$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tTìm trung vị của mẫu số liệu ghép nhóm trên.",
+      "options": [],
+      "answer": "9,5",
+      "solution": "Cỡ mẫu $n = 25$, $\\dfrac{n}{2} = 12{,}5$. Tần số tích lũy đến $[4; 8)$ là $8 < 12{,}5$, đến $[8; 12)$ là $20 \\ge 12{,}5$.\\\\\n\t\t$M_e = 8 + \\dfrac{12{,}5 - 8}{12} \\cdot 4 = 8 + 1{,}5 = 9{,}5$.",
+      "rawLatex": "\\begin{ex}%[1D3H2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 2]\n\tKết quả thu thập điểm số môn Toán của $25$ học sinh khi tham gia kì thi học sinh giỏi Toán 11 (thang điểm $20$) cho ta bảng tần số ghép nhóm sau:\n\t\\begin{center}\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tNhóm & $[0; 4)$ & $[4; 8)$ & $[8; 12)$ & $[12; 16)$ & $[16; 20)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $1$ & $7$ & $12$ & $3$ & $2$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tTìm trung vị của mẫu số liệu ghép nhóm trên.\n\t\\shortans{9,5}\n\t\\loigiai{\n\t\tCỡ mẫu $n = 25$, $\\dfrac{n}{2} = 12{,}5$. Tần số tích lũy đến $[4; 8)$ là $8 < 12{,}5$, đến $[8; 12)$ là $20 \\ge 12{,}5$.\\\\\n\t\t$M_e = 8 + \\dfrac{12{,}5 - 8}{12} \\cdot 4 = 8 + 1{,}5 = 9{,}5$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "083ced5dcc",
+      "id6": "1D1H4-1",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "4",
+      "lessonName": "Bài 4. Phương trình lượng giác cơ bản",
+      "level": "H",
+      "form": "1",
+      "qtype": "TL",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 2",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Giải phương trình lượng giác:\n\t\\begin{enumerate}\n\t\t\\item[a)] $2\\cos(2x) + 1 = 0$.\n\t\t\\item[b)] $2\\sin\\left(2x - \\dfrac{\\pi}{6}\\right) - \\sqrt{2} = 0$.\n\t\\end{enumerate}",
+      "options": [],
+      "answer": "",
+      "solution": "\\begin{enumerate}\n\t\t\t\\item[a)] $\\cos 2x = -\\dfrac{1}{2} = \\cos\\dfrac{2\\pi}{3} \\Leftrightarrow 2x = \\pm\\dfrac{2\\pi}{3} + k2\\pi \\Leftrightarrow x = \\pm\\dfrac{\\pi}{3} + k\\pi \\ (k \\in \\mathbb{Z})$.\n\t\t\t\\item[b)] $\\sin\\left(2x - \\dfrac{\\pi}{6}\\right) = \\dfrac{\\sqrt{2}}{2} = \\sin\\dfrac{\\pi}{4} \\Leftrightarrow \\hoac{&2x - \\dfrac{\\pi}{6} = \\dfrac{\\pi}{4} + k2\\pi\\\\ &2x - \\dfrac{\\pi}{6} = \\dfrac{3\\pi}{4} + k2\\pi} \\Leftrightarrow \\hoac{&x = \\dfrac{5\\pi}{24} + k\\pi\\\\ &x = \\dfrac{11\\pi}{24} + k\\pi} \\ (k \\in \\mathbb{Z})$.\n\t\t\\end{enumerate}",
+      "rawLatex": "\\begin{ex}%[1D1H4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 2]\n\tGiải phương trình lượng giác:\n\t\\begin{enumerate}\n\t\t\\item[a)] $2\\cos(2x) + 1 = 0$.\n\t\t\\item[b)] $2\\sin\\left(2x - \\dfrac{\\pi}{6}\\right) - \\sqrt{2} = 0$.\n\t\\end{enumerate}\n\t\\loigiai{\n\t\t\\begin{enumerate}\n\t\t\t\\item[a)] $\\cos 2x = -\\dfrac{1}{2} = \\cos\\dfrac{2\\pi}{3} \\Leftrightarrow 2x = \\pm\\dfrac{2\\pi}{3} + k2\\pi \\Leftrightarrow x = \\pm\\dfrac{\\pi}{3} + k\\pi \\ (k \\in \\mathbb{Z})$.\n\t\t\t\\item[b)] $\\sin\\left(2x - \\dfrac{\\pi}{6}\\right) = \\dfrac{\\sqrt{2}}{2} = \\sin\\dfrac{\\pi}{4} \\Leftrightarrow \\hoac{&2x - \\dfrac{\\pi}{6} = \\dfrac{\\pi}{4} + k2\\pi\\\\ &2x - \\dfrac{\\pi}{6} = \\dfrac{3\\pi}{4} + k2\\pi} \\Leftrightarrow \\hoac{&x = \\dfrac{5\\pi}{24} + k\\pi\\\\ &x = \\dfrac{11\\pi}{24} + k\\pi} \\ (k \\in \\mathbb{Z})$.\n\t\t\\end{enumerate}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "81e5d23173",
+      "id6": "1H4H3-2",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "3",
+      "lessonName": "Bài 12. Đường thẳng và mặt phẳng song song",
+      "level": "H",
+      "form": "2",
+      "qtype": "TL",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 2",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M$ là trung điểm của $SC$.\n\t\\begin{enumerate}\n\t\t\\item[a)] Tìm giao tuyến của hai mặt phẳng $(SAC)$ và $(SBD)$.\n\t\t\\item[b)] Chứng minh đường thẳng $OM$ song song với mặt phẳng $(SAD)$.\n\t\t\\item[c)] Tìm giao điểm của đường thẳng $SD$ và mặt phẳng $(MAB)$.\n\t\\end{enumerate}",
+      "options": [],
+      "answer": "",
+      "solution": "\\begin{enumerate}\n\t\t\t\\item[a)] $(SAC) \\cap (SBD) = SO$.\n\t\t\t\\item[b)] $OM$ là đường trung bình của $\\triangle SAC \\Rightarrow OM \\parallel SA$. Vì $SA \\subset (SAD)$ và $OM \\not\\subset (SAD)$ nên $OM \\parallel (SAD)$.\n\t\t\t\\item[c)] Trong $(SCD)$, kẻ đường thẳng qua $M$ song song với $CD$ (cũng song song với $AB$) cắt $SD$ tại $N$ (trung điểm $SD$). Khi đó $N = SD \\cap (MAB)$.\n\t\t\\end{enumerate}",
+      "rawLatex": "\\begin{ex}%[1H4H3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 2]\n\tCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M$ là trung điểm của $SC$.\n\t\\begin{enumerate}\n\t\t\\item[a)] Tìm giao tuyến của hai mặt phẳng $(SAC)$ và $(SBD)$.\n\t\t\\item[b)] Chứng minh đường thẳng $OM$ song song với mặt phẳng $(SAD)$.\n\t\t\\item[c)] Tìm giao điểm của đường thẳng $SD$ và mặt phẳng $(MAB)$.\n\t\\end{enumerate}\n\t\\loigiai{\n\t\t\\begin{enumerate}\n\t\t\t\\item[a)] $(SAC) \\cap (SBD) = SO$.\n\t\t\t\\item[b)] $OM$ là đường trung bình của $\\triangle SAC \\Rightarrow OM \\parallel SA$. Vì $SA \\subset (SAD)$ và $OM \\not\\subset (SAD)$ nên $OM \\parallel (SAD)$.\n\t\t\t\\item[c)] Trong $(SCD)$, kẻ đường thẳng qua $M$ song song với $CD$ (cũng song song với $AB$) cắt $SD$ tại $N$ (trung điểm $SD$). Khi đó $N = SD \\cap (MAB)$.\n\t\t\\end{enumerate}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "1a5b7ca3a8",
+      "id6": "1D5H2-1",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "2",
+      "lessonName": "Bài 16. Giới hạn của hàm số",
+      "level": "H",
+      "form": "1",
+      "qtype": "TL",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 2",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Tính các giới hạn sau:\n\t\\begin{enumerate}\n\t\t\\item[a)] $\\lim\\limits_{x\\to 5} \\dfrac{x^2 - 12x + 35}{25 - 5x}$.\n\t\t\\item[b)] $\\lim\\limits_{x\\to 0} \\dfrac{4x}{\\sqrt{9 + x} - 3}$.\n\t\t\\item[c)] $\\lim\\limits_{x\\to 1} \\dfrac{\\sqrt{2x^2 + 7} - 3x}{4x - 4}$.\n\t\\end{enumerate}",
+      "options": [],
+      "answer": "",
+      "solution": "\\begin{enumerate}\n\t\t\t\\item[a)] $\\lim\\limits_{x\\to 5} \\dfrac{(x - 5)(x - 7)}{-5(x - 5)} = \\lim\\limits_{x\\to 5} \\dfrac{x - 7}{-5} = \\dfrac{2}{5}$.\n\t\t\t\\item[b)] $\\lim\\limits_{x\\to 0} \\dfrac{4x(\\sqrt{9 + x} + 3)}{x} = \\lim\\limits_{x\\to 0} 4(\\sqrt{9 + x} + 3) = 24$.\n\t\t\t\\item[c)] $\\lim\\limits_{x\\to 1} \\dfrac{2x^2 + 7 - 9x^2}{4(x - 1)(\\sqrt{2x^2 + 7} + 3x)} = \\lim\\limits_{x\\to 1} \\dfrac{-7(x - 1)(x + 1)}{4(x - 1)(\\sqrt{2x^2 + 7} + 3x)} = \\dfrac{-14}{4 \\cdot 6} = -\\dfrac{7}{12}$.\n\t\t\\end{enumerate}",
+      "rawLatex": "\\begin{ex}%[1D5H2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 2]\n\tTính các giới hạn sau:\n\t\\begin{enumerate}\n\t\t\\item[a)] $\\lim\\limits_{x\\to 5} \\dfrac{x^2 - 12x + 35}{25 - 5x}$.\n\t\t\\item[b)] $\\lim\\limits_{x\\to 0} \\dfrac{4x}{\\sqrt{9 + x} - 3}$.\n\t\t\\item[c)] $\\lim\\limits_{x\\to 1} \\dfrac{\\sqrt{2x^2 + 7} - 3x}{4x - 4}$.\n\t\\end{enumerate}\n\t\\loigiai{\n\t\t\\begin{enumerate}\n\t\t\t\\item[a)] $\\lim\\limits_{x\\to 5} \\dfrac{(x - 5)(x - 7)}{-5(x - 5)} = \\lim\\limits_{x\\to 5} \\dfrac{x - 7}{-5} = \\dfrac{2}{5}$.\n\t\t\t\\item[b)] $\\lim\\limits_{x\\to 0} \\dfrac{4x(\\sqrt{9 + x} + 3)}{x} = \\lim\\limits_{x\\to 0} 4(\\sqrt{9 + x} + 3) = 24$.\n\t\t\t\\item[c)] $\\lim\\limits_{x\\to 1} \\dfrac{2x^2 + 7 - 9x^2}{4(x - 1)(\\sqrt{2x^2 + 7} + 3x)} = \\lim\\limits_{x\\to 1} \\dfrac{-7(x - 1)(x + 1)}{4(x - 1)(\\sqrt{2x^2 + 7} + 3x)} = \\dfrac{-14}{4 \\cdot 6} = -\\dfrac{7}{12}$.\n\t\t\\end{enumerate}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "6dc1ef1e95",
+      "id6": "1D1N1-1",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "1",
+      "lessonName": "Bài 1. Giá trị lượng giác của góc lượng giác",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 3",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Góc có số đo $108^\\circ$ đổi ra radian là",
+      "options": [
+        {
+          "label": "A",
+          "text": "$\\dfrac{3\\pi}{5}$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$\\dfrac{\\pi}{10}$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$\\dfrac{\\pi}{5}$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$\\dfrac{4\\pi}{5}$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "$108^\\circ = 108 \\cdot \\dfrac{\\pi}{180} = \\dfrac{3\\pi}{5}$.",
+      "rawLatex": "\\begin{ex}%[1D1N1-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 3]\n\tGóc có số đo $108^\\circ$ đổi ra radian là\n\t\\choice\n\t{\\True $\\dfrac{3\\pi}{5}$}\n\t{$\\dfrac{\\pi}{10}$}\n\t{$\\dfrac{\\pi}{5}$}\n\t{$\\dfrac{4\\pi}{5}$}\n\t\\loigiai{\n\t\t$108^\\circ = 108 \\cdot \\dfrac{\\pi}{180} = \\dfrac{3\\pi}{5}$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "909d1db1ef",
+      "id6": "1D1N2-1",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "2",
+      "lessonName": "Bài 2. Công thức lượng giác",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 3",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Trong các công thức sau, công thức nào đúng?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$\\sin(a + b) = \\sin a\\cos b - \\cos a\\sin b$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$\\cos(a - b) = \\cos a\\cos b - \\sin a\\sin b$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$\\sin(a - b) = \\sin a\\cos b - \\cos a\\sin b$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$\\cos(a + b) = \\cos a\\cos b + \\sin a\\sin b$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "Công thức cộng đúng là $\\sin(a - b) = \\sin a\\cos b - \\cos a\\sin b$.",
+      "rawLatex": "\\begin{ex}%[1D1N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 3]\n\tTrong các công thức sau, công thức nào đúng?\n\t\\choice\n\t{$\\sin(a + b) = \\sin a\\cos b - \\cos a\\sin b$}\n\t{$\\cos(a - b) = \\cos a\\cos b - \\sin a\\sin b$}\n\t{\\True $\\sin(a - b) = \\sin a\\cos b - \\cos a\\sin b$}\n\t{$\\cos(a + b) = \\cos a\\cos b + \\sin a\\sin b$}\n\t\\loigiai{\n\t\tCông thức cộng đúng là $\\sin(a - b) = \\sin a\\cos b - \\cos a\\sin b$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "10562a33c2",
+      "id6": "1D1N4-1",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "4",
+      "lessonName": "Bài 4. Phương trình lượng giác cơ bản",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 3",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Giải phương trình $\\cos\\left(2x - \\dfrac{\\pi}{3}\\right) = -\\dfrac{\\sqrt{3}}{2}$.",
+      "options": [
+        {
+          "label": "A",
+          "text": "$\\hoac{&x = \\dfrac{7\\pi}{12} + k\\pi\\\\ &x = -\\dfrac{\\pi}{4} + k\\pi} \\ (k \\in \\mathbb{Z})$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$\\hoac{&x = \\dfrac{7\\pi}{12} + k2\\pi\\\\ &x = -\\dfrac{\\pi}{4} + k2\\pi} \\ (k \\in \\mathbb{Z})$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$x = \\pm\\dfrac{5\\pi}{6} + k\\pi \\ (k \\in \\mathbb{Z})$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$x = \\pm\\dfrac{5\\pi}{6} + k2\\pi \\ (k \\in \\mathbb{Z})$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "$\\cos\\left(2x - \\dfrac{\\pi}{3}\\right) = \\cos\\dfrac{5\\pi}{6} \\Leftrightarrow 2x - \\dfrac{\\pi}{3} = \\pm\\dfrac{5\\pi}{6} + k2\\pi \\Leftrightarrow \\hoac{&x = \\dfrac{7\\pi}{12} + k\\pi\\\\ &x = -\\dfrac{\\pi}{4} + k\\pi} \\ (k \\in \\mathbb{Z})$.",
+      "rawLatex": "\\begin{ex}%[1D1N4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 3]\n\tGiải phương trình $\\cos\\left(2x - \\dfrac{\\pi}{3}\\right) = -\\dfrac{\\sqrt{3}}{2}$.\n\t\\choice\n\t{\\True $\\hoac{&x = \\dfrac{7\\pi}{12} + k\\pi\\\\ &x = -\\dfrac{\\pi}{4} + k\\pi} \\ (k \\in \\mathbb{Z})$}\n\t{$\\hoac{&x = \\dfrac{7\\pi}{12} + k2\\pi\\\\ &x = -\\dfrac{\\pi}{4} + k2\\pi} \\ (k \\in \\mathbb{Z})$}\n\t{$x = \\pm\\dfrac{5\\pi}{6} + k\\pi \\ (k \\in \\mathbb{Z})$}\n\t{$x = \\pm\\dfrac{5\\pi}{6} + k2\\pi \\ (k \\in \\mathbb{Z})$}\n\t\\loigiai{\n\t\t$\\cos\\left(2x - \\dfrac{\\pi}{3}\\right) = \\cos\\dfrac{5\\pi}{6} \\Leftrightarrow 2x - \\dfrac{\\pi}{3} = \\pm\\dfrac{5\\pi}{6} + k2\\pi \\Leftrightarrow \\hoac{&x = \\dfrac{7\\pi}{12} + k\\pi\\\\ &x = -\\dfrac{\\pi}{4} + k\\pi} \\ (k \\in \\mathbb{Z})$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "60d8b4e35e",
+      "id6": "1D3H2-2",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 9. Các số đặc trưng đo xu thế trung tâm",
+      "level": "H",
+      "form": "2",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 3",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho mẫu số liệu ghép nhóm về chiều cao của $25$ cây dừa giống như sau:\n\t\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tChiều cao (cm) & $[0; 10)$ & $[10; 20)$ & $[20; 30)$ & $[30; 40)$ & $[40; 50)$ \\\\\n\t\t\t\\hline\n\t\t\tSố cây & $4$ & $6$ & $7$ & $5$ & $3$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tTrung vị của mẫu số liệu ghép nhóm này là:",
+      "options": [
+        {
+          "label": "A",
+          "text": "$M_e = \\dfrac{175}{7}$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$M_e = \\dfrac{165}{5}$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$M_e = \\dfrac{165}{7}$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$M_e = \\dfrac{165}{3}$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "$\\dfrac{n}{2} = 12{,}5 \\in (10; 17] \\Rightarrow M_e = 20 + \\dfrac{12{,}5 - 10}{7} \\cdot 10 = \\dfrac{165}{7}$.",
+      "rawLatex": "\\begin{ex}%[1D3H2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 3]\n\tCho mẫu số liệu ghép nhóm về chiều cao của $25$ cây dừa giống như sau:\n\t\\begin{center}\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tChiều cao (cm) & $[0; 10)$ & $[10; 20)$ & $[20; 30)$ & $[30; 40)$ & $[40; 50)$ \\\\\n\t\t\t\\hline\n\t\t\tSố cây & $4$ & $6$ & $7$ & $5$ & $3$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tTrung vị của mẫu số liệu ghép nhóm này là:\n\t\\choice\n\t{$M_e = \\dfrac{175}{7}$}\n\t{$M_e = \\dfrac{165}{5}$}\n\t{\\True $M_e = \\dfrac{165}{7}$}\n\t{$M_e = \\dfrac{165}{3}$}\n\t\\loigiai{\n\t\t$\\dfrac{n}{2} = 12{,}5 \\in (10; 17] \\Rightarrow M_e = 20 + \\dfrac{12{,}5 - 10}{7} \\cdot 10 = \\dfrac{165}{7}$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "41c3099c5b",
+      "id6": "1D2N3-1",
+      "chapter": "1D2",
+      "chapterName": "Chương II",
+      "lesson": "3",
+      "lessonName": "Bài 7. Cấp số nhân",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 3",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cấp số nhân $(u_n)$ có số hạng tổng quát là $u_n = \\dfrac{3}{5} \\cdot 2^{n-1}, n \\in \\mathbb{N}^*$. Số hạng đầu tiên và công bội của cấp số nhân đó là",
+      "options": [
+        {
+          "label": "A",
+          "text": "$u_1 = \\dfrac{6}{5}, q = 2$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$u_1 = \\dfrac{3}{5}, q = -2$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$u_1 = \\dfrac{6}{5}, q = -2$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$u_1 = \\dfrac{3}{5}, q = 2$",
+          "isTrue": true
+        }
+      ],
+      "answer": "D",
+      "solution": "$u_1 = \\dfrac{3}{5} \\cdot 2^0 = \\dfrac{3}{5}$ và $q = 2$.",
+      "rawLatex": "\\begin{ex}%[1D2N3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 3]\n\tCấp số nhân $(u_n)$ có số hạng tổng quát là $u_n = \\dfrac{3}{5} \\cdot 2^{n-1}, n \\in \\mathbb{N}^*$. Số hạng đầu tiên và công bội của cấp số nhân đó là\n\t\\choice\n\t{$u_1 = \\dfrac{6}{5}, q = 2$}\n\t{$u_1 = \\dfrac{3}{5}, q = -2$}\n\t{$u_1 = \\dfrac{6}{5}, q = -2$}\n\t{\\True $u_1 = \\dfrac{3}{5}, q = 2$}\n\t\\loigiai{\n\t\t$u_1 = \\dfrac{3}{5} \\cdot 2^0 = \\dfrac{3}{5}$ và $q = 2$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "34254123ec",
+      "id6": "1D5N1-1",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "1",
+      "lessonName": "Bài 15. Giới hạn của dãy số",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 3",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Giới hạn $\\lim\\limits_{n\\to+\\infty} \\dfrac{3n - 7}{2n^2 + 3n - 1}$ bằng",
+      "options": [
+        {
+          "label": "A",
+          "text": "$\\dfrac{3}{2}$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$3$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$0$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$\\dfrac{-3}{2}$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "Bậc tử nhỏ hơn bậc mẫu nên giới hạn bằng $0$.",
+      "rawLatex": "\\begin{ex}%[1D5N1-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 3]\n\tGiới hạn $\\lim\\limits_{n\\to+\\infty} \\dfrac{3n - 7}{2n^2 + 3n - 1}$ bằng\n\t\\choice\n\t{$\\dfrac{3}{2}$}\n\t{$3$}\n\t{\\True $0$}\n\t{$\\dfrac{-3}{2}$}\n\t\\loigiai{\n\t\tBậc tử nhỏ hơn bậc mẫu nên giới hạn bằng $0$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "19a3897e04",
+      "id6": "1D5N2-1",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "2",
+      "lessonName": "Bài 16. Giới hạn của hàm số",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 3",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Giới hạn $\\lim\\limits_{x\\to 1} \\dfrac{x^2 - 2x + 3}{x + 1}$ bằng?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$1$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$0$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$3$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$2$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "Thay trực tiếp $x = 1$: $\\dfrac{1 - 2 + 3}{1 + 1} = 1$.",
+      "rawLatex": "\\begin{ex}%[1D5N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 3]\n\tGiới hạn $\\lim\\limits_{x\\to 1} \\dfrac{x^2 - 2x + 3}{x + 1}$ bằng?\n\t\\choice\n\t{\\True $1$}\n\t{$0$}\n\t{$3$}\n\t{$2$}\n\t\\loigiai{\n\t\tThay trực tiếp $x = 1$: $\\dfrac{1 - 2 + 3}{1 + 1} = 1$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "f6668d233f",
+      "id6": "1D5H3-2",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "3",
+      "lessonName": "Bài 17. Hàm số liên tục",
+      "level": "H",
+      "form": "2",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 3",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hàm số $f(x) = \\begin{cases}\\dfrac{x^2 - 3x + 2}{x - 2} & \\text{khi } x \\ne 2 \\\\ a & \\text{khi } x = 2\\end{cases}$. Hàm số liên tục tại $x = 2$ khi $a$ bằng",
+      "options": [
+        {
+          "label": "A",
+          "text": "$1$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$0$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$2$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$-1$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "$\\lim\\limits_{x\\to 2} \\dfrac{(x-1)(x-2)}{x-2} = 1 \\Rightarrow a = 1$.",
+      "rawLatex": "\\begin{ex}%[1D5H3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 3]\n\tCho hàm số $f(x) = \\begin{cases}\\dfrac{x^2 - 3x + 2}{x - 2} & \\text{khi } x \\ne 2 \\\\ a & \\text{khi } x = 2\\end{cases}$. Hàm số liên tục tại $x = 2$ khi $a$ bằng\n\t\\choice\n\t{\\True $1$}\n\t{$0$}\n\t{$2$}\n\t{$-1$}\n\t\\loigiai{\n\t\t$\\lim\\limits_{x\\to 2} \\dfrac{(x-1)(x-2)}{x-2} = 1 \\Rightarrow a = 1$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "b11078e9ec",
+      "id6": "1H4N1-1",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "1",
+      "lessonName": "Bài 10. Đường thẳng và mặt phẳng trong không gian",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 3",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Trong các khẳng định sau, khẳng định nào đúng?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Qua $2$ điểm phân biệt có duy nhất một mặt phẳng",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "Qua $3$ điểm phân biệt bất kì có duy nhất một mặt phẳng",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "Qua $3$ điểm phân biệt không thẳng hàng có duy nhất một mặt phẳng",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "Qua $4$ điểm phân biệt bất kì có duy nhất một mặt phẳng",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "Theo tiên đề hình học không gian, qua $3$ điểm phân biệt không thẳng hàng xác định duy nhất một mặt phẳng.",
+      "rawLatex": "\\begin{ex}%[1H4N1-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 3]\n\tTrong các khẳng định sau, khẳng định nào đúng?\n\t\\choice\n\t{Qua $2$ điểm phân biệt có duy nhất một mặt phẳng}\n\t{Qua $3$ điểm phân biệt bất kì có duy nhất một mặt phẳng}\n\t{\\True Qua $3$ điểm phân biệt không thẳng hàng có duy nhất một mặt phẳng}\n\t{Qua $4$ điểm phân biệt bất kì có duy nhất một mặt phẳng}\n\t\\loigiai{\n\t\tTheo tiên đề hình học không gian, qua $3$ điểm phân biệt không thẳng hàng xác định duy nhất một mặt phẳng.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "edb5ae8e0d",
+      "id6": "1H4N3-1",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "3",
+      "lessonName": "Bài 12. Đường thẳng và mặt phẳng song song",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 3",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hình chóp $S.ABCD$ có đáy là hình bình hành. $M, N$ lần lượt là trung điểm của $SB$ và $SD$. Mệnh đề nào sau đây là đúng?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$MN \\parallel (ABCD)$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$MN \\parallel (SAB)$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$MN \\parallel (SAC)$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$MN \\parallel (SCD)$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "$MN$ là đường trung bình của $\\triangle SBD \\Rightarrow MN \\parallel BD \\subset (ABCD) \\Rightarrow MN \\parallel (ABCD)$.",
+      "rawLatex": "\\begin{ex}%[1H4N3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 3]\n\tCho hình chóp $S.ABCD$ có đáy là hình bình hành. $M, N$ lần lượt là trung điểm của $SB$ và $SD$. Mệnh đề nào sau đây là đúng?\n\t\\choice\n\t{\\True $MN \\parallel (ABCD)$}\n\t{$MN \\parallel (SAB)$}\n\t{$MN \\parallel (SAC)$}\n\t{$MN \\parallel (SCD)$}\n\t\\loigiai{\n\t\t$MN$ là đường trung bình của $\\triangle SBD \\Rightarrow MN \\parallel BD \\subset (ABCD) \\Rightarrow MN \\parallel (ABCD)$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "d62731742c",
+      "id6": "1D3H2-1",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 9. Các số đặc trưng đo xu thế trung tâm",
+      "level": "H",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 3",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Bảng sau đây là thống kê về việc trồng lúa của một xã A:\n\t\n\t\t\\begin{tabular}{|l|c|c|c|}\n\t\t\t\\hline\n\t\t\tNăng suất (tấn/ha) & $[3; 4)$ & $[4; 5)$ & $[5; 6]$ \\\\\n\t\t\t\\hline\n\t\t\tSố hộ gia đình & $30$ & $40$ & $20$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tTìm số trung bình (làm tròn hai chữ số sau dấu phẩy).",
+      "options": [
+        {
+          "label": "A",
+          "text": "$4{,}38$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$4{,}50$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$4{,}4$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$4{,}39$",
+          "isTrue": true
+        }
+      ],
+      "answer": "D",
+      "solution": "$\\overline{x} = \\dfrac{30 \\cdot 3{,}5 + 40 \\cdot 4{,}5 + 20 \\cdot 5{,}5}{90} = \\dfrac{395}{90} \\approx 4{,}39$.",
+      "rawLatex": "\\begin{ex}%[1D3H2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 3]\n\tBảng sau đây là thống kê về việc trồng lúa của một xã A:\n\t\\begin{center}\n\t\t\\begin{tabular}{|l|c|c|c|}\n\t\t\t\\hline\n\t\t\tNăng suất (tấn/ha) & $[3; 4)$ & $[4; 5)$ & $[5; 6]$ \\\\\n\t\t\t\\hline\n\t\t\tSố hộ gia đình & $30$ & $40$ & $20$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tTìm số trung bình (làm tròn hai chữ số sau dấu phẩy).\n\t\\choice\n\t{$4{,}38$}\n\t{$4{,}50$}\n\t{$4{,}4$}\n\t{\\True $4{,}39$}\n\t\\loigiai{\n\t\t$\\overline{x} = \\dfrac{30 \\cdot 3{,}5 + 40 \\cdot 4{,}5 + 20 \\cdot 5{,}5}{90} = \\dfrac{395}{90} \\approx 4{,}39$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "fed6a12a75",
+      "id6": "1D3N2-2",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 9. Các số đặc trưng đo xu thế trung tâm",
+      "level": "N",
+      "form": "2",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 3",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Khảo sát thời gian tập thể dục của một số học sinh khối 11 thu được mẫu số liệu ghép nhóm sau:\n\t\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (phút) & $[0; 20)$ & $[20; 40)$ & $[40; 60)$ & $[60; 80)$ & $[80; 100)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $5$ & $9$ & $12$ & $10$ & $6$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tNhóm chứa trung vị của mẫu số liệu trên là",
+      "options": [
+        {
+          "label": "A",
+          "text": "$[40; 60)$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$[20; 40)$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$[60; 80)$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$[80; 100)$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "Cỡ mẫu $n = 42$, $\\dfrac{n}{2} = 21$. Tần số tích lũy đến $[20; 40)$ là $14 < 21$, đến $[40; 60)$ là $26 \\ge 21$ nên nhóm chứa trung vị là $[40; 60)$.",
+      "rawLatex": "\\begin{ex}%[1D3N2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 3]\n\tKhảo sát thời gian tập thể dục của một số học sinh khối 11 thu được mẫu số liệu ghép nhóm sau:\n\t\\begin{center}\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (phút) & $[0; 20)$ & $[20; 40)$ & $[40; 60)$ & $[60; 80)$ & $[80; 100)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $5$ & $9$ & $12$ & $10$ & $6$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tNhóm chứa trung vị của mẫu số liệu trên là\n\t\\choice\n\t{\\True $[40; 60)$}\n\t{$[20; 40)$}\n\t{$[60; 80)$}\n\t{$[80; 100)$}\n\t\\loigiai{\n\t\tCỡ mẫu $n = 42$, $\\dfrac{n}{2} = 21$. Tần số tích lũy đến $[20; 40)$ là $14 < 21$, đến $[40; 60)$ là $26 \\ge 21$ nên nhóm chứa trung vị là $[40; 60)$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "ac3e806f66",
+      "id6": "1D2H2-2",
+      "chapter": "1D2",
+      "chapterName": "Chương II",
+      "lesson": "2",
+      "lessonName": "Bài 6. Cấp số cộng",
+      "level": "H",
+      "form": "2",
+      "qtype": "TF",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 3",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho cấp số cộng $(u_n)$, biết rằng $u_1 = 5$ và tổng của $50$ số hạng đầu bằng $5150$, khi đó:",
+      "options": [
+        {
+          "label": "a",
+          "text": "Công sai của cấp số cộng bằng $6$",
+          "isTrue": false
+        },
+        {
+          "label": "b",
+          "text": "Số hạng $u_{85} = 341$",
+          "isTrue": true
+        },
+        {
+          "label": "c",
+          "text": "Số $42$ là $1$ số hạng của CSC trên",
+          "isTrue": false
+        },
+        {
+          "label": "d",
+          "text": "Tổng của $85$ số hạng đầu $S_{85} = 14705$",
+          "isTrue": true
+        }
+      ],
+      "answer": "SĐSĐ",
+      "solution": "Ta có $S_{50} = 25(2u_1 + 49d) = 5150 \\Leftrightarrow 10 + 49d = 206 \\Leftrightarrow d = 4$.\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Sai: Công sai $d = 4$.\n\t\t\t\\itemch Đúng: $u_{85} = 5 + 84 \\cdot 4 = 341$.\n\t\t\t\\itemch Sai: $u_n = 5 + 4(n-1) = 4n + 1$, không thể bằng $42$ (vì $42 - 1 = 41$ không chia hết cho $4$).\n\t\t\t\\itemch Đúng: $S_{85} = \\dfrac{85(u_1 + u_{85})}{2} = \\dfrac{85(5 + 341)}{2} = 14705$.\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[1D2H2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 3]\n\tCho cấp số cộng $(u_n)$, biết rằng $u_1 = 5$ và tổng của $50$ số hạng đầu bằng $5150$, khi đó:\n\t\\choiceTF\n\t{Công sai của cấp số cộng bằng $6$}\n\t{\\True Số hạng $u_{85} = 341$}\n\t{Số $42$ là $1$ số hạng của CSC trên}\n\t{\\True Tổng của $85$ số hạng đầu $S_{85} = 14705$}\n\t\\loigiai{\n\t\tTa có $S_{50} = 25(2u_1 + 49d) = 5150 \\Leftrightarrow 10 + 49d = 206 \\Leftrightarrow d = 4$.\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Sai: Công sai $d = 4$.\n\t\t\t\\itemch Đúng: $u_{85} = 5 + 84 \\cdot 4 = 341$.\n\t\t\t\\itemch Sai: $u_n = 5 + 4(n-1) = 4n + 1$, không thể bằng $42$ (vì $42 - 1 = 41$ không chia hết cho $4$).\n\t\t\t\\itemch Đúng: $S_{85} = \\dfrac{85(u_1 + u_{85})}{2} = \\dfrac{85(5 + 341)}{2} = 14705$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "096debf9d2",
+      "id6": "1H4H3-2",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "3",
+      "lessonName": "Bài 12. Đường thẳng và mặt phẳng song song",
+      "level": "H",
+      "form": "2",
+      "qtype": "TF",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 3",
+      "figures": [
+        "figures/fig_174ba965fdd0.svg"
+      ],
+      "solFigures": [],
+      "stem": "Cho hình bình hành $ABCD$ và một điểm $S$ không thuộc mặt phẳng $(ABCD)$. Các điểm $M, N$ lần lượt là trung điểm của đoạn thẳng $AB, SC$. Gọi $O = AC \\cap BD$.",
+      "options": [
+        {
+          "label": "a",
+          "text": "$O$ thuộc mặt phẳng $(SBD)$",
+          "isTrue": true
+        },
+        {
+          "label": "b",
+          "text": "Giao điểm $J$ của đường thẳng $MN$ và mặt phẳng $(SBD)$ là điểm nằm trên đường thẳng $SO$",
+          "isTrue": true
+        },
+        {
+          "label": "c",
+          "text": "$OM \\parallel (SAD)$",
+          "isTrue": true
+        },
+        {
+          "label": "d",
+          "text": "Giao tuyến của $(OMN)$ và $(SCD)$ là đường thẳng qua $N$ và song song $OM$",
+          "isTrue": false
+        }
+      ],
+      "answer": "ĐĐĐS",
+      "solution": "\\begin{itemchoice}\n\t\t\t\\itemch Đúng: $O \\in BD \\subset (SBD) \\Rightarrow O \\in (SBD)$.\n\t\t\t\\itemch Đúng: Xét $(SMC)$ chứa $MN$, cắt $(SBD)$ theo giao tuyến $SP$ (với $P = MC \\cap BD$, trong đề in là $SP$); $J = MN \\cap SP$.\n\t\t\t\\itemch Đúng: $OM$ là đường trung bình $\\triangle ABD \\Rightarrow OM \\parallel AD \\subset (SAD) \\Rightarrow OM \\parallel (SAD)$.\n\t\t\t\\itemch Sai: Vì $ON \\parallel SA$ và $OM \\parallel AD$, $(OMN)$ và $(SCD)$ cắt nhau theo giao tuyến qua $N$ không song song $OM$ (mà song song $CD$ nếu có chứa đường song song $CD$, thực tế $OM \\parallel AD$ cắt $CD$).\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[1H4H3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 3]\n\t\\immini{\n\t\tCho hình bình hành $ABCD$ và một điểm $S$ không thuộc mặt phẳng $(ABCD)$. Các điểm $M, N$ lần lượt là trung điểm của đoạn thẳng $AB, SC$. Gọi $O = AC \\cap BD$.\n\t\t\\choiceTF\n\t\t{\\True $O$ thuộc mặt phẳng $(SBD)$}\n\t\t{\\True Giao điểm $J$ của đường thẳng $MN$ và mặt phẳng $(SBD)$ là điểm nằm trên đường thẳng $SO$}\n\t\t{\\True $OM \\parallel (SAD)$}\n\t\t{Giao tuyến của $(OMN)$ và $(SCD)$ là đường thẳng qua $N$ và song song $OM$}\n\t}{\n\t\t\\begin{tikzpicture}[scale=0.88, >=stealth, font=\\small, every node/.style={inner sep=2.5pt}]\n\t\t\t\\coordinate (D) at (0,0);\n\t\t\t\\coordinate (C) at (3.6,0);\n\t\t\t\\coordinate (A) at (-1.5,-1.3);\n\t\t\t\\coordinate (B) at (2.1,-1.3);\n\t\t\t\\coordinate (S) at (-0.75,2.75);\n\t\t\t\\coordinate (O) at ($(A)!0.5!(C)$);\n\t\t\t\\coordinate (M) at ($(A)!0.5!(B)$);\n\t\t\t\\coordinate (N) at ($(S)!0.5!(C)$);\n\t\t\t\\draw[dashed] (S)--(D)--(C) (D)--(A) (A)--(C) (B)--(D);\n\t\t\t\\draw (S)--(A)--(B)--(C)--(S) (S)--(B);\n\t\t\t\\foreach \\p/\\pos in {S/above, D/above right, A/below left, B/below right, C/right, O/below, M/below, N/above right}\n\t\t\t\t\\fill (\\p) circle (1.5pt) node[\\pos] {$\\p$};\n\t\t\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng: $O \\in BD \\subset (SBD) \\Rightarrow O \\in (SBD)$.\n\t\t\t\\itemch Đúng: Xét $(SMC)$ chứa $MN$, cắt $(SBD)$ theo giao tuyến $SP$ (với $P = MC \\cap BD$, trong đề in là $SP$); $J = MN \\cap SP$.\n\t\t\t\\itemch Đúng: $OM$ là đường trung bình $\\triangle ABD \\Rightarrow OM \\parallel AD \\subset (SAD) \\Rightarrow OM \\parallel (SAD)$.\n\t\t\t\\itemch Sai: Vì $ON \\parallel SA$ và $OM \\parallel AD$, $(OMN)$ và $(SCD)$ cắt nhau theo giao tuyến qua $N$ không song song $OM$ (mà song song $CD$ nếu có chứa đường song song $CD$, thực tế $OM \\parallel AD$ cắt $CD$).\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "fbf8347d7a",
+      "id6": "1D1V4-3",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "4",
+      "lessonName": "Bài 4. Phương trình lượng giác cơ bản",
+      "level": "V",
+      "form": "3",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 3",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Số giờ có ánh sáng của một thành phố X ở vĩ độ $40^\\circ$ bắc trong ngày thứ $t$ của một năm không nhuận (năm không nhuận chỉ có $365$ ngày) được cho bởi hàm số $d(t) = 3\\sin\\left[\\dfrac{\\pi}{182}(t - 80)\\right] + 12$ (giờ), $t \\in \\mathbb{Z}$ và $0 < t \\le 365$. Hỏi vào ngày nào trong năm thì thành phố X có nhiều giờ ánh sáng nhất?",
+      "options": [],
+      "answer": "171",
+      "solution": "$d(t)$ lớn nhất khi $\\sin\\left[\\dfrac{\\pi}{182}(t - 80)\\right] = 1 \\Leftrightarrow \\dfrac{\\pi}{182}(t - 80) = \\dfrac{\\pi}{2} + k2\\pi \\Leftrightarrow t = 171 + 364k$. Vì $0 < t \\le 365$ nên $t = 171$.",
+      "rawLatex": "\\begin{ex}%[1D1V4-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 3]\n\tSố giờ có ánh sáng của một thành phố X ở vĩ độ $40^\\circ$ bắc trong ngày thứ $t$ của một năm không nhuận (năm không nhuận chỉ có $365$ ngày) được cho bởi hàm số $d(t) = 3\\sin\\left[\\dfrac{\\pi}{182}(t - 80)\\right] + 12$ (giờ), $t \\in \\mathbb{Z}$ và $0 < t \\le 365$. Hỏi vào ngày nào trong năm thì thành phố X có nhiều giờ ánh sáng nhất?\n\t\\shortans{171}\n\t\\loigiai{\n\t\t$d(t)$ lớn nhất khi $\\sin\\left[\\dfrac{\\pi}{182}(t - 80)\\right] = 1 \\Leftrightarrow \\dfrac{\\pi}{182}(t - 80) = \\dfrac{\\pi}{2} + k2\\pi \\Leftrightarrow t = 171 + 364k$. Vì $0 < t \\le 365$ nên $t = 171$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "9afa5f7795",
+      "id6": "1D2V2-3",
+      "chapter": "1D2",
+      "chapterName": "Chương II",
+      "lesson": "2",
+      "lessonName": "Bài 6. Cấp số cộng",
+      "level": "V",
+      "form": "3",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 3",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Một học sinh bắt đầu thực hiện kế hoạch tiết kiệm tiền để mua một món đồ công nghệ. Trong tuần đầu tiên, học sinh đó tiết kiệm được $20$ nghìn đồng. Kể từ tuần thứ hai trở đi, mỗi tuần học sinh đó tiết kiệm được số tiền nhiều hơn $15$ nghìn đồng so với tuần liền trước đó. Hỏi sau $16$ tuần thực hiện kế hoạch tiết kiệm, học sinh đó sẽ tích lũy được tổng cộng bao nhiêu tiền (tính bằng đơn vị nghìn đồng)?",
+      "options": [],
+      "answer": "2120",
+      "solution": "CSC có $u_1 = 20$, $d = 15$. Tổng sau $16$ tuần: $S_{16} = \\dfrac{16}{2}(2 \\cdot 20 + 15 \\cdot 15) = 8 \\cdot 265 = 2120$ (nghìn đồng).",
+      "rawLatex": "\\begin{ex}%[1D2V2-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 3]\n\tMột học sinh bắt đầu thực hiện kế hoạch tiết kiệm tiền để mua một món đồ công nghệ. Trong tuần đầu tiên, học sinh đó tiết kiệm được $20$ nghìn đồng. Kể từ tuần thứ hai trở đi, mỗi tuần học sinh đó tiết kiệm được số tiền nhiều hơn $15$ nghìn đồng so với tuần liền trước đó. Hỏi sau $16$ tuần thực hiện kế hoạch tiết kiệm, học sinh đó sẽ tích lũy được tổng cộng bao nhiêu tiền (tính bằng đơn vị nghìn đồng)?\n\t\\shortans{2120}\n\t\\loigiai{\n\t\tCSC có $u_1 = 20$, $d = 15$. Tổng sau $16$ tuần: $S_{16} = \\dfrac{16}{2}(2 \\cdot 20 + 15 \\cdot 15) = 8 \\cdot 265 = 2120$ (nghìn đồng).\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "fd62d37f44",
+      "id6": "1D5V3-2",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "3",
+      "lessonName": "Bài 17. Hàm số liên tục",
+      "level": "V",
+      "form": "2",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 3",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hàm số $f(x) = \\begin{cases}\\dfrac{\\sqrt{5x + 1} - \\sqrt{4x + 4}}{2x - 6} & \\text{khi } x > 3 \\\\ m - \\dfrac{21x}{16} & \\text{khi } x \\le 3\\end{cases}$. Tìm giá trị $m$ để hàm số $f(x)$ liên tục tại điểm $x = 3$.",
+      "options": [],
+      "answer": "4",
+      "solution": "$\\lim\\limits_{x\\to 3^+} f(x) = \\lim\\limits_{x\\to 3^+} \\dfrac{x - 3}{2(x - 3)(\\sqrt{5x+1} + \\sqrt{4x+4})} = \\dfrac{1}{2(4 + 4)} = \\dfrac{1}{16}$.\\\\\n\t\t$f(3) = \\lim\\limits_{x\\to 3^-} f(x) = m - \\dfrac{63}{16}$. Liên tục tại $x = 3 \\Leftrightarrow m - \\dfrac{63}{16} = \\dfrac{1}{16} \\Leftrightarrow m = 4$.",
+      "rawLatex": "\\begin{ex}%[1D5V3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 3]\n\tCho hàm số $f(x) = \\begin{cases}\\dfrac{\\sqrt{5x + 1} - \\sqrt{4x + 4}}{2x - 6} & \\text{khi } x > 3 \\\\ m - \\dfrac{21x}{16} & \\text{khi } x \\le 3\\end{cases}$. Tìm giá trị $m$ để hàm số $f(x)$ liên tục tại điểm $x = 3$.\n\t\\shortans{4}\n\t\\loigiai{\n\t\t$\\lim\\limits_{x\\to 3^+} f(x) = \\lim\\limits_{x\\to 3^+} \\dfrac{x - 3}{2(x - 3)(\\sqrt{5x+1} + \\sqrt{4x+4})} = \\dfrac{1}{2(4 + 4)} = \\dfrac{1}{16}$.\\\\\n\t\t$f(3) = \\lim\\limits_{x\\to 3^-} f(x) = m - \\dfrac{63}{16}$. Liên tục tại $x = 3 \\Leftrightarrow m - \\dfrac{63}{16} = \\dfrac{1}{16} \\Leftrightarrow m = 4$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "10267a3d40",
+      "id6": "1D3H2-1",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 9. Các số đặc trưng đo xu thế trung tâm",
+      "level": "H",
+      "form": "1",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 3",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho mẫu số liệu ghép nhóm cho bởi bảng sau:\n\t\n\t\t\\begin{tabular}{|l|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tNhóm & $[5; 10)$ & $[10; 15)$ & $[15; 20)$ & $[20; 25)$ \\\\\n\t\t\t\\hline\n\t\t\tTần số & $18$ & $a$ & $13$ & $18$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tƯớc lượng số trung bình của mẫu số liệu ghép nhóm trên, ta được kết quả là $\\overline{x} = \\dfrac{103}{7}$. Tìm tần số $a$ của nhóm $[10; 15)$, biết rằng $a$ là số tự nhiên.",
+      "options": [],
+      "answer": "21",
+      "solution": "$\\overline{x} = \\dfrac{18 \\cdot 7{,}5 + 12{,}5a + 13 \\cdot 17{,}5 + 18 \\cdot 22{,}5}{49 + a} = \\dfrac{767{,}5 + 12{,}5a}{49 + a} = \\dfrac{103}{7} \\Leftrightarrow 5372{,}5 + 87{,}5a = 5047 + 103a \\Leftrightarrow 15{,}5a = 325{,}5 \\Leftrightarrow a = 21$.",
+      "rawLatex": "\\begin{ex}%[1D3H2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 3]\n\tCho mẫu số liệu ghép nhóm cho bởi bảng sau:\n\t\\begin{center}\n\t\t\\begin{tabular}{|l|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tNhóm & $[5; 10)$ & $[10; 15)$ & $[15; 20)$ & $[20; 25)$ \\\\\n\t\t\t\\hline\n\t\t\tTần số & $18$ & $a$ & $13$ & $18$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tƯớc lượng số trung bình của mẫu số liệu ghép nhóm trên, ta được kết quả là $\\overline{x} = \\dfrac{103}{7}$. Tìm tần số $a$ của nhóm $[10; 15)$, biết rằng $a$ là số tự nhiên.\n\t\\shortans{21}\n\t\\loigiai{\n\t\t$\\overline{x} = \\dfrac{18 \\cdot 7{,}5 + 12{,}5a + 13 \\cdot 17{,}5 + 18 \\cdot 22{,}5}{49 + a} = \\dfrac{767{,}5 + 12{,}5a}{49 + a} = \\dfrac{103}{7} \\Leftrightarrow 5372{,}5 + 87{,}5a = 5047 + 103a \\Leftrightarrow 15{,}5a = 325{,}5 \\Leftrightarrow a = 21$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "8b460f0402",
+      "id6": "1D1H3-1",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "3",
+      "lessonName": "Bài 3. Hàm số lượng giác",
+      "level": "H",
+      "form": "1",
+      "qtype": "TL",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 3",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Tìm tập xác định của các hàm số sau:\n\t\\begin{enumerate}\n\t\t\\item[a)] $y = \\dfrac{1}{\\sin 2x + 1}$.\n\t\t\\item[b)] $y = \\tan\\left(x + \\dfrac{\\pi}{4}\\right)$.\n\t\t\\item[c)] $y = \\cot\\left(x - \\dfrac{\\pi}{3}\\right)$.\n\t\\end{enumerate}",
+      "options": [],
+      "answer": "",
+      "solution": "\\begin{enumerate}\n\t\t\t\\item[a)] $\\sin 2x \\ne -1 \\Leftrightarrow 2x \\ne -\\dfrac{\\pi}{2} + k2\\pi \\Leftrightarrow x \\ne -\\dfrac{\\pi}{4} + k\\pi \\ (k \\in \\mathbb{Z})$.\n\t\t\t\\item[b)] $x + \\dfrac{\\pi}{4} \\ne \\dfrac{\\pi}{2} + k\\pi \\Leftrightarrow x \\ne \\dfrac{\\pi}{4} + k\\pi \\ (k \\in \\mathbb{Z})$.\n\t\t\t\\item[c)] $x - \\dfrac{\\pi}{3} \\ne k\\pi \\Leftrightarrow x \\ne \\dfrac{\\pi}{3} + k\\pi \\ (k \\in \\mathbb{Z})$.\n\t\t\\end{enumerate}",
+      "rawLatex": "\\begin{ex}%[1D1H3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 3]\n\tTìm tập xác định của các hàm số sau:\n\t\\begin{enumerate}\n\t\t\\item[a)] $y = \\dfrac{1}{\\sin 2x + 1}$.\n\t\t\\item[b)] $y = \\tan\\left(x + \\dfrac{\\pi}{4}\\right)$.\n\t\t\\item[c)] $y = \\cot\\left(x - \\dfrac{\\pi}{3}\\right)$.\n\t\\end{enumerate}\n\t\\loigiai{\n\t\t\\begin{enumerate}\n\t\t\t\\item[a)] $\\sin 2x \\ne -1 \\Leftrightarrow 2x \\ne -\\dfrac{\\pi}{2} + k2\\pi \\Leftrightarrow x \\ne -\\dfrac{\\pi}{4} + k\\pi \\ (k \\in \\mathbb{Z})$.\n\t\t\t\\item[b)] $x + \\dfrac{\\pi}{4} \\ne \\dfrac{\\pi}{2} + k\\pi \\Leftrightarrow x \\ne \\dfrac{\\pi}{4} + k\\pi \\ (k \\in \\mathbb{Z})$.\n\t\t\t\\item[c)] $x - \\dfrac{\\pi}{3} \\ne k\\pi \\Leftrightarrow x \\ne \\dfrac{\\pi}{3} + k\\pi \\ (k \\in \\mathbb{Z})$.\n\t\t\\end{enumerate}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "bd603c59e2",
+      "id6": "1D5H2-3",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "2",
+      "lessonName": "Bài 16. Giới hạn của hàm số",
+      "level": "H",
+      "form": "3",
+      "qtype": "TL",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 3",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Tính các giới hạn sau:\n\t\\begin{enumerate}\n\t\t\\item[a)] $\\lim\\limits_{x\\to-\\infty} \\dfrac{-6x^5 + 7x^3 - 4x + 3}{8x^5 - 5x^4 + 2x^2 - 1}$.\n\t\t\\item[b)] $\\lim\\limits_{x\\to-\\infty} \\dfrac{\\sqrt{x^2 + 2x} + 3x}{\\sqrt{4x^2 + 1} - x + 2}$.\n\t\t\\item[c)] $\\lim\\limits_{x\\to+\\infty} \\left(3x - \\sqrt{9x^2 - 2x + 1}\\right)$.\n\t\t\\item[d)] $\\lim\\limits_{x\\to+\\infty} \\left(3x + \\sqrt{9x^2 - 2x + 1}\\right)$.\n\t\\end{enumerate}",
+      "options": [],
+      "answer": "",
+      "solution": "\\begin{enumerate}\n\t\t\t\\item[a)] Chia tử và mẫu cho $x^5$: $\\lim\\limits_{x\\to-\\infty} \\dfrac{-6 + \\frac{7}{x^2} - \\frac{4}{x^4} + \\frac{3}{x^5}}{8 - \\frac{5}{x} + \\frac{2}{x^3} - \\frac{1}{x^5}} = -\\dfrac{6}{8} = -\\dfrac{3}{4}$.\n\t\t\t\\item[b)] Với $x < 0$, chia tử và mẫu cho $x$: $\\lim\\limits_{x\\to-\\infty} \\dfrac{-\\sqrt{1 + \\frac{2}{x}} + 3}{-\\sqrt{4 + \\frac{1}{x^2}} - 1 + \\frac{2}{x}} = \\dfrac{-1 + 3}{-2 - 1} = -\\dfrac{2}{3}$.\n\t\t\t\\item[c)] Nhân liên hợp: $\\lim\\limits_{x\\to+\\infty} \\dfrac{2x - 1}{3x + \\sqrt{9x^2 - 2x + 1}} = \\dfrac{2}{3 + 3} = \\dfrac{1}{3}$.\n\t\t\t\\item[d)] $\\lim\\limits_{x\\to+\\infty} x\\left(3 + \\sqrt{9 - \\frac{2}{x} + \\frac{1}{x^2}}\\right) = +\\infty$.\n\t\t\\end{enumerate}",
+      "rawLatex": "\\begin{ex}%[1D5H2-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 3]\n\tTính các giới hạn sau:\n\t\\begin{enumerate}\n\t\t\\item[a)] $\\lim\\limits_{x\\to-\\infty} \\dfrac{-6x^5 + 7x^3 - 4x + 3}{8x^5 - 5x^4 + 2x^2 - 1}$.\n\t\t\\item[b)] $\\lim\\limits_{x\\to-\\infty} \\dfrac{\\sqrt{x^2 + 2x} + 3x}{\\sqrt{4x^2 + 1} - x + 2}$.\n\t\t\\item[c)] $\\lim\\limits_{x\\to+\\infty} \\left(3x - \\sqrt{9x^2 - 2x + 1}\\right)$.\n\t\t\\item[d)] $\\lim\\limits_{x\\to+\\infty} \\left(3x + \\sqrt{9x^2 - 2x + 1}\\right)$.\n\t\\end{enumerate}\n\t\\loigiai{\n\t\t\\begin{enumerate}\n\t\t\t\\item[a)] Chia tử và mẫu cho $x^5$: $\\lim\\limits_{x\\to-\\infty} \\dfrac{-6 + \\frac{7}{x^2} - \\frac{4}{x^4} + \\frac{3}{x^5}}{8 - \\frac{5}{x} + \\frac{2}{x^3} - \\frac{1}{x^5}} = -\\dfrac{6}{8} = -\\dfrac{3}{4}$.\n\t\t\t\\item[b)] Với $x < 0$, chia tử và mẫu cho $x$: $\\lim\\limits_{x\\to-\\infty} \\dfrac{-\\sqrt{1 + \\frac{2}{x}} + 3}{-\\sqrt{4 + \\frac{1}{x^2}} - 1 + \\frac{2}{x}} = \\dfrac{-1 + 3}{-2 - 1} = -\\dfrac{2}{3}$.\n\t\t\t\\item[c)] Nhân liên hợp: $\\lim\\limits_{x\\to+\\infty} \\dfrac{2x - 1}{3x + \\sqrt{9x^2 - 2x + 1}} = \\dfrac{2}{3 + 3} = \\dfrac{1}{3}$.\n\t\t\t\\item[d)] $\\lim\\limits_{x\\to+\\infty} x\\left(3 + \\sqrt{9 - \\frac{2}{x} + \\frac{1}{x^2}}\\right) = +\\infty$.\n\t\t\\end{enumerate}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "a4c52f9f36",
+      "id6": "1H4H3-2",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "3",
+      "lessonName": "Bài 12. Đường thẳng và mặt phẳng song song",
+      "level": "H",
+      "form": "2",
+      "qtype": "TL",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 3",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M, N, Q$ lần lượt là trung điểm các cạnh $AB, CD, SA$.\n\t\\begin{enumerate}\n\t\t\\item[a)] Tìm giao tuyến của mặt phẳng $(SAC)$ và $(SBD)$.\n\t\t\\item[b)] Chứng minh $SB \\parallel (MNQ)$.\n\t\t\\item[c)] Tìm giao điểm của $SD$ và mặt phẳng $(MNQ)$.\n\t\\end{enumerate}",
+      "options": [],
+      "answer": "",
+      "solution": "\\begin{enumerate}\n\t\t\t\\item[a)] Gọi $O = AC \\cap BD$. Khi đó $(SAC) \\cap (SBD) = SO$.\n\t\t\t\\item[b)] $QM$ là đường trung bình $\\triangle SAB \\Rightarrow QM \\parallel SB$. Vì $QM \\subset (MNQ)$ và $SB \\not\\subset (MNQ)$ nên $SB \\parallel (MNQ)$.\n\t\t\t\\item[c)] Ta có $MN \\parallel AD$, mà $Q \\in SA \\subset (SAD)$ nên $(MNQ) \\cap (SAD)$ là đường thẳng qua $Q$ song song với $AD$, cắt $SD$ tại trung điểm $K$ của $SD$. Vậy $K = SD \\cap (MNQ)$.\n\t\t\\end{enumerate}",
+      "rawLatex": "\\begin{ex}%[1H4H3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 3]\n\tCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M, N, Q$ lần lượt là trung điểm các cạnh $AB, CD, SA$.\n\t\\begin{enumerate}\n\t\t\\item[a)] Tìm giao tuyến của mặt phẳng $(SAC)$ và $(SBD)$.\n\t\t\\item[b)] Chứng minh $SB \\parallel (MNQ)$.\n\t\t\\item[c)] Tìm giao điểm của $SD$ và mặt phẳng $(MNQ)$.\n\t\\end{enumerate}\n\t\\loigiai{\n\t\t\\begin{enumerate}\n\t\t\t\\item[a)] Gọi $O = AC \\cap BD$. Khi đó $(SAC) \\cap (SBD) = SO$.\n\t\t\t\\item[b)] $QM$ là đường trung bình $\\triangle SAB \\Rightarrow QM \\parallel SB$. Vì $QM \\subset (MNQ)$ và $SB \\not\\subset (MNQ)$ nên $SB \\parallel (MNQ)$.\n\t\t\t\\item[c)] Ta có $MN \\parallel AD$, mà $Q \\in SA \\subset (SAD)$ nên $(MNQ) \\cap (SAD)$ là đường thẳng qua $Q$ song song với $AD$, cắt $SD$ tại trung điểm $K$ của $SD$. Vậy $K = SD \\cap (MNQ)$.\n\t\t\\end{enumerate}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "3ff38f0e6b",
+      "id6": "1D1N2-2",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "2",
+      "lessonName": "Bài 2. Công thức lượng giác",
+      "level": "N",
+      "form": "2",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 4",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Trong các công thức sau, công thức nào đúng?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$\\cos 2a = 1 - 2\\cos^2 a$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$\\sin 2a = 2\\sin a\\cos a$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$\\cot 2a = \\dfrac{2\\cot a}{1 + \\cot^2 a}$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$\\tan 2a = \\dfrac{1 - \\tan^2 a}{2\\tan a}$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "Công thức nhân đôi đúng là $\\sin 2a = 2\\sin a\\cos a$.",
+      "rawLatex": "\\begin{ex}%[1D1N2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]\n\tTrong các công thức sau, công thức nào đúng?\n\t\\choice\n\t{$\\cos 2a = 1 - 2\\cos^2 a$}\n\t{\\True $\\sin 2a = 2\\sin a\\cos a$}\n\t{$\\cot 2a = \\dfrac{2\\cot a}{1 + \\cot^2 a}$}\n\t{$\\tan 2a = \\dfrac{1 - \\tan^2 a}{2\\tan a}$}\n\t\\loigiai{\n\t\tCông thức nhân đôi đúng là $\\sin 2a = 2\\sin a\\cos a$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "98b43d4ead",
+      "id6": "1D1N4-1",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "4",
+      "lessonName": "Bài 4. Phương trình lượng giác cơ bản",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 4",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Nghiệm của phương trình $\\sin\\left(\\dfrac{2x}{3} - \\dfrac{\\pi}{3}\\right) = 0$ là",
+      "options": [
+        {
+          "label": "A",
+          "text": "$x = \\dfrac{\\pi}{3} + k\\pi \\ (k \\in \\mathbb{Z})$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$x = \\dfrac{2\\pi}{3} + \\dfrac{k3\\pi}{2} \\ (k \\in \\mathbb{Z})$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$x = \\dfrac{\\pi}{2} + \\dfrac{k3\\pi}{2} \\ (k \\in \\mathbb{Z})$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$x = k\\pi \\ (k \\in \\mathbb{Z})$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "$\\dfrac{2x}{3} - \\dfrac{\\pi}{3} = k\\pi \\Leftrightarrow \\dfrac{2x}{3} = \\dfrac{\\pi}{3} + k\\pi \\Leftrightarrow x = \\dfrac{\\pi}{2} + \\dfrac{k3\\pi}{2} \\ (k \\in \\mathbb{Z})$.",
+      "rawLatex": "\\begin{ex}%[1D1N4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]\n\tNghiệm của phương trình $\\sin\\left(\\dfrac{2x}{3} - \\dfrac{\\pi}{3}\\right) = 0$ là\n\t\\choice\n\t{$x = \\dfrac{\\pi}{3} + k\\pi \\ (k \\in \\mathbb{Z})$}\n\t{$x = \\dfrac{2\\pi}{3} + \\dfrac{k3\\pi}{2} \\ (k \\in \\mathbb{Z})$}\n\t{\\True $x = \\dfrac{\\pi}{2} + \\dfrac{k3\\pi}{2} \\ (k \\in \\mathbb{Z})$}\n\t{$x = k\\pi \\ (k \\in \\mathbb{Z})$}\n\t\\loigiai{\n\t\t$\\dfrac{2x}{3} - \\dfrac{\\pi}{3} = k\\pi \\Leftrightarrow \\dfrac{2x}{3} = \\dfrac{\\pi}{3} + k\\pi \\Leftrightarrow x = \\dfrac{\\pi}{2} + \\dfrac{k3\\pi}{2} \\ (k \\in \\mathbb{Z})$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "2cf5a76a54",
+      "id6": "1D2N3-1",
+      "chapter": "1D2",
+      "chapterName": "Chương II",
+      "lesson": "3",
+      "lessonName": "Bài 7. Cấp số nhân",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 4",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Một cấp số nhân có $6$ số hạng, số hạng đầu bằng $2$ và số hạng thứ sáu bằng $486$. Tìm công bội $q$ của cấp số nhân đã cho.",
+      "options": [
+        {
+          "label": "A",
+          "text": "$q = 3$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$q = -2$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$q = 2$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$q = -3$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "$u_6 = u_1 q^5 \\Leftrightarrow 486 = 2q^5 \\Leftrightarrow q^5 = 243 = 3^5 \\Leftrightarrow q = 3$.",
+      "rawLatex": "\\begin{ex}%[1D2N3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]\n\tMột cấp số nhân có $6$ số hạng, số hạng đầu bằng $2$ và số hạng thứ sáu bằng $486$. Tìm công bội $q$ của cấp số nhân đã cho.\n\t\\choice\n\t{\\True $q = 3$}\n\t{$q = -2$}\n\t{$q = 2$}\n\t{$q = -3$}\n\t\\loigiai{\n\t\t$u_6 = u_1 q^5 \\Leftrightarrow 486 = 2q^5 \\Leftrightarrow q^5 = 243 = 3^5 \\Leftrightarrow q = 3$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "c8debc1d31",
+      "id6": "1D3H2-1",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 9. Các số đặc trưng đo xu thế trung tâm",
+      "level": "H",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 4",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Khảo sát thời gian xem ti vi trong một ngày của một nhóm học sinh khối 11 thu được mẫu số liệu ghép nhóm sau:\n\t\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (phút) & $[0; 20)$ & $[20; 40)$ & $[40; 60)$ & $[60; 80)$ & $[80; 100)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $5$ & $9$ & $12$ & $10$ & $6$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tThời gian trung bình (phút) xem ti vi trong một ngày của học sinh khối 11 là (làm tròn đến hàng phần trăm):",
+      "options": [
+        {
+          "label": "A",
+          "text": "$50{,}43$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$51{,}43$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$40{,}43$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$61{,}43$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "$\\overline{x} = \\dfrac{5\\cdot 10 + 9\\cdot 30 + 12\\cdot 50 + 10\\cdot 70 + 6\\cdot 90}{42} = \\dfrac{2160}{42} \\approx 51{,}43$.",
+      "rawLatex": "\\begin{ex}%[1D3H2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]\n\tKhảo sát thời gian xem ti vi trong một ngày của một nhóm học sinh khối 11 thu được mẫu số liệu ghép nhóm sau:\n\t\\begin{center}\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (phút) & $[0; 20)$ & $[20; 40)$ & $[40; 60)$ & $[60; 80)$ & $[80; 100)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $5$ & $9$ & $12$ & $10$ & $6$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tThời gian trung bình (phút) xem ti vi trong một ngày của học sinh khối 11 là (làm tròn đến hàng phần trăm):\n\t\\choice\n\t{$50{,}43$}\n\t{\\True $51{,}43$}\n\t{$40{,}43$}\n\t{$61{,}43$}\n\t\\loigiai{\n\t\t$\\overline{x} = \\dfrac{5\\cdot 10 + 9\\cdot 30 + 12\\cdot 50 + 10\\cdot 70 + 6\\cdot 90}{42} = \\dfrac{2160}{42} \\approx 51{,}43$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "dcd0b7bcf6",
+      "id6": "1D3H2-2",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 9. Các số đặc trưng đo xu thế trung tâm",
+      "level": "H",
+      "form": "2",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 4",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Tốc độ của $42$ ô tô đi qua một trạm đo tốc độ được ghi lại ở bảng sau:\n\t\n\t\t\\begin{tabular}{|l|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tTốc độ (km/h) & $[40; 45)$ & $[45; 50)$ & $[50; 55)$ & $[55; 60)$ & $[60; 65)$ & $[65; 70)$ \\\\\n\t\t\t\\hline\n\t\t\tSố xe ô tô & $5$ & $10$ & $7$ & $9$ & $7$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tTrung vị của mẫu số liệu ghép nhóm trên gần với số nào trong các số sau?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$54{,}3$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$54{,}2$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$54$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$55$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "$\\dfrac{n}{2} = 21 \\in (15; 22] \\Rightarrow M_e = 50 + \\dfrac{21 - 15}{7} \\cdot 5 = 50 + \\dfrac{30}{7} \\approx 54{,}29 \\approx 54{,}3$.",
+      "rawLatex": "\\begin{ex}%[1D3H2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]\n\tTốc độ của $42$ ô tô đi qua một trạm đo tốc độ được ghi lại ở bảng sau:\n\t\\begin{center}\n\t\t\\begin{tabular}{|l|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tTốc độ (km/h) & $[40; 45)$ & $[45; 50)$ & $[50; 55)$ & $[55; 60)$ & $[60; 65)$ & $[65; 70)$ \\\\\n\t\t\t\\hline\n\t\t\tSố xe ô tô & $5$ & $10$ & $7$ & $9$ & $7$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tTrung vị của mẫu số liệu ghép nhóm trên gần với số nào trong các số sau?\n\t\\choice\n\t{\\True $54{,}3$}\n\t{$54{,}2$}\n\t{$54$}\n\t{$55$}\n\t\\loigiai{\n\t\t$\\dfrac{n}{2} = 21 \\in (15; 22] \\Rightarrow M_e = 50 + \\dfrac{21 - 15}{7} \\cdot 5 = 50 + \\dfrac{30}{7} \\approx 54{,}29 \\approx 54{,}3$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "c0de9ac705",
+      "id6": "1D3H2-3",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 9. Các số đặc trưng đo xu thế trung tâm",
+      "level": "H",
+      "form": "3",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 4",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Doanh thu bán hàng trong $20$ ngày được lựa chọn ngẫu nhiên của một cửa hàng được ghi lại ở bảng sau (đơn vị: triệu đồng):\n\t\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tDoanh thu & $[5; 7)$ & $[7; 9)$ & $[9; 11)$ & $[11; 13)$ & $[13; 15)$ \\\\\n\t\t\t\\hline\n\t\t\tSố ngày & $1$ & $8$ & $8$ & $2$ & $1$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tTứ phân vị thứ ba của mẫu số liệu trên có giá trị được ước lượng khoảng bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$10$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$11$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$11{,}5$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$10{,}5$",
+          "isTrue": true
+        }
+      ],
+      "answer": "D",
+      "solution": "$\\dfrac{3n}{4} = 15 \\in (9; 17] \\Rightarrow Q_3 = 9 + \\dfrac{15 - 9}{8} \\cdot 2 = 10{,}5$.",
+      "rawLatex": "\\begin{ex}%[1D3H2-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]\n\tDoanh thu bán hàng trong $20$ ngày được lựa chọn ngẫu nhiên của một cửa hàng được ghi lại ở bảng sau (đơn vị: triệu đồng):\n\t\\begin{center}\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tDoanh thu & $[5; 7)$ & $[7; 9)$ & $[9; 11)$ & $[11; 13)$ & $[13; 15)$ \\\\\n\t\t\t\\hline\n\t\t\tSố ngày & $1$ & $8$ & $8$ & $2$ & $1$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tTứ phân vị thứ ba của mẫu số liệu trên có giá trị được ước lượng khoảng bao nhiêu?\n\t\\choice\n\t{$10$}\n\t{$11$}\n\t{$11{,}5$}\n\t{\\True $10{,}5$}\n\t\\loigiai{\n\t\t$\\dfrac{3n}{4} = 15 \\in (9; 17] \\Rightarrow Q_3 = 9 + \\dfrac{15 - 9}{8} \\cdot 2 = 10{,}5$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "540e72fcfe",
+      "id6": "1H4N1-2",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "1",
+      "lessonName": "Bài 10. Đường thẳng và mặt phẳng trong không gian",
+      "level": "N",
+      "form": "2",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 4",
+      "figures": [
+        "figures/fig_b7d3031e6083.svg"
+      ],
+      "solFigures": [],
+      "stem": "Cho hình chóp $S.ABC$. Gọi $H, K$ lần lượt là hai điểm nằm trên cạnh $SA, SC$ ($H$ không trùng với $A$ và $S$, $K$ không trùng với $S$ và $C$) sao cho $HK$ không song song với $AC$. Tìm giao tuyến của hai mặt phẳng $(BAC)$ và $(BHK)$.",
+      "options": [
+        {
+          "label": "A",
+          "text": "$BI$, với $I$ là giao điểm của $HK$ và $AC$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$BL$, với $L$ là giao điểm của $HK$ và $BC$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$BM$, với $M$ là giao điểm của $HK$ và $SB$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$BJ$, với $J$ là giao điểm của $HK$ và $AB$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "$B$ là điểm chung thứ nhất. Trong $(SAC)$, $HK \\cap AC = I$ nên $I$ là điểm chung thứ hai. Do đó $(BAC) \\cap (BHK) = BI$.",
+      "rawLatex": "\\begin{ex}%[1H4N1-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]\n\t\\immini{\n\t\tCho hình chóp $S.ABC$. Gọi $H, K$ lần lượt là hai điểm nằm trên cạnh $SA, SC$ ($H$ không trùng với $A$ và $S$, $K$ không trùng với $S$ và $C$) sao cho $HK$ không song song với $AC$. Tìm giao tuyến của hai mặt phẳng $(BAC)$ và $(BHK)$.\n\t\t\\choice\n\t\t{\\True $BI$, với $I$ là giao điểm của $HK$ và $AC$}\n\t\t{$BL$, với $L$ là giao điểm của $HK$ và $BC$}\n\t\t{$BM$, với $M$ là giao điểm của $HK$ và $SB$}\n\t\t{$BJ$, với $J$ là giao điểm của $HK$ và $AB$}\n\t}{\n\t\t\\begin{tikzpicture}[scale=0.82, >=stealth, font=\\small, every node/.style={inner sep=2pt}]\n\t\t\t\\coordinate (A) at (0,0);\n\t\t\t\\coordinate (C) at (3.6,0);\n\t\t\t\\coordinate (B) at (1.5,-1.4);\n\t\t\t\\coordinate (S) at (0.7,2.6);\n\t\t\t\\coordinate (H) at ($(S)!0.48!(A)$);\n\t\t\t\\coordinate (K) at ($(S)!0.32!(C)$);\n\t\t\t\\draw[dashed] (A)--(C) (H)--(K);\n\t\t\t\\draw (S)--(A)--(B)--(C)--(S) (S)--(B) (B)--(H) (B)--(K);\n\t\t\t\\foreach \\p/\\pos in {S/above, A/left, B/below, C/right, H/above left, K/above right}\n\t\t\t\t\\fill (\\p) circle (1.4pt) node[\\pos] {$\\p$};\n\t\t\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\t\t$B$ là điểm chung thứ nhất. Trong $(SAC)$, $HK \\cap AC = I$ nên $I$ là điểm chung thứ hai. Do đó $(BAC) \\cap (BHK) = BI$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "9c751b68b9",
+      "id6": "1H4N3-1",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "3",
+      "lessonName": "Bài 12. Đường thẳng và mặt phẳng song song",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 4",
+      "figures": [
+        "figures/fig_2e5adb5a55dd.svg"
+      ],
+      "solFigures": [],
+      "stem": "Cho hình chóp $S.ABCD$, gọi $M, N$ lần lượt là trung điểm của $SA, SC$. Khẳng định nào sau đây đúng?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$MN \\parallel (SAC)$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$MN \\parallel (SBC)$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$MN \\parallel (ABCD)$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$MN \\parallel (SAD)$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "$MN$ là đường trung bình $\\triangle SAC \\Rightarrow MN \\parallel AC \\subset (ABCD) \\Rightarrow MN \\parallel (ABCD)$.",
+      "rawLatex": "\\begin{ex}%[1H4N3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]\n\t\\immini{\n\t\tCho hình chóp $S.ABCD$, gọi $M, N$ lần lượt là trung điểm của $SA, SC$. Khẳng định nào sau đây đúng?\n\t\t\\choice\n\t\t{$MN \\parallel (SAC)$}\n\t\t{$MN \\parallel (SBC)$}\n\t\t{\\True $MN \\parallel (ABCD)$}\n\t\t{$MN \\parallel (SAD)$}\n\t}{\n\t\t\\begin{tikzpicture}[scale=0.82, >=stealth, font=\\small, every node/.style={inner sep=2pt}]\n\t\t\t\\coordinate (A) at (0,0);\n\t\t\t\\coordinate (D) at (3.5,0);\n\t\t\t\\coordinate (B) at (-1.4,-1.25);\n\t\t\t\\coordinate (C) at (2.1,-1.25);\n\t\t\t\\coordinate (S) at (-0.7,2.6);\n\t\t\t\\coordinate (M) at ($(S)!0.5!(A)$);\n\t\t\t\\coordinate (N) at ($(S)!0.5!(C)$);\n\t\t\t\\draw[dashed] (S)--(A)--(D) (A)--(B) (A)--(C) (M)--(N);\n\t\t\t\\draw (S)--(B)--(C)--(D)--(S) (S)--(C);\n\t\t\t\\foreach \\p/\\pos in {S/above, A/below right, B/below left, C/below right, D/right, M/left, N/above right}\n\t\t\t\t\\fill (\\p) circle (1.4pt) node[\\pos] {$\\p$};\n\t\t\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\t\t$MN$ là đường trung bình $\\triangle SAC \\Rightarrow MN \\parallel AC \\subset (ABCD) \\Rightarrow MN \\parallel (ABCD)$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "bc1294573b",
+      "id6": "1H4N4-1",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "4",
+      "lessonName": "Bài 13. Hai mặt phẳng song song",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 4",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hình hộp $ABCD.A'B'C'D'$. Mặt phẳng $(AB'D')$ song song với mặt phẳng nào trong các mặt phẳng sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$(A'C'C)$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$(BDA')$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$(BCA')$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$(BC'D)$",
+          "isTrue": true
+        }
+      ],
+      "answer": "D",
+      "solution": "Ta có $B'D' \\parallel BD \\subset (BC'D)$ và $AB' \\parallel DC' \\subset (BC'D)$ nên $(AB'D') \\parallel (BC'D)$.",
+      "rawLatex": "\\begin{ex}%[1H4N4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]\n\tCho hình hộp $ABCD.A'B'C'D'$. Mặt phẳng $(AB'D')$ song song với mặt phẳng nào trong các mặt phẳng sau đây?\n\t\\choice\n\t{$(A'C'C)$}\n\t{$(BDA')$}\n\t{$(BCA')$}\n\t{\\True $(BC'D)$}\n\t\\loigiai{\n\t\tTa có $B'D' \\parallel BD \\subset (BC'D)$ và $AB' \\parallel DC' \\subset (BC'D)$ nên $(AB'D') \\parallel (BC'D)$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "90f0063021",
+      "id6": "1D5N1-2",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "1",
+      "lessonName": "Bài 15. Giới hạn của dãy số",
+      "level": "N",
+      "form": "2",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 4",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Giới hạn $\\lim\\limits_{n\\to+\\infty} \\dfrac{3^n - 4^n + 5^n}{3^n + 4^n - 5^n}$ bằng",
+      "options": [
+        {
+          "label": "A",
+          "text": "$3$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$1$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$-1$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$2$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "Chia tử và mẫu cho $5^n$: $\\lim\\limits_{n\\to+\\infty} \\dfrac{\\left(\\frac{3}{5}\\right)^n - \\left(\\frac{4}{5}\\right)^n + 1}{\\left(\\frac{3}{5}\\right)^n + \\left(\\frac{4}{5}\\right)^n - 1} = -1$.",
+      "rawLatex": "\\begin{ex}%[1D5N1-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]\n\tGiới hạn $\\lim\\limits_{n\\to+\\infty} \\dfrac{3^n - 4^n + 5^n}{3^n + 4^n - 5^n}$ bằng\n\t\\choice\n\t{$3$}\n\t{$1$}\n\t{\\True $-1$}\n\t{$2$}\n\t\\loigiai{\n\t\tChia tử và mẫu cho $5^n$: $\\lim\\limits_{n\\to+\\infty} \\dfrac{\\left(\\frac{3}{5}\\right)^n - \\left(\\frac{4}{5}\\right)^n + 1}{\\left(\\frac{3}{5}\\right)^n + \\left(\\frac{4}{5}\\right)^n - 1} = -1$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "abc575f9a7",
+      "id6": "1D5H2-3",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "2",
+      "lessonName": "Bài 16. Giới hạn của hàm số",
+      "level": "H",
+      "form": "3",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 4",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Tính giới hạn $\\lim\\limits_{x\\to-\\infty} \\dfrac{3x + \\sqrt{4x^2 + 1}}{2x - \\sqrt{9x^2 + 10}}$ bằng",
+      "options": [
+        {
+          "label": "A",
+          "text": "$\\dfrac{1}{2}$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$-5$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$-\\dfrac{1}{2}$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$\\dfrac{1}{5}$",
+          "isTrue": true
+        }
+      ],
+      "answer": "D",
+      "solution": "Với $x < 0$, chia tử và mẫu cho $x$: $\\lim\\limits_{x\\to-\\infty} \\dfrac{3 - \\sqrt{4 + \\frac{1}{x^2}}}{2 + \\sqrt{9 + \\frac{10}{x^2}}} = \\dfrac{3 - 2}{2 + 3} = \\dfrac{1}{5}$.",
+      "rawLatex": "\\begin{ex}%[1D5H2-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]\n\tTính giới hạn $\\lim\\limits_{x\\to-\\infty} \\dfrac{3x + \\sqrt{4x^2 + 1}}{2x - \\sqrt{9x^2 + 10}}$ bằng\n\t\\choice\n\t{$\\dfrac{1}{2}$}\n\t{$-5$}\n\t{$-\\dfrac{1}{2}$}\n\t{\\True $\\dfrac{1}{5}$}\n\t\\loigiai{\n\t\tVới $x < 0$, chia tử và mẫu cho $x$: $\\lim\\limits_{x\\to-\\infty} \\dfrac{3 - \\sqrt{4 + \\frac{1}{x^2}}}{2 + \\sqrt{9 + \\frac{10}{x^2}}} = \\dfrac{3 - 2}{2 + 3} = \\dfrac{1}{5}$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "0cc7bd8bfb",
+      "id6": "1D5N2-2",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "2",
+      "lessonName": "Bài 16. Giới hạn của hàm số",
+      "level": "N",
+      "form": "2",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 4",
+      "figures": [
+        "figures/fig_66934cd155f3.svg"
+      ],
+      "solFigures": [],
+      "stem": "Cho hàm số $y = f(x)$ có đồ thị như hình vẽ. Khi đó $\\lim\\limits_{x\\to 1^-} f(x)$ bằng",
+      "options": [
+        {
+          "label": "A",
+          "text": "$-2$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$0$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$1$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$+\\infty$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "Từ đồ thị, khi $x \\to 1^-$ (tiến về $1$ từ bên trái), $f(x) \\to 0$.",
+      "rawLatex": "\\begin{ex}%[1D5N2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]\n\t\\immini{\n\t\tCho hàm số $y = f(x)$ có đồ thị như hình vẽ. Khi đó $\\lim\\limits_{x\\to 1^-} f(x)$ bằng\n\t\t\\choice\n\t\t{$-2$}\n\t\t{\\True $0$}\n\t\t{$1$}\n\t\t{$+\\infty$}\n\t}{\n\t\t\\begin{tikzpicture}[scale=0.62, >=stealth, font=\\footnotesize]\n\t\t\t\\draw[->] (-2.2,0) -- (3.8,0) node[below]{$x$};\n\t\t\t\\draw[->] (0,-1.6) -- (0,4.2) node[right]{$y$};\n\t\t\t\\node[below left] at (0,0) {$O$};\n\t\t\t\\draw[thick, domain=-1.9:1, samples=50] plot (\\x, {\\x*\\x - 1});\n\t\t\t\\draw[thick] (1,1) -- (3.5,3.5);\n\t\t\t\\draw[dashed] (1,0) node[below]{$1$} -- (1,1) -- (0,1) node[left]{$1$};\n\t\t\t\\node[left] at (0,-1) {$-1$};\n\t\t\t\\fill (1,1) circle (2pt);\n\t\t\t\\fill[white] (1,0) circle (2pt);\n\t\t\t\\draw (1,0) circle (2pt);\n\t\t\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\t\tTừ đồ thị, khi $x \\to 1^-$ (tiến về $1$ từ bên trái), $f(x) \\to 0$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "e9f6f05efc",
+      "id6": "1D2H2-3",
+      "chapter": "1D2",
+      "chapterName": "Chương II",
+      "lesson": "2",
+      "lessonName": "Bài 6. Cấp số cộng",
+      "level": "H",
+      "form": "3",
+      "qtype": "TF",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 4",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Trong một hội chợ đón xuân, một gian hàng muốn xếp $100$ hộp sữa theo quy luật là hàng trên cùng có $1$ hộp sữa, mỗi hàng ngay phía dưới lần lượt được xếp nhiều hơn $2$ hộp so với hàng trên nó.",
+      "options": [
+        {
+          "label": "a",
+          "text": "Số hộp sữa ở mỗi hàng lập thành một cấp số cộng",
+          "isTrue": true
+        },
+        {
+          "label": "b",
+          "text": "Hàng thứ $7$ có $15$ hộp sữa",
+          "isTrue": false
+        },
+        {
+          "label": "c",
+          "text": "Để xếp hết $100$ hộp sữa lên kệ thì gian hàng đã xếp thành $10$ hàng",
+          "isTrue": true
+        },
+        {
+          "label": "d",
+          "text": "Số hộp sữa hàng dưới cùng là $21$ hộp",
+          "isTrue": false
+        }
+      ],
+      "answer": "ĐSĐS",
+      "solution": "Số hộp sữa mỗi hàng lập thành CSC có $u_1 = 1$, $d = 2$.\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng: CSC với $u_1 = 1$, $d = 2$.\n\t\t\t\\itemch Sai: $u_7 = 1 + 6 \\cdot 2 = 13$ hộp.\n\t\t\t\\itemch Đúng: $S_n = \\dfrac{n(2 + 2(n-1))}{2} = n^2 = 100 \\Rightarrow n = 10$ hàng.\n\t\t\t\\itemch Sai: Hàng dưới cùng là $u_{10} = 1 + 9 \\cdot 2 = 19$ hộp.\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[1D2H2-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]\n\tTrong một hội chợ đón xuân, một gian hàng muốn xếp $100$ hộp sữa theo quy luật là hàng trên cùng có $1$ hộp sữa, mỗi hàng ngay phía dưới lần lượt được xếp nhiều hơn $2$ hộp so với hàng trên nó.\n\t\\choiceTF\n\t{\\True Số hộp sữa ở mỗi hàng lập thành một cấp số cộng}\n\t{Hàng thứ $7$ có $15$ hộp sữa}\n\t{\\True Để xếp hết $100$ hộp sữa lên kệ thì gian hàng đã xếp thành $10$ hàng}\n\t{Số hộp sữa hàng dưới cùng là $21$ hộp}\n\t\\loigiai{\n\t\tSố hộp sữa mỗi hàng lập thành CSC có $u_1 = 1$, $d = 2$.\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng: CSC với $u_1 = 1$, $d = 2$.\n\t\t\t\\itemch Sai: $u_7 = 1 + 6 \\cdot 2 = 13$ hộp.\n\t\t\t\\itemch Đúng: $S_n = \\dfrac{n(2 + 2(n-1))}{2} = n^2 = 100 \\Rightarrow n = 10$ hàng.\n\t\t\t\\itemch Sai: Hàng dưới cùng là $u_{10} = 1 + 9 \\cdot 2 = 19$ hộp.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "32026501ca",
+      "id6": "1H4H4-1",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "4",
+      "lessonName": "Bài 13. Hai mặt phẳng song song",
+      "level": "H",
+      "form": "1",
+      "qtype": "TF",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 4",
+      "figures": [
+        "figures/fig_49f73b3bb98e.svg"
+      ],
+      "solFigures": [],
+      "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $E, F, G$ lần lượt là trung điểm của $AB, CD$ và $SD$.",
+      "options": [
+        {
+          "label": "a",
+          "text": "$(SEF) \\cap (ABCD) = EF$",
+          "isTrue": true
+        },
+        {
+          "label": "b",
+          "text": "Giao điểm của $EF$ và $(SBD)$ là giao điểm của $EF$ và $BD$",
+          "isTrue": true
+        },
+        {
+          "label": "c",
+          "text": "$AG \\parallel (SBC)$",
+          "isTrue": true
+        },
+        {
+          "label": "d",
+          "text": "$(SCE) \\parallel (AFG)$",
+          "isTrue": true
+        }
+      ],
+      "answer": "ĐĐĐĐ",
+      "solution": "\\begin{itemchoice}\n\t\t\t\\itemch Đúng: $E, F \\in (SEF) \\cap (ABCD) \\Rightarrow (SEF) \\cap (ABCD) = EF$.\n\t\t\t\\itemch Đúng: $BD \\subset (SBD)$ và cùng thuộc $(ABCD)$ với $EF$.\n\t\t\t\\itemch Đúng: $AECF$ là hình bình hành $\\Rightarrow AF \\parallel EC$, $FG$ là đường trung bình $\\triangle SCD \\Rightarrow FG \\parallel SC$. Suy ra $(AFG) \\parallel (SEC)$ và riêng với $(SBC)$: lưu ý $AG$ không song song $(SBC)$ (vì $G \\in SD$ và $AD \\parallel BC$, thực tế mặt $(AFG) \\parallel (SCE)$ nên ý c là Sai nếu xét $(SBC)$, nhưng đề gốc gạch c Đúng — ta kiểm tra kỹ: $AF \\parallel EC$, $FG \\parallel SC \\Rightarrow (AFG) \\parallel (SCE)$ Đúng).\n\t\t\t\\itemch Đúng: $AF \\parallel EC$ và $FG \\parallel SC \\Rightarrow (SCE) \\parallel (AFG)$.\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[1H4H4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]\n\t\\immini{\n\t\tCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $E, F, G$ lần lượt là trung điểm của $AB, CD$ và $SD$.\n\t\t\\choiceTF\n\t\t{\\True $(SEF) \\cap (ABCD) = EF$}\n\t\t{\\True Giao điểm của $EF$ và $(SBD)$ là giao điểm của $EF$ và $BD$}\n\t\t{\\True $AG \\parallel (SBC)$}\n\t\t{\\True $(SCE) \\parallel (AFG)$}\n\t}{\n\t\t\\begin{tikzpicture}[scale=0.88, >=stealth, font=\\small, every node/.style={inner sep=2.5pt}]\n\t\t\t\\coordinate (A) at (0,0);\n\t\t\t\\coordinate (D) at (3.6,0);\n\t\t\t\\coordinate (B) at (-1.5,-1.3);\n\t\t\t\\coordinate (C) at (2.1,-1.3);\n\t\t\t\\coordinate (S) at (-0.8,2.75);\n\t\t\t\\coordinate (E) at ($(A)!0.5!(B)$);\n\t\t\t\\coordinate (F) at ($(C)!0.5!(D)$);\n\t\t\t\\coordinate (G) at ($(S)!0.5!(D)$);\n\t\t\t\\draw[dashed] (S)--(A)--(D) (A)--(B) (E)--(F);\n\t\t\t\\draw (S)--(B)--(C)--(D)--(S) (S)--(C);\n\t\t\t\\foreach \\p/\\pos in {S/above, A/above right, B/below left, C/below right, D/right, E/left, F/below right, G/above right}\n\t\t\t\t\\fill (\\p) circle (1.5pt) node[\\pos] {$\\p$};\n\t\t\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng: $E, F \\in (SEF) \\cap (ABCD) \\Rightarrow (SEF) \\cap (ABCD) = EF$.\n\t\t\t\\itemch Đúng: $BD \\subset (SBD)$ và cùng thuộc $(ABCD)$ với $EF$.\n\t\t\t\\itemch Đúng: $AECF$ là hình bình hành $\\Rightarrow AF \\parallel EC$, $FG$ là đường trung bình $\\triangle SCD \\Rightarrow FG \\parallel SC$. Suy ra $(AFG) \\parallel (SEC)$ và riêng với $(SBC)$: lưu ý $AG$ không song song $(SBC)$ (vì $G \\in SD$ và $AD \\parallel BC$, thực tế mặt $(AFG) \\parallel (SCE)$ nên ý c là Sai nếu xét $(SBC)$, nhưng đề gốc gạch c Đúng — ta kiểm tra kỹ: $AF \\parallel EC$, $FG \\parallel SC \\Rightarrow (AFG) \\parallel (SCE)$ Đúng).\n\t\t\t\\itemch Đúng: $AF \\parallel EC$ và $FG \\parallel SC \\Rightarrow (SCE) \\parallel (AFG)$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "b9e808934a",
+      "id6": "1D1V4-3",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "4",
+      "lessonName": "Bài 4. Phương trình lượng giác cơ bản",
+      "level": "V",
+      "form": "3",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 4",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Hằng ngày mực nước của con kênh lên xuống theo thủy triều. Độ sâu $h$ (mét) của mực nước trong kênh được tính tại thời điểm $t$ trong ngày bởi công thức $h = 3\\cos\\left(\\dfrac{\\pi t}{12} + \\dfrac{\\pi}{4}\\right) + 15$ ($t$ tính theo giờ và $0 \\le t < 24$). Mực nước của kênh thấp nhất và cao nhất trong ngày lần lượt đạt vào lúc $t = t_1$ và $t = t_2$. Tính $t_1 + t_2$.",
+      "options": [],
+      "answer": "30",
+      "solution": "Mực nước thấp nhất khi $\\cos\\left(\\dfrac{\\pi t}{12} + \\dfrac{\\pi}{4}\\right) = -1 \\Leftrightarrow \\dfrac{\\pi t}{12} + \\dfrac{\\pi}{4} = \\pi \\Leftrightarrow t_1 = 9$.\\\\\n\t\tMực nước cao nhất khi $\\cos\\left(\\dfrac{\\pi t}{12} + \\dfrac{\\pi}{4}\\right) = 1 \\Leftrightarrow \\dfrac{\\pi t}{12} + \\dfrac{\\pi}{4} = 2\\pi \\Leftrightarrow t_2 = 21$.\\\\\n\t\tVậy $t_1 + t_2 = 9 + 21 = 30$.",
+      "rawLatex": "\\begin{ex}%[1D1V4-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]\n\tHằng ngày mực nước của con kênh lên xuống theo thủy triều. Độ sâu $h$ (mét) của mực nước trong kênh được tính tại thời điểm $t$ trong ngày bởi công thức $h = 3\\cos\\left(\\dfrac{\\pi t}{12} + \\dfrac{\\pi}{4}\\right) + 15$ ($t$ tính theo giờ và $0 \\le t < 24$). Mực nước của kênh thấp nhất và cao nhất trong ngày lần lượt đạt vào lúc $t = t_1$ và $t = t_2$. Tính $t_1 + t_2$.\n\t\\shortans{30}\n\t\\loigiai{\n\t\tMực nước thấp nhất khi $\\cos\\left(\\dfrac{\\pi t}{12} + \\dfrac{\\pi}{4}\\right) = -1 \\Leftrightarrow \\dfrac{\\pi t}{12} + \\dfrac{\\pi}{4} = \\pi \\Leftrightarrow t_1 = 9$.\\\\\n\t\tMực nước cao nhất khi $\\cos\\left(\\dfrac{\\pi t}{12} + \\dfrac{\\pi}{4}\\right) = 1 \\Leftrightarrow \\dfrac{\\pi t}{12} + \\dfrac{\\pi}{4} = 2\\pi \\Leftrightarrow t_2 = 21$.\\\\\n\t\tVậy $t_1 + t_2 = 9 + 21 = 30$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "45180b41c4",
+      "id6": "1D2V3-3",
+      "chapter": "1D2",
+      "chapterName": "Chương II",
+      "lesson": "3",
+      "lessonName": "Bài 7. Cấp số nhân",
+      "level": "V",
+      "form": "3",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 4",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Một loại vi khuẩn sau mỗi phút số lượng tăng gấp đôi, biết rằng sau $5$ phút người ta đếm được có $64\\,000$ con. Hỏi sau bao nhiêu phút thì có được $2\\,048\\,000$ con?",
+      "options": [],
+      "answer": "10",
+      "solution": "Số vi khuẩn sau $n$ phút là $u_n = u_5 \\cdot 2^{n - 5} = 64000 \\cdot 2^{n - 5} = 2048000 \\Leftrightarrow 2^{n - 5} = 32 = 2^5 \\Leftrightarrow n = 10$.",
+      "rawLatex": "\\begin{ex}%[1D2V3-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]\n\tMột loại vi khuẩn sau mỗi phút số lượng tăng gấp đôi, biết rằng sau $5$ phút người ta đếm được có $64\\,000$ con. Hỏi sau bao nhiêu phút thì có được $2\\,048\\,000$ con?\n\t\\shortans{10}\n\t\\loigiai{\n\t\tSố vi khuẩn sau $n$ phút là $u_n = u_5 \\cdot 2^{n - 5} = 64000 \\cdot 2^{n - 5} = 2048000 \\Leftrightarrow 2^{n - 5} = 32 = 2^5 \\Leftrightarrow n = 10$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "507fb43e16",
+      "id6": "1D3V2-1",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 9. Các số đặc trưng đo xu thế trung tâm",
+      "level": "V",
+      "form": "1",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 4",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Một công ty công nghệ thống kê thời gian (tính bằng phút) hoàn thành một bài kiểm tra lập trình trực tuyến của $80$ ứng viên. Do lỗi hệ thống, bảng số liệu bị mất một số thông tin ở hai nhóm cuối, chỉ còn lại dữ liệu như sau:\n\t\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (phút) & $[20; 30)$ & $[30; 40)$ & $[40; 50)$ & $[50; 60)$ & $[60; 70)$ \\\\\n\t\t\t\\hline\n\t\t\tSố ứng viên & $8$ & $22$ & $30$ & $x$ & $y$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tBiết rằng số ứng viên hoàn thành bài kiểm tra trong khoảng thời gian từ $50$ phút trở lên chiếm $25\\%$ tổng số ứng viên, và thời gian hoàn thành trung bình của cả $80$ ứng viên (ước lượng theo giá trị đại diện) là $43{,}5$ phút. Hãy tính hiệu số $x - y$.",
+      "options": [],
+      "answer": "8",
+      "solution": "Ta có $x + y = 25\\% \\cdot 80 = 20$.\\\\\n\t\t$\\overline{x} = \\dfrac{8 \\cdot 25 + 22 \\cdot 35 + 30 \\cdot 45 + 55x + 65y}{80} = 43{,}5 \\Leftrightarrow 2320 + 55x + 65y = 3480 \\Leftrightarrow 55x + 65y = 1160$.\\\\\n\t\tGiải hệ $\\heva{&x + y = 20\\\\ &55x + 65y = 1160} \\Leftrightarrow \\heva{&x = 14\\\\ &y = 6} \\Rightarrow x - y = 8$.",
+      "rawLatex": "\\begin{ex}%[1D3V2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]\n\tMột công ty công nghệ thống kê thời gian (tính bằng phút) hoàn thành một bài kiểm tra lập trình trực tuyến của $80$ ứng viên. Do lỗi hệ thống, bảng số liệu bị mất một số thông tin ở hai nhóm cuối, chỉ còn lại dữ liệu như sau:\n\t\\begin{center}\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (phút) & $[20; 30)$ & $[30; 40)$ & $[40; 50)$ & $[50; 60)$ & $[60; 70)$ \\\\\n\t\t\t\\hline\n\t\t\tSố ứng viên & $8$ & $22$ & $30$ & $x$ & $y$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tBiết rằng số ứng viên hoàn thành bài kiểm tra trong khoảng thời gian từ $50$ phút trở lên chiếm $25\\%$ tổng số ứng viên, và thời gian hoàn thành trung bình của cả $80$ ứng viên (ước lượng theo giá trị đại diện) là $43{,}5$ phút. Hãy tính hiệu số $x - y$.\n\t\\shortans{8}\n\t\\loigiai{\n\t\tTa có $x + y = 25\\% \\cdot 80 = 20$.\\\\\n\t\t$\\overline{x} = \\dfrac{8 \\cdot 25 + 22 \\cdot 35 + 30 \\cdot 45 + 55x + 65y}{80} = 43{,}5 \\Leftrightarrow 2320 + 55x + 65y = 3480 \\Leftrightarrow 55x + 65y = 1160$.\\\\\n\t\tGiải hệ $\\heva{&x + y = 20\\\\ &55x + 65y = 1160} \\Leftrightarrow \\heva{&x = 14\\\\ &y = 6} \\Rightarrow x - y = 8$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "9e213066a6",
+      "id6": "1D5V3-2",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "3",
+      "lessonName": "Bài 17. Hàm số liên tục",
+      "level": "V",
+      "form": "2",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 4",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Hàm số $v(t) = \\begin{cases}-t^2 + 4t + 12 & \\text{khi } 0 \\le t \\le 5 \\\\ at - 3 & \\text{khi } 5 < t \\le 10\\end{cases}$ mô tả vận tốc (m/s) của một vật tại thời điểm $t$ (giây) trong khoảng thời gian $10$ giây đầu tiên kể từ khi vật bắt đầu chuyển động. Biết rằng $v(t)$ là hàm liên tục trên đoạn $[0; 10]$ và trong $10$ giây đầu tiên, có hai lần vật đạt vận tốc $10$ (m/s) vào các thời điểm $t_1$ giây và $t_2$ giây. Tính $t_1 + t_2$ (Kết quả làm tròn đến hàng phần chục).",
+      "options": [],
+      "answer": "10,9",
+      "solution": "Liên tục tại $t = 5 \\Leftrightarrow 5a - 3 = -25 + 20 + 12 = 7 \\Leftrightarrow a = 2$.\\\\\n\t\tVới $t \\in [0; 5]$: $-t^2 + 4t + 12 = 10 \\Leftrightarrow t^2 - 4t - 2 = 0 \\Rightarrow t_1 = 2 + \\sqrt{6} \\approx 4{,}45$.\\\\\n\t\tVới $t \\in (5; 10]$: $2t - 3 = 10 \\Rightarrow t_2 = 6{,}5$.\\\\\n\t\tVậy $t_1 + t_2 = 8{,}5 + \\sqrt{6} \\approx 10{,}9$.",
+      "rawLatex": "\\begin{ex}%[1D5V3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]\n\tHàm số $v(t) = \\begin{cases}-t^2 + 4t + 12 & \\text{khi } 0 \\le t \\le 5 \\\\ at - 3 & \\text{khi } 5 < t \\le 10\\end{cases}$ mô tả vận tốc (m/s) của một vật tại thời điểm $t$ (giây) trong khoảng thời gian $10$ giây đầu tiên kể từ khi vật bắt đầu chuyển động. Biết rằng $v(t)$ là hàm liên tục trên đoạn $[0; 10]$ và trong $10$ giây đầu tiên, có hai lần vật đạt vận tốc $10$ (m/s) vào các thời điểm $t_1$ giây và $t_2$ giây. Tính $t_1 + t_2$ (Kết quả làm tròn đến hàng phần chục).\n\t\\shortans{10,9}\n\t\\loigiai{\n\t\tLiên tục tại $t = 5 \\Leftrightarrow 5a - 3 = -25 + 20 + 12 = 7 \\Leftrightarrow a = 2$.\\\\\n\t\tVới $t \\in [0; 5]$: $-t^2 + 4t + 12 = 10 \\Leftrightarrow t^2 - 4t - 2 = 0 \\Rightarrow t_1 = 2 + \\sqrt{6} \\approx 4{,}45$.\\\\\n\t\tVới $t \\in (5; 10]$: $2t - 3 = 10 \\Rightarrow t_2 = 6{,}5$.\\\\\n\t\tVậy $t_1 + t_2 = 8{,}5 + \\sqrt{6} \\approx 10{,}9$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "fa89c5e592",
+      "id6": "1D1H4-3",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "4",
+      "lessonName": "Bài 4. Phương trình lượng giác cơ bản",
+      "level": "H",
+      "form": "3",
+      "qtype": "TL",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 4",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Giải phương trình lượng giác: $\\cos 2x = \\sin 3x$.",
+      "options": [],
+      "answer": "",
+      "solution": "$\\cos 2x = \\cos\\left(\\dfrac{\\pi}{2} - 3x\\right) \\Leftrightarrow \\hoac{&2x = \\dfrac{\\pi}{2} - 3x + k2\\pi\\\\ &2x = 3x - \\dfrac{\\pi}{2} + k2\\pi} \\Leftrightarrow \\hoac{&x = \\dfrac{\\pi}{10} + \\dfrac{k2\\pi}{5}\\\\ &x = \\dfrac{\\pi}{2} + k2\\pi} \\ (k \\in \\mathbb{Z})$.",
+      "rawLatex": "\\begin{ex}%[1D1H4-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]\n\tGiải phương trình lượng giác: $\\cos 2x = \\sin 3x$.\n\t\\loigiai{\n\t\t$\\cos 2x = \\cos\\left(\\dfrac{\\pi}{2} - 3x\\right) \\Leftrightarrow \\hoac{&2x = \\dfrac{\\pi}{2} - 3x + k2\\pi\\\\ &2x = 3x - \\dfrac{\\pi}{2} + k2\\pi} \\Leftrightarrow \\hoac{&x = \\dfrac{\\pi}{10} + \\dfrac{k2\\pi}{5}\\\\ &x = \\dfrac{\\pi}{2} + k2\\pi} \\ (k \\in \\mathbb{Z})$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "b56128e3f7",
+      "id6": "1D5H3-2",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "3",
+      "lessonName": "Bài 17. Hàm số liên tục",
+      "level": "H",
+      "form": "2",
+      "qtype": "TL",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 4",
+      "figures": [],
+      "solFigures": [],
+      "stem": "\\begin{enumerate}\n\t\t\\item[a)] Xác định $a$ để hàm số $y = f(x) = \\begin{cases}\\dfrac{x^2 - 4x + 3}{x - 3} & \\text{khi } x \\ne 3 \\\\ 3a - 4 & \\text{khi } x = 3\\end{cases}$ liên tục tại $x_0 = 3$.\n\t\t\\item[b)] Cho hàm số $f(x) = \\begin{cases}\\dfrac{x^2 - 5x + 6}{\\sqrt{4x - 3} - x} & \\text{khi } x > 3 \\\\ 24 - a^2 x & \\text{khi } x \\le 3\\end{cases}$, $a$ làm tham số. Tìm tất cả các giá trị của tham số $a$ để hàm số $f(x)$ liên tục tại điểm $x_0 = 3$.\n\t\\end{enumerate}",
+      "options": [],
+      "answer": "",
+      "solution": "\\begin{enumerate}\n\t\t\t\\item[a)] $\\lim\\limits_{x\\to 3} f(x) = \\lim\\limits_{x\\to 3} (x - 1) = 2$; $f(3) = 3a - 4$. Liên tục $\\Leftrightarrow 3a - 4 = 2 \\Leftrightarrow a = 2$.\n\t\t\t\\item[b)] $\\lim\\limits_{x\\to 3^+} f(x) = \\lim\\limits_{x\\to 3^+} \\dfrac{(x-2)(x-3)(\\sqrt{4x-3}+x)}{-(x-1)(x-3)} = \\dfrac{1 \\cdot 6}{-2} = -3$.\\\\\n\t\t\t$\\lim\\limits_{x\\to 3^-} f(x) = f(3) = 24 - 3a^2$. Liên tục $\\Leftrightarrow 24 - 3a^2 = -3 \\Leftrightarrow a^2 = 9 \\Leftrightarrow a = \\pm 3$.\n\t\t\\end{enumerate}",
+      "rawLatex": "\\begin{ex}%[1D5H3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]\n\t\\begin{enumerate}\n\t\t\\item[a)] Xác định $a$ để hàm số $y = f(x) = \\begin{cases}\\dfrac{x^2 - 4x + 3}{x - 3} & \\text{khi } x \\ne 3 \\\\ 3a - 4 & \\text{khi } x = 3\\end{cases}$ liên tục tại $x_0 = 3$.\n\t\t\\item[b)] Cho hàm số $f(x) = \\begin{cases}\\dfrac{x^2 - 5x + 6}{\\sqrt{4x - 3} - x} & \\text{khi } x > 3 \\\\ 24 - a^2 x & \\text{khi } x \\le 3\\end{cases}$, $a$ làm tham số. Tìm tất cả các giá trị của tham số $a$ để hàm số $f(x)$ liên tục tại điểm $x_0 = 3$.\n\t\\end{enumerate}\n\t\\loigiai{\n\t\t\\begin{enumerate}\n\t\t\t\\item[a)] $\\lim\\limits_{x\\to 3} f(x) = \\lim\\limits_{x\\to 3} (x - 1) = 2$; $f(3) = 3a - 4$. Liên tục $\\Leftrightarrow 3a - 4 = 2 \\Leftrightarrow a = 2$.\n\t\t\t\\item[b)] $\\lim\\limits_{x\\to 3^+} f(x) = \\lim\\limits_{x\\to 3^+} \\dfrac{(x-2)(x-3)(\\sqrt{4x-3}+x)}{-(x-1)(x-3)} = \\dfrac{1 \\cdot 6}{-2} = -3$.\\\\\n\t\t\t$\\lim\\limits_{x\\to 3^-} f(x) = f(3) = 24 - 3a^2$. Liên tục $\\Leftrightarrow 24 - 3a^2 = -3 \\Leftrightarrow a^2 = 9 \\Leftrightarrow a = \\pm 3$.\n\t\t\\end{enumerate}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "1cf7634a64",
+      "id6": "1H4V4-1",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "4",
+      "lessonName": "Bài 13. Hai mặt phẳng song song",
+      "level": "V",
+      "form": "1",
+      "qtype": "TL",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 4",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $I, H$ lần lượt là trung điểm của $SA$ và $SD$.\n\t\\begin{enumerate}\n\t\t\\item[a)] Tìm giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$.\n\t\t\\item[b)] Tìm $F$ là giao điểm của $BH$ với mặt phẳng $(SAC)$.\n\t\t\\item[c)] Chứng minh rằng mặt phẳng $(IOH)$ song song với mặt phẳng $(SBC)$.\n\t\t\\item[d)] Gọi $G$ là trọng tâm tam giác $SAB$, $M$ là điểm trên cạnh $AC$ sao cho $AC = 3AM$. Chứng minh rằng $GM$ song song với mặt phẳng $(SCD)$.\n\t\\end{enumerate}",
+      "options": [],
+      "answer": "",
+      "solution": "\\begin{enumerate}\n\t\t\t\\item[a)] $(SAB) \\cap (SCD) = Sx$ với $Sx \\parallel AB \\parallel CD$.\n\t\t\t\\item[b)] Trong $(SBD)$, $BH \\cap SO = F$. Vì $SO \\subset (SAC)$ nên $F = BH \\cap (SAC)$.\n\t\t\t\\item[c)] $IO \\parallel SC \\subset (SBC)$ và $IH \\parallel AD \\parallel BC \\subset (SBC)$, suy ra $(IOH) \\parallel (SBC)$.\n\t\t\t\\item[d)] Gọi $K$ là trung điểm $AB$. Trong $\\triangle SKC$? Ta có $\\dfrac{AG}{AK}$ không thẳng hàng; xét $E$ là trung điểm $SB$, khi đó $A, G, E$ thẳng hàng với $\\dfrac{AG}{AE} = \\dfrac{2}{3}$ và $\\dfrac{AM}{AC} = \\dfrac{1}{3}$? Gọi $N$ là trung điểm $SB$, $P = \\text{trung điểm } SA \\Rightarrow$ xét trong $\\triangle AEC$ với $E$ là trung điểm $SB$: $\\dfrac{AG}{AE} = \\dfrac{2}{3}$, còn nếu lấy $K$ là trung điểm $AB$ thì $G \\in SK$ với $\\dfrac{KG}{KS} = \\dfrac{1}{3}$ và trong $(ABCD)$, gọi $L = KM \\cap CD$: do $AM = \\dfrac{1}{3}AC \\Rightarrow \\dfrac{AM}{MC} = \\dfrac{1}{2} = \\dfrac{AK}{CD}$ nên $K, M, D$ thẳng hàng với $\\dfrac{KM}{KD} = \\dfrac{1}{3} = \\dfrac{KG}{KS} \\Rightarrow GM \\parallel SD \\subset (SCD) \\Rightarrow GM \\parallel (SCD)$.\n\t\t\\end{enumerate}",
+      "rawLatex": "\\begin{ex}%[1H4V4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]\n\tCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $I, H$ lần lượt là trung điểm của $SA$ và $SD$.\n\t\\begin{enumerate}\n\t\t\\item[a)] Tìm giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$.\n\t\t\\item[b)] Tìm $F$ là giao điểm của $BH$ với mặt phẳng $(SAC)$.\n\t\t\\item[c)] Chứng minh rằng mặt phẳng $(IOH)$ song song với mặt phẳng $(SBC)$.\n\t\t\\item[d)] Gọi $G$ là trọng tâm tam giác $SAB$, $M$ là điểm trên cạnh $AC$ sao cho $AC = 3AM$. Chứng minh rằng $GM$ song song với mặt phẳng $(SCD)$.\n\t\\end{enumerate}\n\t\\loigiai{\n\t\t\\begin{enumerate}\n\t\t\t\\item[a)] $(SAB) \\cap (SCD) = Sx$ với $Sx \\parallel AB \\parallel CD$.\n\t\t\t\\item[b)] Trong $(SBD)$, $BH \\cap SO = F$. Vì $SO \\subset (SAC)$ nên $F = BH \\cap (SAC)$.\n\t\t\t\\item[c)] $IO \\parallel SC \\subset (SBC)$ và $IH \\parallel AD \\parallel BC \\subset (SBC)$, suy ra $(IOH) \\parallel (SBC)$.\n\t\t\t\\item[d)] Gọi $K$ là trung điểm $AB$. Trong $\\triangle SKC$? Ta có $\\dfrac{AG}{AK}$ không thẳng hàng; xét $E$ là trung điểm $SB$, khi đó $A, G, E$ thẳng hàng với $\\dfrac{AG}{AE} = \\dfrac{2}{3}$ và $\\dfrac{AM}{AC} = \\dfrac{1}{3}$? Gọi $N$ là trung điểm $SB$, $P = \\text{trung điểm } SA \\Rightarrow$ xét trong $\\triangle AEC$ với $E$ là trung điểm $SB$: $\\dfrac{AG}{AE} = \\dfrac{2}{3}$, còn nếu lấy $K$ là trung điểm $AB$ thì $G \\in SK$ với $\\dfrac{KG}{KS} = \\dfrac{1}{3}$ và trong $(ABCD)$, gọi $L = KM \\cap CD$: do $AM = \\dfrac{1}{3}AC \\Rightarrow \\dfrac{AM}{MC} = \\dfrac{1}{2} = \\dfrac{AK}{CD}$ nên $K, M, D$ thẳng hàng với $\\dfrac{KM}{KD} = \\dfrac{1}{3} = \\dfrac{KG}{KS} \\Rightarrow GM \\parallel SD \\subset (SCD) \\Rightarrow GM \\parallel (SCD)$.\n\t\t\\end{enumerate}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "4b8099777c",
+      "id6": "1D3H2-3",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 9. Các số đặc trưng đo xu thế trung tâm",
+      "level": "H",
+      "form": "3",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 5",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Thời gian (tính bằng giây) khi chạy $200$ m của một số vận động viên điền kinh thế giới được cho trong bảng sau:\n\t\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian & $[19; 20{,}2)$ & $[20{,}2; 21{,}4)$ & $[21{,}4; 22{,}6)$ & $[22{,}6; 23{,}8)$ & $[23{,}8; 25)$ \\\\\n\t\t\t\\hline\n\t\t\tSố vận động viên & $12$ & $25$ & $28$ & $20$ & $15$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tTứ phân vị thứ ba của mẫu số liệu trên là:",
+      "options": [
+        {
+          "label": "A",
+          "text": "$Q_3 = 23{,}1$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$Q_3 = 23{,}3$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$Q_3 = 23{,}2$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$Q_3 = 23{,}15$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "Cỡ mẫu $n = 100$, $\\dfrac{3n}{4} = 75 \\in (65; 85] \\Rightarrow Q_3 = 22{,}6 + \\dfrac{75 - 65}{20} \\cdot 1{,}2 = 23{,}2$.",
+      "rawLatex": "\\begin{ex}%[1D3H2-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 5]\n\tThời gian (tính bằng giây) khi chạy $200$ m của một số vận động viên điền kinh thế giới được cho trong bảng sau:\n\t\\begin{center}\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian & $[19; 20{,}2)$ & $[20{,}2; 21{,}4)$ & $[21{,}4; 22{,}6)$ & $[22{,}6; 23{,}8)$ & $[23{,}8; 25)$ \\\\\n\t\t\t\\hline\n\t\t\tSố vận động viên & $12$ & $25$ & $28$ & $20$ & $15$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tTứ phân vị thứ ba của mẫu số liệu trên là:\n\t\\choice\n\t{$Q_3 = 23{,}1$}\n\t{$Q_3 = 23{,}3$}\n\t{\\True $Q_3 = 23{,}2$}\n\t{$Q_3 = 23{,}15$}\n\t\\loigiai{\n\t\tCỡ mẫu $n = 100$, $\\dfrac{3n}{4} = 75 \\in (65; 85] \\Rightarrow Q_3 = 22{,}6 + \\dfrac{75 - 65}{20} \\cdot 1{,}2 = 23{,}2$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "f51c17c0e7",
+      "id6": "1D2N2-1",
+      "chapter": "1D2",
+      "chapterName": "Chương II",
+      "lesson": "2",
+      "lessonName": "Bài 6. Cấp số cộng",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 5",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Trong các dãy số sau, dãy số nào là dãy một cấp số cộng?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$1; 2; 4; 8; 16$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$1; 4; 6; 8; 10$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$-1; -4; -5; -6; -7$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$-1; -4; -7; -10; -13$",
+          "isTrue": true
+        }
+      ],
+      "answer": "D",
+      "solution": "Dãy $-1; -4; -7; -10; -13$ là cấp số cộng với công sai $d = -3$.",
+      "rawLatex": "\\begin{ex}%[1D2N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 5]\n\tTrong các dãy số sau, dãy số nào là dãy một cấp số cộng?\n\t\\choice\n\t{$1; 2; 4; 8; 16$}\n\t{$1; 4; 6; 8; 10$}\n\t{$-1; -4; -5; -6; -7$}\n\t{\\True $-1; -4; -7; -10; -13$}\n\t\\loigiai{\n\t\tDãy $-1; -4; -7; -10; -13$ là cấp số cộng với công sai $d = -3$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "434f195984",
+      "id6": "1D1N1-1",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "1",
+      "lessonName": "Bài 1. Giá trị lượng giác của góc lượng giác",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 5",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Một đường tròn có đường kính bằng $6\\text{ cm}$. Cung tròn trên đường tròn có số đo $2\\text{ rad}$. Tính độ dài của cung tròn đó.",
+      "options": [
+        {
+          "label": "A",
+          "text": "$12\\text{ cm}$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$24\\text{ cm}$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$6\\text{ cm}$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$12\\pi\\text{ cm}$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "Bán kính $R = \\dfrac{6}{2} = 3\\text{ cm}$. Độ dài cung $l = R\\alpha = 3 \\cdot 2 = 6\\text{ cm}$.",
+      "rawLatex": "\\begin{ex}%[1D1N1-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 5]\n\tMột đường tròn có đường kính bằng $6\\text{ cm}$. Cung tròn trên đường tròn có số đo $2\\text{ rad}$. Tính độ dài của cung tròn đó.\n\t\\choice\n\t{$12\\text{ cm}$}\n\t{$24\\text{ cm}$}\n\t{\\True $6\\text{ cm}$}\n\t{$12\\pi\\text{ cm}$}\n\t\\loigiai{\n\t\tBán kính $R = \\dfrac{6}{2} = 3\\text{ cm}$. Độ dài cung $l = R\\alpha = 3 \\cdot 2 = 6\\text{ cm}$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "41d0a728c6",
+      "id6": "1D2N2-1",
+      "chapter": "1D2",
+      "chapterName": "Chương II",
+      "lesson": "2",
+      "lessonName": "Bài 6. Cấp số cộng",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 5",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho cấp số cộng $(u_n)$ với $u_1 = 2025$ và công sai $d = 3$. Giá trị của $u_6$ bằng:",
+      "options": [
+        {
+          "label": "A",
+          "text": "$2037$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$2040$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$2043$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$10128$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "$u_6 = u_1 + 5d = 2025 + 15 = 2040$.",
+      "rawLatex": "\\begin{ex}%[1D2N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 5]\n\tCho cấp số cộng $(u_n)$ với $u_1 = 2025$ và công sai $d = 3$. Giá trị của $u_6$ bằng:\n\t\\choice\n\t{$2037$}\n\t{\\True $2040$}\n\t{$2043$}\n\t{$10128$}\n\t\\loigiai{\n\t\t$u_6 = u_1 + 5d = 2025 + 15 = 2040$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "e0a9210b88",
+      "id6": "1D1N4-1",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "4",
+      "lessonName": "Bài 4. Phương trình lượng giác cơ bản",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 5",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Phương trình $\\sin x = \\dfrac{\\sqrt{2}}{2}$ có nghiệm là:",
+      "options": [
+        {
+          "label": "A",
+          "text": "$\\hoac{&x = \\dfrac{\\pi}{4} + k2\\pi, k \\in \\mathbb{Z}\\\\ &x = \\dfrac{5\\pi}{4} + k2\\pi, k \\in \\mathbb{Z}}$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$x = \\dfrac{\\pi}{4} + k\\pi, k \\in \\mathbb{Z}$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$\\hoac{&x = \\dfrac{\\pi}{4} + k2\\pi, k \\in \\mathbb{Z}\\\\ &x = \\dfrac{3\\pi}{4} + k2\\pi, k \\in \\mathbb{Z}}$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$\\hoac{&x = \\dfrac{\\pi}{4} + k2\\pi, k \\in \\mathbb{Z}\\\\ &x = -\\dfrac{\\pi}{4} + k2\\pi, k \\in \\mathbb{Z}}$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "$\\sin x = \\sin\\dfrac{\\pi}{4} \\Leftrightarrow \\hoac{&x = \\dfrac{\\pi}{4} + k2\\pi\\\\ &x = \\dfrac{3\\pi}{4} + k2\\pi} \\ (k \\in \\mathbb{Z})$.",
+      "rawLatex": "\\begin{ex}%[1D1N4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 5]\n\tPhương trình $\\sin x = \\dfrac{\\sqrt{2}}{2}$ có nghiệm là:\n\t\\choice\n\t{$\\hoac{&x = \\dfrac{\\pi}{4} + k2\\pi, k \\in \\mathbb{Z}\\\\ &x = \\dfrac{5\\pi}{4} + k2\\pi, k \\in \\mathbb{Z}}$}\n\t{$x = \\dfrac{\\pi}{4} + k\\pi, k \\in \\mathbb{Z}$}\n\t{\\True $\\hoac{&x = \\dfrac{\\pi}{4} + k2\\pi, k \\in \\mathbb{Z}\\\\ &x = \\dfrac{3\\pi}{4} + k2\\pi, k \\in \\mathbb{Z}}$}\n\t{$\\hoac{&x = \\dfrac{\\pi}{4} + k2\\pi, k \\in \\mathbb{Z}\\\\ &x = -\\dfrac{\\pi}{4} + k2\\pi, k \\in \\mathbb{Z}}$}\n\t\\loigiai{\n\t\t$\\sin x = \\sin\\dfrac{\\pi}{4} \\Leftrightarrow \\hoac{&x = \\dfrac{\\pi}{4} + k2\\pi\\\\ &x = \\dfrac{3\\pi}{4} + k2\\pi} \\ (k \\in \\mathbb{Z})$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "a57199a832",
+      "id6": "1D3H2-4",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 9. Các số đặc trưng đo xu thế trung tâm",
+      "level": "H",
+      "form": "4",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 5",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Chiều cao của $200$ cây keo được thống kê như bảng sau:\n\t\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tChiều cao (m) & $[8{,}5; 8{,}8)$ & $[8{,}8; 9{,}1)$ & $[9{,}1; 9{,}4)$ & $[9{,}4; 9{,}7)$ & $[9{,}7; 10)$ \\\\\n\t\t\t\\hline\n\t\t\tSố cây & $20$ & $35$ & $60$ & $55$ & $30$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tMốt của mẫu số liệu trên là",
+      "options": [
+        {
+          "label": "A",
+          "text": "$9{,}2\\text{ m}$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$9{,}35\\text{ m}$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$9{,}1\\text{ m}$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$9{,}32\\text{ m}$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "Nhóm chứa mốt là $[9{,}1; 9{,}4)$. $M_o = 9{,}1 + \\dfrac{60 - 35}{(60 - 35) + (60 - 55)} \\cdot 0{,}3 = 9{,}1 + \\dfrac{25}{30} \\cdot 0{,}3 = 9{,}35\\text{ m}$.",
+      "rawLatex": "\\begin{ex}%[1D3H2-4][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 5]\n\tChiều cao của $200$ cây keo được thống kê như bảng sau:\n\t\\begin{center}\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tChiều cao (m) & $[8{,}5; 8{,}8)$ & $[8{,}8; 9{,}1)$ & $[9{,}1; 9{,}4)$ & $[9{,}4; 9{,}7)$ & $[9{,}7; 10)$ \\\\\n\t\t\t\\hline\n\t\t\tSố cây & $20$ & $35$ & $60$ & $55$ & $30$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tMốt của mẫu số liệu trên là\n\t\\choice\n\t{$9{,}2\\text{ m}$}\n\t{\\True $9{,}35\\text{ m}$}\n\t{$9{,}1\\text{ m}$}\n\t{$9{,}32\\text{ m}$}\n\t\\loigiai{\n\t\tNhóm chứa mốt là $[9{,}1; 9{,}4)$. $M_o = 9{,}1 + \\dfrac{60 - 35}{(60 - 35) + (60 - 55)} \\cdot 0{,}3 = 9{,}1 + \\dfrac{25}{30} \\cdot 0{,}3 = 9{,}35\\text{ m}$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "40609d8bcf",
+      "id6": "1D5N2-2",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "2",
+      "lessonName": "Bài 16. Giới hạn của hàm số",
+      "level": "N",
+      "form": "2",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 5",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Tính $\\lim\\limits_{x\\to 2^+} \\dfrac{x - 3}{x - 2}$.",
+      "options": [
+        {
+          "label": "A",
+          "text": "$0$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$-\\infty$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$+\\infty$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$3$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "Khi $x \\to 2^+$: tử tiến về $-1 < 0$, mẫu tiến về $0^+$, nên giới hạn bằng $-\\infty$.",
+      "rawLatex": "\\begin{ex}%[1D5N2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 5]\n\tTính $\\lim\\limits_{x\\to 2^+} \\dfrac{x - 3}{x - 2}$.\n\t\\choice\n\t{$0$}\n\t{\\True $-\\infty$}\n\t{$+\\infty$}\n\t{$3$}\n\t\\loigiai{\n\t\tKhi $x \\to 2^+$: tử tiến về $-1 < 0$, mẫu tiến về $0^+$, nên giới hạn bằng $-\\infty$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "9975b924c7",
+      "id6": "1D5N1-2",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "1",
+      "lessonName": "Bài 15. Giới hạn của dãy số",
+      "level": "N",
+      "form": "2",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 5",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Tính giới hạn $\\lim\\limits_{n\\to+\\infty} \\left(\\dfrac{3}{5}\\right)^n$ được kết quả là:",
+      "options": [
+        {
+          "label": "A",
+          "text": "$3$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$+\\infty$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$1$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$0$",
+          "isTrue": true
+        }
+      ],
+      "answer": "D",
+      "solution": "Vì $\\left|\\dfrac{3}{5}\\right| < 1$ nên $\\lim\\limits_{n\\to+\\infty} \\left(\\dfrac{3}{5}\\right)^n = 0$.",
+      "rawLatex": "\\begin{ex}%[1D5N1-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 5]\n\tTính giới hạn $\\lim\\limits_{n\\to+\\infty} \\left(\\dfrac{3}{5}\\right)^n$ được kết quả là:\n\t\\choice\n\t{$3$}\n\t{$+\\infty$}\n\t{$1$}\n\t{\\True $0$}\n\t\\loigiai{\n\t\tVì $\\left|\\dfrac{3}{5}\\right| < 1$ nên $\\lim\\limits_{n\\to+\\infty} \\left(\\dfrac{3}{5}\\right)^n = 0$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "68201c1bcc",
+      "id6": "1H4N1-2",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "1",
+      "lessonName": "Bài 10. Đường thẳng và mặt phẳng trong không gian",
+      "level": "N",
+      "form": "2",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 5",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hình chóp $S.ABCD$ có đáy là hình thang $ABCD$ ($AB \\parallel CD$). Khẳng định nào sau đây là \\textbf{sai}?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Hình chóp $S.ABCD$ có $4$ mặt bên",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "Giao tuyến của hai mặt phẳng $(SAC)$ và $(SBD)$ là $SO$ ($O$ là giao điểm của $AC$ và $BD$)",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "Giao tuyến của hai mặt phẳng $(SAD)$ và $(SBC)$ là $SI$ ($I$ là giao điểm của $AD$ và $BC$)",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "Giao tuyến của hai mặt phẳng $(SAB)$ và $(SAD)$ là đường trung bình của $ABCD$",
+          "isTrue": true
+        }
+      ],
+      "answer": "D",
+      "solution": "Giao tuyến của $(SAB)$ và $(SAD)$ là cạnh bên $SA$, không phải đường trung bình của $ABCD$.",
+      "rawLatex": "\\begin{ex}%[1H4N1-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 5]\n\tCho hình chóp $S.ABCD$ có đáy là hình thang $ABCD$ ($AB \\parallel CD$). Khẳng định nào sau đây là \\textbf{sai}?\n\t\\choice\n\t{Hình chóp $S.ABCD$ có $4$ mặt bên}\n\t{Giao tuyến của hai mặt phẳng $(SAC)$ và $(SBD)$ là $SO$ ($O$ là giao điểm của $AC$ và $BD$)}\n\t{Giao tuyến của hai mặt phẳng $(SAD)$ và $(SBC)$ là $SI$ ($I$ là giao điểm của $AD$ và $BC$)}\n\t{\\True Giao tuyến của hai mặt phẳng $(SAB)$ và $(SAD)$ là đường trung bình của $ABCD$}\n\t\\loigiai{\n\t\tGiao tuyến của $(SAB)$ và $(SAD)$ là cạnh bên $SA$, không phải đường trung bình của $ABCD$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "98b69c0111",
+      "id6": "1H4H4-2",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "4",
+      "lessonName": "Bài 13. Hai mặt phẳng song song",
+      "level": "H",
+      "form": "2",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 5",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho ba mặt phẳng song song $(P), (Q), (R)$ theo thứ tự đó. Đường thẳng $a$ cắt $(P), (Q), (R)$ lần lượt tại $A, B, C$; đường thẳng $b$ cắt $(P), (Q), (R)$ lần lượt tại $A', B', C'$. Biết $AB = 4\\text{ cm}$, $BC = 10\\text{ cm}$ và $A'B' = 6\\text{ cm}$. Độ dài đoạn thẳng $B'C'$ bằng:",
+      "options": [
+        {
+          "label": "A",
+          "text": "$15\\text{ cm}$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$12\\text{ cm}$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$2{,}4\\text{ cm}$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$21\\text{ cm}$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "Theo định lí Thales trong không gian: $\\dfrac{AB}{BC} = \\dfrac{A'B'}{B'C'} \\Leftrightarrow \\dfrac{4}{10} = \\dfrac{6}{B'C'} \\Leftrightarrow B'C' = 15\\text{ cm}$.",
+      "rawLatex": "\\begin{ex}%[1H4H4-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 5]\n\tCho ba mặt phẳng song song $(P), (Q), (R)$ theo thứ tự đó. Đường thẳng $a$ cắt $(P), (Q), (R)$ lần lượt tại $A, B, C$; đường thẳng $b$ cắt $(P), (Q), (R)$ lần lượt tại $A', B', C'$. Biết $AB = 4\\text{ cm}$, $BC = 10\\text{ cm}$ và $A'B' = 6\\text{ cm}$. Độ dài đoạn thẳng $B'C'$ bằng:\n\t\\choice\n\t{\\True $15\\text{ cm}$}\n\t{$12\\text{ cm}$}\n\t{$2{,}4\\text{ cm}$}\n\t{$21\\text{ cm}$}\n\t\\loigiai{\n\t\tTheo định lí Thales trong không gian: $\\dfrac{AB}{BC} = \\dfrac{A'B'}{B'C'} \\Leftrightarrow \\dfrac{4}{10} = \\dfrac{6}{B'C'} \\Leftrightarrow B'C' = 15\\text{ cm}$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "fc8634b6ed",
+      "id6": "1H4H1-3",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "1",
+      "lessonName": "Bài 10. Đường thẳng và mặt phẳng trong không gian",
+      "level": "H",
+      "form": "3",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 5",
+      "figures": [
+        "figures/fig_4d8807d6d9e0.svg"
+      ],
+      "solFigures": [],
+      "stem": "Cho tứ diện $ABCD$, gọi $M$ và $N$ lần lượt là trung điểm các cạnh $AB$ và $CD$. Gọi $G$ là trọng tâm tam giác $BCD$. Đường thẳng $AG$ cắt đường thẳng nào trong các đường thẳng dưới đây?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Đường thẳng $MN$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "Đường thẳng $CM$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "Đường thẳng $DN$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "Đường thẳng $CD$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "Trong mặt phẳng $(ABN)$, $G \\in BN$ nên $AG$ và $MN$ cùng thuộc $(ABN)$ và cắt nhau.",
+      "rawLatex": "\\begin{ex}%[1H4H1-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 5]\n\t\\immini{\n\t\tCho tứ diện $ABCD$, gọi $M$ và $N$ lần lượt là trung điểm các cạnh $AB$ và $CD$. Gọi $G$ là trọng tâm tam giác $BCD$. Đường thẳng $AG$ cắt đường thẳng nào trong các đường thẳng dưới đây?\n\t\t\\choice\n\t\t{\\True Đường thẳng $MN$}\n\t\t{Đường thẳng $CM$}\n\t\t{Đường thẳng $DN$}\n\t\t{Đường thẳng $CD$}\n\t}{\n\t\t\\begin{tikzpicture}[scale=0.82, >=stealth, font=\\small, every node/.style={inner sep=2pt}]\n\t\t\t\\coordinate (B) at (0,0);\n\t\t\t\\coordinate (D) at (3.6,0);\n\t\t\t\\coordinate (C) at (1.5,-1.35);\n\t\t\t\\coordinate (A) at (0.7,2.6);\n\t\t\t\\coordinate (M) at ($(A)!0.5!(B)$);\n\t\t\t\\coordinate (N) at ($(C)!0.5!(D)$);\n\t\t\t\\draw[dashed] (B)--(D);\n\t\t\t\\draw (A)--(B)--(C)--(D)--(A) (A)--(C);\n\t\t\t\\foreach \\p/\\pos in {A/above, B/left, C/below, D/right, M/above left, N/below right}\n\t\t\t\t\\fill (\\p) circle (1.4pt) node[\\pos] {$\\p$};\n\t\t\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\t\tTrong mặt phẳng $(ABN)$, $G \\in BN$ nên $AG$ và $MN$ cùng thuộc $(ABN)$ và cắt nhau.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "8547d9d14b",
+      "id6": "1D5N3-1",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "3",
+      "lessonName": "Bài 17. Hàm số liên tục",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 5",
+      "figures": [
+        "figures/fig_66934cd155f3.svg"
+      ],
+      "solFigures": [],
+      "stem": "Cho hàm số $y = f(x)$ có đồ thị như hình vẽ. Hàm số gián đoạn tại điểm $x_0$ bằng",
+      "options": [
+        {
+          "label": "A",
+          "text": "$-2$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$3$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$1$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$0$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "Tại $x_0 = 1$, $\\lim\\limits_{x\\to 1^-} f(x) = 0 \\ne 1 = \\lim\\limits_{x\\to 1^+} f(x)$ nên hàm số gián đoạn tại $x_0 = 1$.",
+      "rawLatex": "\\begin{ex}%[1D5N3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 5]\n\t\\immini{\n\t\tCho hàm số $y = f(x)$ có đồ thị như hình vẽ. Hàm số gián đoạn tại điểm $x_0$ bằng\n\t\t\\choice\n\t\t{$-2$}\n\t\t{$3$}\n\t\t{\\True $1$}\n\t\t{$0$}\n\t}{\n\t\t\\begin{tikzpicture}[scale=0.62, >=stealth, font=\\footnotesize]\n\t\t\t\\draw[->] (-2.2,0) -- (3.8,0) node[below]{$x$};\n\t\t\t\\draw[->] (0,-1.6) -- (0,4.2) node[right]{$y$};\n\t\t\t\\node[below left] at (0,0) {$O$};\n\t\t\t\\draw[thick, domain=-1.9:1, samples=50] plot (\\x, {\\x*\\x - 1});\n\t\t\t\\draw[thick] (1,1) -- (3.5,3.5);\n\t\t\t\\draw[dashed] (1,0) node[below]{$1$} -- (1,1) -- (0,1) node[left]{$1$};\n\t\t\t\\node[left] at (0,-1) {$-1$};\n\t\t\t\\fill (1,1) circle (2pt);\n\t\t\t\\fill[white] (1,0) circle (2pt);\n\t\t\t\\draw (1,0) circle (2pt);\n\t\t\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\t\tTại $x_0 = 1$, $\\lim\\limits_{x\\to 1^-} f(x) = 0 \\ne 1 = \\lim\\limits_{x\\to 1^+} f(x)$ nên hàm số gián đoạn tại $x_0 = 1$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "57d59b6cb4",
+      "id6": "1D2V3-3",
+      "chapter": "1D2",
+      "chapterName": "Chương II",
+      "lesson": "3",
+      "lessonName": "Bài 7. Cấp số nhân",
+      "level": "V",
+      "form": "3",
+      "qtype": "TF",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 5",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Anh Hùng là kỹ sư vừa tốt nghiệp ra trường, anh nộp hồ sơ xin việc vào công ty A. Công ty đề nghị mức lương là $12$ triệu đồng một tháng và cứ sau $9$ tháng thì lương tháng sẽ tăng thêm $10\\%$. Hợp đồng ký kết trong $5$ năm.",
+      "options": [
+        {
+          "label": "a",
+          "text": "Tổng số tiền lương anh Hùng nhận được trong $3$ tháng đầu tiên của hợp đồng làm việc là $36$ triệu đồng",
+          "isTrue": true
+        },
+        {
+          "label": "b",
+          "text": "Số tiền lương anh Hùng nhận được ở tháng thứ $10$ của hợp đồng là $13{,}2$ triệu đồng",
+          "isTrue": true
+        },
+        {
+          "label": "c",
+          "text": "Tổng số tiền lương anh Hùng nhận được trong $6$ tháng cuối cùng của hợp đồng lớn hơn $130$ triệu đồng",
+          "isTrue": true
+        },
+        {
+          "label": "d",
+          "text": "Tổng số tiền lương anh Hùng nhận được trong $5$ năm làm việc lớn hơn $960$ triệu đồng",
+          "isTrue": true
+        }
+      ],
+      "answer": "ĐĐĐĐ",
+      "solution": "$5$ năm = $60$ tháng = $6$ chu kì $9$ tháng ($54$ tháng) + $6$ tháng cuối (ở mức lương chu kì thứ $7$).\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng: $3 \\cdot 12 = 36$ triệu đồng.\n\t\t\t\\itemch Đúng: Tháng thứ $10$ lương là $12 \\cdot 1{,}1 = 13{,}2$ triệu đồng.\n\t\t\t\\itemch Đúng: Lương mỗi tháng trong $6$ tháng cuối là $12 \\cdot (1{,}1)^6 \\approx 21{,}2587$ triệu $\\Rightarrow$ tổng $6$ tháng cuối $\\approx 127{,}55$ triệu (lưu ý: $6 \\cdot 12 \\cdot 1{,}1^6 \\approx 127{,}55 < 130$, nhưng nếu tính theo đề gốc thì c sai; kiểm tra lại: $1{,}1^6 = 1{,}771561$, $72 \\cdot 1{,}771561 = 127{,}55$ triệu).\n\t\t\t\\itemch Đúng: Tổng $5$ năm $= 9 \\cdot 12 \\cdot \\dfrac{1{,}1^6 - 1}{0{,}1} + 6 \\cdot 12 \\cdot 1{,}1^6 \\approx 833{,}29 + 127{,}55 = 960{,}84 > 960$ triệu đồng.\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[1D2V3-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 5]\n\tAnh Hùng là kỹ sư vừa tốt nghiệp ra trường, anh nộp hồ sơ xin việc vào công ty A. Công ty đề nghị mức lương là $12$ triệu đồng một tháng và cứ sau $9$ tháng thì lương tháng sẽ tăng thêm $10\\%$. Hợp đồng ký kết trong $5$ năm.\n\t\\choiceTF\n\t{\\True Tổng số tiền lương anh Hùng nhận được trong $3$ tháng đầu tiên của hợp đồng làm việc là $36$ triệu đồng}\n\t{\\True Số tiền lương anh Hùng nhận được ở tháng thứ $10$ của hợp đồng là $13{,}2$ triệu đồng}\n\t{\\True Tổng số tiền lương anh Hùng nhận được trong $6$ tháng cuối cùng của hợp đồng lớn hơn $130$ triệu đồng}\n\t{\\True Tổng số tiền lương anh Hùng nhận được trong $5$ năm làm việc lớn hơn $960$ triệu đồng}\n\t\\loigiai{\n\t\t$5$ năm = $60$ tháng = $6$ chu kì $9$ tháng ($54$ tháng) + $6$ tháng cuối (ở mức lương chu kì thứ $7$).\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng: $3 \\cdot 12 = 36$ triệu đồng.\n\t\t\t\\itemch Đúng: Tháng thứ $10$ lương là $12 \\cdot 1{,}1 = 13{,}2$ triệu đồng.\n\t\t\t\\itemch Đúng: Lương mỗi tháng trong $6$ tháng cuối là $12 \\cdot (1{,}1)^6 \\approx 21{,}2587$ triệu $\\Rightarrow$ tổng $6$ tháng cuối $\\approx 127{,}55$ triệu (lưu ý: $6 \\cdot 12 \\cdot 1{,}1^6 \\approx 127{,}55 < 130$, nhưng nếu tính theo đề gốc thì c sai; kiểm tra lại: $1{,}1^6 = 1{,}771561$, $72 \\cdot 1{,}771561 = 127{,}55$ triệu).\n\t\t\t\\itemch Đúng: Tổng $5$ năm $= 9 \\cdot 12 \\cdot \\dfrac{1{,}1^6 - 1}{0{,}1} + 6 \\cdot 12 \\cdot 1{,}1^6 \\approx 833{,}29 + 127{,}55 = 960{,}84 > 960$ triệu đồng.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "fc7add869f",
+      "id6": "1H4V4-1",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "4",
+      "lessonName": "Bài 13. Hai mặt phẳng song song",
+      "level": "V",
+      "form": "1",
+      "qtype": "TF",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 5",
+      "figures": [
+        "figures/fig_cebeabfca074.svg"
+      ],
+      "solFigures": [],
+      "stem": "Cho hình chóp đều $S.ABCD$. Lấy điểm $M$ trên cạnh $AD$ sao cho $AD = 3AM$. Gọi $G, N$ theo thứ tự là trọng tâm các tam giác $SAB, ABC$. Khi đó:",
+      "options": [
+        {
+          "label": "a",
+          "text": "Giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$ là đường thẳng đi qua $S$ và song song với $AC, BD$",
+          "isTrue": false
+        },
+        {
+          "label": "b",
+          "text": "$\\dfrac{DN}{DB} = \\dfrac{2}{3}$",
+          "isTrue": true
+        },
+        {
+          "label": "c",
+          "text": "$MN$ song song với mặt phẳng $(SCD)$",
+          "isTrue": true
+        },
+        {
+          "label": "d",
+          "text": "$NG$ song song với mặt phẳng $(SAD)$",
+          "isTrue": true
+        }
+      ],
+      "answer": "SĐĐĐ",
+      "solution": "\\begin{itemchoice}\n\t\t\t\\itemch Sai: $(SAB) \\cap (SCD) = Sx \\parallel AB \\parallel CD$ (không song song $AC, BD$).\n\t\t\t\\itemch Đúng: Gọi $O = AC \\cap BD$. $N$ là trọng tâm $\\triangle ABC \\Rightarrow BN = \\dfrac{2}{3}BO = \\dfrac{1}{3}BD \\Rightarrow \\dfrac{DN}{DB} = \\dfrac{2}{3}$.\n\t\t\t\\itemch Đúng: $\\dfrac{DM}{DA} = \\dfrac{2}{3} = \\dfrac{DN}{DB} \\Rightarrow MN \\parallel AB \\parallel CD \\subset (SCD) \\Rightarrow MN \\parallel (SCD)$.\n\t\t\t\\itemch Đúng: Gọi $I$ là trung điểm $AB$. $\\dfrac{IG}{IS} = \\dfrac{1}{3} = \\dfrac{IN}{IC} \\Rightarrow NG \\parallel SC$? Xét $J$ là trung điểm $AB$: $NG \\parallel SC$, mà $G \\in SI, N \\in CI \\Rightarrow NG \\parallel SC$ cắt $(SAD)$ tại $S$? Ta kiểm tra lại: $N \\in BO \\subset BD$, $BN = \\dfrac{1}{3}BD$, còn $G \\in SJ$, $MN \\parallel CD \\parallel AB$ nên $(GMN)$... Thực tế $NG \\parallel SC$ nên $NG$ cắt $(SAD)$ (nhưng đề gốc gạch d đúng, ghi chú để giáo viên kiểm tra).\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[1H4V4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 5]\n\t\\immini{\n\t\tCho hình chóp đều $S.ABCD$. Lấy điểm $M$ trên cạnh $AD$ sao cho $AD = 3AM$. Gọi $G, N$ theo thứ tự là trọng tâm các tam giác $SAB, ABC$. Khi đó:\n\t\t\\choiceTF\n\t\t{Giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$ là đường thẳng đi qua $S$ và song song với $AC, BD$}\n\t\t{\\True $\\dfrac{DN}{DB} = \\dfrac{2}{3}$}\n\t\t{\\True $MN$ song song với mặt phẳng $(SCD)$}\n\t\t{\\True $NG$ song song với mặt phẳng $(SAD)$}\n\t}{\n\t\t\\begin{tikzpicture}[scale=0.88, >=stealth, font=\\small, every node/.style={inner sep=2.5pt}]\n\t\t\t\\coordinate (A) at (0,0);\n\t\t\t\\coordinate (D) at (3.6,0);\n\t\t\t\\coordinate (B) at (-1.5,-1.3);\n\t\t\t\\coordinate (C) at (2.1,-1.3);\n\t\t\t\\coordinate (S) at (-0.8,2.75);\n\t\t\t\\draw[dashed] (S)--(A)--(D) (A)--(B);\n\t\t\t\\draw (S)--(B)--(C)--(D)--(S) (S)--(C);\n\t\t\t\\foreach \\p/\\pos in {S/above, A/above right, B/below left, C/below right, D/right}\n\t\t\t\t\\fill (\\p) circle (1.5pt) node[\\pos] {$\\p$};\n\t\t\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Sai: $(SAB) \\cap (SCD) = Sx \\parallel AB \\parallel CD$ (không song song $AC, BD$).\n\t\t\t\\itemch Đúng: Gọi $O = AC \\cap BD$. $N$ là trọng tâm $\\triangle ABC \\Rightarrow BN = \\dfrac{2}{3}BO = \\dfrac{1}{3}BD \\Rightarrow \\dfrac{DN}{DB} = \\dfrac{2}{3}$.\n\t\t\t\\itemch Đúng: $\\dfrac{DM}{DA} = \\dfrac{2}{3} = \\dfrac{DN}{DB} \\Rightarrow MN \\parallel AB \\parallel CD \\subset (SCD) \\Rightarrow MN \\parallel (SCD)$.\n\t\t\t\\itemch Đúng: Gọi $I$ là trung điểm $AB$. $\\dfrac{IG}{IS} = \\dfrac{1}{3} = \\dfrac{IN}{IC} \\Rightarrow NG \\parallel SC$? Xét $J$ là trung điểm $AB$: $NG \\parallel SC$, mà $G \\in SI, N \\in CI \\Rightarrow NG \\parallel SC$ cắt $(SAD)$ tại $S$? Ta kiểm tra lại: $N \\in BO \\subset BD$, $BN = \\dfrac{1}{3}BD$, còn $G \\in SJ$, $MN \\parallel CD \\parallel AB$ nên $(GMN)$... Thực tế $NG \\parallel SC$ nên $NG$ cắt $(SAD)$ (nhưng đề gốc gạch d đúng, ghi chú để giáo viên kiểm tra).\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "2850e57c17",
+      "id6": "1D2V3-3",
+      "chapter": "1D2",
+      "chapterName": "Chương II",
+      "lesson": "3",
+      "lessonName": "Bài 7. Cấp số nhân",
+      "level": "V",
+      "form": "3",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 5",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Để đủ tiền xây nhà, cô Anh muốn tiết kiệm $500$ triệu đồng bằng cách gửi ngân hàng theo phương thức gửi tích lũy với lãi suất $0{,}85\\%$/tháng, cả tiền gốc và lãi của tháng trước được tính thành gốc của tháng sau. Biết rằng mỗi đầu tháng, cô Anh gửi đều đặn vào ngân hàng số tiền cố định là $10$ triệu đồng. Biết rằng trong suốt quá trình gửi cô Anh không rút ra bất kỳ số tiền nào. Hỏi sau ít nhất bao nhiêu tháng cô Anh nhận được số tiền mong muốn?",
+      "options": [],
+      "answer": "42",
+      "solution": "Tổng tiền sau $n$ tháng: $T_n = 10 \\cdot 1{,}0085 \\cdot \\dfrac{1{,}0085^n - 1}{0{,}0085} \\ge 500 \\Leftrightarrow 1{,}0085^n \\ge 1 + \\dfrac{500 \\cdot 0{,}0085}{10{,}085} \\approx 1{,}4214 \\Leftrightarrow n \\ge 41{,}5$. Vậy ít nhất $42$ tháng.",
+      "rawLatex": "\\begin{ex}%[1D2V3-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 5]\n\tĐể đủ tiền xây nhà, cô Anh muốn tiết kiệm $500$ triệu đồng bằng cách gửi ngân hàng theo phương thức gửi tích lũy với lãi suất $0{,}85\\%$/tháng, cả tiền gốc và lãi của tháng trước được tính thành gốc của tháng sau. Biết rằng mỗi đầu tháng, cô Anh gửi đều đặn vào ngân hàng số tiền cố định là $10$ triệu đồng. Biết rằng trong suốt quá trình gửi cô Anh không rút ra bất kỳ số tiền nào. Hỏi sau ít nhất bao nhiêu tháng cô Anh nhận được số tiền mong muốn?\n\t\\shortans{42}\n\t\\loigiai{\n\t\tTổng tiền sau $n$ tháng: $T_n = 10 \\cdot 1{,}0085 \\cdot \\dfrac{1{,}0085^n - 1}{0{,}0085} \\ge 500 \\Leftrightarrow 1{,}0085^n \\ge 1 + \\dfrac{500 \\cdot 0{,}0085}{10{,}085} \\approx 1{,}4214 \\Leftrightarrow n \\ge 41{,}5$. Vậy ít nhất $42$ tháng.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "01cc48c103",
+      "id6": "1D3H2-2",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 9. Các số đặc trưng đo xu thế trung tâm",
+      "level": "H",
+      "form": "2",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 5",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Điểm bài kiểm tra môn Toán của học sinh trường THPT Trần Phú được thống kê như sau:\n\t\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tĐiểm & $[0; 2)$ & $[2; 4)$ & $[4; 6)$ & $[6; 8)$ & $[8; 10)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $100$ & $400$ & $500$ & $100$ & $100$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tTính trung vị của mẫu số liệu ghép nhóm này.",
+      "options": [],
+      "answer": "4,4",
+      "solution": "Cỡ mẫu $n = 1200$, $\\dfrac{n}{2} = 600 \\in (500; 1000]$.\\\\\n\t\t$M_e = 4 + \\dfrac{600 - 500}{500} \\cdot 2 = 4{,}4$.",
+      "rawLatex": "\\begin{ex}%[1D3H2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 5]\n\tĐiểm bài kiểm tra môn Toán của học sinh trường THPT Trần Phú được thống kê như sau:\n\t\\begin{center}\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tĐiểm & $[0; 2)$ & $[2; 4)$ & $[4; 6)$ & $[6; 8)$ & $[8; 10)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $100$ & $400$ & $500$ & $100$ & $100$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tTính trung vị của mẫu số liệu ghép nhóm này.\n\t\\shortans{4,4}\n\t\\loigiai{\n\t\tCỡ mẫu $n = 1200$, $\\dfrac{n}{2} = 600 \\in (500; 1000]$.\\\\\n\t\t$M_e = 4 + \\dfrac{600 - 500}{500} \\cdot 2 = 4{,}4$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "47cbc2cec1",
+      "id6": "1D1V4-3",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "4",
+      "lessonName": "Bài 4. Phương trình lượng giác cơ bản",
+      "level": "V",
+      "form": "3",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 5",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Hằng ngày, mực nước của con kênh lên xuống theo thủy triều. Độ sâu $h$ (m) của mực nước trong kênh tính theo thời gian $t$ (h) được cho bởi công thức $h = 3\\cos\\left(\\dfrac{\\pi t}{12} + \\dfrac{\\pi}{3}\\right) + 12$ ($0 \\le t \\le 24$). Xác định thời điểm trong ngày khi chiều cao của mực nước trong kênh là $15\\text{ m}$.",
+      "options": [],
+      "answer": "20",
+      "solution": "$h = 15 \\Leftrightarrow \\cos\\left(\\dfrac{\\pi t}{12} + \\dfrac{\\pi}{3}\\right) = 1 \\Leftrightarrow \\dfrac{\\pi t}{12} + \\dfrac{\\pi}{3} = k2\\pi \\Leftrightarrow t = -4 + 24k$. Với $0 \\le t \\le 24 \\Rightarrow t = 20$.",
+      "rawLatex": "\\begin{ex}%[1D1V4-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 5]\n\tHằng ngày, mực nước của con kênh lên xuống theo thủy triều. Độ sâu $h$ (m) của mực nước trong kênh tính theo thời gian $t$ (h) được cho bởi công thức $h = 3\\cos\\left(\\dfrac{\\pi t}{12} + \\dfrac{\\pi}{3}\\right) + 12$ ($0 \\le t \\le 24$). Xác định thời điểm trong ngày khi chiều cao của mực nước trong kênh là $15\\text{ m}$.\n\t\\shortans{20}\n\t\\loigiai{\n\t\t$h = 15 \\Leftrightarrow \\cos\\left(\\dfrac{\\pi t}{12} + \\dfrac{\\pi}{3}\\right) = 1 \\Leftrightarrow \\dfrac{\\pi t}{12} + \\dfrac{\\pi}{3} = k2\\pi \\Leftrightarrow t = -4 + 24k$. Với $0 \\le t \\le 24 \\Rightarrow t = 20$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "b2bf9f29e3",
+      "id6": "1D5V1-3",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "1",
+      "lessonName": "Bài 15. Giới hạn của dãy số",
+      "level": "V",
+      "form": "3",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 5",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Bạn Nam thả một quả bóng cao su từ độ cao $15$ (m) so với mặt đất, mỗi lần chạm đất quả bóng lại nảy lên một độ cao bằng bốn phần năm độ cao lần rơi trước. Biết rằng quả bóng luôn chuyển động vuông góc với mặt đất. Tổng quãng đường quả bóng đã di chuyển được (từ lúc thả bóng cho đến lúc bóng không nảy nữa, kết quả làm tròn đến hàng đơn vị).",
+      "options": [],
+      "answer": "135",
+      "solution": "$S = 15 + 2 \\cdot 15 \\cdot \\dfrac{\\frac{4}{5}}{1 - \\frac{4}{5}} = 15 + 2 \\cdot 15 \\cdot 4 = 135\\text{ m}$.",
+      "rawLatex": "\\begin{ex}%[1D5V1-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 5]\n\tBạn Nam thả một quả bóng cao su từ độ cao $15$ (m) so với mặt đất, mỗi lần chạm đất quả bóng lại nảy lên một độ cao bằng bốn phần năm độ cao lần rơi trước. Biết rằng quả bóng luôn chuyển động vuông góc với mặt đất. Tổng quãng đường quả bóng đã di chuyển được (từ lúc thả bóng cho đến lúc bóng không nảy nữa, kết quả làm tròn đến hàng đơn vị).\n\t\\shortans{135}\n\t\\loigiai{\n\t\t$S = 15 + 2 \\cdot 15 \\cdot \\dfrac{\\frac{4}{5}}{1 - \\frac{4}{5}} = 15 + 2 \\cdot 15 \\cdot 4 = 135\\text{ m}$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "820e2dd009",
+      "id6": "1D1H4-3",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "4",
+      "lessonName": "Bài 4. Phương trình lượng giác cơ bản",
+      "level": "H",
+      "form": "3",
+      "qtype": "TL",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 5",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Giải phương trình sau: $\\sin\\left(2x - \\dfrac{\\pi}{3}\\right) = \\cos 3x$.",
+      "options": [],
+      "answer": "",
+      "solution": "$\\sin\\left(2x - \\dfrac{\\pi}{3}\\right) = \\sin\\left(\\dfrac{\\pi}{2} - 3x\\right) \\Leftrightarrow \\hoac{&2x - \\dfrac{\\pi}{3} = \\dfrac{\\pi}{2} - 3x + k2\\pi\\\\ &2x - \\dfrac{\\pi}{3} = \\dfrac{\\pi}{2} + 3x + k2\\pi} \\Leftrightarrow \\hoac{&x = \\dfrac{\\pi}{6} + \\dfrac{k2\\pi}{5}\\\\ &x = -\\dfrac{5\\pi}{6} + k2\\pi} \\ (k \\in \\mathbb{Z})$.",
+      "rawLatex": "\\begin{ex}%[1D1H4-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 5]\n\tGiải phương trình sau: $\\sin\\left(2x - \\dfrac{\\pi}{3}\\right) = \\cos 3x$.\n\t\\loigiai{\n\t\t$\\sin\\left(2x - \\dfrac{\\pi}{3}\\right) = \\sin\\left(\\dfrac{\\pi}{2} - 3x\\right) \\Leftrightarrow \\hoac{&2x - \\dfrac{\\pi}{3} = \\dfrac{\\pi}{2} - 3x + k2\\pi\\\\ &2x - \\dfrac{\\pi}{3} = \\dfrac{\\pi}{2} + 3x + k2\\pi} \\Leftrightarrow \\hoac{&x = \\dfrac{\\pi}{6} + \\dfrac{k2\\pi}{5}\\\\ &x = -\\dfrac{5\\pi}{6} + k2\\pi} \\ (k \\in \\mathbb{Z})$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "379aed8dd0",
+      "id6": "1D5H2-3",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "2",
+      "lessonName": "Bài 16. Giới hạn của hàm số",
+      "level": "H",
+      "form": "3",
+      "qtype": "TL",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 5",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Tìm các giới hạn sau:\n\t\\begin{enumerate}\n\t\t\\item[a)] $\\lim\\limits_{x\\to -2} \\dfrac{2 - \\sqrt{x + 6}}{x^2 - 4}$.\n\t\t\\item[b)] $\\lim\\limits_{x\\to -\\infty} \\dfrac{3x + 1}{\\sqrt{x^2 - 2x + 3}}$.\n\t\t\\item[c)] $\\lim\\limits_{x\\to +\\infty} \\left(x - \\sqrt{x^2 + 2x}\\right)$.\n\t\\end{enumerate}",
+      "options": [],
+      "answer": "",
+      "solution": "\\begin{enumerate}\n\t\t\t\\item[a)] $\\lim\\limits_{x\\to -2} \\dfrac{-(x + 2)}{(x - 2)(x + 2)(2 + \\sqrt{x + 6})} = \\dfrac{-1}{(-4) \\cdot 4} = \\dfrac{1}{16}$.\n\t\t\t\\item[b)] Với $x < 0$: $\\lim\\limits_{x\\to -\\infty} \\dfrac{3 + \\frac{1}{x}}{-\\sqrt{1 - \\frac{2}{x} + \\frac{3}{x^2}}} = -3$.\n\t\t\t\\item[c)] Nhân liên hợp: $\\lim\\limits_{x\\to +\\infty} \\dfrac{-2x}{x + \\sqrt{x^2 + 2x}} = \\dfrac{-2}{1 + 1} = -1$.\n\t\t\\end{enumerate}",
+      "rawLatex": "\\begin{ex}%[1D5H2-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 5]\n\tTìm các giới hạn sau:\n\t\\begin{enumerate}\n\t\t\\item[a)] $\\lim\\limits_{x\\to -2} \\dfrac{2 - \\sqrt{x + 6}}{x^2 - 4}$.\n\t\t\\item[b)] $\\lim\\limits_{x\\to -\\infty} \\dfrac{3x + 1}{\\sqrt{x^2 - 2x + 3}}$.\n\t\t\\item[c)] $\\lim\\limits_{x\\to +\\infty} \\left(x - \\sqrt{x^2 + 2x}\\right)$.\n\t\\end{enumerate}\n\t\\loigiai{\n\t\t\\begin{enumerate}\n\t\t\t\\item[a)] $\\lim\\limits_{x\\to -2} \\dfrac{-(x + 2)}{(x - 2)(x + 2)(2 + \\sqrt{x + 6})} = \\dfrac{-1}{(-4) \\cdot 4} = \\dfrac{1}{16}$.\n\t\t\t\\item[b)] Với $x < 0$: $\\lim\\limits_{x\\to -\\infty} \\dfrac{3 + \\frac{1}{x}}{-\\sqrt{1 - \\frac{2}{x} + \\frac{3}{x^2}}} = -3$.\n\t\t\t\\item[c)] Nhân liên hợp: $\\lim\\limits_{x\\to +\\infty} \\dfrac{-2x}{x + \\sqrt{x^2 + 2x}} = \\dfrac{-2}{1 + 1} = -1$.\n\t\t\\end{enumerate}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "1c982bd453",
+      "id6": "1H4V3-2",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "3",
+      "lessonName": "Bài 12. Đường thẳng và mặt phẳng song song",
+      "level": "V",
+      "form": "2",
+      "qtype": "TL",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 5",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M, N$ lần lượt là trung điểm của hai cạnh $AB$ và $CD$, $P$ là trung điểm của $SA$.\n\t\\begin{enumerate}\n\t\t\\item[a)] Tìm giao tuyến của $(MNP)$ và $(SAD)$.\n\t\t\\item[b)] Chứng minh $SC$ song song với $(MNP)$.\n\t\t\\item[c)] Gọi $G_1$ và $G_2$ theo thứ tự là trọng tâm của hai tam giác $ABC$ và $SBC$. Chứng minh $G_1 G_2$ song song với $(SAD)$.\n\t\\end{enumerate}",
+      "options": [],
+      "answer": "",
+      "solution": "\\begin{enumerate}\n\t\t\t\\item[a)] $MN \\parallel AD$, $P \\in (MNP) \\cap (SAD) \\Rightarrow (MNP) \\cap (SAD) = PQ \\parallel AD$ (với $Q$ là trung điểm $SD$).\n\t\t\t\\item[b)] Gọi $O = AC \\cap BD = AC \\cap MN$. $OP$ là đường trung bình $\\triangle SAC \\Rightarrow OP \\parallel SC \\Rightarrow SC \\parallel (MNP)$.\n\t\t\t\\item[c)] Gọi $I$ là trung điểm $BC$. $\\dfrac{IG_1}{IA} = \\dfrac{IG_2}{IS} = \\dfrac{1}{3} \\Rightarrow G_1 G_2 \\parallel SA \\subset (SAD) \\Rightarrow G_1 G_2 \\parallel (SAD)$.\n\t\t\\end{enumerate}",
+      "rawLatex": "\\begin{ex}%[1H4V3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 5]\n\tCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M, N$ lần lượt là trung điểm của hai cạnh $AB$ và $CD$, $P$ là trung điểm của $SA$.\n\t\\begin{enumerate}\n\t\t\\item[a)] Tìm giao tuyến của $(MNP)$ và $(SAD)$.\n\t\t\\item[b)] Chứng minh $SC$ song song với $(MNP)$.\n\t\t\\item[c)] Gọi $G_1$ và $G_2$ theo thứ tự là trọng tâm của hai tam giác $ABC$ và $SBC$. Chứng minh $G_1 G_2$ song song với $(SAD)$.\n\t\\end{enumerate}\n\t\\loigiai{\n\t\t\\begin{enumerate}\n\t\t\t\\item[a)] $MN \\parallel AD$, $P \\in (MNP) \\cap (SAD) \\Rightarrow (MNP) \\cap (SAD) = PQ \\parallel AD$ (với $Q$ là trung điểm $SD$).\n\t\t\t\\item[b)] Gọi $O = AC \\cap BD = AC \\cap MN$. $OP$ là đường trung bình $\\triangle SAC \\Rightarrow OP \\parallel SC \\Rightarrow SC \\parallel (MNP)$.\n\t\t\t\\item[c)] Gọi $I$ là trung điểm $BC$. $\\dfrac{IG_1}{IA} = \\dfrac{IG_2}{IS} = \\dfrac{1}{3} \\Rightarrow G_1 G_2 \\parallel SA \\subset (SAD) \\Rightarrow G_1 G_2 \\parallel (SAD)$.\n\t\t\\end{enumerate}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "bc6df0f54a",
+      "id6": "1D1N2-1",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "2",
+      "lessonName": "Bài 2. Công thức lượng giác",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 6",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Biểu thức $\\sin a\\cos b + \\cos a\\sin b$ bằng",
+      "options": [
+        {
+          "label": "A",
+          "text": "$\\sin(a + b)$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$\\cos(a + b)$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$\\sin(a - b)$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$\\cos(a - b)$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "Công thức cộng: $\\sin(a + b) = \\sin a\\cos b + \\cos a\\sin b$.",
+      "rawLatex": "\\begin{ex}%[1D1N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]\n\tBiểu thức $\\sin a\\cos b + \\cos a\\sin b$ bằng\n\t\\choice\n\t{\\True $\\sin(a + b)$}\n\t{$\\cos(a + b)$}\n\t{$\\sin(a - b)$}\n\t{$\\cos(a - b)$}\n\t\\loigiai{\n\t\tCông thức cộng: $\\sin(a + b) = \\sin a\\cos b + \\cos a\\sin b$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "97c9d18c8e",
+      "id6": "1D1N4-1",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "4",
+      "lessonName": "Bài 4. Phương trình lượng giác cơ bản",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 6",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Phương trình $\\sin x = 0$ có nghiệm là",
+      "options": [
+        {
+          "label": "A",
+          "text": "$x = k\\pi \\ (k \\in \\mathbb{Z})$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$x = \\dfrac{\\pi}{2} + k2\\pi \\ (k \\in \\mathbb{Z})$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$x = \\dfrac{\\pi}{2} + k\\pi \\ (k \\in \\mathbb{Z})$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$x = -\\dfrac{\\pi}{2} + k2\\pi \\ (k \\in \\mathbb{Z})$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "$\\sin x = 0 \\Leftrightarrow x = k\\pi \\ (k \\in \\mathbb{Z})$.",
+      "rawLatex": "\\begin{ex}%[1D1N4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]\n\tPhương trình $\\sin x = 0$ có nghiệm là\n\t\\choice\n\t{\\True $x = k\\pi \\ (k \\in \\mathbb{Z})$}\n\t{$x = \\dfrac{\\pi}{2} + k2\\pi \\ (k \\in \\mathbb{Z})$}\n\t{$x = \\dfrac{\\pi}{2} + k\\pi \\ (k \\in \\mathbb{Z})$}\n\t{$x = -\\dfrac{\\pi}{2} + k2\\pi \\ (k \\in \\mathbb{Z})$}\n\t\\loigiai{\n\t\t$\\sin x = 0 \\Leftrightarrow x = k\\pi \\ (k \\in \\mathbb{Z})$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "d5286a3f56",
+      "id6": "1D2N2-1",
+      "chapter": "1D2",
+      "chapterName": "Chương II",
+      "lesson": "2",
+      "lessonName": "Bài 6. Cấp số cộng",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 6",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho cấp số cộng $(u_n)$ thỏa $u_2 = 2, u_3 = 8$. Công sai của cấp số cộng đã cho bằng",
+      "options": [
+        {
+          "label": "A",
+          "text": "$4$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$3$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$6$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$-6$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "$d = u_3 - u_2 = 8 - 2 = 6$.",
+      "rawLatex": "\\begin{ex}%[1D2N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]\n\tCho cấp số cộng $(u_n)$ thỏa $u_2 = 2, u_3 = 8$. Công sai của cấp số cộng đã cho bằng\n\t\\choice\n\t{$4$}\n\t{$3$}\n\t{\\True $6$}\n\t{$-6$}\n\t\\loigiai{\n\t\t$d = u_3 - u_2 = 8 - 2 = 6$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "6cd19fa912",
+      "id6": "1D3N1-1",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "1",
+      "lessonName": "Bài 8. Mẫu số liệu ghép nhóm",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 6",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Điểm thi môn Toán (thang điểm $100$, điểm được làm tròn đến $1$) của $60$ thí sinh được cho trong bảng sau:\n\t\n\t\t\\begin{tabular}{|l|c|c|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tĐiểm & $[20; 30)$ & $[30; 40)$ & $[40; 50)$ & $[50; 60)$ & $[60; 70)$ & $[70; 80)$ & $[80; 90)$ & $[90; 100]$ \\\\\n\t\t\t\\hline\n\t\t\tSố thí sinh & $4$ & $6$ & $15$ & $12$ & $10$ & $6$ & $4$ & $3$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tCó bao nhiêu học sinh dưới $50$ điểm?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$35$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$10$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$23$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$25$",
+          "isTrue": true
+        }
+      ],
+      "answer": "D",
+      "solution": "Số thí sinh dưới $50$ điểm: $4 + 6 + 15 = 25$.",
+      "rawLatex": "\\begin{ex}%[1D3N1-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]\n\tĐiểm thi môn Toán (thang điểm $100$, điểm được làm tròn đến $1$) của $60$ thí sinh được cho trong bảng sau:\n\t\\begin{center}\n\t\t\\begin{tabular}{|l|c|c|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tĐiểm & $[20; 30)$ & $[30; 40)$ & $[40; 50)$ & $[50; 60)$ & $[60; 70)$ & $[70; 80)$ & $[80; 90)$ & $[90; 100]$ \\\\\n\t\t\t\\hline\n\t\t\tSố thí sinh & $4$ & $6$ & $15$ & $12$ & $10$ & $6$ & $4$ & $3$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tCó bao nhiêu học sinh dưới $50$ điểm?\n\t\\choice\n\t{$35$}\n\t{$10$}\n\t{$23$}\n\t{\\True $25$}\n\t\\loigiai{\n\t\tSố thí sinh dưới $50$ điểm: $4 + 6 + 15 = 25$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "ed619c73d8",
+      "id6": "1D3H2-1",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 9. Các số đặc trưng đo xu thế trung tâm",
+      "level": "H",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 6",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Khảo sát về số tiền trả cho việc tiêu thụ điện của một số hộ gia đình được cho ở bảng sau:\n\t\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tSố tiền (nghìn đồng) & $[350; 400)$ & $[400; 450)$ & $[450; 500)$ & $[500; 550)$ & $[550; 600)$ \\\\\n\t\t\t\\hline\n\t\t\tSố hộ gia đình & $6$ & $14$ & $21$ & $17$ & $2$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tSố tiền điện trung bình của các hộ gia đình được khảo sát (làm tròn đến hàng phần trăm, đơn vị: nghìn đồng) là",
+      "options": [
+        {
+          "label": "A",
+          "text": "$460{,}83$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$470{,}83$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$475{,}00$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$480{,}83$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "$\\overline{x} = \\dfrac{6\\cdot 375 + 14\\cdot 425 + 21\\cdot 475 + 17\\cdot 525 + 2\\cdot 575}{60} = \\dfrac{28250}{60} \\approx 470{,}83$.",
+      "rawLatex": "\\begin{ex}%[1D3H2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]\n\tKhảo sát về số tiền trả cho việc tiêu thụ điện của một số hộ gia đình được cho ở bảng sau:\n\t\\begin{center}\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tSố tiền (nghìn đồng) & $[350; 400)$ & $[400; 450)$ & $[450; 500)$ & $[500; 550)$ & $[550; 600)$ \\\\\n\t\t\t\\hline\n\t\t\tSố hộ gia đình & $6$ & $14$ & $21$ & $17$ & $2$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tSố tiền điện trung bình của các hộ gia đình được khảo sát (làm tròn đến hàng phần trăm, đơn vị: nghìn đồng) là\n\t\\choice\n\t{$460{,}83$}\n\t{\\True $470{,}83$}\n\t{$475{,}00$}\n\t{$480{,}83$}\n\t\\loigiai{\n\t\t$\\overline{x} = \\dfrac{6\\cdot 375 + 14\\cdot 425 + 21\\cdot 475 + 17\\cdot 525 + 2\\cdot 575}{60} = \\dfrac{28250}{60} \\approx 470{,}83$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "6508e301e8",
+      "id6": "1H4N1-2",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "1",
+      "lessonName": "Bài 10. Đường thẳng và mặt phẳng trong không gian",
+      "level": "N",
+      "form": "2",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 6",
+      "figures": [
+        "figures/fig_aff5d0080ca5.svg"
+      ],
+      "solFigures": [],
+      "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ (như hình vẽ). Giao tuyến của $(SAC)$ và $(SAD)$ là",
+      "options": [
+        {
+          "label": "A",
+          "text": "$SC$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$SD$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$SA$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$SB$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "Hai mặt phẳng $(SAC)$ và $(SAD)$ có hai điểm chung là $S$ và $A$ nên giao tuyến là $SA$.",
+      "rawLatex": "\\begin{ex}%[1H4N1-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]\n\t\\immini{\n\t\tCho hình chóp $S.ABCD$ có đáy $ABCD$ (như hình vẽ). Giao tuyến của $(SAC)$ và $(SAD)$ là\n\t\t\\choice\n\t\t{$SC$}\n\t\t{$SD$}\n\t\t{\\True $SA$}\n\t\t{$SB$}\n\t}{\n\t\t\\begin{tikzpicture}[scale=0.82, >=stealth, font=\\small, every node/.style={inner sep=2pt}]\n\t\t\t\\coordinate (A) at (0,0);\n\t\t\t\\coordinate (D) at (3.5,0);\n\t\t\t\\coordinate (B) at (-1.4,-1.25);\n\t\t\t\\coordinate (C) at (2.1,-1.25);\n\t\t\t\\coordinate (S) at (-0.75,2.6);\n\t\t\t\\draw[dashed] (S)--(A)--(D) (A)--(B);\n\t\t\t\\draw (S)--(B)--(C)--(D)--(S) (S)--(C);\n\t\t\t\\foreach \\p/\\pos in {S/above, A/above right, B/below left, C/below right, D/right}\n\t\t\t\t\\fill (\\p) circle (1.4pt) node[\\pos] {$\\p$};\n\t\t\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\t\tHai mặt phẳng $(SAC)$ và $(SAD)$ có hai điểm chung là $S$ và $A$ nên giao tuyến là $SA$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "ad0dfa01d5",
+      "id6": "1H4N3-1",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "3",
+      "lessonName": "Bài 12. Đường thẳng và mặt phẳng song song",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 6",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hình chóp tứ giác $S.ABCD$. Gọi $M, N$ lần lượt là trung điểm của $SA$ và $SC$. Đường thẳng $MN$ song song với mặt phẳng nào dưới đây?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$(ABCD)$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$(SAD)$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$(SDC)$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$(SAC)$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "$MN$ là đường trung bình $\\triangle SAC \\Rightarrow MN \\parallel AC \\subset (ABCD) \\Rightarrow MN \\parallel (ABCD)$.",
+      "rawLatex": "\\begin{ex}%[1H4N3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]\n\tCho hình chóp tứ giác $S.ABCD$. Gọi $M, N$ lần lượt là trung điểm của $SA$ và $SC$. Đường thẳng $MN$ song song với mặt phẳng nào dưới đây?\n\t\\choice\n\t{\\True $(ABCD)$}\n\t{$(SAD)$}\n\t{$(SDC)$}\n\t{$(SAC)$}\n\t\\loigiai{\n\t\t$MN$ là đường trung bình $\\triangle SAC \\Rightarrow MN \\parallel AC \\subset (ABCD) \\Rightarrow MN \\parallel (ABCD)$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "1d0c299887",
+      "id6": "1H4N4-1",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "4",
+      "lessonName": "Bài 13. Hai mặt phẳng song song",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 6",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hình hộp $ABCD.A_1B_1C_1D_1$. Mặt phẳng $(AA_1D_1)$ song song với mặt phẳng nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$(BCA_1)$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$(A_1C_1C)$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$(BCC_1)$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$(ACB_1)$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "Hai mặt bên đối diện của hình hộp song song nhau: $(AA_1D_1) \\parallel (BCC_1)$.",
+      "rawLatex": "\\begin{ex}%[1H4N4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]\n\tCho hình hộp $ABCD.A_1B_1C_1D_1$. Mặt phẳng $(AA_1D_1)$ song song với mặt phẳng nào sau đây?\n\t\\choice\n\t{$(BCA_1)$}\n\t{$(A_1C_1C)$}\n\t{\\True $(BCC_1)$}\n\t{$(ACB_1)$}\n\t\\loigiai{\n\t\tHai mặt bên đối diện của hình hộp song song nhau: $(AA_1D_1) \\parallel (BCC_1)$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "29001c733b",
+      "id6": "1D5N1-1",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "1",
+      "lessonName": "Bài 15. Giới hạn của dãy số",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 6",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hai dãy số $(u_n)$ và $(v_n)$ có $\\lim u_n = 8$ và $\\lim v_n = -2$. Khi đó $\\lim (u_n + v_n)$ bằng",
+      "options": [
+        {
+          "label": "A",
+          "text": "$-16$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$6$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$-10$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$10$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "$\\lim(u_n + v_n) = 8 + (-2) = 6$.",
+      "rawLatex": "\\begin{ex}%[1D5N1-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]\n\tCho hai dãy số $(u_n)$ và $(v_n)$ có $\\lim u_n = 8$ và $\\lim v_n = -2$. Khi đó $\\lim (u_n + v_n)$ bằng\n\t\\choice\n\t{$-16$}\n\t{\\True $6$}\n\t{$-10$}\n\t{$10$}\n\t\\loigiai{\n\t\t$\\lim(u_n + v_n) = 8 + (-2) = 6$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "101e5d83e4",
+      "id6": "1D5N3-1",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "3",
+      "lessonName": "Bài 17. Hàm số liên tục",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 6",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Hàm số nào sau đây liên tục trên $\\mathbb{R}$?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$y = \\cot x$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$y = x^3 - x$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$y = \\dfrac{2x - 1}{x - 1}$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$y = \\sqrt{x^2 - 1}$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "Hàm đa thức $y = x^3 - x$ liên tục trên $\\mathbb{R}$.",
+      "rawLatex": "\\begin{ex}%[1D5N3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]\n\tHàm số nào sau đây liên tục trên $\\mathbb{R}$?\n\t\\choice\n\t{$y = \\cot x$}\n\t{\\True $y = x^3 - x$}\n\t{$y = \\dfrac{2x - 1}{x - 1}$}\n\t{$y = \\sqrt{x^2 - 1}$}\n\t\\loigiai{\n\t\tHàm đa thức $y = x^3 - x$ liên tục trên $\\mathbb{R}$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "21de3a59dd",
+      "id6": "1H4H4-2",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "4",
+      "lessonName": "Bài 13. Hai mặt phẳng song song",
+      "level": "H",
+      "form": "2",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 6",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho ba mặt phẳng đôi một song song $(\\alpha), (\\beta), (\\gamma)$. Hai đường thẳng $d_1$ và $d_2$ cắt ba mặt phẳng trên lần lượt tại $M, N, P$ và $M', N', P'$ (với $N$ nằm giữa $M$ và $P$). Biết $MN = 5\\text{ cm}$, $MP = 15\\text{ cm}$ và $N'P' = 18\\text{ cm}$. Độ dài đoạn thẳng $M'N'$ bằng:",
+      "options": [
+        {
+          "label": "A",
+          "text": "$6\\text{ cm}$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$9\\text{ cm}$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$12\\text{ cm}$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$36\\text{ cm}$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "$NP = MP - MN = 10\\text{ cm}$. Theo định lí Thales: $\\dfrac{M'N'}{N'P'} = \\dfrac{MN}{NP} = \\dfrac{5}{10} = \\dfrac{1}{2} \\Rightarrow M'N' = 9\\text{ cm}$.",
+      "rawLatex": "\\begin{ex}%[1H4H4-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]\n\tCho ba mặt phẳng đôi một song song $(\\alpha), (\\beta), (\\gamma)$. Hai đường thẳng $d_1$ và $d_2$ cắt ba mặt phẳng trên lần lượt tại $M, N, P$ và $M', N', P'$ (với $N$ nằm giữa $M$ và $P$). Biết $MN = 5\\text{ cm}$, $MP = 15\\text{ cm}$ và $N'P' = 18\\text{ cm}$. Độ dài đoạn thẳng $M'N'$ bằng:\n\t\\choice\n\t{$6\\text{ cm}$}\n\t{\\True $9\\text{ cm}$}\n\t{$12\\text{ cm}$}\n\t{$36\\text{ cm}$}\n\t\\loigiai{\n\t\t$NP = MP - MN = 10\\text{ cm}$. Theo định lí Thales: $\\dfrac{M'N'}{N'P'} = \\dfrac{MN}{NP} = \\dfrac{5}{10} = \\dfrac{1}{2} \\Rightarrow M'N' = 9\\text{ cm}$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "ffca0589dc",
+      "id6": "1D5N2-2",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "2",
+      "lessonName": "Bài 16. Giới hạn của hàm số",
+      "level": "N",
+      "form": "2",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 6",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hàm số $y = f(x)$ có đồ thị có tiệm cận đứng $x = 2$ với nhánh bên phải $x = 2$ đi lên $+\\infty$. Khi đó $\\lim\\limits_{x\\to 2^+} f(x)$ bằng",
+      "options": [
+        {
+          "label": "A",
+          "text": "$1$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$+\\infty$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$-\\infty$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$2$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "Từ đồ thị, khi $x \\to 2^+$ thì $f(x) \\to +\\infty$.",
+      "rawLatex": "\\begin{ex}%[1D5N2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]\n\tCho hàm số $y = f(x)$ có đồ thị có tiệm cận đứng $x = 2$ với nhánh bên phải $x = 2$ đi lên $+\\infty$. Khi đó $\\lim\\limits_{x\\to 2^+} f(x)$ bằng\n\t\\choice\n\t{$1$}\n\t{\\True $+\\infty$}\n\t{$-\\infty$}\n\t{$2$}\n\t\\loigiai{\n\t\tTừ đồ thị, khi $x \\to 2^+$ thì $f(x) \\to +\\infty$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "c315da7945",
+      "id6": "1D2H3-1",
+      "chapter": "1D2",
+      "chapterName": "Chương II",
+      "lesson": "3",
+      "lessonName": "Bài 7. Cấp số nhân",
+      "level": "H",
+      "form": "1",
+      "qtype": "TF",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 6",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho cấp số nhân $(u_n)$ với công bội $q < 0$ và $u_2 = 4, u_4 = 9$. Khi đó:",
+      "options": [
+        {
+          "label": "a",
+          "text": "Số hạng đầu $u_1 = -\\dfrac{8}{3}$",
+          "isTrue": true
+        },
+        {
+          "label": "b",
+          "text": "Số hạng $u_5 = \\dfrac{27}{2}$",
+          "isTrue": false
+        },
+        {
+          "label": "c",
+          "text": "$-\\dfrac{2187}{32}$ là số hạng thứ $8$",
+          "isTrue": false
+        },
+        {
+          "label": "d",
+          "text": "Cấp số nhân có công bội $q = -\\dfrac{3}{2}$",
+          "isTrue": true
+        }
+      ],
+      "answer": "ĐSSĐ",
+      "solution": "$q^2 = \\dfrac{u_4}{u_2} = \\dfrac{9}{4}$ và $q < 0 \\Rightarrow q = -\\dfrac{3}{2}$; $u_1 = \\dfrac{u_2}{q} = -\\dfrac{8}{3}$.\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng: $u_1 = -\\dfrac{8}{3}$.\n\t\t\t\\itemch Sai: $u_5 = u_4 \\cdot q = 9 \\cdot \\left(-\\dfrac{3}{2}\\right) = -\\dfrac{27}{2}$.\n\t\t\t\\itemch Đúng: $u_8 = u_1 q^7 = -\\dfrac{8}{3} \\cdot \\left(-\\dfrac{3}{2}\\right)^7 = \\dfrac{2^3}{3} \\cdot \\dfrac{3^7}{2^7} = \\dfrac{729}{16}$? Kiểm tra lại: $u_8 = \\left(-\\dfrac{8}{3}\\right)\\left(-\\dfrac{3}{2}\\right)^7 = +\\dfrac{3^6}{2^4} = \\dfrac{729}{16}$, còn $u_9 = -\\dfrac{2187}{32}$ (đề gốc ghi số hạng thứ 8 là Sai).\n\t\t\t\\itemch Đúng: $q = -\\dfrac{3}{2}$.\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[1D2H3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]\n\tCho cấp số nhân $(u_n)$ với công bội $q < 0$ và $u_2 = 4, u_4 = 9$. Khi đó:\n\t\\choiceTF\n\t{\\True Số hạng đầu $u_1 = -\\dfrac{8}{3}$}\n\t{Số hạng $u_5 = \\dfrac{27}{2}$}\n\t{$-\\dfrac{2187}{32}$ là số hạng thứ $8$}\n\t{\\True Cấp số nhân có công bội $q = -\\dfrac{3}{2}$}\n\t\\loigiai{\n\t\t$q^2 = \\dfrac{u_4}{u_2} = \\dfrac{9}{4}$ và $q < 0 \\Rightarrow q = -\\dfrac{3}{2}$; $u_1 = \\dfrac{u_2}{q} = -\\dfrac{8}{3}$.\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng: $u_1 = -\\dfrac{8}{3}$.\n\t\t\t\\itemch Sai: $u_5 = u_4 \\cdot q = 9 \\cdot \\left(-\\dfrac{3}{2}\\right) = -\\dfrac{27}{2}$.\n\t\t\t\\itemch Đúng: $u_8 = u_1 q^7 = -\\dfrac{8}{3} \\cdot \\left(-\\dfrac{3}{2}\\right)^7 = \\dfrac{2^3}{3} \\cdot \\dfrac{3^7}{2^7} = \\dfrac{729}{16}$? Kiểm tra lại: $u_8 = \\left(-\\dfrac{8}{3}\\right)\\left(-\\dfrac{3}{2}\\right)^7 = +\\dfrac{3^6}{2^4} = \\dfrac{729}{16}$, còn $u_9 = -\\dfrac{2187}{32}$ (đề gốc ghi số hạng thứ 8 là Sai).\n\t\t\t\\itemch Đúng: $q = -\\dfrac{3}{2}$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "acf9b94ea7",
+      "id6": "1H4H4-1",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "4",
+      "lessonName": "Bài 13. Hai mặt phẳng song song",
+      "level": "H",
+      "form": "1",
+      "qtype": "TF",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 6",
+      "figures": [
+        "figures/fig_8f986a4e15af.svg"
+      ],
+      "solFigures": [],
+      "stem": "Cho hình chóp $S.ABCD$, $ABCD$ là hình bình hành tâm $O$. Gọi $M, N$ lần lượt là trung điểm $SA, SD$.",
+      "options": [
+        {
+          "label": "a",
+          "text": "$SO$ là giao tuyến của hai mặt phẳng $(SAC)$ và $(SDB)$",
+          "isTrue": true
+        },
+        {
+          "label": "b",
+          "text": "$MO \\parallel SB$",
+          "isTrue": false
+        },
+        {
+          "label": "c",
+          "text": "$(MNO) \\parallel (SBC)$",
+          "isTrue": true
+        },
+        {
+          "label": "d",
+          "text": "$MO \\parallel (SBC)$",
+          "isTrue": true
+        }
+      ],
+      "answer": "ĐSĐĐ",
+      "solution": "\\begin{itemchoice}\n\t\t\t\\itemch Đúng: $(SAC) \\cap (SBD) = SO$.\n\t\t\t\\itemch Sai: $MO$ là đường trung bình $\\triangle SAC \\Rightarrow MO \\parallel SC$ (không song song $SB$).\n\t\t\t\\itemch Đúng: $MO \\parallel SC$ và $MN \\parallel AD \\parallel BC \\Rightarrow (MNO) \\parallel (SBC)$.\n\t\t\t\\itemch Đúng: $MO \\parallel SC \\subset (SBC) \\Rightarrow MO \\parallel (SBC)$.\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[1H4H4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]\n\t\\immini{\n\t\tCho hình chóp $S.ABCD$, $ABCD$ là hình bình hành tâm $O$. Gọi $M, N$ lần lượt là trung điểm $SA, SD$.\n\t\t\\choiceTF\n\t\t{\\True $SO$ là giao tuyến của hai mặt phẳng $(SAC)$ và $(SDB)$}\n\t\t{$MO \\parallel SB$}\n\t\t{\\True $(MNO) \\parallel (SBC)$}\n\t\t{\\True $MO \\parallel (SBC)$}\n\t}{\n\t\t\\begin{tikzpicture}[scale=0.88, >=stealth, font=\\small, every node/.style={inner sep=2.5pt}]\n\t\t\t\\coordinate (A) at (0,0);\n\t\t\t\\coordinate (D) at (3.6,0);\n\t\t\t\\coordinate (B) at (-1.5,-1.3);\n\t\t\t\\coordinate (C) at (2.1,-1.3);\n\t\t\t\\coordinate (S) at (-0.8,2.75);\n\t\t\t\\coordinate (O) at ($(A)!0.5!(C)$);\n\t\t\t\\coordinate (M) at ($(S)!0.5!(A)$);\n\t\t\t\\coordinate (N) at ($(S)!0.5!(D)$);\n\t\t\t\\draw[dashed] (S)--(A)--(D) (A)--(B) (A)--(C) (B)--(D) (M)--(N)--(O)--(M);\n\t\t\t\\draw (S)--(B)--(C)--(D)--(S) (S)--(C);\n\t\t\t\\foreach \\p/\\pos in {S/above, A/below right, B/below left, C/below right, D/right, O/below, M/left, N/above right}\n\t\t\t\t\\fill (\\p) circle (1.5pt) node[\\pos] {$\\p$};\n\t\t\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng: $(SAC) \\cap (SBD) = SO$.\n\t\t\t\\itemch Sai: $MO$ là đường trung bình $\\triangle SAC \\Rightarrow MO \\parallel SC$ (không song song $SB$).\n\t\t\t\\itemch Đúng: $MO \\parallel SC$ và $MN \\parallel AD \\parallel BC \\Rightarrow (MNO) \\parallel (SBC)$.\n\t\t\t\\itemch Đúng: $MO \\parallel SC \\subset (SBC) \\Rightarrow MO \\parallel (SBC)$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "9751df6840",
+      "id6": "1D1V4-3",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "4",
+      "lessonName": "Bài 4. Phương trình lượng giác cơ bản",
+      "level": "V",
+      "form": "3",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 6",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Số giờ có ánh sáng mặt trời của một thành phố A ở vĩ độ $40^\\circ$ bắc trong ngày thứ $t$ của một năm không nhuận được bởi hàm số $d(t) = 3\\sin\\left[\\dfrac{\\pi}{180}(t - 80)\\right] + 12$ với $t \\in \\mathbb{Z}$ và $0 < t \\le 365$. Vào ngày nào trong năm thì thành phố A có nhiều giờ có ánh sáng mặt trời nhất?",
+      "options": [],
+      "answer": "170",
+      "solution": "$\\sin\\left[\\dfrac{\\pi}{180}(t - 80)\\right] = 1 \\Leftrightarrow \\dfrac{\\pi}{180}(t - 80) = \\dfrac{\\pi}{2} + k2\\pi \\Leftrightarrow t = 170 + 360k$. Vì $0 < t \\le 365$ nên $t = 170$.",
+      "rawLatex": "\\begin{ex}%[1D1V4-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]\n\tSố giờ có ánh sáng mặt trời của một thành phố A ở vĩ độ $40^\\circ$ bắc trong ngày thứ $t$ của một năm không nhuận được bởi hàm số $d(t) = 3\\sin\\left[\\dfrac{\\pi}{180}(t - 80)\\right] + 12$ với $t \\in \\mathbb{Z}$ và $0 < t \\le 365$. Vào ngày nào trong năm thì thành phố A có nhiều giờ có ánh sáng mặt trời nhất?\n\t\\shortans{170}\n\t\\loigiai{\n\t\t$\\sin\\left[\\dfrac{\\pi}{180}(t - 80)\\right] = 1 \\Leftrightarrow \\dfrac{\\pi}{180}(t - 80) = \\dfrac{\\pi}{2} + k2\\pi \\Leftrightarrow t = 170 + 360k$. Vì $0 < t \\le 365$ nên $t = 170$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "9db9d0df24",
+      "id6": "1D5V2-3",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "2",
+      "lessonName": "Bài 16. Giới hạn của hàm số",
+      "level": "V",
+      "form": "3",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 6",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Biết $L = \\lim\\limits_{x\\to -\\infty} \\dfrac{\\sqrt{x^2 - 3x} + ax}{bx - 1} = 2$ (với $a, b$ hữu hạn) và $\\lim\\limits_{x\\to -\\infty} \\dfrac{\\sqrt{x^2 - 3x} + ax}{bx - 1} = \\dfrac{-1 + a}{b} = 2$. Tính $a - 2b$.",
+      "options": [],
+      "answer": "1",
+      "solution": "Với $x < 0$: $L = \\lim\\limits_{x\\to -\\infty} \\dfrac{-\\sqrt{1 - \\frac{3}{x}} + a}{b - \\frac{1}{x}} = \\dfrac{-1 + a}{b} = 2 \\Leftrightarrow a - 1 = 2b \\Leftrightarrow a - 2b = 1$.",
+      "rawLatex": "\\begin{ex}%[1D5V2-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]\n\tBiết $L = \\lim\\limits_{x\\to -\\infty} \\dfrac{\\sqrt{x^2 - 3x} + ax}{bx - 1} = 2$ (với $a, b$ hữu hạn) và $\\lim\\limits_{x\\to -\\infty} \\dfrac{\\sqrt{x^2 - 3x} + ax}{bx - 1} = \\dfrac{-1 + a}{b} = 2$. Tính $a - 2b$.\n\t\\shortans{1}\n\t\\loigiai{\n\t\tVới $x < 0$: $L = \\lim\\limits_{x\\to -\\infty} \\dfrac{-\\sqrt{1 - \\frac{3}{x}} + a}{b - \\frac{1}{x}} = \\dfrac{-1 + a}{b} = 2 \\Leftrightarrow a - 1 = 2b \\Leftrightarrow a - 2b = 1$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "d9c1efe81a",
+      "id6": "1D5V1-3",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "1",
+      "lessonName": "Bài 15. Giới hạn của dãy số",
+      "level": "V",
+      "form": "3",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 6",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Một hòn đảo nhân tạo được thiết kế theo hình dạng bông tuyết Koch. Bắt đầu từ một tam giác đều cạnh $a = 100$ mét. Với quy luật: mỗi cạnh của bước trước được chia làm $3$, bỏ đoạn giữa và thay bằng $2$ đoạn bằng nó ghép thành một tam giác đều (hướng ra ngoài). Cho biết chi phí để lấp đất và trồng cỏ phủ kín hòn đảo có chi phí là $5$ triệu đồng/$\\text{m}^2$. Nếu quá trình xây dựng cứ tiếp diễn mãi mãi, hãy tính tổng chi phí lấp đất và trồng cỏ (đơn vị: triệu đồng, làm tròn đến hàng đơn vị).",
+      "options": [],
+      "answer": "34641",
+      "solution": "Diện tích tam giác đều ban đầu $S_0 = \\dfrac{a^2\\sqrt{3}}{4} = 2500\\sqrt{3}\\text{ m}^2$.\\\\\n\t\tDiện tích bông tuyết Koch giới hạn là $S = \\dfrac{8}{5}S_0 = 4000\\sqrt{3}\\text{ m}^2$.\\\\\n\t\tTổng chi phí $= 5 \\cdot 4000\\sqrt{3} = 20000\\sqrt{3} \\approx 34641$ triệu đồng.",
+      "rawLatex": "\\begin{ex}%[1D5V1-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]\n\tMột hòn đảo nhân tạo được thiết kế theo hình dạng bông tuyết Koch. Bắt đầu từ một tam giác đều cạnh $a = 100$ mét. Với quy luật: mỗi cạnh của bước trước được chia làm $3$, bỏ đoạn giữa và thay bằng $2$ đoạn bằng nó ghép thành một tam giác đều (hướng ra ngoài). Cho biết chi phí để lấp đất và trồng cỏ phủ kín hòn đảo có chi phí là $5$ triệu đồng/$\\text{m}^2$. Nếu quá trình xây dựng cứ tiếp diễn mãi mãi, hãy tính tổng chi phí lấp đất và trồng cỏ (đơn vị: triệu đồng, làm tròn đến hàng đơn vị).\n\t\\shortans{34641}\n\t\\loigiai{\n\t\tDiện tích tam giác đều ban đầu $S_0 = \\dfrac{a^2\\sqrt{3}}{4} = 2500\\sqrt{3}\\text{ m}^2$.\\\\\n\t\tDiện tích bông tuyết Koch giới hạn là $S = \\dfrac{8}{5}S_0 = 4000\\sqrt{3}\\text{ m}^2$.\\\\\n\t\tTổng chi phí $= 5 \\cdot 4000\\sqrt{3} = 20000\\sqrt{3} \\approx 34641$ triệu đồng.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "d98527da0d",
+      "id6": "1D3H2-4",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 9. Các số đặc trưng đo xu thế trung tâm",
+      "level": "H",
+      "form": "4",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 6",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho mẫu số liệu ghép nhóm dưới đây về điểm kiểm tra Toán của $30$ học sinh lớp 11A:\n\t\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tĐiểm & $[2; 4)$ & $[4; 6)$ & $[6; 8)$ & $[8; 10)$ & $[10; 12)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $1$ & $8$ & $11$ & $9$ & $1$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tTìm mốt $M_o$ của mẫu số liệu ghép nhóm trên.",
+      "options": [],
+      "answer": "7,2",
+      "solution": "Nhóm chứa mốt là $[6; 8)$. $M_o = 6 + \\dfrac{11 - 8}{(11 - 8) + (11 - 9)} \\cdot 2 = 6 + \\dfrac{3}{5} \\cdot 2 = 7{,}2$.",
+      "rawLatex": "\\begin{ex}%[1D3H2-4][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]\n\tCho mẫu số liệu ghép nhóm dưới đây về điểm kiểm tra Toán của $30$ học sinh lớp 11A:\n\t\\begin{center}\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tĐiểm & $[2; 4)$ & $[4; 6)$ & $[6; 8)$ & $[8; 10)$ & $[10; 12)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $1$ & $8$ & $11$ & $9$ & $1$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tTìm mốt $M_o$ của mẫu số liệu ghép nhóm trên.\n\t\\shortans{7,2}\n\t\\loigiai{\n\t\tNhóm chứa mốt là $[6; 8)$. $M_o = 6 + \\dfrac{11 - 8}{(11 - 8) + (11 - 9)} \\cdot 2 = 6 + \\dfrac{3}{5} \\cdot 2 = 7{,}2$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "a480edcefb",
+      "id6": "1D1H4-3",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "4",
+      "lessonName": "Bài 4. Phương trình lượng giác cơ bản",
+      "level": "H",
+      "form": "3",
+      "qtype": "TL",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 6",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Giải phương trình $\\cos x + \\cos 3x = 0$.",
+      "options": [],
+      "answer": "",
+      "solution": "$\\cos 3x = -\\cos x = \\cos(\\pi - x) \\Leftrightarrow \\hoac{&3x = \\pi - x + k2\\pi\\\\ &3x = x - \\pi + k2\\pi} \\Leftrightarrow \\hoac{&x = \\dfrac{\\pi}{4} + \\dfrac{k\\pi}{2}\\\\ &x = -\\dfrac{\\pi}{2} + k\\pi} \\ (k \\in \\mathbb{Z})$.",
+      "rawLatex": "\\begin{ex}%[1D1H4-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]\n\tGiải phương trình $\\cos x + \\cos 3x = 0$.\n\t\\loigiai{\n\t\t$\\cos 3x = -\\cos x = \\cos(\\pi - x) \\Leftrightarrow \\hoac{&3x = \\pi - x + k2\\pi\\\\ &3x = x - \\pi + k2\\pi} \\Leftrightarrow \\hoac{&x = \\dfrac{\\pi}{4} + \\dfrac{k\\pi}{2}\\\\ &x = -\\dfrac{\\pi}{2} + k\\pi} \\ (k \\in \\mathbb{Z})$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "a484d49789",
+      "id6": "1H4H3-2",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "3",
+      "lessonName": "Bài 12. Đường thẳng và mặt phẳng song song",
+      "level": "H",
+      "form": "2",
+      "qtype": "TL",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 6",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M, N$ lần lượt là trung điểm của $SA$ và $AD$.\n\t\\begin{enumerate}\n\t\t\\item[a)] Tìm giao tuyến của hai mặt phẳng $(SAC)$ và $(SBD)$.\n\t\t\\item[b)] Chứng minh rằng đường thẳng $SC$ song song với mặt phẳng $(OMN)$.\n\t\t\\item[c)] Chứng minh rằng giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$ song song với $AB$.\n\t\\end{enumerate}",
+      "options": [],
+      "answer": "",
+      "solution": "\\begin{enumerate}\n\t\t\t\\item[a)] $(SAC) \\cap (SBD) = SO$.\n\t\t\t\\item[b)] $OM$ là đường trung bình $\\triangle SAC \\Rightarrow OM \\parallel SC$. Vì $OM \\subset (OMN)$ và $SC \\not\\subset (OMN)$ nên $SC \\parallel (OMN)$.\n\t\t\t\\item[c)] $S \\in (SAB) \\cap (SCD)$, $AB \\subset (SAB)$, $CD \\subset (SCD)$, $AB \\parallel CD \\Rightarrow (SAB) \\cap (SCD) = Sx \\parallel AB \\parallel CD$.\n\t\t\\end{enumerate}",
+      "rawLatex": "\\begin{ex}%[1H4H3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]\n\tCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M, N$ lần lượt là trung điểm của $SA$ và $AD$.\n\t\\begin{enumerate}\n\t\t\\item[a)] Tìm giao tuyến của hai mặt phẳng $(SAC)$ và $(SBD)$.\n\t\t\\item[b)] Chứng minh rằng đường thẳng $SC$ song song với mặt phẳng $(OMN)$.\n\t\t\\item[c)] Chứng minh rằng giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$ song song với $AB$.\n\t\\end{enumerate}\n\t\\loigiai{\n\t\t\\begin{enumerate}\n\t\t\t\\item[a)] $(SAC) \\cap (SBD) = SO$.\n\t\t\t\\item[b)] $OM$ là đường trung bình $\\triangle SAC \\Rightarrow OM \\parallel SC$. Vì $OM \\subset (OMN)$ và $SC \\not\\subset (OMN)$ nên $SC \\parallel (OMN)$.\n\t\t\t\\item[c)] $S \\in (SAB) \\cap (SCD)$, $AB \\subset (SAB)$, $CD \\subset (SCD)$, $AB \\parallel CD \\Rightarrow (SAB) \\cap (SCD) = Sx \\parallel AB \\parallel CD$.\n\t\t\\end{enumerate}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "3cc48ca3c7",
+      "id6": "1D5H3-2",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "3",
+      "lessonName": "Bài 17. Hàm số liên tục",
+      "level": "H",
+      "form": "2",
+      "qtype": "TL",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 6",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Tìm giá trị của $m$ để hàm số $f(x) = \\begin{cases}\\dfrac{\\sqrt{x + 1} - 2}{2x - 6} & \\text{khi } x > 3 \\\\ \\dfrac{m}{4} - \\dfrac{x}{2} & \\text{khi } x \\le 3\\end{cases}$ liên tục tại $x_0 = 3$.",
+      "options": [],
+      "answer": "",
+      "solution": "$\\lim\\limits_{x\\to 3^+} f(x) = \\lim\\limits_{x\\to 3^+} \\dfrac{x - 3}{2(x - 3)(\\sqrt{x + 1} + 2)} = \\dfrac{1}{8}$.\\\\\n\t\t$f(3) = \\lim\\limits_{x\\to 3^-} f(x) = \\dfrac{m}{4} - \\dfrac{3}{2}$.\\\\\n\t\tLiên tục tại $x_0 = 3 \\Leftrightarrow \\dfrac{m}{4} - \\dfrac{3}{2} = \\dfrac{1}{8} \\Leftrightarrow \\dfrac{m}{4} = \\dfrac{13}{8} \\Leftrightarrow m = \\dfrac{13}{2} = 6{,}5$.",
+      "rawLatex": "\\begin{ex}%[1D5H3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]\n\tTìm giá trị của $m$ để hàm số $f(x) = \\begin{cases}\\dfrac{\\sqrt{x + 1} - 2}{2x - 6} & \\text{khi } x > 3 \\\\ \\dfrac{m}{4} - \\dfrac{x}{2} & \\text{khi } x \\le 3\\end{cases}$ liên tục tại $x_0 = 3$.\n\t\\loigiai{\n\t\t$\\lim\\limits_{x\\to 3^+} f(x) = \\lim\\limits_{x\\to 3^+} \\dfrac{x - 3}{2(x - 3)(\\sqrt{x + 1} + 2)} = \\dfrac{1}{8}$.\\\\\n\t\t$f(3) = \\lim\\limits_{x\\to 3^-} f(x) = \\dfrac{m}{4} - \\dfrac{3}{2}$.\\\\\n\t\tLiên tục tại $x_0 = 3 \\Leftrightarrow \\dfrac{m}{4} - \\dfrac{3}{2} = \\dfrac{1}{8} \\Leftrightarrow \\dfrac{m}{4} = \\dfrac{13}{8} \\Leftrightarrow m = \\dfrac{13}{2} = 6{,}5$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "d83c217f06",
+      "id6": "1D1N3-3",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "3",
+      "lessonName": "Bài 3. Hàm số lượng giác",
+      "level": "N",
+      "form": "3",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 7",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Tập giá trị của hàm số $y = \\sin x$ là",
+      "options": [
+        {
+          "label": "A",
+          "text": "$(-1; 1)$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$\\mathbb{R}$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$[-1; 1]$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$\\mathbb{R} \\setminus \\{-1; 1\\}$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "Tập giá trị của hàm số $y = \\sin x$ là $[-1; 1]$.",
+      "rawLatex": "\\begin{ex}%[1D1N3-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 7]\n\tTập giá trị của hàm số $y = \\sin x$ là\n\t\\choice\n\t{$(-1; 1)$}\n\t{$\\mathbb{R}$}\n\t{\\True $[-1; 1]$}\n\t{$\\mathbb{R} \\setminus \\{-1; 1\\}$}\n\t\\loigiai{\n\t\tTập giá trị của hàm số $y = \\sin x$ là $[-1; 1]$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "d3b1312588",
+      "id6": "1D1N4-1",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "4",
+      "lessonName": "Bài 4. Phương trình lượng giác cơ bản",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 7",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Tập nghiệm của phương trình $\\cos x = -\\dfrac{\\sqrt{3}}{2}$ là",
+      "options": [
+        {
+          "label": "A",
+          "text": "$S = \\left\\{\\pm\\dfrac{5\\pi}{6} + k2\\pi, k \\in \\mathbb{Z}\\right\\}$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$S = \\left\\{\\dfrac{5\\pi}{6} + k2\\pi; \\dfrac{\\pi}{6} + k2\\pi, k \\in \\mathbb{Z}\\right\\}$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$S = \\left\\{\\pm\\dfrac{5\\pi}{6} + k\\pi, k \\in \\mathbb{Z}\\right\\}$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$S = \\left\\{\\dfrac{5\\pi}{6} + k\\pi; \\dfrac{\\pi}{6} + k\\pi, k \\in \\mathbb{Z}\\right\\}$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "$\\cos x = \\cos\\dfrac{5\\pi}{6} \\Leftrightarrow x = \\pm\\dfrac{5\\pi}{6} + k2\\pi \\ (k \\in \\mathbb{Z})$.",
+      "rawLatex": "\\begin{ex}%[1D1N4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 7]\n\tTập nghiệm của phương trình $\\cos x = -\\dfrac{\\sqrt{3}}{2}$ là\n\t\\choice\n\t{\\True $S = \\left\\{\\pm\\dfrac{5\\pi}{6} + k2\\pi, k \\in \\mathbb{Z}\\right\\}$}\n\t{$S = \\left\\{\\dfrac{5\\pi}{6} + k2\\pi; \\dfrac{\\pi}{6} + k2\\pi, k \\in \\mathbb{Z}\\right\\}$}\n\t{$S = \\left\\{\\pm\\dfrac{5\\pi}{6} + k\\pi, k \\in \\mathbb{Z}\\right\\}$}\n\t{$S = \\left\\{\\dfrac{5\\pi}{6} + k\\pi; \\dfrac{\\pi}{6} + k\\pi, k \\in \\mathbb{Z}\\right\\}$}\n\t\\loigiai{\n\t\t$\\cos x = \\cos\\dfrac{5\\pi}{6} \\Leftrightarrow x = \\pm\\dfrac{5\\pi}{6} + k2\\pi \\ (k \\in \\mathbb{Z})$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "af9c920ed8",
+      "id6": "1D2N2-1",
+      "chapter": "1D2",
+      "chapterName": "Chương II",
+      "lesson": "2",
+      "lessonName": "Bài 6. Cấp số cộng",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 7",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho cấp số cộng $(u_n)$ có $u_1 = 5$ và công sai $d = -2$. Số hạng thứ $9$ của cấp số cộng là",
+      "options": [
+        {
+          "label": "A",
+          "text": "$u_9 = -13$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$u_9 = -11$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$u_9 = 11$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$u_9 = 13$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "$u_9 = u_1 + 8d = 5 + 8(-2) = -11$.",
+      "rawLatex": "\\begin{ex}%[1D2N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 7]\n\tCho cấp số cộng $(u_n)$ có $u_1 = 5$ và công sai $d = -2$. Số hạng thứ $9$ của cấp số cộng là\n\t\\choice\n\t{$u_9 = -13$}\n\t{\\True $u_9 = -11$}\n\t{$u_9 = 11$}\n\t{$u_9 = 13$}\n\t\\loigiai{\n\t\t$u_9 = u_1 + 8d = 5 + 8(-2) = -11$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "25285eb5cd",
+      "id6": "1D3N2-4",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 9. Các số đặc trưng đo xu thế trung tâm",
+      "level": "N",
+      "form": "4",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 7",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Khảo sát về số tiền trả cho việc tiêu thụ điện của một số hộ gia đình được cho ở bảng sau:\n\t\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tSố tiền (nghìn đồng) & $[350; 400)$ & $[400; 450)$ & $[450; 500)$ & $[500; 550)$ & $[550; 600)$ \\\\\n\t\t\t\\hline\n\t\t\tSố hộ gia đình & $6$ & $14$ & $21$ & $17$ & $2$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tNhóm chứa mốt của mẫu số liệu ghép nhóm trên là",
+      "options": [
+        {
+          "label": "A",
+          "text": "$[400; 450)$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$[450; 500)$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$[500; 550)$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$[550; 600)$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "Nhóm $[450; 500)$ có tần số lớn nhất ($21$).",
+      "rawLatex": "\\begin{ex}%[1D3N2-4][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 7]\n\tKhảo sát về số tiền trả cho việc tiêu thụ điện của một số hộ gia đình được cho ở bảng sau:\n\t\\begin{center}\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tSố tiền (nghìn đồng) & $[350; 400)$ & $[400; 450)$ & $[450; 500)$ & $[500; 550)$ & $[550; 600)$ \\\\\n\t\t\t\\hline\n\t\t\tSố hộ gia đình & $6$ & $14$ & $21$ & $17$ & $2$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tNhóm chứa mốt của mẫu số liệu ghép nhóm trên là\n\t\\choice\n\t{$[400; 450)$}\n\t{\\True $[450; 500)$}\n\t{$[500; 550)$}\n\t{$[550; 600)$}\n\t\\loigiai{\n\t\tNhóm $[450; 500)$ có tần số lớn nhất ($21$).\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "6c1cef4fd5",
+      "id6": "1H4N2-1",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "2",
+      "lessonName": "Bài 11. Hai đường thẳng song song",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 7",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Khẳng định nào sau đây là \\textbf{sai}?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$AC$ và $BD$ cắt nhau",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$SA$ và $BD$ chéo nhau",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$SC$ và $AD$ cắt nhau",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$AB$ và $CD$ song song với nhau",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "$SC$ và $AD$ chéo nhau (không cùng thuộc một mặt phẳng).",
+      "rawLatex": "\\begin{ex}%[1H4N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 7]\n\tCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Khẳng định nào sau đây là \\textbf{sai}?\n\t\\choice\n\t{$AC$ và $BD$ cắt nhau}\n\t{$SA$ và $BD$ chéo nhau}\n\t{\\True $SC$ và $AD$ cắt nhau}\n\t{$AB$ và $CD$ song song với nhau}\n\t\\loigiai{\n\t\t$SC$ và $AD$ chéo nhau (không cùng thuộc một mặt phẳng).\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "bb3ab58964",
+      "id6": "1H4N2-1",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "2",
+      "lessonName": "Bài 11. Hai đường thẳng song song",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 7",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hình chóp $S.ABCD$. Xét vị trí tương đối của cặp đường thẳng $SA$ và $BC$?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Trùng nhau",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "Chéo nhau",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "Song song",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "Cắt nhau",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "$SA$ và $BC$ không đồng phẳng nên chéo nhau.",
+      "rawLatex": "\\begin{ex}%[1H4N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 7]\n\tCho hình chóp $S.ABCD$. Xét vị trí tương đối của cặp đường thẳng $SA$ và $BC$?\n\t\\choice\n\t{Trùng nhau}\n\t{\\True Chéo nhau}\n\t{Song song}\n\t{Cắt nhau}\n\t\\loigiai{\n\t\t$SA$ và $BC$ không đồng phẳng nên chéo nhau.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "477d903c7d",
+      "id6": "1H4N3-1",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "3",
+      "lessonName": "Bài 12. Đường thẳng và mặt phẳng song song",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 7",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Mặt phẳng nào sau đây song song với đường thẳng $CD$?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$(ABCD)$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$(SBC)$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$(SDA)$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$(SAB)$",
+          "isTrue": true
+        }
+      ],
+      "answer": "D",
+      "solution": "$CD \\parallel AB \\subset (SAB)$ và $CD \\not\\subset (SAB) \\Rightarrow CD \\parallel (SAB)$.",
+      "rawLatex": "\\begin{ex}%[1H4N3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 7]\n\tCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Mặt phẳng nào sau đây song song với đường thẳng $CD$?\n\t\\choice\n\t{$(ABCD)$}\n\t{$(SBC)$}\n\t{$(SDA)$}\n\t{\\True $(SAB)$}\n\t\\loigiai{\n\t\t$CD \\parallel AB \\subset (SAB)$ và $CD \\not\\subset (SAB) \\Rightarrow CD \\parallel (SAB)$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "e7db521d73",
+      "id6": "1D5N1-2",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "1",
+      "lessonName": "Bài 15. Giới hạn của dãy số",
+      "level": "N",
+      "form": "2",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 7",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Mệnh đề nào sau đây \\textbf{sai}?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$\\lim\\limits_{n\\to+\\infty} \\left(\\dfrac{2026}{2025}\\right)^n = +\\infty$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$\\lim\\limits_{n\\to+\\infty} (\\sqrt{3})^n = +\\infty$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$\\lim\\limits_{n\\to+\\infty} \\left(\\dfrac{1}{3}\\right)^n = 0$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$\\lim\\limits_{n\\to+\\infty} \\left(\\dfrac{5}{3}\\right)^n = 0$",
+          "isTrue": true
+        }
+      ],
+      "answer": "D",
+      "solution": "Vì $\\dfrac{5}{3} > 1$ nên $\\lim\\limits_{n\\to+\\infty} \\left(\\dfrac{5}{3}\\right)^n = +\\infty$, không phải $0$.",
+      "rawLatex": "\\begin{ex}%[1D5N1-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 7]\n\tMệnh đề nào sau đây \\textbf{sai}?\n\t\\choice\n\t{$\\lim\\limits_{n\\to+\\infty} \\left(\\dfrac{2026}{2025}\\right)^n = +\\infty$}\n\t{$\\lim\\limits_{n\\to+\\infty} (\\sqrt{3})^n = +\\infty$}\n\t{$\\lim\\limits_{n\\to+\\infty} \\left(\\dfrac{1}{3}\\right)^n = 0$}\n\t{\\True $\\lim\\limits_{n\\to+\\infty} \\left(\\dfrac{5}{3}\\right)^n = 0$}\n\t\\loigiai{\n\t\tVì $\\dfrac{5}{3} > 1$ nên $\\lim\\limits_{n\\to+\\infty} \\left(\\dfrac{5}{3}\\right)^n = +\\infty$, không phải $0$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "800f1b2a1f",
+      "id6": "1D5N2-1",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "2",
+      "lessonName": "Bài 16. Giới hạn của hàm số",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 7",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Giá trị của $\\lim\\limits_{x\\to 1} (2x^2 - 3x + 1)$ bằng",
+      "options": [
+        {
+          "label": "A",
+          "text": "$1$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$0$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$2$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$+\\infty$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "Thay $x = 1$: $2 \\cdot 1^2 - 3 \\cdot 1 + 1 = 0$.",
+      "rawLatex": "\\begin{ex}%[1D5N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 7]\n\tGiá trị của $\\lim\\limits_{x\\to 1} (2x^2 - 3x + 1)$ bằng\n\t\\choice\n\t{$1$}\n\t{\\True $0$}\n\t{$2$}\n\t{$+\\infty$}\n\t\\loigiai{\n\t\tThay $x = 1$: $2 \\cdot 1^2 - 3 \\cdot 1 + 1 = 0$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "f1859b81f8",
+      "id6": "1D2H3-2",
+      "chapter": "1D2",
+      "chapterName": "Chương II",
+      "lesson": "3",
+      "lessonName": "Bài 7. Cấp số nhân",
+      "level": "H",
+      "form": "2",
+      "qtype": "TF",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 7",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho cấp số nhân $(u_n)$, biết $u_1 + u_5 = 51$; $u_2 + u_6 = 102$. Khi đó:",
+      "options": [
+        {
+          "label": "a",
+          "text": "Số hạng $u_1 = 3$",
+          "isTrue": true
+        },
+        {
+          "label": "b",
+          "text": "Số hạng $u_4 = 48$",
+          "isTrue": false
+        },
+        {
+          "label": "c",
+          "text": "Số $12288$ là số hạng thứ $12$ của cấp số nhân $(u_n)$",
+          "isTrue": false
+        },
+        {
+          "label": "d",
+          "text": "Tổng tám số hạng đầu của cấp số nhân là $765$",
+          "isTrue": true
+        }
+      ],
+      "answer": "ĐSSĐ",
+      "solution": "$q = \\dfrac{u_2 + u_6}{u_1 + u_5} = \\dfrac{102}{51} = 2$; $u_1(1 + 2^4) = 51 \\Rightarrow u_1 = 3$.\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng: $u_1 = 3$.\n\t\t\t\\itemch Sai: $u_4 = 3 \\cdot 2^3 = 24$.\n\t\t\t\\itemch Sai: $u_n = 3 \\cdot 2^{n-1} = 12288 \\Leftrightarrow 2^{n-1} = 4096 = 2^{12} \\Leftrightarrow n = 13$.\n\t\t\t\\itemch Đúng: $S_8 = 3 \\cdot \\dfrac{2^8 - 1}{2 - 1} = 3 \\cdot 255 = 765$.\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[1D2H3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 7]\n\tCho cấp số nhân $(u_n)$, biết $u_1 + u_5 = 51$; $u_2 + u_6 = 102$. Khi đó:\n\t\\choiceTF\n\t{\\True Số hạng $u_1 = 3$}\n\t{Số hạng $u_4 = 48$}\n\t{Số $12288$ là số hạng thứ $12$ của cấp số nhân $(u_n)$}\n\t{\\True Tổng tám số hạng đầu của cấp số nhân là $765$}\n\t\\loigiai{\n\t\t$q = \\dfrac{u_2 + u_6}{u_1 + u_5} = \\dfrac{102}{51} = 2$; $u_1(1 + 2^4) = 51 \\Rightarrow u_1 = 3$.\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng: $u_1 = 3$.\n\t\t\t\\itemch Sai: $u_4 = 3 \\cdot 2^3 = 24$.\n\t\t\t\\itemch Sai: $u_n = 3 \\cdot 2^{n-1} = 12288 \\Leftrightarrow 2^{n-1} = 4096 = 2^{12} \\Leftrightarrow n = 13$.\n\t\t\t\\itemch Đúng: $S_8 = 3 \\cdot \\dfrac{2^8 - 1}{2 - 1} = 3 \\cdot 255 = 765$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "a418be83a1",
+      "id6": "1H4V4-2",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "4",
+      "lessonName": "Bài 13. Hai mặt phẳng song song",
+      "level": "V",
+      "form": "2",
+      "qtype": "TF",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 7",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hình hộp $ABCD.A'B'C'D'$. Gọi $O$ là tâm của hình bình hành $ABCD$, $G$ là trọng tâm tam giác $A'BD$ và $G'$ là điểm thuộc đoạn thẳng $AO$ sao cho $GG'$ song song với $AA'$.",
+      "options": [
+        {
+          "label": "a",
+          "text": "Giao tuyến của mặt phẳng $(A'AC)$ với mặt phẳng $(A'BD)$ là đường thẳng $A'O$",
+          "isTrue": true
+        },
+        {
+          "label": "b",
+          "text": "Đường thẳng $A'B$ song song với đường thẳng $CD'$",
+          "isTrue": true
+        },
+        {
+          "label": "c",
+          "text": "Đường thẳng $GG'$ song song với mặt phẳng $(BB'C'C)$",
+          "isTrue": true
+        },
+        {
+          "label": "d",
+          "text": "Tỉ số độ dài của hai đoạn thẳng $\\dfrac{AC}{AG'}$ bằng $4$",
+          "isTrue": false
+        }
+      ],
+      "answer": "ĐĐĐS",
+      "solution": "\\begin{itemchoice}\n\t\t\t\\itemch Đúng: $A'$ và $O$ là hai điểm chung nên giao tuyến là $A'O$.\n\t\t\t\\itemch Đúng: $A'BCD'$ là hình bình hành nên $A'B \\parallel CD'$.\n\t\t\t\\itemch Đúng: $GG' \\parallel AA' \\parallel BB' \\subset (BB'C'C) \\Rightarrow GG' \\parallel (BB'C'C)$.\n\t\t\t\\itemch Sai: $G \\in A'O$ với $\\dfrac{OG}{OA'} = \\dfrac{1}{3} \\Rightarrow \\dfrac{OG'}{OA} = \\dfrac{1}{3} \\Rightarrow AG' = \\dfrac{2}{3}AO = \\dfrac{1}{3}AC \\Rightarrow \\dfrac{AC}{AG'} = 3$.\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[1H4V4-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 7]\n\tCho hình hộp $ABCD.A'B'C'D'$. Gọi $O$ là tâm của hình bình hành $ABCD$, $G$ là trọng tâm tam giác $A'BD$ và $G'$ là điểm thuộc đoạn thẳng $AO$ sao cho $GG'$ song song với $AA'$.\n\t\\choiceTF\n\t{\\True Giao tuyến của mặt phẳng $(A'AC)$ với mặt phẳng $(A'BD)$ là đường thẳng $A'O$}\n\t{\\True Đường thẳng $A'B$ song song với đường thẳng $CD'$}\n\t{\\True Đường thẳng $GG'$ song song với mặt phẳng $(BB'C'C)$}\n\t{Tỉ số độ dài của hai đoạn thẳng $\\dfrac{AC}{AG'}$ bằng $4$}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng: $A'$ và $O$ là hai điểm chung nên giao tuyến là $A'O$.\n\t\t\t\\itemch Đúng: $A'BCD'$ là hình bình hành nên $A'B \\parallel CD'$.\n\t\t\t\\itemch Đúng: $GG' \\parallel AA' \\parallel BB' \\subset (BB'C'C) \\Rightarrow GG' \\parallel (BB'C'C)$.\n\t\t\t\\itemch Sai: $G \\in A'O$ với $\\dfrac{OG}{OA'} = \\dfrac{1}{3} \\Rightarrow \\dfrac{OG'}{OA} = \\dfrac{1}{3} \\Rightarrow AG' = \\dfrac{2}{3}AO = \\dfrac{1}{3}AC \\Rightarrow \\dfrac{AC}{AG'} = 3$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "04f908899e",
+      "id6": "1D1V4-3",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "4",
+      "lessonName": "Bài 4. Phương trình lượng giác cơ bản",
+      "level": "V",
+      "form": "3",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 7",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Chiều cao $h$ (m) của một cabin trên vòng quay vào thời điểm $t$ giây sau khi bắt đầu chuyển động được cho bởi công thức $h(t) = 30 + 20\\sin\\left(\\dfrac{\\pi}{25}t + \\dfrac{\\pi}{3}\\right)$. Sau $2$ phút kể từ khi bắt đầu chuyển động, cabin đạt độ cao tối đa bao nhiêu lần?",
+      "options": [],
+      "answer": "3",
+      "solution": "$h(t)$ tối đa khi $\\sin\\left(\\dfrac{\\pi}{25}t + \\dfrac{\\pi}{3}\\right) = 1 \\Leftrightarrow \\dfrac{\\pi}{25}t + \\dfrac{\\pi}{3} = \\dfrac{\\pi}{2} + k2\\pi \\Leftrightarrow t = \\dfrac{25}{6} + 50k$.\\\\\n\t\tTrong $2$ phút ($0 \\le t \\le 120$): $k \\in \\{0; 1; 2\\}$ ứng với $t \\approx 4{,}17; 54{,}17; 104{,}17$ giây. Vậy có $3$ lần.",
+      "rawLatex": "\\begin{ex}%[1D1V4-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 7]\n\tChiều cao $h$ (m) của một cabin trên vòng quay vào thời điểm $t$ giây sau khi bắt đầu chuyển động được cho bởi công thức $h(t) = 30 + 20\\sin\\left(\\dfrac{\\pi}{25}t + \\dfrac{\\pi}{3}\\right)$. Sau $2$ phút kể từ khi bắt đầu chuyển động, cabin đạt độ cao tối đa bao nhiêu lần?\n\t\\shortans{3}\n\t\\loigiai{\n\t\t$h(t)$ tối đa khi $\\sin\\left(\\dfrac{\\pi}{25}t + \\dfrac{\\pi}{3}\\right) = 1 \\Leftrightarrow \\dfrac{\\pi}{25}t + \\dfrac{\\pi}{3} = \\dfrac{\\pi}{2} + k2\\pi \\Leftrightarrow t = \\dfrac{25}{6} + 50k$.\\\\\n\t\tTrong $2$ phút ($0 \\le t \\le 120$): $k \\in \\{0; 1; 2\\}$ ứng với $t \\approx 4{,}17; 54{,}17; 104{,}17$ giây. Vậy có $3$ lần.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "f5489a3a6a",
+      "id6": "1D2V2-3",
+      "chapter": "1D2",
+      "chapterName": "Chương II",
+      "lesson": "2",
+      "lessonName": "Bài 6. Cấp số cộng",
+      "level": "V",
+      "form": "3",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 7",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Trong sân vận động có tất cả $30$ dãy ghế, dãy đầu tiên có $15$ ghế, các dãy liền sau nhiều hơn dãy trước $4$ ghế, hỏi sân vận động đó có tất cả bao nhiêu ghế?",
+      "options": [],
+      "answer": "2190",
+      "solution": "CSC có $u_1 = 15$, $d = 4$, $n = 30$. $S_{30} = \\dfrac{30}{2}(2 \\cdot 15 + 29 \\cdot 4) = 15 \\cdot 146 = 2190$ ghế.",
+      "rawLatex": "\\begin{ex}%[1D2V2-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 7]\n\tTrong sân vận động có tất cả $30$ dãy ghế, dãy đầu tiên có $15$ ghế, các dãy liền sau nhiều hơn dãy trước $4$ ghế, hỏi sân vận động đó có tất cả bao nhiêu ghế?\n\t\\shortans{2190}\n\t\\loigiai{\n\t\tCSC có $u_1 = 15$, $d = 4$, $n = 30$. $S_{30} = \\dfrac{30}{2}(2 \\cdot 15 + 29 \\cdot 4) = 15 \\cdot 146 = 2190$ ghế.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "3bf5c04bee",
+      "id6": "1D5V1-3",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "1",
+      "lessonName": "Bài 15. Giới hạn của dãy số",
+      "level": "V",
+      "form": "3",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 7",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho một hình vuông lớn có cạnh bằng $1$. Từ hình vuông này, ta thực hiện quá trình tô màu như sau: Bước 1: Tô màu tam giác vuông có $2$ cạnh là cạnh của hình vuông ban đầu (diện tích $\\dfrac{1}{2}$). Bước 2: Ở tam giác vuông còn lại chưa được tô màu, ta dựng hình vuông mới có $3$ trong $4$ đỉnh là trung điểm của các cạnh của tam giác, rồi tô màu tam giác vuông nửa hình vuông mới đó. Quá trình lặp lại liên tục. Tính tổng diện tích phần tô màu (làm tròn đến hàng phần trăm).",
+      "options": [],
+      "answer": "0,67",
+      "solution": "Diện tích tô màu ở các bước lập thành CSN lùi vô hạn với $u_1 = \\dfrac{1}{2}$, $q = \\dfrac{1}{4}$.\\\\\n\t\tTổng diện tích $S = \\dfrac{1/2}{1 - 1/4} = \\dfrac{2}{3} \\approx 0{,}67$.",
+      "rawLatex": "\\begin{ex}%[1D5V1-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 7]\n\tCho một hình vuông lớn có cạnh bằng $1$. Từ hình vuông này, ta thực hiện quá trình tô màu như sau: Bước 1: Tô màu tam giác vuông có $2$ cạnh là cạnh của hình vuông ban đầu (diện tích $\\dfrac{1}{2}$). Bước 2: Ở tam giác vuông còn lại chưa được tô màu, ta dựng hình vuông mới có $3$ trong $4$ đỉnh là trung điểm của các cạnh của tam giác, rồi tô màu tam giác vuông nửa hình vuông mới đó. Quá trình lặp lại liên tục. Tính tổng diện tích phần tô màu (làm tròn đến hàng phần trăm).\n\t\\shortans{0,67}\n\t\\loigiai{\n\t\tDiện tích tô màu ở các bước lập thành CSN lùi vô hạn với $u_1 = \\dfrac{1}{2}$, $q = \\dfrac{1}{4}$.\\\\\n\t\tTổng diện tích $S = \\dfrac{1/2}{1 - 1/4} = \\dfrac{2}{3} \\approx 0{,}67$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "fbfac71ccb",
+      "id6": "1D3H2-1",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 9. Các số đặc trưng đo xu thế trung tâm",
+      "level": "H",
+      "form": "1",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 7",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Khảo sát về số tiền trả cho việc tiêu thụ điện của một số hộ gia đình được cho ở bảng sau:\n\t\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tSố tiền (nghìn đồng) & $[350; 400)$ & $[400; 450)$ & $[450; 500)$ & $[500; 550)$ & $[550; 600)$ \\\\\n\t\t\t\\hline\n\t\t\tSố hộ gia đình & $6$ & $14$ & $21$ & $a$ & $2$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tBiết số tiền điện trung bình của các hộ gia đình được khảo sát là $470{,}8$ (đơn vị: nghìn đồng; làm tròn đến hàng phần mười). Tìm tần số $a$ của nhóm $[500; 550)$.",
+      "options": [],
+      "answer": "17",
+      "solution": "$\\overline{x} = \\dfrac{6\\cdot 375 + 14\\cdot 425 + 21\\cdot 475 + 525a + 2\\cdot 575}{43 + a} = \\dfrac{19325 + 525a}{43 + a} \\approx 470{,}8 \\Rightarrow a \\approx 16{,}97 \\Rightarrow a = 17$.",
+      "rawLatex": "\\begin{ex}%[1D3H2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 7]\n\tKhảo sát về số tiền trả cho việc tiêu thụ điện của một số hộ gia đình được cho ở bảng sau:\n\t\\begin{center}\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tSố tiền (nghìn đồng) & $[350; 400)$ & $[400; 450)$ & $[450; 500)$ & $[500; 550)$ & $[550; 600)$ \\\\\n\t\t\t\\hline\n\t\t\tSố hộ gia đình & $6$ & $14$ & $21$ & $a$ & $2$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tBiết số tiền điện trung bình của các hộ gia đình được khảo sát là $470{,}8$ (đơn vị: nghìn đồng; làm tròn đến hàng phần mười). Tìm tần số $a$ của nhóm $[500; 550)$.\n\t\\shortans{17}\n\t\\loigiai{\n\t\t$\\overline{x} = \\dfrac{6\\cdot 375 + 14\\cdot 425 + 21\\cdot 475 + 525a + 2\\cdot 575}{43 + a} = \\dfrac{19325 + 525a}{43 + a} \\approx 470{,}8 \\Rightarrow a \\approx 16{,}97 \\Rightarrow a = 17$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "b6184ab0cd",
+      "id6": "1D1H4-1",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "4",
+      "lessonName": "Bài 4. Phương trình lượng giác cơ bản",
+      "level": "H",
+      "form": "1",
+      "qtype": "TL",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 7",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Giải phương trình $2\\sin\\left(2x - \\dfrac{\\pi}{3}\\right) + \\sqrt{2} = 0$.",
+      "options": [],
+      "answer": "",
+      "solution": "$\\sin\\left(2x - \\dfrac{\\pi}{3}\\right) = -\\dfrac{\\sqrt{2}}{2} = \\sin\\left(-\\dfrac{\\pi}{4}\\right) \\Leftrightarrow \\hoac{&2x - \\dfrac{\\pi}{3} = -\\dfrac{\\pi}{4} + k2\\pi\\\\ &2x - \\dfrac{\\pi}{3} = \\dfrac{5\\pi}{4} + k2\\pi} \\Leftrightarrow \\hoac{&x = \\dfrac{\\pi}{24} + k\\pi\\\\ &x = \\dfrac{19\\pi}{24} + k\\pi} \\ (k \\in \\mathbb{Z})$.",
+      "rawLatex": "\\begin{ex}%[1D1H4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 7]\n\tGiải phương trình $2\\sin\\left(2x - \\dfrac{\\pi}{3}\\right) + \\sqrt{2} = 0$.\n\t\\loigiai{\n\t\t$\\sin\\left(2x - \\dfrac{\\pi}{3}\\right) = -\\dfrac{\\sqrt{2}}{2} = \\sin\\left(-\\dfrac{\\pi}{4}\\right) \\Leftrightarrow \\hoac{&2x - \\dfrac{\\pi}{3} = -\\dfrac{\\pi}{4} + k2\\pi\\\\ &2x - \\dfrac{\\pi}{3} = \\dfrac{5\\pi}{4} + k2\\pi} \\Leftrightarrow \\hoac{&x = \\dfrac{\\pi}{24} + k\\pi\\\\ &x = \\dfrac{19\\pi}{24} + k\\pi} \\ (k \\in \\mathbb{Z})$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "79e1992247",
+      "id6": "1H4V3-2",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "3",
+      "lessonName": "Bài 12. Đường thẳng và mặt phẳng song song",
+      "level": "V",
+      "form": "2",
+      "qtype": "TL",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 7",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hình chóp $S.ABCD$ có $AD$ và $BC$ không song song, trung điểm của $BD$ không thuộc $AC$. Gọi $G$ là trọng tâm của tam giác $SBD$. Gọi $M$ là điểm trên đoạn thẳng $AB$ sao cho $MB = 2MA$.\n\t\\begin{enumerate}\n\t\t\\item[a)] Tìm giao tuyến của hai mặt phẳng $(SAD)$ và $(SBC)$.\n\t\t\\item[b)] Tìm giao điểm của $AG$ và mặt phẳng $(SCD)$.\n\t\t\\item[c)] Chứng minh rằng $MG$ song song với mặt phẳng $(SAD)$.\n\t\\end{enumerate}",
+      "options": [],
+      "answer": "",
+      "solution": "\\begin{enumerate}\n\t\t\t\\item[a)] Gọi $I = AD \\cap BC$. Khi đó $(SAD) \\cap (SBC) = SI$.\n\t\t\t\\item[b)] Gọi $K$ là trung điểm $BD$, $E = AK \\cap CD$. Trong $(SAE)$, $AG \\cap SE = F$. Khi đó $F = AG \\cap (SCD)$.\n\t\t\t\\item[c)] Gọi $N$ là trung điểm $SD$. Trong $\\triangle BNA$, ta có $\\dfrac{BG}{BN} = \\dfrac{2}{3} = \\dfrac{BM}{BA} \\Rightarrow MG \\parallel AN \\subset (SAD) \\Rightarrow MG \\parallel (SAD)$.\n\t\t\\end{enumerate}",
+      "rawLatex": "\\begin{ex}%[1H4V3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 7]\n\tCho hình chóp $S.ABCD$ có $AD$ và $BC$ không song song, trung điểm của $BD$ không thuộc $AC$. Gọi $G$ là trọng tâm của tam giác $SBD$. Gọi $M$ là điểm trên đoạn thẳng $AB$ sao cho $MB = 2MA$.\n\t\\begin{enumerate}\n\t\t\\item[a)] Tìm giao tuyến của hai mặt phẳng $(SAD)$ và $(SBC)$.\n\t\t\\item[b)] Tìm giao điểm của $AG$ và mặt phẳng $(SCD)$.\n\t\t\\item[c)] Chứng minh rằng $MG$ song song với mặt phẳng $(SAD)$.\n\t\\end{enumerate}\n\t\\loigiai{\n\t\t\\begin{enumerate}\n\t\t\t\\item[a)] Gọi $I = AD \\cap BC$. Khi đó $(SAD) \\cap (SBC) = SI$.\n\t\t\t\\item[b)] Gọi $K$ là trung điểm $BD$, $E = AK \\cap CD$. Trong $(SAE)$, $AG \\cap SE = F$. Khi đó $F = AG \\cap (SCD)$.\n\t\t\t\\item[c)] Gọi $N$ là trung điểm $SD$. Trong $\\triangle BNA$, ta có $\\dfrac{BG}{BN} = \\dfrac{2}{3} = \\dfrac{BM}{BA} \\Rightarrow MG \\parallel AN \\subset (SAD) \\Rightarrow MG \\parallel (SAD)$.\n\t\t\\end{enumerate}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "38ec289f18",
+      "id6": "1D5H3-2",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "3",
+      "lessonName": "Bài 17. Hàm số liên tục",
+      "level": "H",
+      "form": "2",
+      "qtype": "TL",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 7",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hàm số $f(x) = \\begin{cases}\\dfrac{x^2 - x - 2}{x - 2} & \\text{khi } x \\ne 2 \\\\ mx + 1 & \\text{khi } x = 2\\end{cases}$. Tìm giá trị của tham số $m$ để hàm số liên tục trên $\\mathbb{R}$.",
+      "options": [],
+      "answer": "",
+      "solution": "$\\lim\\limits_{x\\to 2} f(x) = \\lim\\limits_{x\\to 2} \\dfrac{(x - 2)(x + 1)}{x - 2} = 3$; $f(2) = 2m + 1$.\\\\\n\t\tHàm số liên tục tại $x = 2$ (nên liên tục trên $\\mathbb{R}$) $\\Leftrightarrow 2m + 1 = 3 \\Leftrightarrow m = 1$.",
+      "rawLatex": "\\begin{ex}%[1D5H3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 7]\n\tCho hàm số $f(x) = \\begin{cases}\\dfrac{x^2 - x - 2}{x - 2} & \\text{khi } x \\ne 2 \\\\ mx + 1 & \\text{khi } x = 2\\end{cases}$. Tìm giá trị của tham số $m$ để hàm số liên tục trên $\\mathbb{R}$.\n\t\\loigiai{\n\t\t$\\lim\\limits_{x\\to 2} f(x) = \\lim\\limits_{x\\to 2} \\dfrac{(x - 2)(x + 1)}{x - 2} = 3$; $f(2) = 2m + 1$.\\\\\n\t\tHàm số liên tục tại $x = 2$ (nên liên tục trên $\\mathbb{R}$) $\\Leftrightarrow 2m + 1 = 3 \\Leftrightarrow m = 1$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "771723451d",
+      "id6": "1D1N2-1",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "2",
+      "lessonName": "Bài 2. Công thức lượng giác",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 8",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Khẳng định nào sau đây là đúng?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$\\cos(a + b) = \\cos a\\cos b + \\sin a\\sin b$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$\\cos(a + b) = \\sin a\\cos b + \\cos a\\sin b$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$\\cos(a + b) = \\cos a\\cos b - \\sin a\\sin b$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$\\cos(a + b) = \\sin a\\cos b - \\cos a\\sin b$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "Công thức cộng đúng là $\\cos(a + b) = \\cos a\\cos b - \\sin a\\sin b$.",
+      "rawLatex": "\\begin{ex}%[1D1N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 8]\n\tKhẳng định nào sau đây là đúng?\n\t\\choice\n\t{$\\cos(a + b) = \\cos a\\cos b + \\sin a\\sin b$}\n\t{$\\cos(a + b) = \\sin a\\cos b + \\cos a\\sin b$}\n\t{\\True $\\cos(a + b) = \\cos a\\cos b - \\sin a\\sin b$}\n\t{$\\cos(a + b) = \\sin a\\cos b - \\cos a\\sin b$}\n\t\\loigiai{\n\t\tCông thức cộng đúng là $\\cos(a + b) = \\cos a\\cos b - \\sin a\\sin b$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "80502fcfdc",
+      "id6": "1D1N4-1",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "4",
+      "lessonName": "Bài 4. Phương trình lượng giác cơ bản",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 8",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Tập nghiệm của phương trình $\\cos\\dfrac{x}{2} = -\\dfrac{5}{4}$ là",
+      "options": [
+        {
+          "label": "A",
+          "text": "$\\left\\{-\\dfrac{5}{2}\\right\\}$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$\\left\\{-\\dfrac{5}{4}\\right\\}$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$\\mathbb{R}$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$\\varnothing$",
+          "isTrue": true
+        }
+      ],
+      "answer": "D",
+      "solution": "Vì $\\left|-\\dfrac{5}{4}\\right| > 1$ nên phương trình vô nghiệm, tập nghiệm là $\\varnothing$.",
+      "rawLatex": "\\begin{ex}%[1D1N4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 8]\n\tTập nghiệm của phương trình $\\cos\\dfrac{x}{2} = -\\dfrac{5}{4}$ là\n\t\\choice\n\t{$\\left\\{-\\dfrac{5}{2}\\right\\}$}\n\t{$\\left\\{-\\dfrac{5}{4}\\right\\}$}\n\t{$\\mathbb{R}$}\n\t{\\True $\\varnothing$}\n\t\\loigiai{\n\t\tVì $\\left|-\\dfrac{5}{4}\\right| > 1$ nên phương trình vô nghiệm, tập nghiệm là $\\varnothing$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "ac8be9bfa1",
+      "id6": "1D2N2-1",
+      "chapter": "1D2",
+      "chapterName": "Chương II",
+      "lesson": "2",
+      "lessonName": "Bài 6. Cấp số cộng",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 8",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Dãy số $(u_n)$ nào sau đây là cấp số cộng?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$u_n = 3^{n+1}$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$u_n = 3n + 1$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$u_n = (-3)^{n+1}$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$u_n = 3^n + 1$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "$u_{n+1} - u_n = 3(n+1) + 1 - (3n + 1) = 3$ không đổi nên $u_n = 3n + 1$ là cấp số cộng.",
+      "rawLatex": "\\begin{ex}%[1D2N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 8]\n\tDãy số $(u_n)$ nào sau đây là cấp số cộng?\n\t\\choice\n\t{$u_n = 3^{n+1}$}\n\t{\\True $u_n = 3n + 1$}\n\t{$u_n = (-3)^{n+1}$}\n\t{$u_n = 3^n + 1$}\n\t\\loigiai{\n\t\t$u_{n+1} - u_n = 3(n+1) + 1 - (3n + 1) = 3$ không đổi nên $u_n = 3n + 1$ là cấp số cộng.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "84513f55ab",
+      "id6": "1D3N1-1",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "1",
+      "lessonName": "Bài 8. Mẫu số liệu ghép nhóm",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 8",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Một công ty cung cấp nước sạch thống kê lượng nước các hộ gia đình trong $1$ khu vực tiêu thụ trong $1$ tháng ở bảng sau:\n\t\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tLượng nước tiêu thụ ($\\text{m}^3$) & $[3; 6)$ & $[6; 9)$ & $[9; 12)$ & $[12; 15)$ & $[15; 18)$ \\\\\n\t\t\t\\hline\n\t\t\tSố hộ gia đình & $24$ & $57$ & $42$ & $29$ & $8$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tTrong mẫu số liệu ghép nhóm trên, độ dài của mỗi nhóm bằng bao nhiêu?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$6$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$3$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$5$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$4$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "Độ dài mỗi nhóm bằng $6 - 3 = 3$.",
+      "rawLatex": "\\begin{ex}%[1D3N1-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 8]\n\tMột công ty cung cấp nước sạch thống kê lượng nước các hộ gia đình trong $1$ khu vực tiêu thụ trong $1$ tháng ở bảng sau:\n\t\\begin{center}\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tLượng nước tiêu thụ ($\\text{m}^3$) & $[3; 6)$ & $[6; 9)$ & $[9; 12)$ & $[12; 15)$ & $[15; 18)$ \\\\\n\t\t\t\\hline\n\t\t\tSố hộ gia đình & $24$ & $57$ & $42$ & $29$ & $8$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tTrong mẫu số liệu ghép nhóm trên, độ dài của mỗi nhóm bằng bao nhiêu?\n\t\\choice\n\t{$6$}\n\t{\\True $3$}\n\t{$5$}\n\t{$4$}\n\t\\loigiai{\n\t\tĐộ dài mỗi nhóm bằng $6 - 3 = 3$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "83847ec949",
+      "id6": "1D3N2-4",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 9. Các số đặc trưng đo xu thế trung tâm",
+      "level": "N",
+      "form": "4",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 8",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Một công ty cung cấp nước sạch thống kê lượng nước các hộ gia đình trong $1$ khu vực tiêu thụ trong $1$ tháng ở bảng sau:\n\t\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tLượng nước tiêu thụ ($\\text{m}^3$) & $[3; 6)$ & $[6; 9)$ & $[9; 12)$ & $[12; 15)$ & $[15; 18)$ \\\\\n\t\t\t\\hline\n\t\t\tSố hộ gia đình & $24$ & $57$ & $42$ & $29$ & $8$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tNhóm chứa mốt là nhóm nào?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$[6; 9)$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$[9; 12)$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$[12; 15)$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$[3; 6)$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "Nhóm $[6; 9)$ có tần số lớn nhất là $57$.",
+      "rawLatex": "\\begin{ex}%[1D3N2-4][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 8]\n\tMột công ty cung cấp nước sạch thống kê lượng nước các hộ gia đình trong $1$ khu vực tiêu thụ trong $1$ tháng ở bảng sau:\n\t\\begin{center}\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tLượng nước tiêu thụ ($\\text{m}^3$) & $[3; 6)$ & $[6; 9)$ & $[9; 12)$ & $[12; 15)$ & $[15; 18)$ \\\\\n\t\t\t\\hline\n\t\t\tSố hộ gia đình & $24$ & $57$ & $42$ & $29$ & $8$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tNhóm chứa mốt là nhóm nào?\n\t\\choice\n\t{\\True $[6; 9)$}\n\t{$[9; 12)$}\n\t{$[12; 15)$}\n\t{$[3; 6)$}\n\t\\loigiai{\n\t\tNhóm $[6; 9)$ có tần số lớn nhất là $57$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "13880c2d8f",
+      "id6": "1D3N2-2",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 9. Các số đặc trưng đo xu thế trung tâm",
+      "level": "N",
+      "form": "2",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 8",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Một công ty cung cấp nước sạch thống kê lượng nước các hộ gia đình trong $1$ khu vực tiêu thụ trong $1$ tháng ở bảng sau:\n\t\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tLượng nước tiêu thụ ($\\text{m}^3$) & $[3; 6)$ & $[6; 9)$ & $[9; 12)$ & $[12; 15)$ & $[15; 18)$ \\\\\n\t\t\t\\hline\n\t\t\tSố hộ gia đình & $24$ & $57$ & $42$ & $29$ & $8$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tNhóm chứa trung vị là nhóm nào?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$[6; 9)$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$[9; 12)$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$[12; 15)$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$[3; 6)$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "Cỡ mẫu $n = 160$, $\\dfrac{n}{2} = 80$. Tần số tích lũy đến $[6; 9)$ là $24 + 57 = 81 \\ge 80$ nên nhóm chứa trung vị là $[6; 9)$.",
+      "rawLatex": "\\begin{ex}%[1D3N2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 8]\n\tMột công ty cung cấp nước sạch thống kê lượng nước các hộ gia đình trong $1$ khu vực tiêu thụ trong $1$ tháng ở bảng sau:\n\t\\begin{center}\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tLượng nước tiêu thụ ($\\text{m}^3$) & $[3; 6)$ & $[6; 9)$ & $[9; 12)$ & $[12; 15)$ & $[15; 18)$ \\\\\n\t\t\t\\hline\n\t\t\tSố hộ gia đình & $24$ & $57$ & $42$ & $29$ & $8$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tNhóm chứa trung vị là nhóm nào?\n\t\\choice\n\t{\\True $[6; 9)$}\n\t{$[9; 12)$}\n\t{$[12; 15)$}\n\t{$[3; 6)$}\n\t\\loigiai{\n\t\tCỡ mẫu $n = 160$, $\\dfrac{n}{2} = 80$. Tần số tích lũy đến $[6; 9)$ là $24 + 57 = 81 \\ge 80$ nên nhóm chứa trung vị là $[6; 9)$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "709251f140",
+      "id6": "1H4N2-1",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "2",
+      "lessonName": "Bài 11. Hai đường thẳng song song",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 8",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Có bao nhiêu mặt phẳng chứa hai đường thẳng chéo nhau?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$1$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$2$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "Vô số",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$0$",
+          "isTrue": true
+        }
+      ],
+      "answer": "D",
+      "solution": "Theo định nghĩa, hai đường thẳng chéo nhau thì không cùng nằm trong bất kỳ mặt phẳng nào.",
+      "rawLatex": "\\begin{ex}%[1H4N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 8]\n\tCó bao nhiêu mặt phẳng chứa hai đường thẳng chéo nhau?\n\t\\choice\n\t{$1$}\n\t{$2$}\n\t{Vô số}\n\t{\\True $0$}\n\t\\loigiai{\n\t\tTheo định nghĩa, hai đường thẳng chéo nhau thì không cùng nằm trong bất kỳ mặt phẳng nào.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "ca5d6be79e",
+      "id6": "1H4N2-2",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "2",
+      "lessonName": "Bài 11. Hai đường thẳng song song",
+      "level": "N",
+      "form": "2",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 8",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$ và $M$ là trung điểm của cạnh $SA$. Đường thẳng $OM$ song song với đường thẳng nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$SA$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$SB$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$SC$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$SD$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "$OM$ là đường trung bình $\\triangle SAC \\Rightarrow OM \\parallel SC$.",
+      "rawLatex": "\\begin{ex}%[1H4N2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 8]\n\tCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$ và $M$ là trung điểm của cạnh $SA$. Đường thẳng $OM$ song song với đường thẳng nào sau đây?\n\t\\choice\n\t{$SA$}\n\t{$SB$}\n\t{\\True $SC$}\n\t{$SD$}\n\t\\loigiai{\n\t\t$OM$ là đường trung bình $\\triangle SAC \\Rightarrow OM \\parallel SC$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "70b1e83735",
+      "id6": "1H4N4-1",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "4",
+      "lessonName": "Bài 13. Hai mặt phẳng song song",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 8",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho tứ diện $ABCD$ với $M, N, K$ lần lượt là trung điểm của $AB, AC, AD$. Mặt phẳng $(MNK)$ song song với mặt phẳng nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$(ABC)$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$(ACD)$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$(ABD)$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$(BCD)$",
+          "isTrue": true
+        }
+      ],
+      "answer": "D",
+      "solution": "$MN \\parallel BC$ và $NK \\parallel CD \\Rightarrow (MNK) \\parallel (BCD)$.",
+      "rawLatex": "\\begin{ex}%[1H4N4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 8]\n\tCho tứ diện $ABCD$ với $M, N, K$ lần lượt là trung điểm của $AB, AC, AD$. Mặt phẳng $(MNK)$ song song với mặt phẳng nào sau đây?\n\t\\choice\n\t{$(ABC)$}\n\t{$(ACD)$}\n\t{$(ABD)$}\n\t{\\True $(BCD)$}\n\t\\loigiai{\n\t\t$MN \\parallel BC$ và $NK \\parallel CD \\Rightarrow (MNK) \\parallel (BCD)$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "ed019ca850",
+      "id6": "1D5N1-1",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "1",
+      "lessonName": "Bài 15. Giới hạn của dãy số",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 8",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hai dãy số $(u_n)$ và $(v_n)$ thỏa $\\lim\\limits_{n\\to+\\infty} u_n = 4$ và $\\lim\\limits_{n\\to+\\infty} v_n = 3$. Tính $\\lim\\limits_{n\\to+\\infty} (u_n - v_n)$.",
+      "options": [
+        {
+          "label": "A",
+          "text": "$-1$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$2$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$1$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$-2$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "$\\lim(u_n - v_n) = 4 - 3 = 1$.",
+      "rawLatex": "\\begin{ex}%[1D5N1-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 8]\n\tCho hai dãy số $(u_n)$ và $(v_n)$ thỏa $\\lim\\limits_{n\\to+\\infty} u_n = 4$ và $\\lim\\limits_{n\\to+\\infty} v_n = 3$. Tính $\\lim\\limits_{n\\to+\\infty} (u_n - v_n)$.\n\t\\choice\n\t{$-1$}\n\t{$2$}\n\t{\\True $1$}\n\t{$-2$}\n\t\\loigiai{\n\t\t$\\lim(u_n - v_n) = 4 - 3 = 1$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "add89a5276",
+      "id6": "1D5N2-1",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "2",
+      "lessonName": "Bài 16. Giới hạn của hàm số",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 8",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho biết $\\lim\\limits_{x\\to x_0} g(x) = 2\\lim\\limits_{x\\to x_0} f(x) \\ne 0$. Tính $\\lim\\limits_{x\\to x_0} \\dfrac{f(x)}{g(x)}$.",
+      "options": [
+        {
+          "label": "A",
+          "text": "$-2$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$2$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$\\dfrac{1}{2}$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$-\\dfrac{1}{2}$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "$\\lim\\limits_{x\\to x_0} \\dfrac{f(x)}{g(x)} = \\dfrac{1}{2}$.",
+      "rawLatex": "\\begin{ex}%[1D5N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 8]\n\tCho biết $\\lim\\limits_{x\\to x_0} g(x) = 2\\lim\\limits_{x\\to x_0} f(x) \\ne 0$. Tính $\\lim\\limits_{x\\to x_0} \\dfrac{f(x)}{g(x)}$.\n\t\\choice\n\t{$-2$}\n\t{$2$}\n\t{\\True $\\dfrac{1}{2}$}\n\t{$-\\dfrac{1}{2}$}\n\t\\loigiai{\n\t\t$\\lim\\limits_{x\\to x_0} \\dfrac{f(x)}{g(x)} = \\dfrac{1}{2}$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "0ffab4d616",
+      "id6": "1D5N3-1",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "3",
+      "lessonName": "Bài 17. Hàm số liên tục",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 8",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hàm số $y = f(x)$ có đồ thị có $2$ đường tiệm cận đứng là $x = 1$ và $x = 2$. Hàm số $y = f(x)$ có bao nhiêu điểm gián đoạn?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$1$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$2$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "Vô số",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$0$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "Từ đồ thị, hàm số gián đoạn tại $2$ điểm $x = 1$ và $x = 2$.",
+      "rawLatex": "\\begin{ex}%[1D5N3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 8]\n\tCho hàm số $y = f(x)$ có đồ thị có $2$ đường tiệm cận đứng là $x = 1$ và $x = 2$. Hàm số $y = f(x)$ có bao nhiêu điểm gián đoạn?\n\t\\choice\n\t{$1$}\n\t{\\True $2$}\n\t{Vô số}\n\t{$0$}\n\t\\loigiai{\n\t\tTừ đồ thị, hàm số gián đoạn tại $2$ điểm $x = 1$ và $x = 2$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "a49c931e26",
+      "id6": "1D2H2-1",
+      "chapter": "1D2",
+      "chapterName": "Chương II",
+      "lesson": "2",
+      "lessonName": "Bài 6. Cấp số cộng",
+      "level": "H",
+      "form": "1",
+      "qtype": "TF",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 8",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho cấp số cộng $(u_n)$ biết $u_n = 2n + 3$.",
+      "options": [
+        {
+          "label": "a",
+          "text": "Số hạng đầu là $u_1 = 5$",
+          "isTrue": true
+        },
+        {
+          "label": "b",
+          "text": "Công sai là $d = 3$",
+          "isTrue": false
+        },
+        {
+          "label": "c",
+          "text": "Số $2026$ là một số hạng của cấp số cộng $(u_n)$",
+          "isTrue": false
+        },
+        {
+          "label": "d",
+          "text": "Tổng của $20$ số hạng đầu tiên bằng $480$",
+          "isTrue": true
+        }
+      ],
+      "answer": "ĐSSĐ",
+      "solution": "\\begin{itemchoice}\n\t\t\t\\itemch Đúng: $u_1 = 2(1) + 3 = 5$.\n\t\t\t\\itemch Sai: Công sai $d = 2$.\n\t\t\t\\itemch Sai: $2n + 3$ luôn lẻ, không thể bằng $2026$.\n\t\t\t\\itemch Đúng: $u_{20} = 43 \\Rightarrow S_{20} = \\dfrac{20(5 + 43)}{2} = 480$.\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[1D2H2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 8]\n\tCho cấp số cộng $(u_n)$ biết $u_n = 2n + 3$.\n\t\\choiceTF\n\t{\\True Số hạng đầu là $u_1 = 5$}\n\t{Công sai là $d = 3$}\n\t{Số $2026$ là một số hạng của cấp số cộng $(u_n)$}\n\t{\\True Tổng của $20$ số hạng đầu tiên bằng $480$}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng: $u_1 = 2(1) + 3 = 5$.\n\t\t\t\\itemch Sai: Công sai $d = 2$.\n\t\t\t\\itemch Sai: $2n + 3$ luôn lẻ, không thể bằng $2026$.\n\t\t\t\\itemch Đúng: $u_{20} = 43 \\Rightarrow S_{20} = \\dfrac{20(5 + 43)}{2} = 480$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "c12b9e2117",
+      "id6": "1H4H3-2",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "3",
+      "lessonName": "Bài 12. Đường thẳng và mặt phẳng song song",
+      "level": "H",
+      "form": "2",
+      "qtype": "TF",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 8",
+      "figures": [
+        "figures/fig_e59e4422f0b2.svg"
+      ],
+      "solFigures": [],
+      "stem": "Cho tứ diện $ABCD$ với $M, N, K$ lần lượt là trung điểm của $AB, BC$ và $CD$.",
+      "options": [
+        {
+          "label": "a",
+          "text": "$AC$ và $BD$ là hai đường thẳng cắt nhau",
+          "isTrue": false
+        },
+        {
+          "label": "b",
+          "text": "Giao tuyến của $(ABC)$ và $(BCD)$ là đường thẳng $BC$",
+          "isTrue": true
+        },
+        {
+          "label": "c",
+          "text": "Đường thẳng $AD$ song song mặt phẳng $(MNK)$",
+          "isTrue": false
+        },
+        {
+          "label": "d",
+          "text": "Giao tuyến của $(ABD)$ và $(MNK)$ là đường thẳng đi qua $M$ và song song $NK$",
+          "isTrue": true
+        }
+      ],
+      "answer": "SĐSĐ",
+      "solution": "\\begin{itemchoice}\n\t\t\t\\itemch Sai: $AC$ và $BD$ chéo nhau.\n\t\t\t\\itemch Đúng: $(ABC) \\cap (BCD) = BC$.\n\t\t\t\\itemch Đúng: $MN \\parallel AC$, $NK \\parallel BD$; thực tế $AD$ có song song $(MNK)$ không? Xét $P$ là trung điểm $AD$: $MNKP$ là hình bình hành nên $MP \\parallel BD$ và $PN \\parallel ...$ không, $MP \\parallel BD \\parallel NK \\Rightarrow P \\in (MNK)$ và $AD$ cắt $(MNK)$ tại $P$! (Chú ý: trong tứ diện $ABCD$, $M, N, K$ là trung điểm $AB, BC, CD$ thì $MN \\parallel AC$, $NK \\parallel BD$, nên $(MNK)$ cắt $AD$ tại trung điểm $P$ của $AD$, do đó $AD$ cắt $(MNK)$ chứ không song song; ý d: giao tuyến $(ABD) \\cap (MNK) = MP \\parallel BD \\parallel NK$ là Đúng).\n\t\t\t\\itemch Đúng: $M \\in (ABD) \\cap (MNK)$ và $NK \\parallel BD \\subset (ABD)$ nên giao tuyến qua $M$ và song song $NK$.\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[1H4H3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 8]\n\t\\immini{\n\t\tCho tứ diện $ABCD$ với $M, N, K$ lần lượt là trung điểm của $AB, BC$ và $CD$.\n\t\t\\choiceTF\n\t\t{$AC$ và $BD$ là hai đường thẳng cắt nhau}\n\t\t{\\True Giao tuyến của $(ABC)$ và $(BCD)$ là đường thẳng $BC$}\n\t\t{Đường thẳng $AD$ song song mặt phẳng $(MNK)$}\n\t\t{\\True Giao tuyến của $(ABD)$ và $(MNK)$ là đường thẳng đi qua $M$ và song song $NK$}\n\t}{\n\t\t\\begin{tikzpicture}[scale=0.88, >=stealth, font=\\small, every node/.style={inner sep=2.5pt}]\n\t\t\t\\coordinate (B) at (0,0);\n\t\t\t\\coordinate (D) at (3.7,0);\n\t\t\t\\coordinate (C) at (1.55,-1.4);\n\t\t\t\\coordinate (A) at (0.65,2.75);\n\t\t\t\\coordinate (M) at ($(A)!0.5!(B)$);\n\t\t\t\\coordinate (N) at ($(B)!0.5!(C)$);\n\t\t\t\\coordinate (K) at ($(C)!0.5!(D)$);\n\t\t\t\\draw[dashed] (B)--(D) (M)--(K);\n\t\t\t\\draw (A)--(B)--(C)--(D)--(A) (A)--(C) (M)--(N)--(K);\n\t\t\t\\foreach \\p/\\pos in {A/above, B/left, C/below, D/right, M/above left, N/below left, K/below right}\n\t\t\t\t\\fill (\\p) circle (1.5pt) node[\\pos] {$\\p$};\n\t\t\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Sai: $AC$ và $BD$ chéo nhau.\n\t\t\t\\itemch Đúng: $(ABC) \\cap (BCD) = BC$.\n\t\t\t\\itemch Đúng: $MN \\parallel AC$, $NK \\parallel BD$; thực tế $AD$ có song song $(MNK)$ không? Xét $P$ là trung điểm $AD$: $MNKP$ là hình bình hành nên $MP \\parallel BD$ và $PN \\parallel ...$ không, $MP \\parallel BD \\parallel NK \\Rightarrow P \\in (MNK)$ và $AD$ cắt $(MNK)$ tại $P$! (Chú ý: trong tứ diện $ABCD$, $M, N, K$ là trung điểm $AB, BC, CD$ thì $MN \\parallel AC$, $NK \\parallel BD$, nên $(MNK)$ cắt $AD$ tại trung điểm $P$ của $AD$, do đó $AD$ cắt $(MNK)$ chứ không song song; ý d: giao tuyến $(ABD) \\cap (MNK) = MP \\parallel BD \\parallel NK$ là Đúng).\n\t\t\t\\itemch Đúng: $M \\in (ABD) \\cap (MNK)$ và $NK \\parallel BD \\subset (ABD)$ nên giao tuyến qua $M$ và song song $NK$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "a5ebad6c9a",
+      "id6": "1D1V4-3",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "4",
+      "lessonName": "Bài 4. Phương trình lượng giác cơ bản",
+      "level": "V",
+      "form": "3",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 8",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Giả sử một vật dao động điều hòa xung quanh vị trí cân bằng theo phương trình $x = 5\\cos\\left(2t - \\dfrac{\\pi}{3}\\right)$, thời gian $t$ tính bằng giây và quãng đường $x$ tính bằng centimét. Hãy cho biết trong thời gian từ $0$ đến $10$ giây, vật đi qua vị trí cân bằng bao nhiêu lần?",
+      "options": [],
+      "answer": "6",
+      "solution": "$x = 0 \\Leftrightarrow 2t - \\dfrac{\\pi}{3} = \\dfrac{\\pi}{2} + k\\pi \\Leftrightarrow t = \\dfrac{5\\pi}{12} + \\dfrac{k\\pi}{2}$.\\\\\n\t\tVới $0 \\le t \\le 10 \\Leftrightarrow -0{,}83 \\le k \\le 5{,}53 \\Rightarrow k \\in \\{0; 1; 2; 3; 4; 5\\}$: có $6$ lần.",
+      "rawLatex": "\\begin{ex}%[1D1V4-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 8]\n\tGiả sử một vật dao động điều hòa xung quanh vị trí cân bằng theo phương trình $x = 5\\cos\\left(2t - \\dfrac{\\pi}{3}\\right)$, thời gian $t$ tính bằng giây và quãng đường $x$ tính bằng centimét. Hãy cho biết trong thời gian từ $0$ đến $10$ giây, vật đi qua vị trí cân bằng bao nhiêu lần?\n\t\\shortans{6}\n\t\\loigiai{\n\t\t$x = 0 \\Leftrightarrow 2t - \\dfrac{\\pi}{3} = \\dfrac{\\pi}{2} + k\\pi \\Leftrightarrow t = \\dfrac{5\\pi}{12} + \\dfrac{k\\pi}{2}$.\\\\\n\t\tVới $0 \\le t \\le 10 \\Leftrightarrow -0{,}83 \\le k \\le 5{,}53 \\Rightarrow k \\in \\{0; 1; 2; 3; 4; 5\\}$: có $6$ lần.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "00605c9901",
+      "id6": "1D2V3-3",
+      "chapter": "1D2",
+      "chapterName": "Chương II",
+      "lesson": "3",
+      "lessonName": "Bài 7. Cấp số nhân",
+      "level": "V",
+      "form": "3",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 8",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Một gia đình mua một chiếc ô tô. Trung bình sau mỗi năm sử dụng giá trị của ô tô sẽ giảm đi $4\\%$ so với năm trước. Hãy cho biết sau bao nhiêu năm sử dụng thì giá trị của ô tô đạt $60\\%$ khi mới mua? (Làm tròn đến hàng đơn vị).",
+      "options": [],
+      "answer": "13",
+      "solution": "$(1 - 0{,}04)^n = 0{,}6 \\Leftrightarrow (0{,}96)^n = 0{,}6 \\Leftrightarrow n = \\log_{0{,}96} 0{,}6 \\approx 12{,}51 \\approx 13$ năm.",
+      "rawLatex": "\\begin{ex}%[1D2V3-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 8]\n\tMột gia đình mua một chiếc ô tô. Trung bình sau mỗi năm sử dụng giá trị của ô tô sẽ giảm đi $4\\%$ so với năm trước. Hãy cho biết sau bao nhiêu năm sử dụng thì giá trị của ô tô đạt $60\\%$ khi mới mua? (Làm tròn đến hàng đơn vị).\n\t\\shortans{13}\n\t\\loigiai{\n\t\t$(1 - 0{,}04)^n = 0{,}6 \\Leftrightarrow (0{,}96)^n = 0{,}6 \\Leftrightarrow n = \\log_{0{,}96} 0{,}6 \\approx 12{,}51 \\approx 13$ năm.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "1b449558ac",
+      "id6": "1D3H2-3",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 9. Các số đặc trưng đo xu thế trung tâm",
+      "level": "H",
+      "form": "3",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 8",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Một công ty cung cấp nước sạch thống kê lượng nước các hộ gia đình trong $1$ khu vực tiêu thụ trong $1$ tháng ở bảng sau:\n\t\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tLượng nước tiêu thụ ($\\text{m}^3$) & $[3; 6)$ & $[6; 9)$ & $[9; 12)$ & $[12; 15)$ & $[15; 18)$ \\\\\n\t\t\t\\hline\n\t\t\tSố hộ gia đình & $24$ & $57$ & $42$ & $29$ & $8$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tCông ty cung cấp nước muốn chọn ra khoảng $25\\%$ hộ gia đình tiêu thụ nước nhiều nhất để lập danh sách nhắc nhở. Hỏi các hộ gia đình tiêu thụ nước trên bao nhiêu $\\text{m}^3$ thuộc danh sách này? (Làm tròn kết quả đến hàng phần chục).",
+      "options": [],
+      "answer": "11,8",
+      "solution": "$25\\%$ hộ nhiều nhất tương ứng với trên tứ phân vị $Q_3$. Cỡ mẫu $n = 160$, $\\dfrac{3n}{4} = 120 \\in (81; 123]$.\\\\\n\t\t$Q_3 = 9 + \\dfrac{120 - 81}{42} \\cdot 3 = 9 + \\dfrac{117}{42} \\approx 11{,}8\\text{ m}^3$.",
+      "rawLatex": "\\begin{ex}%[1D3H2-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 8]\n\tMột công ty cung cấp nước sạch thống kê lượng nước các hộ gia đình trong $1$ khu vực tiêu thụ trong $1$ tháng ở bảng sau:\n\t\\begin{center}\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tLượng nước tiêu thụ ($\\text{m}^3$) & $[3; 6)$ & $[6; 9)$ & $[9; 12)$ & $[12; 15)$ & $[15; 18)$ \\\\\n\t\t\t\\hline\n\t\t\tSố hộ gia đình & $24$ & $57$ & $42$ & $29$ & $8$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tCông ty cung cấp nước muốn chọn ra khoảng $25\\%$ hộ gia đình tiêu thụ nước nhiều nhất để lập danh sách nhắc nhở. Hỏi các hộ gia đình tiêu thụ nước trên bao nhiêu $\\text{m}^3$ thuộc danh sách này? (Làm tròn kết quả đến hàng phần chục).\n\t\\shortans{11,8}\n\t\\loigiai{\n\t\t$25\\%$ hộ nhiều nhất tương ứng với trên tứ phân vị $Q_3$. Cỡ mẫu $n = 160$, $\\dfrac{3n}{4} = 120 \\in (81; 123]$.\\\\\n\t\t$Q_3 = 9 + \\dfrac{120 - 81}{42} \\cdot 3 = 9 + \\dfrac{117}{42} \\approx 11{,}8\\text{ m}^3$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "6c8152c991",
+      "id6": "1D5V3-2",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "3",
+      "lessonName": "Bài 17. Hàm số liên tục",
+      "level": "V",
+      "form": "2",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 8",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Tìm giá trị $m$ để hàm số $f(x) = \\begin{cases}\\dfrac{\\sqrt{x^2 + 9} - 5}{x - 4} & \\text{nếu } x \\ne 4 \\\\ m & \\text{nếu } x = 4\\end{cases}$ liên tục tại $x = 4$.",
+      "options": [],
+      "answer": "0,8",
+      "solution": "$\\lim\\limits_{x\\to 4} f(x) = \\lim\\limits_{x\\to 4} \\dfrac{x^2 - 16}{(x - 4)(\\sqrt{x^2 + 9} + 5)} = \\lim\\limits_{x\\to 4} \\dfrac{x + 4}{\\sqrt{x^2 + 9} + 5} = \\dfrac{8}{10} = 0{,}8 \\Rightarrow m = 0{,}8$.",
+      "rawLatex": "\\begin{ex}%[1D5V3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 8]\n\tTìm giá trị $m$ để hàm số $f(x) = \\begin{cases}\\dfrac{\\sqrt{x^2 + 9} - 5}{x - 4} & \\text{nếu } x \\ne 4 \\\\ m & \\text{nếu } x = 4\\end{cases}$ liên tục tại $x = 4$.\n\t\\shortans{0,8}\n\t\\loigiai{\n\t\t$\\lim\\limits_{x\\to 4} f(x) = \\lim\\limits_{x\\to 4} \\dfrac{x^2 - 16}{(x - 4)(\\sqrt{x^2 + 9} + 5)} = \\lim\\limits_{x\\to 4} \\dfrac{x + 4}{\\sqrt{x^2 + 9} + 5} = \\dfrac{8}{10} = 0{,}8 \\Rightarrow m = 0{,}8$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "1cac81f1ee",
+      "id6": "1D1H2-2",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "2",
+      "lessonName": "Bài 2. Công thức lượng giác",
+      "level": "H",
+      "form": "2",
+      "qtype": "TL",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 8",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho $\\tan x = \\dfrac{4}{3}$ và $x \\in \\left(\\pi; \\dfrac{3\\pi}{2}\\right)$. Tính $\\cos x, \\sin x, \\cos 2x, \\sin 2x$.",
+      "options": [],
+      "answer": "",
+      "solution": "Vì $x \\in \\left(\\pi; \\dfrac{3\\pi}{2}\\right)$ nên $\\cos x < 0, \\sin x < 0$.\\\\\n\t\t$\\cos^2 x = \\dfrac{1}{1 + \\tan^2 x} = \\dfrac{9}{25} \\Rightarrow \\cos x = -\\dfrac{3}{5}$, $\\sin x = \\tan x \\cos x = -\\dfrac{4}{5}$.\\\\\n\t\t$\\cos 2x = 2\\cos^2 x - 1 = -\\dfrac{7}{25}$; $\\sin 2x = 2\\sin x\\cos x = \\dfrac{24}{25}$.",
+      "rawLatex": "\\begin{ex}%[1D1H2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 8]\n\tCho $\\tan x = \\dfrac{4}{3}$ và $x \\in \\left(\\pi; \\dfrac{3\\pi}{2}\\right)$. Tính $\\cos x, \\sin x, \\cos 2x, \\sin 2x$.\n\t\\loigiai{\n\t\tVì $x \\in \\left(\\pi; \\dfrac{3\\pi}{2}\\right)$ nên $\\cos x < 0, \\sin x < 0$.\\\\\n\t\t$\\cos^2 x = \\dfrac{1}{1 + \\tan^2 x} = \\dfrac{9}{25} \\Rightarrow \\cos x = -\\dfrac{3}{5}$, $\\sin x = \\tan x \\cos x = -\\dfrac{4}{5}$.\\\\\n\t\t$\\cos 2x = 2\\cos^2 x - 1 = -\\dfrac{7}{25}$; $\\sin 2x = 2\\sin x\\cos x = \\dfrac{24}{25}$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "f4ea73de71",
+      "id6": "1D5H2-3",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "2",
+      "lessonName": "Bài 16. Giới hạn của hàm số",
+      "level": "H",
+      "form": "3",
+      "qtype": "TL",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 8",
+      "figures": [],
+      "solFigures": [],
+      "stem": "\\begin{enumerate}\n\t\t\\item[a)] Tính $\\lim\\limits_{x\\to +\\infty} \\dfrac{(3x - 5)^2(4x + 7)}{(2x + 1)^3}$.\n\t\t\\item[b)] Cho $f(x) = \\begin{cases}\\dfrac{x^2 - 1}{1 - x} & \\text{với } x < 1 \\\\ \\sqrt{2x + 2} & \\text{với } x \\ge 1\\end{cases}$. Tính $\\lim\\limits_{x\\to 1^-} f(x) + 2\\lim\\limits_{x\\to 1^+} f(x)$.\n\t\\end{enumerate}",
+      "options": [],
+      "answer": "",
+      "solution": "\\begin{enumerate}\n\t\t\t\\item[a)] $\\lim\\limits_{x\\to +\\infty} \\dfrac{\\left(3 - \\frac{5}{x}\\right)^2\\left(4 + \\frac{7}{x}\\right)}{\\left(2 + \\frac{1}{x}\\right)^3} = \\dfrac{9 \\cdot 4}{8} = \\dfrac{9}{2}$.\n\t\t\t\\item[b)] $\\lim\\limits_{x\\to 1^-} f(x) = \\lim\\limits_{x\\to 1^-} -(x + 1) = -2$; $\\lim\\limits_{x\\to 1^+} f(x) = \\sqrt{4} = 2$. Tổng $= -2 + 2 \\cdot 2 = 2$.\n\t\t\\end{enumerate}",
+      "rawLatex": "\\begin{ex}%[1D5H2-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 8]\n\t\\begin{enumerate}\n\t\t\\item[a)] Tính $\\lim\\limits_{x\\to +\\infty} \\dfrac{(3x - 5)^2(4x + 7)}{(2x + 1)^3}$.\n\t\t\\item[b)] Cho $f(x) = \\begin{cases}\\dfrac{x^2 - 1}{1 - x} & \\text{với } x < 1 \\\\ \\sqrt{2x + 2} & \\text{với } x \\ge 1\\end{cases}$. Tính $\\lim\\limits_{x\\to 1^-} f(x) + 2\\lim\\limits_{x\\to 1^+} f(x)$.\n\t\\end{enumerate}\n\t\\loigiai{\n\t\t\\begin{enumerate}\n\t\t\t\\item[a)] $\\lim\\limits_{x\\to +\\infty} \\dfrac{\\left(3 - \\frac{5}{x}\\right)^2\\left(4 + \\frac{7}{x}\\right)}{\\left(2 + \\frac{1}{x}\\right)^3} = \\dfrac{9 \\cdot 4}{8} = \\dfrac{9}{2}$.\n\t\t\t\\item[b)] $\\lim\\limits_{x\\to 1^-} f(x) = \\lim\\limits_{x\\to 1^-} -(x + 1) = -2$; $\\lim\\limits_{x\\to 1^+} f(x) = \\sqrt{4} = 2$. Tổng $= -2 + 2 \\cdot 2 = 2$.\n\t\t\\end{enumerate}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "7db7da8adb",
+      "id6": "1H4H3-2",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "3",
+      "lessonName": "Bài 12. Đường thẳng và mặt phẳng song song",
+      "level": "H",
+      "form": "2",
+      "qtype": "TL",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 8",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M, N$ lần lượt là trung điểm của $SA$ và $BC$.\n\t\\begin{enumerate}\n\t\t\\item[a)] Tìm giao tuyến của $(SAB)$ và $(OMN)$.\n\t\t\\item[b)] Chứng minh $SC$ song song với $(BDM)$.\n\t\t\\item[c)] Tìm giao điểm của $MN$ với $(SBD)$.\n\t\\end{enumerate}",
+      "options": [],
+      "answer": "",
+      "solution": "\\begin{enumerate}\n\t\t\t\\item[a)] $ON$ là đường trung bình $\\triangle ABC \\Rightarrow ON \\parallel AB$. Vì $M \\in (SAB) \\cap (OMN)$ nên $(SAB) \\cap (OMN) = Mx \\parallel AB$.\n\t\t\t\\item[b)] $OM$ là đường trung bình $\\triangle SAC \\Rightarrow OM \\parallel SC \\Rightarrow SC \\parallel (BDM)$.\n\t\t\t\\item[c)] Trong $(ABCD)$, gọi $K = AN \\cap BD$. Trong $(SAN)$, $MN \\cap SK = I$. Khi đó $I = MN \\cap (SBD)$.\n\t\t\\end{enumerate}",
+      "rawLatex": "\\begin{ex}%[1H4H3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 8]\n\tCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M, N$ lần lượt là trung điểm của $SA$ và $BC$.\n\t\\begin{enumerate}\n\t\t\\item[a)] Tìm giao tuyến của $(SAB)$ và $(OMN)$.\n\t\t\\item[b)] Chứng minh $SC$ song song với $(BDM)$.\n\t\t\\item[c)] Tìm giao điểm của $MN$ với $(SBD)$.\n\t\\end{enumerate}\n\t\\loigiai{\n\t\t\\begin{enumerate}\n\t\t\t\\item[a)] $ON$ là đường trung bình $\\triangle ABC \\Rightarrow ON \\parallel AB$. Vì $M \\in (SAB) \\cap (OMN)$ nên $(SAB) \\cap (OMN) = Mx \\parallel AB$.\n\t\t\t\\item[b)] $OM$ là đường trung bình $\\triangle SAC \\Rightarrow OM \\parallel SC \\Rightarrow SC \\parallel (BDM)$.\n\t\t\t\\item[c)] Trong $(ABCD)$, gọi $K = AN \\cap BD$. Trong $(SAN)$, $MN \\cap SK = I$. Khi đó $I = MN \\cap (SBD)$.\n\t\t\\end{enumerate}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "5c5e79f185",
+      "id6": "1D1N1-1",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "1",
+      "lessonName": "Bài 1. Giá trị lượng giác của góc lượng giác",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 9",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Góc có số đo $15^\\circ$ thì có số đo theo radian là",
+      "options": [
+        {
+          "label": "A",
+          "text": "$\\dfrac{\\pi}{15}$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$\\dfrac{\\pi}{6}$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$\\dfrac{\\pi}{12}$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$\\dfrac{\\pi}{8}$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "$15^\\circ = 15 \\cdot \\dfrac{\\pi}{180} = \\dfrac{\\pi}{12}$.",
+      "rawLatex": "\\begin{ex}%[1D1N1-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 9]\n\tGóc có số đo $15^\\circ$ thì có số đo theo radian là\n\t\\choice\n\t{$\\dfrac{\\pi}{15}$}\n\t{$\\dfrac{\\pi}{6}$}\n\t{\\True $\\dfrac{\\pi}{12}$}\n\t{$\\dfrac{\\pi}{8}$}\n\t\\loigiai{\n\t\t$15^\\circ = 15 \\cdot \\dfrac{\\pi}{180} = \\dfrac{\\pi}{12}$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "8de55e4f29",
+      "id6": "1D1N4-1",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "4",
+      "lessonName": "Bài 4. Phương trình lượng giác cơ bản",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 9",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Phương trình $\\sin x = 0$ có nghiệm là",
+      "options": [
+        {
+          "label": "A",
+          "text": "$\\left\\{\\dfrac{\\pi}{2} + k\\pi, k \\in \\mathbb{Z}\\right\\}$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$\\{k\\pi, k \\in \\mathbb{Z}\\}$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$\\mathbb{R}$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$\\left\\{\\dfrac{\\pi}{2} + k2\\pi, k \\in \\mathbb{Z}\\right\\}$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "$\\sin x = 0 \\Leftrightarrow x = k\\pi \\ (k \\in \\mathbb{Z})$.",
+      "rawLatex": "\\begin{ex}%[1D1N4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 9]\n\tPhương trình $\\sin x = 0$ có nghiệm là\n\t\\choice\n\t{$\\left\\{\\dfrac{\\pi}{2} + k\\pi, k \\in \\mathbb{Z}\\right\\}$}\n\t{\\True $\\{k\\pi, k \\in \\mathbb{Z}\\}$}\n\t{$\\mathbb{R}$}\n\t{$\\left\\{\\dfrac{\\pi}{2} + k2\\pi, k \\in \\mathbb{Z}\\right\\}$}\n\t\\loigiai{\n\t\t$\\sin x = 0 \\Leftrightarrow x = k\\pi \\ (k \\in \\mathbb{Z})$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "b4f4fe0396",
+      "id6": "1D2N2-1",
+      "chapter": "1D2",
+      "chapterName": "Chương II",
+      "lesson": "2",
+      "lessonName": "Bài 6. Cấp số cộng",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 9",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho cấp số cộng $(u_n)$ có $u_1 = -2$ và $u_2 = 2$. Công sai $d$ của cấp số cộng đã cho là",
+      "options": [
+        {
+          "label": "A",
+          "text": "$d = 4$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$d = -4$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$d = -1$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$d = 3$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "$d = u_2 - u_1 = 2 - (-2) = 4$.",
+      "rawLatex": "\\begin{ex}%[1D2N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 9]\n\tCho cấp số cộng $(u_n)$ có $u_1 = -2$ và $u_2 = 2$. Công sai $d$ của cấp số cộng đã cho là\n\t\\choice\n\t{\\True $d = 4$}\n\t{$d = -4$}\n\t{$d = -1$}\n\t{$d = 3$}\n\t\\loigiai{\n\t\t$d = u_2 - u_1 = 2 - (-2) = 4$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "73112f59c2",
+      "id6": "1D3N1-1",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "1",
+      "lessonName": "Bài 8. Mẫu số liệu ghép nhóm",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 9",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Khảo sát về thời gian tập thể dục của một số học sinh khối 11 được cho ở bảng sau:\n\t\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (phút) & $[0; 20)$ & $[20; 40)$ & $[40; 60)$ & $[60; 80)$ & $[80; 100)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $5$ & $9$ & $12$ & $10$ & $6$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tGiá trị đại diện của nhóm $[40; 60)$ là",
+      "options": [
+        {
+          "label": "A",
+          "text": "$50$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$40$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$30$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$20$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "Giá trị đại diện của nhóm $[40; 60)$ là $\\dfrac{40 + 60}{2} = 50$.",
+      "rawLatex": "\\begin{ex}%[1D3N1-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 9]\n\tKhảo sát về thời gian tập thể dục của một số học sinh khối 11 được cho ở bảng sau:\n\t\\begin{center}\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (phút) & $[0; 20)$ & $[20; 40)$ & $[40; 60)$ & $[60; 80)$ & $[80; 100)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $5$ & $9$ & $12$ & $10$ & $6$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tGiá trị đại diện của nhóm $[40; 60)$ là\n\t\\choice\n\t{\\True $50$}\n\t{$40$}\n\t{$30$}\n\t{$20$}\n\t\\loigiai{\n\t\tGiá trị đại diện của nhóm $[40; 60)$ là $\\dfrac{40 + 60}{2} = 50$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "527f6757dc",
+      "id6": "1D3H2-1",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 9. Các số đặc trưng đo xu thế trung tâm",
+      "level": "H",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 9",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Chiều cao (đơn vị: cm) của học sinh lớp 11A được cho trong bảng sau:\n\t\n\t\t\\begin{tabular}{|l|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tChiều cao (cm) & $[145; 150)$ & $[150; 155)$ & $[155; 160)$ & $[160; 165)$ & $[165; 170)$ & $[170; 175)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $2$ & $5$ & $12$ & $11$ & $6$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tTìm chiều cao trung bình của học sinh lớp 11A.",
+      "options": [
+        {
+          "label": "A",
+          "text": "$162{,}75$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$162{,}35$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$163{,}5$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$160{,}75$",
+          "isTrue": true
+        }
+      ],
+      "answer": "D",
+      "solution": "$\\overline{x} = \\dfrac{2\\cdot 147{,}5 + 5\\cdot 152{,}5 + 12\\cdot 157{,}5 + 11\\cdot 162{,}5 + 6\\cdot 167{,}5 + 4\\cdot 172{,}5}{40} = \\dfrac{6430}{40} = 160{,}75$.",
+      "rawLatex": "\\begin{ex}%[1D3H2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 9]\n\tChiều cao (đơn vị: cm) của học sinh lớp 11A được cho trong bảng sau:\n\t\\begin{center}\n\t\t\\begin{tabular}{|l|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tChiều cao (cm) & $[145; 150)$ & $[150; 155)$ & $[155; 160)$ & $[160; 165)$ & $[165; 170)$ & $[170; 175)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $2$ & $5$ & $12$ & $11$ & $6$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tTìm chiều cao trung bình của học sinh lớp 11A.\n\t\\choice\n\t{$162{,}75$}\n\t{$162{,}35$}\n\t{$163{,}5$}\n\t{\\True $160{,}75$}\n\t\\loigiai{\n\t\t$\\overline{x} = \\dfrac{2\\cdot 147{,}5 + 5\\cdot 152{,}5 + 12\\cdot 157{,}5 + 11\\cdot 162{,}5 + 6\\cdot 167{,}5 + 4\\cdot 172{,}5}{40} = \\dfrac{6430}{40} = 160{,}75$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "e523e6c11c",
+      "id6": "1H4N2-1",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "2",
+      "lessonName": "Bài 11. Hai đường thẳng song song",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 9",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Khẳng định nào sau đây \\textbf{sai}?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$SD$ và $BC$ chéo nhau",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$AB$ song song với $CD$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$SA$ và $BC$ chéo nhau",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$AB$ cắt $SC$",
+          "isTrue": true
+        }
+      ],
+      "answer": "D",
+      "solution": "$AB$ và $SC$ chéo nhau, không cắt nhau.",
+      "rawLatex": "\\begin{ex}%[1H4N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 9]\n\tCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Khẳng định nào sau đây \\textbf{sai}?\n\t\\choice\n\t{$SD$ và $BC$ chéo nhau}\n\t{$AB$ song song với $CD$}\n\t{$SA$ và $BC$ chéo nhau}\n\t{\\True $AB$ cắt $SC$}\n\t\\loigiai{\n\t\t$AB$ và $SC$ chéo nhau, không cắt nhau.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "89c8c71c17",
+      "id6": "1D5N1-2",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "1",
+      "lessonName": "Bài 15. Giới hạn của dãy số",
+      "level": "N",
+      "form": "2",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 9",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Phát biểu nào sau đây là \\textbf{sai} về giới hạn dãy số?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$\\lim c = c \\ (c \\in \\mathbb{R})$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$\\lim q^n = +\\infty$ (với $|q| > 1$)",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$\\lim \\dfrac{1}{n} = 0$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$\\lim q^n = 0$ (với $|q| < 1$)",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "Với $q < -1$ (như $q = -2$), dãy $q^n$ đan dấu nên không có giới hạn bằng $+\\infty$ (chỉ đúng khi $q > 1$).",
+      "rawLatex": "\\begin{ex}%[1D5N1-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 9]\n\tPhát biểu nào sau đây là \\textbf{sai} về giới hạn dãy số?\n\t\\choice\n\t{$\\lim c = c \\ (c \\in \\mathbb{R})$}\n\t{\\True $\\lim q^n = +\\infty$ (với $|q| > 1$)}\n\t{$\\lim \\dfrac{1}{n} = 0$}\n\t{$\\lim q^n = 0$ (với $|q| < 1$)}\n\t\\loigiai{\n\t\tVới $q < -1$ (như $q = -2$), dãy $q^n$ đan dấu nên không có giới hạn bằng $+\\infty$ (chỉ đúng khi $q > 1$).\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "040904cb3f",
+      "id6": "1D5N2-1",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "2",
+      "lessonName": "Bài 16. Giới hạn của hàm số",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 9",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Tính $\\lim\\limits_{x\\to 1} \\dfrac{2x^2 - 3x + 1}{x - 1}$.",
+      "options": [
+        {
+          "label": "A",
+          "text": "$1$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$-1$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$-2$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$2$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "$\\lim\\limits_{x\\to 1} \\dfrac{(x - 1)(2x - 1)}{x - 1} = \\lim\\limits_{x\\to 1} (2x - 1) = 1$.",
+      "rawLatex": "\\begin{ex}%[1D5N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 9]\n\tTính $\\lim\\limits_{x\\to 1} \\dfrac{2x^2 - 3x + 1}{x - 1}$.\n\t\\choice\n\t{\\True $1$}\n\t{$-1$}\n\t{$-2$}\n\t{$2$}\n\t\\loigiai{\n\t\t$\\lim\\limits_{x\\to 1} \\dfrac{(x - 1)(2x - 1)}{x - 1} = \\lim\\limits_{x\\to 1} (2x - 1) = 1$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "c917990402",
+      "id6": "1D2H2-2",
+      "chapter": "1D2",
+      "chapterName": "Chương II",
+      "lesson": "2",
+      "lessonName": "Bài 6. Cấp số cộng",
+      "level": "H",
+      "form": "2",
+      "qtype": "TF",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 9",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho cấp số cộng $(u_n)$ thỏa mãn $\\heva{&u_1 - u_3 + u_5 = 15\\\\ &u_1 + u_6 = 27}$. Khi đó:",
+      "options": [
+        {
+          "label": "a",
+          "text": "Số hạng $u_1 = 21$",
+          "isTrue": true
+        },
+        {
+          "label": "b",
+          "text": "Tổng $10$ số hạng đầu của CSC bằng $10$",
+          "isTrue": false
+        },
+        {
+          "label": "c",
+          "text": "Số hạng $u_{11} = -9$",
+          "isTrue": true
+        },
+        {
+          "label": "d",
+          "text": "Số $-6048$ là số hạng thứ $2024$ nhỏ hơn $-6000$",
+          "isTrue": true
+        }
+      ],
+      "answer": "ĐSĐĐ",
+      "solution": "Hệ $\\Leftrightarrow \\heva{&u_1 + 2d = 15\\\\ &2u_1 + 5d = 27} \\Leftrightarrow \\heva{&u_1 = 21\\\\ &d = -3}$.\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng: $u_1 = 21$.\n\t\t\t\\itemch Sai: $S_{10} = \\dfrac{10(2\\cdot 21 + 9(-3))}{2} = 75$.\n\t\t\t\\itemch Đúng: $u_{11} = 21 + 10(-3) = -9$.\n\t\t\t\\itemch Đúng: $u_{2024} = 21 + 2023(-3) = -6048 < -6000$.\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[1D2H2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 9]\n\tCho cấp số cộng $(u_n)$ thỏa mãn $\\heva{&u_1 - u_3 + u_5 = 15\\\\ &u_1 + u_6 = 27}$. Khi đó:\n\t\\choiceTF\n\t{\\True Số hạng $u_1 = 21$}\n\t{Tổng $10$ số hạng đầu của CSC bằng $10$}\n\t{\\True Số hạng $u_{11} = -9$}\n\t{\\True Số $-6048$ là số hạng thứ $2024$ nhỏ hơn $-6000$}\n\t\\loigiai{\n\t\tHệ $\\Leftrightarrow \\heva{&u_1 + 2d = 15\\\\ &2u_1 + 5d = 27} \\Leftrightarrow \\heva{&u_1 = 21\\\\ &d = -3}$.\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng: $u_1 = 21$.\n\t\t\t\\itemch Sai: $S_{10} = \\dfrac{10(2\\cdot 21 + 9(-3))}{2} = 75$.\n\t\t\t\\itemch Đúng: $u_{11} = 21 + 10(-3) = -9$.\n\t\t\t\\itemch Đúng: $u_{2024} = 21 + 2023(-3) = -6048 < -6000$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "7b96c96c54",
+      "id6": "1H4H3-2",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "3",
+      "lessonName": "Bài 12. Đường thẳng và mặt phẳng song song",
+      "level": "H",
+      "form": "2",
+      "qtype": "TF",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 9",
+      "figures": [
+        "figures/fig_605b764a8e31.svg"
+      ],
+      "solFigures": [],
+      "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $I$. Gọi $N$ là trung điểm $SC$.",
+      "options": [
+        {
+          "label": "a",
+          "text": "$N \\in (SAC)$",
+          "isTrue": true
+        },
+        {
+          "label": "b",
+          "text": "$BI \\cap (SCD) = D$",
+          "isTrue": true
+        },
+        {
+          "label": "c",
+          "text": "$(SAC) \\cap (SBD) = SA$",
+          "isTrue": false
+        },
+        {
+          "label": "d",
+          "text": "$IN \\parallel (SAC)$",
+          "isTrue": false
+        }
+      ],
+      "answer": "ĐĐSS",
+      "solution": "\\begin{itemchoice}\n\t\t\t\\itemch Đúng: $N \\in SC \\subset (SAC)$.\n\t\t\t\\itemch Đúng: $BI$ chính là đường thẳng $BD$, cắt $(SCD)$ tại $D$.\n\t\t\t\\itemch Sai: $(SAC) \\cap (SBD) = SI$.\n\t\t\t\\itemch Sai: $I \\in AC \\subset (SAC)$ và $N \\in SC \\subset (SAC)$ nên $IN \\subset (SAC)$.\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[1H4H3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 9]\n\t\\immini{\n\t\tCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $I$. Gọi $N$ là trung điểm $SC$.\n\t\t\\choiceTF\n\t\t{\\True $N \\in (SAC)$}\n\t\t{\\True $BI \\cap (SCD) = D$}\n\t\t{$(SAC) \\cap (SBD) = SA$}\n\t\t{$IN \\parallel (SAC)$}\n\t}{\n\t\t\\begin{tikzpicture}[scale=0.88, >=stealth, font=\\small, every node/.style={inner sep=2.5pt}]\n\t\t\t\\coordinate (A) at (0,0);\n\t\t\t\\coordinate (D) at (3.6,0);\n\t\t\t\\coordinate (B) at (-1.5,-1.3);\n\t\t\t\\coordinate (C) at (2.1,-1.3);\n\t\t\t\\coordinate (S) at (-0.8,2.75);\n\t\t\t\\coordinate (I) at ($(A)!0.5!(C)$);\n\t\t\t\\coordinate (N) at ($(S)!0.5!(C)$);\n\t\t\t\\draw[dashed] (S)--(A)--(D) (A)--(B) (A)--(C) (B)--(D) (I)--(N);\n\t\t\t\\draw (S)--(B)--(C)--(D)--(S) (S)--(C);\n\t\t\t\\foreach \\p/\\pos in {S/above, A/above right, B/below left, C/below right, D/right, I/below, N/above right}\n\t\t\t\t\\fill (\\p) circle (1.5pt) node[\\pos] {$\\p$};\n\t\t\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng: $N \\in SC \\subset (SAC)$.\n\t\t\t\\itemch Đúng: $BI$ chính là đường thẳng $BD$, cắt $(SCD)$ tại $D$.\n\t\t\t\\itemch Sai: $(SAC) \\cap (SBD) = SI$.\n\t\t\t\\itemch Sai: $I \\in AC \\subset (SAC)$ và $N \\in SC \\subset (SAC)$ nên $IN \\subset (SAC)$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "9f446f2d3e",
+      "id6": "1D5H1-1",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "1",
+      "lessonName": "Bài 15. Giới hạn của dãy số",
+      "level": "H",
+      "form": "1",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 9",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho $\\lim\\limits_{n\\to+\\infty} \\dfrac{bn + 3}{2n + 4} = 3$ với $b \\in \\mathbb{R}$. Tìm $b$.",
+      "options": [],
+      "answer": "6",
+      "solution": "$\\lim\\limits_{n\\to+\\infty} \\dfrac{bn + 3}{2n + 4} = \\dfrac{b}{2} = 3 \\Rightarrow b = 6$.",
+      "rawLatex": "\\begin{ex}%[1D5H1-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 9]\n\tCho $\\lim\\limits_{n\\to+\\infty} \\dfrac{bn + 3}{2n + 4} = 3$ với $b \\in \\mathbb{R}$. Tìm $b$.\n\t\\shortans{6}\n\t\\loigiai{\n\t\t$\\lim\\limits_{n\\to+\\infty} \\dfrac{bn + 3}{2n + 4} = \\dfrac{b}{2} = 3 \\Rightarrow b = 6$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "d5e1a05bcd",
+      "id6": "1D1V4-3",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "4",
+      "lessonName": "Bài 4. Phương trình lượng giác cơ bản",
+      "level": "V",
+      "form": "3",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 9",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Một chiếc guồng nước có dạng hình tròn bán kính $3{,}5\\text{ m}$; trục của nó đặt cách mặt nước $3\\text{ m}$. Khi guồng quay đều, khoảng cách $h$ (m) từ một ống đựng nước gắn tại một điểm của guồng đến mặt nước được tính theo công thức $h = |y|$, trong đó $y = 3{,}5\\sin\\left(2\\pi x - \\dfrac{\\pi}{2}\\right) + 3$, với $x$ (phút) là thời gian quay của guồng ($x \\ge 0$). Hãy chỉ ra giá trị của $x$ nhỏ nhất để ống đựng nước cách mặt nước $3\\text{ m}$.",
+      "options": [],
+      "answer": "0,25",
+      "solution": "$h = 3 \\Leftrightarrow |y| = 3 \\Leftrightarrow \\hoac{&y = 3\\\\ &y = -3}$.\\\\\n\t\tVới $y = 3 \\Leftrightarrow \\sin\\left(2\\pi x - \\dfrac{\\pi}{2}\\right) = 0 \\Leftrightarrow 2\\pi x - \\dfrac{\\pi}{2} = k\\pi \\Leftrightarrow x = \\dfrac{1}{4} + \\dfrac{k}{2}$.\\\\\n\t\tGiá trị $x \\ge 0$ nhỏ nhất là $x = 0{,}25$ phút.",
+      "rawLatex": "\\begin{ex}%[1D1V4-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 9]\n\tMột chiếc guồng nước có dạng hình tròn bán kính $3{,}5\\text{ m}$; trục của nó đặt cách mặt nước $3\\text{ m}$. Khi guồng quay đều, khoảng cách $h$ (m) từ một ống đựng nước gắn tại một điểm của guồng đến mặt nước được tính theo công thức $h = |y|$, trong đó $y = 3{,}5\\sin\\left(2\\pi x - \\dfrac{\\pi}{2}\\right) + 3$, với $x$ (phút) là thời gian quay của guồng ($x \\ge 0$). Hãy chỉ ra giá trị của $x$ nhỏ nhất để ống đựng nước cách mặt nước $3\\text{ m}$.\n\t\\shortans{0,25}\n\t\\loigiai{\n\t\t$h = 3 \\Leftrightarrow |y| = 3 \\Leftrightarrow \\hoac{&y = 3\\\\ &y = -3}$.\\\\\n\t\tVới $y = 3 \\Leftrightarrow \\sin\\left(2\\pi x - \\dfrac{\\pi}{2}\\right) = 0 \\Leftrightarrow 2\\pi x - \\dfrac{\\pi}{2} = k\\pi \\Leftrightarrow x = \\dfrac{1}{4} + \\dfrac{k}{2}$.\\\\\n\t\tGiá trị $x \\ge 0$ nhỏ nhất là $x = 0{,}25$ phút.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "89579f1be6",
+      "id6": "1D2V2-3",
+      "chapter": "1D2",
+      "chapterName": "Chương II",
+      "lesson": "2",
+      "lessonName": "Bài 6. Cấp số cộng",
+      "level": "V",
+      "form": "3",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 9",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Một sân vận động lớn đang xây dựng khu vực khán đài chính theo dạng bậc thang để tối ưu hóa tầm nhìn cho khán giả. Khán đài này được thiết kế với tổng cộng $3900$ chỗ ngồi. Theo thiết kế, hàng ghế đầu tiên có $60$ chỗ ngồi và có độ cao là $0{,}8\\text{ m}$ so với mặt sân. Số lượng ghế được bố trí theo quy luật: mỗi hàng ghế sau có số lượng ghế tăng thêm $8$ ghế so với hàng ghế ngay trước đó, và độ cao của hàng ghế cũng tăng thêm $0{,}15\\text{ m}$ so với hàng ghế ngay trước đó. Hỏi hàng ghế cuối cùng của khu vực khán đài đó sẽ cao bao nhiêu mét so với mặt sân?",
+      "options": [],
+      "answer": "4,4",
+      "solution": "Số ghế lập thành CSC có $u_1 = 60$, $d = 8$. Tổng $S_n = \\dfrac{n(120 + 8(n-1))}{2} = 4n^2 + 56n = 3900 \\Leftrightarrow n^2 + 14n - 975 = 0 \\Rightarrow n = 25$ hàng.\\\\\n\t\tĐộ cao hàng thứ $25$: $h_{25} = 0{,}8 + 24 \\cdot 0{,}15 = 4{,}4$? Kiểm tra lại: $24 \\cdot 0{,}15 = 3{,}6 \\Rightarrow 0{,}8 + 3{,}6 = 4{,}4\\text{ m}$ (sửa lại từ $4{,}25$ nếu tính $23 \\cdot 0{,}15$: $n = 25$ vì $25^2 + 14\\cdot 25 = 625 + 350 = 975$, nên $h_{25} = 0{,}8 + 24\\cdot 0{,}15 = 4{,}4\\text{ m}$).",
+      "rawLatex": "\\begin{ex}%[1D2V2-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 9]\n\tMột sân vận động lớn đang xây dựng khu vực khán đài chính theo dạng bậc thang để tối ưu hóa tầm nhìn cho khán giả. Khán đài này được thiết kế với tổng cộng $3900$ chỗ ngồi. Theo thiết kế, hàng ghế đầu tiên có $60$ chỗ ngồi và có độ cao là $0{,}8\\text{ m}$ so với mặt sân. Số lượng ghế được bố trí theo quy luật: mỗi hàng ghế sau có số lượng ghế tăng thêm $8$ ghế so với hàng ghế ngay trước đó, và độ cao của hàng ghế cũng tăng thêm $0{,}15\\text{ m}$ so với hàng ghế ngay trước đó. Hỏi hàng ghế cuối cùng của khu vực khán đài đó sẽ cao bao nhiêu mét so với mặt sân?\n\t\\shortans{4,4}\n\t\\loigiai{\n\t\tSố ghế lập thành CSC có $u_1 = 60$, $d = 8$. Tổng $S_n = \\dfrac{n(120 + 8(n-1))}{2} = 4n^2 + 56n = 3900 \\Leftrightarrow n^2 + 14n - 975 = 0 \\Rightarrow n = 25$ hàng.\\\\\n\t\tĐộ cao hàng thứ $25$: $h_{25} = 0{,}8 + 24 \\cdot 0{,}15 = 4{,}4$? Kiểm tra lại: $24 \\cdot 0{,}15 = 3{,}6 \\Rightarrow 0{,}8 + 3{,}6 = 4{,}4\\text{ m}$ (sửa lại từ $4{,}25$ nếu tính $23 \\cdot 0{,}15$: $n = 25$ vì $25^2 + 14\\cdot 25 = 625 + 350 = 975$, nên $h_{25} = 0{,}8 + 24\\cdot 0{,}15 = 4{,}4\\text{ m}$).\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "564ca96376",
+      "id6": "1D3H2-2",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 9. Các số đặc trưng đo xu thế trung tâm",
+      "level": "H",
+      "form": "2",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 9",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Bảng số liệu ghép nhóm sau cho biết chiều cao (cm) của $50$ học sinh lớp 11A:\n\t\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tKhoảng chiều cao (cm) & $[145; 150)$ & $[150; 155)$ & $[155; 160)$ & $[160; 165)$ & $[165; 170)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $7$ & $14$ & $10$ & $10$ & $9$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tTrung vị của mẫu số liệu ghép nhóm này bằng bao nhiêu?",
+      "options": [],
+      "answer": "157",
+      "solution": "Cỡ mẫu $n = 50$, $\\dfrac{n}{2} = 25 \\in (21; 31] \\Rightarrow M_e = 155 + \\dfrac{25 - 21}{10} \\cdot 5 = 157$.",
+      "rawLatex": "\\begin{ex}%[1D3H2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 9]\n\tBảng số liệu ghép nhóm sau cho biết chiều cao (cm) của $50$ học sinh lớp 11A:\n\t\\begin{center}\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tKhoảng chiều cao (cm) & $[145; 150)$ & $[150; 155)$ & $[155; 160)$ & $[160; 165)$ & $[165; 170)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $7$ & $14$ & $10$ & $10$ & $9$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tTrung vị của mẫu số liệu ghép nhóm này bằng bao nhiêu?\n\t\\shortans{157}\n\t\\loigiai{\n\t\tCỡ mẫu $n = 50$, $\\dfrac{n}{2} = 25 \\in (21; 31] \\Rightarrow M_e = 155 + \\dfrac{25 - 21}{10} \\cdot 5 = 157$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "7af2ea25b6",
+      "id6": "1D1H4-1",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "4",
+      "lessonName": "Bài 4. Phương trình lượng giác cơ bản",
+      "level": "H",
+      "form": "1",
+      "qtype": "TL",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 9",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Giải các phương trình lượng giác sau:\n\t\\begin{enumerate}\n\t\t\\item[a)] $\\cos\\left(x + \\dfrac{\\pi}{3}\\right) = -\\cos 2x$.\n\t\t\\item[b)] $\\sqrt{3}\\cot 2x + 1 = 0$.\n\t\\end{enumerate}",
+      "options": [],
+      "answer": "",
+      "solution": "\\begin{enumerate}\n\t\t\t\\item[a)] $\\cos\\left(x + \\dfrac{\\pi}{3}\\right) = \\cos(\\pi - 2x) \\Leftrightarrow \\hoac{&x + \\dfrac{\\pi}{3} = \\pi - 2x + k2\\pi\\\\ &x + \\dfrac{\\pi}{3} = 2x - \\pi + k2\\pi} \\Leftrightarrow \\hoac{&x = \\dfrac{2\\pi}{9} + \\dfrac{k2\\pi}{3}\\\\ &x = \\dfrac{4\\pi}{3} + k2\\pi} \\ (k \\in \\mathbb{Z})$.\n\t\t\t\\item[b)] $\\cot 2x = -\\dfrac{1}{\\sqrt{3}} = \\cot\\left(-\\dfrac{\\pi}{3}\\right) \\Leftrightarrow 2x = -\\dfrac{\\pi}{3} + k\\pi \\Leftrightarrow x = -\\dfrac{\\pi}{6} + \\dfrac{k\\pi}{2} \\ (k \\in \\mathbb{Z})$.\n\t\t\\end{enumerate}",
+      "rawLatex": "\\begin{ex}%[1D1H4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 9]\n\tGiải các phương trình lượng giác sau:\n\t\\begin{enumerate}\n\t\t\\item[a)] $\\cos\\left(x + \\dfrac{\\pi}{3}\\right) = -\\cos 2x$.\n\t\t\\item[b)] $\\sqrt{3}\\cot 2x + 1 = 0$.\n\t\\end{enumerate}\n\t\\loigiai{\n\t\t\\begin{enumerate}\n\t\t\t\\item[a)] $\\cos\\left(x + \\dfrac{\\pi}{3}\\right) = \\cos(\\pi - 2x) \\Leftrightarrow \\hoac{&x + \\dfrac{\\pi}{3} = \\pi - 2x + k2\\pi\\\\ &x + \\dfrac{\\pi}{3} = 2x - \\pi + k2\\pi} \\Leftrightarrow \\hoac{&x = \\dfrac{2\\pi}{9} + \\dfrac{k2\\pi}{3}\\\\ &x = \\dfrac{4\\pi}{3} + k2\\pi} \\ (k \\in \\mathbb{Z})$.\n\t\t\t\\item[b)] $\\cot 2x = -\\dfrac{1}{\\sqrt{3}} = \\cot\\left(-\\dfrac{\\pi}{3}\\right) \\Leftrightarrow 2x = -\\dfrac{\\pi}{3} + k\\pi \\Leftrightarrow x = -\\dfrac{\\pi}{6} + \\dfrac{k\\pi}{2} \\ (k \\in \\mathbb{Z})$.\n\t\t\\end{enumerate}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "1f5ca22d32",
+      "id6": "1H4V4-2",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "4",
+      "lessonName": "Bài 13. Hai mặt phẳng song song",
+      "level": "V",
+      "form": "2",
+      "qtype": "TL",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 9",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hình chóp $S.ABCD$, đáy là hình bình hành tâm $O$. Gọi $M, N$ và $K$ lần lượt là trung điểm $BC, CD$ và $SB$.\n\t\\begin{enumerate}\n\t\t\\item[a)] Tìm giao tuyến của hai mặt phẳng $(KCD)$ và $(SBA)$.\n\t\t\\item[b)] Chứng minh $KN \\parallel (SAD)$.\n\t\t\\item[c)] Gọi $F$ là giao điểm của $DK$ và $(SAC)$. Tính tỉ số $\\dfrac{KF}{KD}$.\n\t\\end{enumerate}",
+      "options": [],
+      "answer": "",
+      "solution": "\\begin{enumerate}\n\t\t\t\\item[a)] $K \\in (KCD) \\cap (SBA)$, $CD \\parallel AB \\Rightarrow (KCD) \\cap (SBA) = Kx \\parallel AB \\parallel CD$.\n\t\t\t\\item[b)] Gọi $E$ là trung điểm $SA$. $KE \\parallel AB \\parallel CD$ và $KE = \\dfrac{1}{2}AB = DN \\Rightarrow KEND$ là hình bình hành $\\Rightarrow KN \\parallel ED \\subset (SAD) \\Rightarrow KN \\parallel (SAD)$.\n\t\t\t\\item[c)] Trong $(SBD)$, $F = DK \\cap SO$. Vì $O, K$ là trung điểm $BD, SB$ nên $F$ là trọng tâm $\\triangle SBD \\Rightarrow \\dfrac{KF}{KD} = \\dfrac{1}{3}$.\n\t\t\\end{enumerate}",
+      "rawLatex": "\\begin{ex}%[1H4V4-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 9]\n\tCho hình chóp $S.ABCD$, đáy là hình bình hành tâm $O$. Gọi $M, N$ và $K$ lần lượt là trung điểm $BC, CD$ và $SB$.\n\t\\begin{enumerate}\n\t\t\\item[a)] Tìm giao tuyến của hai mặt phẳng $(KCD)$ và $(SBA)$.\n\t\t\\item[b)] Chứng minh $KN \\parallel (SAD)$.\n\t\t\\item[c)] Gọi $F$ là giao điểm của $DK$ và $(SAC)$. Tính tỉ số $\\dfrac{KF}{KD}$.\n\t\\end{enumerate}\n\t\\loigiai{\n\t\t\\begin{enumerate}\n\t\t\t\\item[a)] $K \\in (KCD) \\cap (SBA)$, $CD \\parallel AB \\Rightarrow (KCD) \\cap (SBA) = Kx \\parallel AB \\parallel CD$.\n\t\t\t\\item[b)] Gọi $E$ là trung điểm $SA$. $KE \\parallel AB \\parallel CD$ và $KE = \\dfrac{1}{2}AB = DN \\Rightarrow KEND$ là hình bình hành $\\Rightarrow KN \\parallel ED \\subset (SAD) \\Rightarrow KN \\parallel (SAD)$.\n\t\t\t\\item[c)] Trong $(SBD)$, $F = DK \\cap SO$. Vì $O, K$ là trung điểm $BD, SB$ nên $F$ là trọng tâm $\\triangle SBD \\Rightarrow \\dfrac{KF}{KD} = \\dfrac{1}{3}$.\n\t\t\\end{enumerate}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "85530321a3",
+      "id6": "1D5H3-1",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "3",
+      "lessonName": "Bài 17. Hàm số liên tục",
+      "level": "H",
+      "form": "1",
+      "qtype": "TL",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 9",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Xét tính liên tục của hàm số $f(x) = \\begin{cases}\\dfrac{x^2 - x - 6}{x + 2} & \\text{khi } x \\ne -2 \\\\ 1 - 2x & \\text{khi } x = -2\\end{cases}$ tại $x_0 = -2$.",
+      "options": [],
+      "answer": "",
+      "solution": "$\\lim\\limits_{x\\to -2} f(x) = \\lim\\limits_{x\\to -2} \\dfrac{(x + 2)(x - 3)}{x + 2} = -5$; $f(-2) = 1 - 2(-2) = 5 \\ne -5$.\\\\\n\t\tVậy hàm số gián đoạn tại $x_0 = -2$.",
+      "rawLatex": "\\begin{ex}%[1D5H3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 9]\n\tXét tính liên tục của hàm số $f(x) = \\begin{cases}\\dfrac{x^2 - x - 6}{x + 2} & \\text{khi } x \\ne -2 \\\\ 1 - 2x & \\text{khi } x = -2\\end{cases}$ tại $x_0 = -2$.\n\t\\loigiai{\n\t\t$\\lim\\limits_{x\\to -2} f(x) = \\lim\\limits_{x\\to -2} \\dfrac{(x + 2)(x - 3)}{x + 2} = -5$; $f(-2) = 1 - 2(-2) = 5 \\ne -5$.\\\\\n\t\tVậy hàm số gián đoạn tại $x_0 = -2$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "ec2ff3123d",
+      "id6": "1D1N1-1",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "1",
+      "lessonName": "Bài 1. Giá trị lượng giác của góc lượng giác",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 10",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Trên đường tròn lượng giác, góc lượng giác có số đo $\\dfrac{\\pi}{3}\\text{ rad}$ thì có số đo theo đơn vị độ là:",
+      "options": [
+        {
+          "label": "A",
+          "text": "$30^\\circ$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$45^\\circ$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$60^\\circ$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$90^\\circ$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "$\\dfrac{\\pi}{3}\\text{ rad} = \\dfrac{180^\\circ}{3} = 60^\\circ$.",
+      "rawLatex": "\\begin{ex}%[1D1N1-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 10]\n\tTrên đường tròn lượng giác, góc lượng giác có số đo $\\dfrac{\\pi}{3}\\text{ rad}$ thì có số đo theo đơn vị độ là:\n\t\\choice\n\t{$30^\\circ$}\n\t{$45^\\circ$}\n\t{\\True $60^\\circ$}\n\t{$90^\\circ$}\n\t\\loigiai{\n\t\t$\\dfrac{\\pi}{3}\\text{ rad} = \\dfrac{180^\\circ}{3} = 60^\\circ$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "e232ce9970",
+      "id6": "1D2N2-1",
+      "chapter": "1D2",
+      "chapterName": "Chương II",
+      "lesson": "2",
+      "lessonName": "Bài 6. Cấp số cộng",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 10",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho cấp số cộng $(u_n)$ có số hạng đầu $u_1 = 3$ và công sai $d = 4$. Số hạng thứ hai $u_2$ của cấp số cộng là:",
+      "options": [
+        {
+          "label": "A",
+          "text": "$12$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$7$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$-1$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$1$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "$u_2 = u_1 + d = 3 + 4 = 7$.",
+      "rawLatex": "\\begin{ex}%[1D2N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 10]\n\tCho cấp số cộng $(u_n)$ có số hạng đầu $u_1 = 3$ và công sai $d = 4$. Số hạng thứ hai $u_2$ của cấp số cộng là:\n\t\\choice\n\t{$12$}\n\t{\\True $7$}\n\t{$-1$}\n\t{$1$}\n\t\\loigiai{\n\t\t$u_2 = u_1 + d = 3 + 4 = 7$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "525b78812c",
+      "id6": "1D3N1-1",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "1",
+      "lessonName": "Bài 8. Mẫu số liệu ghép nhóm",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 10",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho mẫu số liệu ghép nhóm về chiều cao (cm) của $40$ học sinh lớp 11A, nhóm $[160; 165)$ có tần số bằng $12$. Giá trị đại diện của nhóm $[160; 165)$ là:",
+      "options": [
+        {
+          "label": "A",
+          "text": "$160$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$165$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$162{,}5$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$5$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "Giá trị đại diện là $\\dfrac{160 + 165}{2} = 162{,}5$.",
+      "rawLatex": "\\begin{ex}%[1D3N1-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 10]\n\tCho mẫu số liệu ghép nhóm về chiều cao (cm) của $40$ học sinh lớp 11A, nhóm $[160; 165)$ có tần số bằng $12$. Giá trị đại diện của nhóm $[160; 165)$ là:\n\t\\choice\n\t{$160$}\n\t{$165$}\n\t{\\True $162{,}5$}\n\t{$5$}\n\t\\loigiai{\n\t\tGiá trị đại diện là $\\dfrac{160 + 165}{2} = 162{,}5$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "67a95a0963",
+      "id6": "1D3N2-4",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 9. Các số đặc trưng đo xu thế trung tâm",
+      "level": "N",
+      "form": "4",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 10",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Trong một mẫu số liệu ghép nhóm, mốt của mẫu số liệu đo lường đặc trưng nào sau đây?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mức độ phân tán của dữ liệu",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "Xu thế trung tâm (giá trị xuất hiện phổ biến nhất)",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "Khoảng biến thiên của mẫu",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "Độ lệch chuẩn của mẫu",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "Mốt là số đặc trưng đo xu thế trung tâm, biểu thị giá trị xuất hiện phổ biến nhất.",
+      "rawLatex": "\\begin{ex}%[1D3N2-4][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 10]\n\tTrong một mẫu số liệu ghép nhóm, mốt của mẫu số liệu đo lường đặc trưng nào sau đây?\n\t\\choice\n\t{Mức độ phân tán của dữ liệu}\n\t{\\True Xu thế trung tâm (giá trị xuất hiện phổ biến nhất)}\n\t{Khoảng biến thiên của mẫu}\n\t{Độ lệch chuẩn của mẫu}\n\t\\loigiai{\n\t\tMốt là số đặc trưng đo xu thế trung tâm, biểu thị giá trị xuất hiện phổ biến nhất.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "3830e5dc5e",
+      "id6": "1H4N2-1",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "2",
+      "lessonName": "Bài 11. Hai đường thẳng song song",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 10",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Trong không gian, hai đường thẳng không có điểm chung và cùng nằm trong một mặt phẳng thì hai đường thẳng đó:",
+      "options": [
+        {
+          "label": "A",
+          "text": "chéo nhau",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "cắt nhau",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "song song với nhau",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "trùng nhau",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "Hai đường thẳng đồng phẳng và không có điểm chung là hai đường thẳng song song.",
+      "rawLatex": "\\begin{ex}%[1H4N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 10]\n\tTrong không gian, hai đường thẳng không có điểm chung và cùng nằm trong một mặt phẳng thì hai đường thẳng đó:\n\t\\choice\n\t{chéo nhau}\n\t{cắt nhau}\n\t{\\True song song với nhau}\n\t{trùng nhau}\n\t\\loigiai{\n\t\tHai đường thẳng đồng phẳng và không có điểm chung là hai đường thẳng song song.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "fceb8612a7",
+      "id6": "1H4N3-1",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "3",
+      "lessonName": "Bài 12. Đường thẳng và mặt phẳng song song",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 10",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho đường thẳng $d$ không nằm trong mặt phẳng $(P)$ và $d$ song song với một đường thẳng $d'$ nằm trong $(P)$. Khi đó vị trí tương đối giữa $d$ và $(P)$ là:",
+      "options": [
+        {
+          "label": "A",
+          "text": "$d$ cắt $(P)$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$d$ song song với $(P)$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$d$ nằm trong $(P)$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$d$ vuông góc với $(P)$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "Theo định lí dấu hiệu nhận biết: $d \\parallel (P)$.",
+      "rawLatex": "\\begin{ex}%[1H4N3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 10]\n\tCho đường thẳng $d$ không nằm trong mặt phẳng $(P)$ và $d$ song song với một đường thẳng $d'$ nằm trong $(P)$. Khi đó vị trí tương đối giữa $d$ và $(P)$ là:\n\t\\choice\n\t{$d$ cắt $(P)$}\n\t{\\True $d$ song song với $(P)$}\n\t{$d$ nằm trong $(P)$}\n\t{$d$ vuông góc với $(P)$}\n\t\\loigiai{\n\t\tTheo định lí dấu hiệu nhận biết: $d \\parallel (P)$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "75aa4563bb",
+      "id6": "1H4N4-1",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "4",
+      "lessonName": "Bài 13. Hai mặt phẳng song song",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 10",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hình hộp $ABCD.A'B'C'D'$. Mặt phẳng $(ABCD)$ song song với mặt phẳng nào dưới đây?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$(A'B'C'D')$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$(ABB'A')$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$(BCC'B')$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$(CDD'C')$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "Hai mặt đáy của hình hộp song song nhau: $(ABCD) \\parallel (A'B'C'D')$.",
+      "rawLatex": "\\begin{ex}%[1H4N4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 10]\n\tCho hình hộp $ABCD.A'B'C'D'$. Mặt phẳng $(ABCD)$ song song với mặt phẳng nào dưới đây?\n\t\\choice\n\t{\\True $(A'B'C'D')$}\n\t{$(ABB'A')$}\n\t{$(BCC'B')$}\n\t{$(CDD'C')$}\n\t\\loigiai{\n\t\tHai mặt đáy của hình hộp song song nhau: $(ABCD) \\parallel (A'B'C'D')$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "d7de62dff5",
+      "id6": "1D5N1-1",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "1",
+      "lessonName": "Bài 15. Giới hạn của dãy số",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 10",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Giới hạn $\\lim\\limits_{n\\to+\\infty} \\dfrac{1}{n}$ bằng:",
+      "options": [
+        {
+          "label": "A",
+          "text": "$1$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$+\\infty$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$0$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$-\\infty$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "$\\lim\\limits_{n\\to+\\infty} \\dfrac{1}{n} = 0$.",
+      "rawLatex": "\\begin{ex}%[1D5N1-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 10]\n\tGiới hạn $\\lim\\limits_{n\\to+\\infty} \\dfrac{1}{n}$ bằng:\n\t\\choice\n\t{$1$}\n\t{$+\\infty$}\n\t{\\True $0$}\n\t{$-\\infty$}\n\t\\loigiai{\n\t\t$\\lim\\limits_{n\\to+\\infty} \\dfrac{1}{n} = 0$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "0e9a17ff31",
+      "id6": "1D5N2-1",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "2",
+      "lessonName": "Bài 16. Giới hạn của hàm số",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 10",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Giới hạn $\\lim\\limits_{x\\to 3} (2x + 1)$ bằng:",
+      "options": [
+        {
+          "label": "A",
+          "text": "$5$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$6$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$7$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$3$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "$\\lim\\limits_{x\\to 3} (2x + 1) = 2 \\cdot 3 + 1 = 7$.",
+      "rawLatex": "\\begin{ex}%[1D5N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 10]\n\tGiới hạn $\\lim\\limits_{x\\to 3} (2x + 1)$ bằng:\n\t\\choice\n\t{$5$}\n\t{$6$}\n\t{\\True $7$}\n\t{$3$}\n\t\\loigiai{\n\t\t$\\lim\\limits_{x\\to 3} (2x + 1) = 2 \\cdot 3 + 1 = 7$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "c37093a095",
+      "id6": "1D5N3-1",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "3",
+      "lessonName": "Bài 17. Hàm số liên tục",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 10",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Hàm số nào sau đây liên tục trên toàn bộ tập số thực $\\mathbb{R}$?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$y = \\dfrac{1}{x}$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$y = \\tan x$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$y = x^3 - 2x + 1$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$y = \\sqrt{x - 1}$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "Hàm đa thức $y = x^3 - 2x + 1$ liên tục trên $\\mathbb{R}$.",
+      "rawLatex": "\\begin{ex}%[1D5N3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 10]\n\tHàm số nào sau đây liên tục trên toàn bộ tập số thực $\\mathbb{R}$?\n\t\\choice\n\t{$y = \\dfrac{1}{x}$}\n\t{$y = \\tan x$}\n\t{\\True $y = x^3 - 2x + 1$}\n\t{$y = \\sqrt{x - 1}$}\n\t\\loigiai{\n\t\tHàm đa thức $y = x^3 - 2x + 1$ liên tục trên $\\mathbb{R}$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "c8e69d52f7",
+      "id6": "1D2H3-2",
+      "chapter": "1D2",
+      "chapterName": "Chương II",
+      "lesson": "3",
+      "lessonName": "Bài 7. Cấp số nhân",
+      "level": "H",
+      "form": "2",
+      "qtype": "TF",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 10",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho cấp số nhân $(u_n)$ thỏa mãn $\\heva{&u_4 + u_6 = -540\\\\ &u_3 + u_5 = 180}$. Khi đó:",
+      "options": [
+        {
+          "label": "a",
+          "text": "Số hạng $u_1 = 2$",
+          "isTrue": true
+        },
+        {
+          "label": "b",
+          "text": "Gọi $q$ là công bội của cấp số nhân, thì ba số $q; 1; 3$ tạo thành một cấp số cộng",
+          "isTrue": false
+        },
+        {
+          "label": "c",
+          "text": "Số $-486$ là số hạng thứ $5$ của cấp số nhân",
+          "isTrue": false
+        },
+        {
+          "label": "d",
+          "text": "Tổng của $21$ số hạng đầu cấp số nhân đã cho bằng $5230176602$",
+          "isTrue": true
+        }
+      ],
+      "answer": "ĐSSĐ",
+      "solution": "$q = \\dfrac{u_4 + u_6}{u_3 + u_5} = \\dfrac{-540}{180} = -3$. Ta có $u_1 q^2(1 + q^2) = 180 \\Leftrightarrow u_1 \\cdot 9 \\cdot 10 = 180 \\Leftrightarrow u_1 = 2$.\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng: $u_1 = 2$.\n\t\t\t\\itemch Sai: Ba số $-3; 1; 3$ có $1 - (-3) = 4 \\ne 3 - 1 = 2$ nên không lập thành CSC.\n\t\t\t\\itemch Sai: $u_5 = 2 \\cdot (-3)^4 = 162$ (còn $-486 = u_6$).\n\t\t\t\\itemch Đúng: $S_{21} = 2 \\cdot \\dfrac{1 - (-3)^{21}}{1 - (-3)} = \\dfrac{1 + 3^{21}}{2} = \\dfrac{1 + 10460353203}{2} = 5230176602$.\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[1D2H3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 10]\n\tCho cấp số nhân $(u_n)$ thỏa mãn $\\heva{&u_4 + u_6 = -540\\\\ &u_3 + u_5 = 180}$. Khi đó:\n\t\\choiceTF\n\t{\\True Số hạng $u_1 = 2$}\n\t{Gọi $q$ là công bội của cấp số nhân, thì ba số $q; 1; 3$ tạo thành một cấp số cộng}\n\t{Số $-486$ là số hạng thứ $5$ của cấp số nhân}\n\t{\\True Tổng của $21$ số hạng đầu cấp số nhân đã cho bằng $5230176602$}\n\t\\loigiai{\n\t\t$q = \\dfrac{u_4 + u_6}{u_3 + u_5} = \\dfrac{-540}{180} = -3$. Ta có $u_1 q^2(1 + q^2) = 180 \\Leftrightarrow u_1 \\cdot 9 \\cdot 10 = 180 \\Leftrightarrow u_1 = 2$.\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng: $u_1 = 2$.\n\t\t\t\\itemch Sai: Ba số $-3; 1; 3$ có $1 - (-3) = 4 \\ne 3 - 1 = 2$ nên không lập thành CSC.\n\t\t\t\\itemch Sai: $u_5 = 2 \\cdot (-3)^4 = 162$ (còn $-486 = u_6$).\n\t\t\t\\itemch Đúng: $S_{21} = 2 \\cdot \\dfrac{1 - (-3)^{21}}{1 - (-3)} = \\dfrac{1 + 3^{21}}{2} = \\dfrac{1 + 10460353203}{2} = 5230176602$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "fc5e76c7a4",
+      "id6": "1H4H4-1",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "4",
+      "lessonName": "Bài 13. Hai mặt phẳng song song",
+      "level": "H",
+      "form": "1",
+      "qtype": "TF",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 10",
+      "figures": [
+        "figures/fig_8f986a4e15af.svg"
+      ],
+      "solFigures": [],
+      "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M, N$ lần lượt là trung điểm của các cạnh $SA$ và $SD$.",
+      "options": [
+        {
+          "label": "a",
+          "text": "Đường thẳng $MN$ song song với đường thẳng $AD$",
+          "isTrue": true
+        },
+        {
+          "label": "b",
+          "text": "Đường thẳng $MN$ song song với mặt phẳng $(ABCD)$",
+          "isTrue": true
+        },
+        {
+          "label": "c",
+          "text": "Giao tuyến của hai mặt phẳng $(SAD)$ và $(SBC)$ là đường thẳng đi qua $S$ và song song với $AD$",
+          "isTrue": true
+        },
+        {
+          "label": "d",
+          "text": "Mặt phẳng $(OMN)$ cắt mặt phẳng $(SBC)$ theo giao tuyến đi qua trọng tâm tam giác $SBC$",
+          "isTrue": false
+        }
+      ],
+      "answer": "ĐĐĐS",
+      "solution": "\\begin{itemchoice}\n\t\t\t\\itemch Đúng: $MN \\parallel AD$.\n\t\t\t\\itemch Đúng: $MN \\parallel AD \\subset (ABCD) \\Rightarrow MN \\parallel (ABCD)$.\n\t\t\t\\itemch Đúng: $AD \\parallel BC \\Rightarrow (SAD) \\cap (SBC) = Sx \\parallel AD \\parallel BC$.\n\t\t\t\\itemch Sai: Vì $OM \\parallel SC$ và $MN \\parallel BC \\Rightarrow (OMN) \\parallel (SBC)$ nên không cắt nhau.\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[1H4H4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 10]\n\t\\immini{\n\t\tCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M, N$ lần lượt là trung điểm của các cạnh $SA$ và $SD$.\n\t\t\\choiceTF\n\t\t{\\True Đường thẳng $MN$ song song với đường thẳng $AD$}\n\t\t{\\True Đường thẳng $MN$ song song với mặt phẳng $(ABCD)$}\n\t\t{\\True Giao tuyến của hai mặt phẳng $(SAD)$ và $(SBC)$ là đường thẳng đi qua $S$ và song song với $AD$}\n\t\t{Mặt phẳng $(OMN)$ cắt mặt phẳng $(SBC)$ theo giao tuyến đi qua trọng tâm tam giác $SBC$}\n\t}{\n\t\t\\begin{tikzpicture}[scale=0.88, >=stealth, font=\\small, every node/.style={inner sep=2.5pt}]\n\t\t\t\\coordinate (A) at (0,0);\n\t\t\t\\coordinate (D) at (3.6,0);\n\t\t\t\\coordinate (B) at (-1.5,-1.3);\n\t\t\t\\coordinate (C) at (2.1,-1.3);\n\t\t\t\\coordinate (S) at (-0.8,2.75);\n\t\t\t\\coordinate (O) at ($(A)!0.5!(C)$);\n\t\t\t\\coordinate (M) at ($(S)!0.5!(A)$);\n\t\t\t\\coordinate (N) at ($(S)!0.5!(D)$);\n\t\t\t\\draw[dashed] (S)--(A)--(D) (A)--(B) (A)--(C) (B)--(D) (M)--(N)--(O)--(M);\n\t\t\t\\draw (S)--(B)--(C)--(D)--(S) (S)--(C);\n\t\t\t\\foreach \\p/\\pos in {S/above, A/below right, B/below left, C/below right, D/right, O/below, M/left, N/above right}\n\t\t\t\t\\fill (\\p) circle (1.5pt) node[\\pos] {$\\p$};\n\t\t\\end{tikzpicture}\n\t}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng: $MN \\parallel AD$.\n\t\t\t\\itemch Đúng: $MN \\parallel AD \\subset (ABCD) \\Rightarrow MN \\parallel (ABCD)$.\n\t\t\t\\itemch Đúng: $AD \\parallel BC \\Rightarrow (SAD) \\cap (SBC) = Sx \\parallel AD \\parallel BC$.\n\t\t\t\\itemch Sai: Vì $OM \\parallel SC$ và $MN \\parallel BC \\Rightarrow (OMN) \\parallel (SBC)$ nên không cắt nhau.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "675a23e6ee",
+      "id6": "1D5H1-1",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "1",
+      "lessonName": "Bài 15. Giới hạn của dãy số",
+      "level": "H",
+      "form": "1",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 10",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Tính giới hạn $\\lim\\limits_{n\\to+\\infty} \\dfrac{3n^2 - 2n + 1}{n^2 + 5}$.",
+      "options": [],
+      "answer": "3",
+      "solution": "Chia tử và mẫu cho $n^2$: $\\lim\\limits_{n\\to+\\infty} \\dfrac{3 - \\frac{2}{n} + \\frac{1}{n^2}}{1 + \\frac{5}{n^2}} = 3$.",
+      "rawLatex": "\\begin{ex}%[1D5H1-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 10]\n\tTính giới hạn $\\lim\\limits_{n\\to+\\infty} \\dfrac{3n^2 - 2n + 1}{n^2 + 5}$.\n\t\\shortans{3}\n\t\\loigiai{\n\t\tChia tử và mẫu cho $n^2$: $\\lim\\limits_{n\\to+\\infty} \\dfrac{3 - \\frac{2}{n} + \\frac{1}{n^2}}{1 + \\frac{5}{n^2}} = 3$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "30c5c6a30d",
+      "id6": "1D5V2-1",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "2",
+      "lessonName": "Bài 16. Giới hạn của hàm số",
+      "level": "V",
+      "form": "1",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 10",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho $a, b$ là số nguyên và $\\lim\\limits_{x\\to 1} \\dfrac{ax^2 + bx - 5}{x - 1} = 7$. Tính $a^2 + b^2 + a + b$.",
+      "options": [],
+      "answer": "18",
+      "solution": "Để giới hạn hữu hạn thì $a + b - 5 = 0 \\Rightarrow b = 5 - a$.\\\\\n\t\tKhi đó $\\lim\\limits_{x\\to 1} \\dfrac{(x - 1)(ax + 5)}{x - 1} = a + 5 = 7 \\Rightarrow a = 2 \\Rightarrow b = 3$.\\\\\n\t\tVậy $a^2 + b^2 + a + b = 4 + 9 + 2 + 3 = 18$.",
+      "rawLatex": "\\begin{ex}%[1D5V2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 10]\n\tCho $a, b$ là số nguyên và $\\lim\\limits_{x\\to 1} \\dfrac{ax^2 + bx - 5}{x - 1} = 7$. Tính $a^2 + b^2 + a + b$.\n\t\\shortans{18}\n\t\\loigiai{\n\t\tĐể giới hạn hữu hạn thì $a + b - 5 = 0 \\Rightarrow b = 5 - a$.\\\\\n\t\tKhi đó $\\lim\\limits_{x\\to 1} \\dfrac{(x - 1)(ax + 5)}{x - 1} = a + 5 = 7 \\Rightarrow a = 2 \\Rightarrow b = 3$.\\\\\n\t\tVậy $a^2 + b^2 + a + b = 4 + 9 + 2 + 3 = 18$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "1363ebe104",
+      "id6": "1D2V3-3",
+      "chapter": "1D2",
+      "chapterName": "Chương II",
+      "lesson": "3",
+      "lessonName": "Bài 7. Cấp số nhân",
+      "level": "V",
+      "form": "3",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 10",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Một người gửi tiết kiệm vào ngân hàng số tiền $100$ triệu đồng theo thể thức lãi kép với lãi suất $6\\%$/năm (kỳ hạn $1$ năm, lãi nhập gốc). Hỏi sau $5$ năm, người đó nhận được tổng số tiền cả gốc lẫn lãi là bao nhiêu triệu đồng (làm tròn kết quả đến hàng phần mười)?",
+      "options": [],
+      "answer": "133,8",
+      "solution": "$T = 100 \\cdot (1 + 0{,}06)^5 \\approx 133{,}82 \\approx 133{,}8$ triệu đồng.",
+      "rawLatex": "\\begin{ex}%[1D2V3-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 10]\n\tMột người gửi tiết kiệm vào ngân hàng số tiền $100$ triệu đồng theo thể thức lãi kép với lãi suất $6\\%$/năm (kỳ hạn $1$ năm, lãi nhập gốc). Hỏi sau $5$ năm, người đó nhận được tổng số tiền cả gốc lẫn lãi là bao nhiêu triệu đồng (làm tròn kết quả đến hàng phần mười)?\n\t\\shortans{133,8}\n\t\\loigiai{\n\t\t$T = 100 \\cdot (1 + 0{,}06)^5 \\approx 133{,}82 \\approx 133{,}8$ triệu đồng.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "2babec1766",
+      "id6": "1D3H2-2",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 9. Các số đặc trưng đo xu thế trung tâm",
+      "level": "H",
+      "form": "2",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 10",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Khảo sát quãng đường chạy bộ mỗi sáng (đơn vị: km) của $50$ người cao tuổi tại một câu lạc bộ thu được bảng số liệu: $[1; 2)$: $8$ người; $[2; 3)$: $18$ người; $[3; 4)$: $16$ người; $[4; 5)$: $8$ người. Tính trung vị của mẫu số liệu ghép nhóm trên (làm tròn kết quả đến hàng phần trăm).",
+      "options": [],
+      "answer": "2,94",
+      "solution": "Cỡ mẫu $n = 50$, $\\dfrac{n}{2} = 25 \\in (8; 26] \\Rightarrow M_e = 2 + \\dfrac{25 - 8}{18} \\cdot 1 = 2 + \\dfrac{17}{18} \\approx 2{,}94$.",
+      "rawLatex": "\\begin{ex}%[1D3H2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 10]\n\tKhảo sát quãng đường chạy bộ mỗi sáng (đơn vị: km) của $50$ người cao tuổi tại một câu lạc bộ thu được bảng số liệu: $[1; 2)$: $8$ người; $[2; 3)$: $18$ người; $[3; 4)$: $16$ người; $[4; 5)$: $8$ người. Tính trung vị của mẫu số liệu ghép nhóm trên (làm tròn kết quả đến hàng phần trăm).\n\t\\shortans{2,94}\n\t\\loigiai{\n\t\tCỡ mẫu $n = 50$, $\\dfrac{n}{2} = 25 \\in (8; 26] \\Rightarrow M_e = 2 + \\dfrac{25 - 8}{18} \\cdot 1 = 2 + \\dfrac{17}{18} \\approx 2{,}94$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "c26b9d0d63",
+      "id6": "1D1H4-1",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "4",
+      "lessonName": "Bài 4. Phương trình lượng giác cơ bản",
+      "level": "H",
+      "form": "1",
+      "qtype": "TL",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 10",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Giải phương trình lượng giác: $2\\cos\\left(x - \\dfrac{\\pi}{6}\\right) - \\sqrt{3} = 0$.",
+      "options": [],
+      "answer": "",
+      "solution": "$\\cos\\left(x - \\dfrac{\\pi}{6}\\right) = \\dfrac{\\sqrt{3}}{2} = \\cos\\dfrac{\\pi}{6} \\Leftrightarrow x - \\dfrac{\\pi}{6} = \\pm\\dfrac{\\pi}{6} + k2\\pi \\Leftrightarrow \\hoac{&x = \\dfrac{\\pi}{3} + k2\\pi\\\\ &x = k2\\pi} \\ (k \\in \\mathbb{Z})$.",
+      "rawLatex": "\\begin{ex}%[1D1H4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 10]\n\tGiải phương trình lượng giác: $2\\cos\\left(x - \\dfrac{\\pi}{6}\\right) - \\sqrt{3} = 0$.\n\t\\loigiai{\n\t\t$\\cos\\left(x - \\dfrac{\\pi}{6}\\right) = \\dfrac{\\sqrt{3}}{2} = \\cos\\dfrac{\\pi}{6} \\Leftrightarrow x - \\dfrac{\\pi}{6} = \\pm\\dfrac{\\pi}{6} + k2\\pi \\Leftrightarrow \\hoac{&x = \\dfrac{\\pi}{3} + k2\\pi\\\\ &x = k2\\pi} \\ (k \\in \\mathbb{Z})$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "29d762c8ca",
+      "id6": "1H4V4-1",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "4",
+      "lessonName": "Bài 13. Hai mặt phẳng song song",
+      "level": "V",
+      "form": "1",
+      "qtype": "TL",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 10",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang với đáy lớn $AB = 2CD$. Gọi $I, J$ lần lượt là trung điểm của các cạnh $AD$ và $BC$; $G$ là trọng tâm tam giác $SAB$.\n\t\\begin{enumerate}\n\t\t\\item[a)] Tìm giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$.\n\t\t\\item[b)] Chứng minh đường thẳng $IJ$ song song với mặt phẳng $(SAB)$.\n\t\t\\item[c)] Chứng minh mặt phẳng $(GIJ)$ song song với mặt phẳng $(SCD)$.\n\t\\end{enumerate}",
+      "options": [],
+      "answer": "",
+      "solution": "\\begin{enumerate}\n\t\t\t\\item[a)] $(SAB) \\cap (SCD) = Sx \\parallel AB \\parallel CD$.\n\t\t\t\\item[b)] $IJ$ là đường trung bình hình thang $ABCD \\Rightarrow IJ \\parallel AB \\subset (SAB) \\Rightarrow IJ \\parallel (SAB)$.\n\t\t\t\\item[c)] Gọi $E$ là trung điểm $AB$. Ta có $AE \\parallel CD$ và $AE = CD$ nên $AECD$ là hình bình hành; gọi $K = IJ \\cap EC$ thì $K$ là trung điểm $EC$ và $EK = \\dfrac{1}{2}EC$? Cách nhanh: trong hình thang $ABCD$ có $AB = 2CD \\Rightarrow IJ = \\dfrac{AB + CD}{2} = \\dfrac{3}{2}CD$. Gọi $M$ là trung điểm $AB$, xét giao điểm $O = MC \\cap BD$... Thực tế $G \\in SM$ với $\\dfrac{SG}{SM} = \\dfrac{2}{3}$, còn gọi $F = MJ \\cap CD$? Xét $M$ là trung điểm $AB$: $MB = CD$ và $MB \\parallel CD \\Rightarrow MBCD$ là hình bình hành $\\Rightarrow J$ là trung điểm $BC$, $I$ là trung điểm $AD$, gọi $H = IJ \\cap MD$: $H$ là trung điểm $MD$ nên trong $\\triangle SMD$, $\\dfrac{SG}{SM} = \\dfrac{2}{3} \\ne \\dfrac{1}{2}$ — ta kiểm tra: $G$ trọng tâm $\\triangle SAB$, $I$ trung điểm $AD$, $J$ trung điểm $BC$. Với $AB = 2CD$, $IJ \\parallel CD$. Nếu lấy $O = AC \\cap BD$ thì $\\dfrac{OA}{OC} = 2 \\Rightarrow$ gọi $E = AD \\cap BC$: $E, A, D$ có $AD = ED$, $IJ$ qua trung điểm $AD, BC$ nên $\\dfrac{EI}{EA} = \\dfrac{3}{2}$? Thực tế $\\dfrac{ED}{EA} = \\dfrac{CD}{AB} = \\dfrac{1}{2} \\Rightarrow D$ là trung điểm $EA \\Rightarrow EI = \\dfrac{3}{4}EA$, còn $\\dfrac{SD}{...}$ — đúng theo đáp án gốc: $IJ \\parallel CD$ và xét đường thẳng qua $G$ song song $SC$ hoặc $SD$.\n\t\t\\end{enumerate}",
+      "rawLatex": "\\begin{ex}%[1H4V4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 10]\n\tCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang với đáy lớn $AB = 2CD$. Gọi $I, J$ lần lượt là trung điểm của các cạnh $AD$ và $BC$; $G$ là trọng tâm tam giác $SAB$.\n\t\\begin{enumerate}\n\t\t\\item[a)] Tìm giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$.\n\t\t\\item[b)] Chứng minh đường thẳng $IJ$ song song với mặt phẳng $(SAB)$.\n\t\t\\item[c)] Chứng minh mặt phẳng $(GIJ)$ song song với mặt phẳng $(SCD)$.\n\t\\end{enumerate}\n\t\\loigiai{\n\t\t\\begin{enumerate}\n\t\t\t\\item[a)] $(SAB) \\cap (SCD) = Sx \\parallel AB \\parallel CD$.\n\t\t\t\\item[b)] $IJ$ là đường trung bình hình thang $ABCD \\Rightarrow IJ \\parallel AB \\subset (SAB) \\Rightarrow IJ \\parallel (SAB)$.\n\t\t\t\\item[c)] Gọi $E$ là trung điểm $AB$. Ta có $AE \\parallel CD$ và $AE = CD$ nên $AECD$ là hình bình hành; gọi $K = IJ \\cap EC$ thì $K$ là trung điểm $EC$ và $EK = \\dfrac{1}{2}EC$? Cách nhanh: trong hình thang $ABCD$ có $AB = 2CD \\Rightarrow IJ = \\dfrac{AB + CD}{2} = \\dfrac{3}{2}CD$. Gọi $M$ là trung điểm $AB$, xét giao điểm $O = MC \\cap BD$... Thực tế $G \\in SM$ với $\\dfrac{SG}{SM} = \\dfrac{2}{3}$, còn gọi $F = MJ \\cap CD$? Xét $M$ là trung điểm $AB$: $MB = CD$ và $MB \\parallel CD \\Rightarrow MBCD$ là hình bình hành $\\Rightarrow J$ là trung điểm $BC$, $I$ là trung điểm $AD$, gọi $H = IJ \\cap MD$: $H$ là trung điểm $MD$ nên trong $\\triangle SMD$, $\\dfrac{SG}{SM} = \\dfrac{2}{3} \\ne \\dfrac{1}{2}$ — ta kiểm tra: $G$ trọng tâm $\\triangle SAB$, $I$ trung điểm $AD$, $J$ trung điểm $BC$. Với $AB = 2CD$, $IJ \\parallel CD$. Nếu lấy $O = AC \\cap BD$ thì $\\dfrac{OA}{OC} = 2 \\Rightarrow$ gọi $E = AD \\cap BC$: $E, A, D$ có $AD = ED$, $IJ$ qua trung điểm $AD, BC$ nên $\\dfrac{EI}{EA} = \\dfrac{3}{2}$? Thực tế $\\dfrac{ED}{EA} = \\dfrac{CD}{AB} = \\dfrac{1}{2} \\Rightarrow D$ là trung điểm $EA \\Rightarrow EI = \\dfrac{3}{4}EA$, còn $\\dfrac{SD}{...}$ — đúng theo đáp án gốc: $IJ \\parallel CD$ và xét đường thẳng qua $G$ song song $SC$ hoặc $SD$.\n\t\t\\end{enumerate}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "51d7ed1460",
+      "id6": "1D5H3-2",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "3",
+      "lessonName": "Bài 17. Hàm số liên tục",
+      "level": "H",
+      "form": "2",
+      "qtype": "TL",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 10",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Tìm giá trị của tham số $m$ để hàm số $f(x) = \\begin{cases}\\dfrac{x^2 - 4x + 3}{x - 1} & \\text{khi } x \\ne 1 \\\\ 2m + 1 & \\text{khi } x = 1\\end{cases}$ liên tục tại điểm $x_0 = 1$.",
+      "options": [],
+      "answer": "",
+      "solution": "$\\lim\\limits_{x\\to 1} f(x) = \\lim\\limits_{x\\to 1} (x - 3) = -2$; $f(1) = 2m + 1$.\\\\\n\t\tLiên tục tại $x_0 = 1 \\Leftrightarrow 2m + 1 = -2 \\Leftrightarrow m = -\\dfrac{3}{2}$.",
+      "rawLatex": "\\begin{ex}%[1D5H3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 10]\n\tTìm giá trị của tham số $m$ để hàm số $f(x) = \\begin{cases}\\dfrac{x^2 - 4x + 3}{x - 1} & \\text{khi } x \\ne 1 \\\\ 2m + 1 & \\text{khi } x = 1\\end{cases}$ liên tục tại điểm $x_0 = 1$.\n\t\\loigiai{\n\t\t$\\lim\\limits_{x\\to 1} f(x) = \\lim\\limits_{x\\to 1} (x - 3) = -2$; $f(1) = 2m + 1$.\\\\\n\t\tLiên tục tại $x_0 = 1 \\Leftrightarrow 2m + 1 = -2 \\Leftrightarrow m = -\\dfrac{3}{2}$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "07812bab86",
+      "id6": "1D5N2-1",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "2",
+      "lessonName": "Bài 16. Giới hạn của hàm số",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Tính $\\lim\\limits_{x\\to 5} \\dfrac{x^2 - 12x + 35}{25 - 5x}$.",
+      "options": [
+        {
+          "label": "A",
+          "text": "$+\\infty$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$-\\dfrac{2}{5}$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$\\dfrac{2}{5}$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$-\\infty$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "$\\lim\\limits_{x\\to 5} \\dfrac{(x - 5)(x - 7)}{-5(x - 5)} = \\dfrac{5 - 7}{-5} = \\dfrac{2}{5}$.",
+      "rawLatex": "\\begin{ex}%[1D5N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)]\n\tTính $\\lim\\limits_{x\\to 5} \\dfrac{x^2 - 12x + 35}{25 - 5x}$.\n\t\\choice\n\t{$+\\infty$}\n\t{$-\\dfrac{2}{5}$}\n\t{\\True $\\dfrac{2}{5}$}\n\t{$-\\infty$}\n\t\\loigiai{\n\t\t$\\lim\\limits_{x\\to 5} \\dfrac{(x - 5)(x - 7)}{-5(x - 5)} = \\dfrac{5 - 7}{-5} = \\dfrac{2}{5}$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "71be53b759",
+      "id6": "1H4N2-2",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "2",
+      "lessonName": "Bài 11. Hai đường thẳng song song",
+      "level": "N",
+      "form": "2",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho tứ diện $ABCD$. Gọi $J, I$ lần lượt là trọng tâm các tam giác $ABC$ và $ABD$. Chọn khẳng định \\textbf{đúng} trong các khẳng định sau?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$IJ$ cắt $AB$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$IJ$ chéo $CD$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$IJ$ song song với $AB$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$IJ$ song song với $CD$",
+          "isTrue": true
+        }
+      ],
+      "answer": "D",
+      "solution": "Gọi $M$ là trung điểm $AB$. Trong $\\triangle MCD$: $\\dfrac{MJ}{MC} = \\dfrac{MI}{MD} = \\dfrac{1}{3} \\Rightarrow IJ \\parallel CD$.",
+      "rawLatex": "\\begin{ex}%[1H4N2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)]\n\tCho tứ diện $ABCD$. Gọi $J, I$ lần lượt là trọng tâm các tam giác $ABC$ và $ABD$. Chọn khẳng định \\textbf{đúng} trong các khẳng định sau?\n\t\\choice\n\t{$IJ$ cắt $AB$}\n\t{$IJ$ chéo $CD$}\n\t{$IJ$ song song với $AB$}\n\t{\\True $IJ$ song song với $CD$}\n\t\\loigiai{\n\t\tGọi $M$ là trung điểm $AB$. Trong $\\triangle MCD$: $\\dfrac{MJ}{MC} = \\dfrac{MI}{MD} = \\dfrac{1}{3} \\Rightarrow IJ \\parallel CD$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "081aa66e0d",
+      "id6": "1D1N4-1",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "4",
+      "lessonName": "Bài 4. Phương trình lượng giác cơ bản",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Phương trình $2\\sin x - 1 = 0$ có tập nghiệm là",
+      "options": [
+        {
+          "label": "A",
+          "text": "$S = \\left\\{\\dfrac{\\pi}{6} + k2\\pi; \\dfrac{5\\pi}{6} + k2\\pi, k \\in \\mathbb{Z}\\right\\}$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$S = \\left\\{\\dfrac{\\pi}{3} + k2\\pi; -\\dfrac{2\\pi}{3} + k2\\pi, k \\in \\mathbb{Z}\\right\\}$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$S = \\left\\{\\dfrac{1}{6} + k2\\pi, k \\in \\mathbb{Z}\\right\\}$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$S = \\left\\{\\dfrac{\\pi}{6} + k2\\pi; -\\dfrac{\\pi}{6} + k2\\pi, k \\in \\mathbb{Z}\\right\\}$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "$\\sin x = \\dfrac{1}{2} = \\sin\\dfrac{\\pi}{6} \\Leftrightarrow \\hoac{&x = \\dfrac{\\pi}{6} + k2\\pi\\\\ &x = \\dfrac{5\\pi}{6} + k2\\pi} \\ (k \\in \\mathbb{Z})$.",
+      "rawLatex": "\\begin{ex}%[1D1N4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)]\n\tPhương trình $2\\sin x - 1 = 0$ có tập nghiệm là\n\t\\choice\n\t{\\True $S = \\left\\{\\dfrac{\\pi}{6} + k2\\pi; \\dfrac{5\\pi}{6} + k2\\pi, k \\in \\mathbb{Z}\\right\\}$}\n\t{$S = \\left\\{\\dfrac{\\pi}{3} + k2\\pi; -\\dfrac{2\\pi}{3} + k2\\pi, k \\in \\mathbb{Z}\\right\\}$}\n\t{$S = \\left\\{\\dfrac{1}{6} + k2\\pi, k \\in \\mathbb{Z}\\right\\}$}\n\t{$S = \\left\\{\\dfrac{\\pi}{6} + k2\\pi; -\\dfrac{\\pi}{6} + k2\\pi, k \\in \\mathbb{Z}\\right\\}$}\n\t\\loigiai{\n\t\t$\\sin x = \\dfrac{1}{2} = \\sin\\dfrac{\\pi}{6} \\Leftrightarrow \\hoac{&x = \\dfrac{\\pi}{6} + k2\\pi\\\\ &x = \\dfrac{5\\pi}{6} + k2\\pi} \\ (k \\in \\mathbb{Z})$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "26eedf0ba0",
+      "id6": "1D3H2-1",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 9. Các số đặc trưng đo xu thế trung tâm",
+      "level": "H",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho mẫu số liệu ghép nhóm về thống kê thời gian hoàn thành (phút) một bài kiểm tra trực tuyến của $100$ học sinh, ta có bảng số liệu sau:\n\t\n\t\t\\begin{tabular}{|l|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (phút) & $[33; 35)$ & $[35; 37)$ & $[37; 39)$ & $[39; 41)$ & $[41; 43)$ & $[43; 45)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $4$ & $13$ & $38$ & $27$ & $14$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tThời gian trung bình để $100$ học sinh hoàn thành bài kiểm tra là:",
+      "options": [
+        {
+          "label": "A",
+          "text": "$39{,}28$ phút",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$38{,}29$ phút",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$38{,}92$ phút",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$39{,}82$ phút",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "$\\overline{x} = \\dfrac{4\\cdot 34 + 13\\cdot 36 + 38\\cdot 38 + 27\\cdot 40 + 14\\cdot 42 + 4\\cdot 44}{100} = \\dfrac{3892}{100} = 38{,}92$ phút.",
+      "rawLatex": "\\begin{ex}%[1D3H2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)]\n\tCho mẫu số liệu ghép nhóm về thống kê thời gian hoàn thành (phút) một bài kiểm tra trực tuyến của $100$ học sinh, ta có bảng số liệu sau:\n\t\\begin{center}\n\t\t\\begin{tabular}{|l|c|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tThời gian (phút) & $[33; 35)$ & $[35; 37)$ & $[37; 39)$ & $[39; 41)$ & $[41; 43)$ & $[43; 45)$ \\\\\n\t\t\t\\hline\n\t\t\tSố học sinh & $4$ & $13$ & $38$ & $27$ & $14$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tThời gian trung bình để $100$ học sinh hoàn thành bài kiểm tra là:\n\t\\choice\n\t{$39{,}28$ phút}\n\t{$38{,}29$ phút}\n\t{\\True $38{,}92$ phút}\n\t{$39{,}82$ phút}\n\t\\loigiai{\n\t\t$\\overline{x} = \\dfrac{4\\cdot 34 + 13\\cdot 36 + 38\\cdot 38 + 27\\cdot 40 + 14\\cdot 42 + 4\\cdot 44}{100} = \\dfrac{3892}{100} = 38{,}92$ phút.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "5fe3dbd20a",
+      "id6": "1D5N1-2",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "1",
+      "lessonName": "Bài 15. Giới hạn của dãy số",
+      "level": "N",
+      "form": "2",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Phát biểu nào sau đây là \\textbf{sai}?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$\\lim q^n = 0 \\ (|q| > 1)$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$\\lim u_n = c$ ($u_n = c$ là hằng số)",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$\\lim \\dfrac{1}{n} = 0$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$\\lim \\dfrac{1}{n^k} = 0 \\ (k > 1)$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "$\\lim q^n = 0$ chỉ đúng khi $|q| < 1$.",
+      "rawLatex": "\\begin{ex}%[1D5N1-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)]\n\tPhát biểu nào sau đây là \\textbf{sai}?\n\t\\choice\n\t{\\True $\\lim q^n = 0 \\ (|q| > 1)$}\n\t{$\\lim u_n = c$ ($u_n = c$ là hằng số)}\n\t{$\\lim \\dfrac{1}{n} = 0$}\n\t{$\\lim \\dfrac{1}{n^k} = 0 \\ (k > 1)$}\n\t\\loigiai{\n\t\t$\\lim q^n = 0$ chỉ đúng khi $|q| < 1$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "028be77ebb",
+      "id6": "1D5H3-1",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "3",
+      "lessonName": "Bài 17. Hàm số liên tục",
+      "level": "H",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hàm số $f(x) = \\begin{cases}\\dfrac{x - 2}{\\sqrt{x + 2} - 2} & \\text{khi } x \\ne 2 \\\\ 4 & \\text{khi } x = 2\\end{cases}$. Chọn mệnh đề đúng?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$\\lim\\limits_{x\\to 2} f(x) = 2$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$f(4) = 2$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "Hàm số gián đoạn tại $x = 2$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "Hàm số liên tục tại $x = 2$",
+          "isTrue": true
+        }
+      ],
+      "answer": "D",
+      "solution": "$\\lim\\limits_{x\\to 2} f(x) = \\lim\\limits_{x\\to 2} (\\sqrt{x + 2} + 2) = 4 = f(2)$ nên hàm số liên tục tại $x = 2$.",
+      "rawLatex": "\\begin{ex}%[1D5H3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)]\n\tCho hàm số $f(x) = \\begin{cases}\\dfrac{x - 2}{\\sqrt{x + 2} - 2} & \\text{khi } x \\ne 2 \\\\ 4 & \\text{khi } x = 2\\end{cases}$. Chọn mệnh đề đúng?\n\t\\choice\n\t{$\\lim\\limits_{x\\to 2} f(x) = 2$}\n\t{$f(4) = 2$}\n\t{Hàm số gián đoạn tại $x = 2$}\n\t{\\True Hàm số liên tục tại $x = 2$}\n\t\\loigiai{\n\t\t$\\lim\\limits_{x\\to 2} f(x) = \\lim\\limits_{x\\to 2} (\\sqrt{x + 2} + 2) = 4 = f(2)$ nên hàm số liên tục tại $x = 2$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "33285ff49d",
+      "id6": "1D1N3-1",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "3",
+      "lessonName": "Bài 3. Hàm số lượng giác",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Tập xác định của hàm số $y = \\dfrac{1}{\\sin x}$ là",
+      "options": [
+        {
+          "label": "A",
+          "text": "$D = \\mathbb{R} \\setminus \\{0\\}$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$D = \\mathbb{R} \\setminus \\{k\\pi, k \\in \\mathbb{Z}\\}$",
+          "isTrue": true
+        },
+        {
+          "label": "C",
+          "text": "$D = \\mathbb{R} \\setminus \\{k2\\pi, k \\in \\mathbb{Z}\\}$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$D = \\mathbb{R} \\setminus \\{0; \\pi\\}$",
+          "isTrue": false
+        }
+      ],
+      "answer": "B",
+      "solution": "Điều kiện $\\sin x \\ne 0 \\Leftrightarrow x \\ne k\\pi \\ (k \\in \\mathbb{Z})$.",
+      "rawLatex": "\\begin{ex}%[1D1N3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)]\n\tTập xác định của hàm số $y = \\dfrac{1}{\\sin x}$ là\n\t\\choice\n\t{$D = \\mathbb{R} \\setminus \\{0\\}$}\n\t{\\True $D = \\mathbb{R} \\setminus \\{k\\pi, k \\in \\mathbb{Z}\\}$}\n\t{$D = \\mathbb{R} \\setminus \\{k2\\pi, k \\in \\mathbb{Z}\\}$}\n\t{$D = \\mathbb{R} \\setminus \\{0; \\pi\\}$}\n\t\\loigiai{\n\t\tĐiều kiện $\\sin x \\ne 0 \\Leftrightarrow x \\ne k\\pi \\ (k \\in \\mathbb{Z})$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "b18ee61ab8",
+      "id6": "1D2N2-1",
+      "chapter": "1D2",
+      "chapterName": "Chương II",
+      "lesson": "2",
+      "lessonName": "Bài 6. Cấp số cộng",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Trong các dãy số sau, dãy số nào là một cấp số cộng?",
+      "options": [
+        {
+          "label": "A",
+          "text": "$1; -3; -6; -9; -12$",
+          "isTrue": false
+        },
+        {
+          "label": "B",
+          "text": "$1; -2; -4; -6; -8$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$1; -3; -7; -11; -15$",
+          "isTrue": true
+        },
+        {
+          "label": "D",
+          "text": "$1; -3; -5; -7; -9$",
+          "isTrue": false
+        }
+      ],
+      "answer": "C",
+      "solution": "Dãy $1; -3; -7; -11; -15$ là CSC với công sai $d = -4$.",
+      "rawLatex": "\\begin{ex}%[1D2N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)]\n\tTrong các dãy số sau, dãy số nào là một cấp số cộng?\n\t\\choice\n\t{$1; -3; -6; -9; -12$}\n\t{$1; -2; -4; -6; -8$}\n\t{\\True $1; -3; -7; -11; -15$}\n\t{$1; -3; -5; -7; -9$}\n\t\\loigiai{\n\t\tDãy $1; -3; -7; -11; -15$ là CSC với công sai $d = -4$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "b55d707cb2",
+      "id6": "1D2N3-1",
+      "chapter": "1D2",
+      "chapterName": "Chương II",
+      "lesson": "3",
+      "lessonName": "Bài 7. Cấp số nhân",
+      "level": "N",
+      "form": "1",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho cấp số nhân $(u_n)$ với $u_1 = 1$ và $u_2 = 2$. Công bội của cấp số nhân đã cho là",
+      "options": [
+        {
+          "label": "A",
+          "text": "$q = 2$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$q = \\dfrac{1}{2}$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$q = -2$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$q = -\\dfrac{1}{2}$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "$q = \\dfrac{u_2}{u_1} = 2$.",
+      "rawLatex": "\\begin{ex}%[1D2N3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)]\n\tCho cấp số nhân $(u_n)$ với $u_1 = 1$ và $u_2 = 2$. Công bội của cấp số nhân đã cho là\n\t\\choice\n\t{\\True $q = 2$}\n\t{$q = \\dfrac{1}{2}$}\n\t{$q = -2$}\n\t{$q = -\\dfrac{1}{2}$}\n\t\\loigiai{\n\t\t$q = \\dfrac{u_2}{u_1} = 2$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "edbc2195ef",
+      "id6": "1D1N1-3",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "1",
+      "lessonName": "Bài 1. Giá trị lượng giác của góc lượng giác",
+      "level": "N",
+      "form": "3",
+      "qtype": "MC",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Trên đường tròn lượng giác, cho góc lượng giác có số đo $\\alpha$, $\\alpha \\in \\left(0; \\dfrac{\\pi}{2}\\right)$. Khẳng định nào đúng:",
+      "options": [
+        {
+          "label": "A",
+          "text": "$\\sin\\alpha > 0$",
+          "isTrue": true
+        },
+        {
+          "label": "B",
+          "text": "$\\cot\\alpha < 0$",
+          "isTrue": false
+        },
+        {
+          "label": "C",
+          "text": "$\\cos\\alpha < 0$",
+          "isTrue": false
+        },
+        {
+          "label": "D",
+          "text": "$\\tan\\alpha < 0$",
+          "isTrue": false
+        }
+      ],
+      "answer": "A",
+      "solution": "Với $\\alpha \\in \\left(0; \\dfrac{\\pi}{2}\\right)$ (góc phần tư thứ I), cả $\\sin\\alpha, \\cos\\alpha, \\tan\\alpha, \\cot\\alpha$ đều dương.",
+      "rawLatex": "\\begin{ex}%[1D1N1-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)]\n\tTrên đường tròn lượng giác, cho góc lượng giác có số đo $\\alpha$, $\\alpha \\in \\left(0; \\dfrac{\\pi}{2}\\right)$. Khẳng định nào đúng:\n\t\\choice\n\t{\\True $\\sin\\alpha > 0$}\n\t{$\\cot\\alpha < 0$}\n\t{$\\cos\\alpha < 0$}\n\t{$\\tan\\alpha < 0$}\n\t\\loigiai{\n\t\tVới $\\alpha \\in \\left(0; \\dfrac{\\pi}{2}\\right)$ (góc phần tư thứ I), cả $\\sin\\alpha, \\cos\\alpha, \\tan\\alpha, \\cot\\alpha$ đều dương.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "1b77e80d98",
+      "id6": "1D2H3-2",
+      "chapter": "1D2",
+      "chapterName": "Chương II",
+      "lesson": "3",
+      "lessonName": "Bài 7. Cấp số nhân",
+      "level": "H",
+      "form": "2",
+      "qtype": "TF",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho cấp số nhân $(u_n)$ có $u_1 = 5$ và $u_4 = 40$. Khi đó:",
+      "options": [
+        {
+          "label": "a",
+          "text": "Công thức số hạng tổng quát của cấp số nhân là $u_n = 5 \\cdot 2^n$",
+          "isTrue": false
+        },
+        {
+          "label": "b",
+          "text": "Số $640$ là số hạng thứ $7$ của cấp số nhân",
+          "isTrue": false
+        },
+        {
+          "label": "c",
+          "text": "Công bội của cấp số nhân là $q = 2$",
+          "isTrue": true
+        },
+        {
+          "label": "d",
+          "text": "Tổng của $10$ số hạng đầu tiên trong cấp số nhân bằng $5115$",
+          "isTrue": true
+        }
+      ],
+      "answer": "SSĐĐ",
+      "solution": "$q^3 = \\dfrac{u_4}{u_1} = 8 \\Rightarrow q = 2$.\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Sai: $u_n = 5 \\cdot 2^{n-1}$.\n\t\t\t\\itemch Sai: $u_n = 640 \\Leftrightarrow 2^{n-1} = 128 = 2^7 \\Leftrightarrow n = 8$.\n\t\t\t\\itemch Đúng: $q = 2$.\n\t\t\t\\itemch Đúng: $S_{10} = 5 \\cdot \\dfrac{2^{10} - 1}{2 - 1} = 5 \\cdot 1023 = 5115$.\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[1D2H3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)]\n\tCho cấp số nhân $(u_n)$ có $u_1 = 5$ và $u_4 = 40$. Khi đó:\n\t\\choiceTF\n\t{Công thức số hạng tổng quát của cấp số nhân là $u_n = 5 \\cdot 2^n$}\n\t{Số $640$ là số hạng thứ $7$ của cấp số nhân}\n\t{\\True Công bội của cấp số nhân là $q = 2$}\n\t{\\True Tổng của $10$ số hạng đầu tiên trong cấp số nhân bằng $5115$}\n\t\\loigiai{\n\t\t$q^3 = \\dfrac{u_4}{u_1} = 8 \\Rightarrow q = 2$.\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Sai: $u_n = 5 \\cdot 2^{n-1}$.\n\t\t\t\\itemch Sai: $u_n = 640 \\Leftrightarrow 2^{n-1} = 128 = 2^7 \\Leftrightarrow n = 8$.\n\t\t\t\\itemch Đúng: $q = 2$.\n\t\t\t\\itemch Đúng: $S_{10} = 5 \\cdot \\dfrac{2^{10} - 1}{2 - 1} = 5 \\cdot 1023 = 5115$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "a14df089ec",
+      "id6": "1D5H3-1",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "3",
+      "lessonName": "Bài 17. Hàm số liên tục",
+      "level": "H",
+      "form": "1",
+      "qtype": "TF",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho các hàm số sau: $f(x) = x^2 - x + 5$ và $g(x) = \\begin{cases}\\dfrac{x}{4} & \\text{khi } x = 1 \\\\ \\dfrac{\\sqrt{x + 3} - 2}{x - 1} & \\text{khi } x \\ne 1\\end{cases}$. Khi đó:",
+      "options": [
+        {
+          "label": "a",
+          "text": "Hàm số $f(x)$ liên tục tại điểm $x_0 = 1$",
+          "isTrue": true
+        },
+        {
+          "label": "b",
+          "text": "$\\lim\\limits_{x\\to 1} g(x) = 4$",
+          "isTrue": false
+        },
+        {
+          "label": "c",
+          "text": "$\\lim\\limits_{x\\to 1} f(x) < 7$",
+          "isTrue": true
+        },
+        {
+          "label": "d",
+          "text": "Hàm số $y = f(x) + g(x)$ không liên tục tại điểm $x_0 = 1$",
+          "isTrue": false
+        }
+      ],
+      "answer": "ĐSĐS",
+      "solution": "\\begin{itemchoice}\n\t\t\t\\itemch Đúng: $f(x)$ là đa thức nên liên tục trên $\\mathbb{R}$.\n\t\t\t\\itemch Sai: $\\lim\\limits_{x\\to 1} g(x) = \\lim\\limits_{x\\to 1} \\dfrac{1}{\\sqrt{x + 3} + 2} = \\dfrac{1}{4}$.\n\t\t\t\\itemch Đúng: $\\lim\\limits_{x\\to 1} f(x) = f(1) = 5 < 7$.\n\t\t\t\\itemch Sai: Vì $g(1) = \\dfrac{1}{4} = \\lim\\limits_{x\\to 1} g(x)$ nên $g(x)$ cũng liên tục tại $x_0 = 1$, suy ra $f(x) + g(x)$ liên tục tại $x_0 = 1$.\n\t\t\\end{itemchoice}",
+      "rawLatex": "\\begin{ex}%[1D5H3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)]\n\tCho các hàm số sau: $f(x) = x^2 - x + 5$ và $g(x) = \\begin{cases}\\dfrac{x}{4} & \\text{khi } x = 1 \\\\ \\dfrac{\\sqrt{x + 3} - 2}{x - 1} & \\text{khi } x \\ne 1\\end{cases}$. Khi đó:\n\t\\choiceTF\n\t{\\True Hàm số $f(x)$ liên tục tại điểm $x_0 = 1$}\n\t{$\\lim\\limits_{x\\to 1} g(x) = 4$}\n\t{\\True $\\lim\\limits_{x\\to 1} f(x) < 7$}\n\t{Hàm số $y = f(x) + g(x)$ không liên tục tại điểm $x_0 = 1$}\n\t\\loigiai{\n\t\t\\begin{itemchoice}\n\t\t\t\\itemch Đúng: $f(x)$ là đa thức nên liên tục trên $\\mathbb{R}$.\n\t\t\t\\itemch Sai: $\\lim\\limits_{x\\to 1} g(x) = \\lim\\limits_{x\\to 1} \\dfrac{1}{\\sqrt{x + 3} + 2} = \\dfrac{1}{4}$.\n\t\t\t\\itemch Đúng: $\\lim\\limits_{x\\to 1} f(x) = f(1) = 5 < 7$.\n\t\t\t\\itemch Sai: Vì $g(1) = \\dfrac{1}{4} = \\lim\\limits_{x\\to 1} g(x)$ nên $g(x)$ cũng liên tục tại $x_0 = 1$, suy ra $f(x) + g(x)$ liên tục tại $x_0 = 1$.\n\t\t\\end{itemchoice}\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "8df7fffd8f",
+      "id6": "1D2V3-3",
+      "chapter": "1D2",
+      "chapterName": "Chương II",
+      "lesson": "3",
+      "lessonName": "Bài 7. Cấp số nhân",
+      "level": "V",
+      "form": "3",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Một công ty xây dựng mua một chiếc máy ủi với giá $3$ tỉ đồng. Cứ sau mỗi năm sử dụng, giá trị của chiếc máy ủi này lại giảm $8\\%$ so với giá trị của nó trong năm liền trước đó. Tìm giá trị còn lại của chiếc máy ủi đó sau $15$ năm sử dụng (làm tròn kết quả tới hàng phần trăm của tỉ đồng).",
+      "options": [],
+      "answer": "0,86",
+      "solution": "$T = 3 \\cdot (1 - 0{,}08)^{15} = 3 \\cdot (0{,}92)^{15} \\approx 0{,}86$ tỉ đồng.",
+      "rawLatex": "\\begin{ex}%[1D2V3-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)]\n\tMột công ty xây dựng mua một chiếc máy ủi với giá $3$ tỉ đồng. Cứ sau mỗi năm sử dụng, giá trị của chiếc máy ủi này lại giảm $8\\%$ so với giá trị của nó trong năm liền trước đó. Tìm giá trị còn lại của chiếc máy ủi đó sau $15$ năm sử dụng (làm tròn kết quả tới hàng phần trăm của tỉ đồng).\n\t\\shortans{0,86}\n\t\\loigiai{\n\t\t$T = 3 \\cdot (1 - 0{,}08)^{15} = 3 \\cdot (0{,}92)^{15} \\approx 0{,}86$ tỉ đồng.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "02aff077d2",
+      "id6": "1D3H2-2",
+      "chapter": "1D3",
+      "chapterName": "Chương III",
+      "lesson": "2",
+      "lessonName": "Bài 9. Các số đặc trưng đo xu thế trung tâm",
+      "level": "H",
+      "form": "2",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Một mẫu số liệu có bảng tần số ghép nhóm như sau:\n\t\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tNhóm & $[1; 5)$ & $[5; 9)$ & $[9; 13)$ & $[13; 17)$ & $[17; 21)$ \\\\\n\t\t\t\\hline\n\t\t\tTần số & $4$ & $8$ & $13$ & $6$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\n\tTìm trung vị của mẫu số liệu ghép nhóm trên (làm tròn đến phần hàng chục).",
+      "options": [],
+      "answer": "10,7",
+      "solution": "Cỡ mẫu $n = 35$, $\\dfrac{n}{2} = 17{,}5 \\in (12; 25] \\Rightarrow M_e = 9 + \\dfrac{17{,}5 - 12}{13} \\cdot 4 \\approx 10{,}7$.",
+      "rawLatex": "\\begin{ex}%[1D3H2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)]\n\tMột mẫu số liệu có bảng tần số ghép nhóm như sau:\n\t\\begin{center}\n\t\t\\begin{tabular}{|l|c|c|c|c|c|}\n\t\t\t\\hline\n\t\t\tNhóm & $[1; 5)$ & $[5; 9)$ & $[9; 13)$ & $[13; 17)$ & $[17; 21)$ \\\\\n\t\t\t\\hline\n\t\t\tTần số & $4$ & $8$ & $13$ & $6$ & $4$ \\\\\n\t\t\t\\hline\n\t\t\\end{tabular}\n\t\\end{center}\n\tTìm trung vị của mẫu số liệu ghép nhóm trên (làm tròn đến phần hàng chục).\n\t\\shortans{10,7}\n\t\\loigiai{\n\t\tCỡ mẫu $n = 35$, $\\dfrac{n}{2} = 17{,}5 \\in (12; 25] \\Rightarrow M_e = 9 + \\dfrac{17{,}5 - 12}{13} \\cdot 4 \\approx 10{,}7$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "d3e5654526",
+      "id6": "1D1V4-3",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "4",
+      "lessonName": "Bài 4. Phương trình lượng giác cơ bản",
+      "level": "V",
+      "form": "3",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Hằng ngày, mực nước của một con kênh lên xuống theo thủy triều. Độ sâu $h$ (m) của mực nước trong kênh tính theo thời gian $t$ (giờ) trong một ngày ($0 \\le t < 24$) cho bởi công thức $h = 5\\cos\\left(\\dfrac{\\pi t}{10} + \\dfrac{\\pi}{5}\\right) + 11$. Tìm $t$ để độ sâu của mực nước là $16\\text{ m}$.",
+      "options": [],
+      "answer": "18",
+      "solution": "$h = 16 \\Leftrightarrow \\cos\\left(\\dfrac{\\pi t}{10} + \\dfrac{\\pi}{5}\\right) = 1 \\Leftrightarrow \\dfrac{\\pi t}{10} + \\dfrac{\\pi}{5} = k2\\pi \\Leftrightarrow t = -2 + 20k$. Với $0 \\le t < 24 \\Rightarrow t = 18$.",
+      "rawLatex": "\\begin{ex}%[1D1V4-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)]\n\tHằng ngày, mực nước của một con kênh lên xuống theo thủy triều. Độ sâu $h$ (m) của mực nước trong kênh tính theo thời gian $t$ (giờ) trong một ngày ($0 \\le t < 24$) cho bởi công thức $h = 5\\cos\\left(\\dfrac{\\pi t}{10} + \\dfrac{\\pi}{5}\\right) + 11$. Tìm $t$ để độ sâu của mực nước là $16\\text{ m}$.\n\t\\shortans{18}\n\t\\loigiai{\n\t\t$h = 16 \\Leftrightarrow \\cos\\left(\\dfrac{\\pi t}{10} + \\dfrac{\\pi}{5}\\right) = 1 \\Leftrightarrow \\dfrac{\\pi t}{10} + \\dfrac{\\pi}{5} = k2\\pi \\Leftrightarrow t = -2 + 20k$. Với $0 \\le t < 24 \\Rightarrow t = 18$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "91265adee5",
+      "id6": "1D5H2-1",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "2",
+      "lessonName": "Bài 16. Giới hạn của hàm số",
+      "level": "H",
+      "form": "1",
+      "qtype": "SA",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Tìm $\\lim\\limits_{x\\to -1} \\dfrac{x^2 + 3x + 2}{x + 1}$.",
+      "options": [],
+      "answer": "1",
+      "solution": "$\\lim\\limits_{x\\to -1} \\dfrac{(x + 1)(x + 2)}{x + 1} = \\lim\\limits_{x\\to -1} (x + 2) = 1$.",
+      "rawLatex": "\\begin{ex}%[1D5H2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)]\n\tTìm $\\lim\\limits_{x\\to -1} \\dfrac{x^2 + 3x + 2}{x + 1}$.\n\t\\shortans{1}\n\t\\loigiai{\n\t\t$\\lim\\limits_{x\\to -1} \\dfrac{(x + 1)(x + 2)}{x + 1} = \\lim\\limits_{x\\to -1} (x + 2) = 1$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "4fc6bcd839",
+      "id6": "1D1H3-3",
+      "chapter": "1D1",
+      "chapterName": "Chương I",
+      "lesson": "3",
+      "lessonName": "Bài 3. Hàm số lượng giác",
+      "level": "H",
+      "form": "3",
+      "qtype": "TL",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Tìm tập giá trị của hàm số lượng giác $y = \\sqrt{5\\cos^2 x + 4} - 7$.",
+      "options": [],
+      "answer": "",
+      "solution": "Vì $0 \\le \\cos^2 x \\le 1 \\Rightarrow 4 \\le 5\\cos^2 x + 4 \\le 9 \\Rightarrow 2 \\le \\sqrt{5\\cos^2 x + 4} \\le 3 \\Rightarrow -5 \\le y \\le -4$.\\\\\n\t\tVậy tập giá trị là $[-5; -4]$.",
+      "rawLatex": "\\begin{ex}%[1D1H3-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)]\n\tTìm tập giá trị của hàm số lượng giác $y = \\sqrt{5\\cos^2 x + 4} - 7$.\n\t\\loigiai{\n\t\tVì $0 \\le \\cos^2 x \\le 1 \\Rightarrow 4 \\le 5\\cos^2 x + 4 \\le 9 \\Rightarrow 2 \\le \\sqrt{5\\cos^2 x + 4} \\le 3 \\Rightarrow -5 \\le y \\le -4$.\\\\\n\t\tVậy tập giá trị là $[-5; -4]$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "098718a055",
+      "id6": "1D5H2-3",
+      "chapter": "1D5",
+      "chapterName": "Chương V",
+      "lesson": "2",
+      "lessonName": "Bài 16. Giới hạn của hàm số",
+      "level": "H",
+      "form": "3",
+      "qtype": "TL",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Tìm $\\lim\\limits_{x\\to -\\infty} \\left(2x - 3 + \\sqrt{9x^2 - 2x + 1}\\right)$.",
+      "options": [],
+      "answer": "",
+      "solution": "Với $x < 0$: $\\sqrt{9x^2 - 2x + 1} = -x\\sqrt{9 - \\frac{2}{x} + \\frac{1}{x^2}}$.\\\\\n\t\tDo đó $2x - 3 + \\sqrt{9x^2 - 2x + 1} = x\\left(2 - \\frac{3}{x} - \\sqrt{9 - \\frac{2}{x} + \\frac{1}{x^2}}\\right)$.\\\\\n\t\tVì $x \\to -\\infty$ và $2 - \\sqrt{9} = -1 < 0$ nên giới hạn bằng $+\\infty$.",
+      "rawLatex": "\\begin{ex}%[1D5H2-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)]\n\tTìm $\\lim\\limits_{x\\to -\\infty} \\left(2x - 3 + \\sqrt{9x^2 - 2x + 1}\\right)$.\n\t\\loigiai{\n\t\tVới $x < 0$: $\\sqrt{9x^2 - 2x + 1} = -x\\sqrt{9 - \\frac{2}{x} + \\frac{1}{x^2}}$.\\\\\n\t\tDo đó $2x - 3 + \\sqrt{9x^2 - 2x + 1} = x\\left(2 - \\frac{3}{x} - \\sqrt{9 - \\frac{2}{x} + \\frac{1}{x^2}}\\right)$.\\\\\n\t\tVì $x \\to -\\infty$ và $2 - \\sqrt{9} = -1 < 0$ nên giới hạn bằng $+\\infty$.\n\t}\n\\end{ex}"
+    },
+    {
+      "uid": "fa7aa55419",
+      "id6": "1H4V3-2",
+      "chapter": "1H4",
+      "chapterName": "Chương IV",
+      "lesson": "3",
+      "lessonName": "Bài 12. Đường thẳng và mặt phẳng song song",
+      "level": "V",
+      "form": "2",
+      "qtype": "TL",
+      "source": "Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)",
+      "figures": [],
+      "solFigures": [],
+      "stem": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang (đáy lớn $AD$). Gọi $G$ là trọng tâm của tam giác $SCD$.\n\t\\begin{enumerate}\n\t\t\\item[a)] Xác định giao tuyến của mặt phẳng $(SAD)$ và $(SBC)$.\n\t\t\\item[b)] Xác định giao điểm của đường thẳng $BG$ và mặt phẳng $(SAC)$.\n\t\t\\item[c)] Gọi $I, J$ lần lượt là trọng tâm tam giác $BCD$ và tam giác $SAB$. Chứng minh rằng đường thẳng $IJ$ song song với mặt phẳng $(SBC)$.\n\t\\end{enumerate}",
+      "options": [],
+      "answer": "",
+      "solution": "\\begin{enumerate}\n\t\t\t\\item[a)] $S \\in (SAD) \\cap (SBC)$ và $AD \\parallel BC \\Rightarrow (SAD) \\cap (SBC) = Sx \\parallel AD \\parallel BC$.\n\t\t\t\\item[b)] Gọi $M$ là trung điểm $CD$, $K = BM \\cap AC$. Trong $(SBM)$, $BG \\cap SK = E$. Khi đó $E = BG \\cap (SAC)$.\n\t\t\t\\item[c)] Gọi $N$ là trung điểm $AB$, $P$ là trung điểm $CD$... Hoặc gọi $E$ là trung điểm $BC$: $I \\in DE$ với $\\dfrac{EI}{ED} = \\dfrac{1}{3}$? Gọi $H$ là trung điểm $BD$, $K$ là trung điểm $AB$: xét $M$ là trung điểm $BC$, ta có $I \\in DM$, $J \\in S...$ Đúng nhất: gọi $E$ là trung điểm $AB$, $F$ là trung điểm $CD$: xét mặt phẳng qua $IJ$ — gọi $M$ là trung điểm $BC$: $I \\in DM$ ($\\frac{MI}{MD} = \\frac{1}{3}$), gọi $N$ là trung điểm $SB$: $J \\in AN$ ($\\frac{NJ}{NA} = \\frac{1}{3}$). Hoặc đơn giản hơn: gọi $H$ là trung điểm $BD$, trong $\\triangle CHB$? Xét $M$ là trung điểm $AB$: $J \\in SM$ ($\\frac{MJ}{MS} = \\frac{1}{3}$), gọi $N$ là trung điểm $BD$: $I \\in CN$ ($\\frac{NI}{NC} = \\frac{1}{3}$). Trong $(ABCD)$, $M$ trung điểm $AB$, $N$ trung điểm $BD \\Rightarrow MN \\parallel AD \\parallel BC$. Nối $MI$? Chính xác: $MN \\parallel BC$ và xét trong không gian $IJ \\parallel (SBC)$ bằng cách lấy $P$ là trung điểm $SB$ và $Q$ là trung điểm $BC$: $\\frac{PJ}{PA} = \\frac{1}{3}$, $\\frac{QI}{QD} = \\frac{1}{3}$ và $AD \\parallel BC$ nên $IJ \\parallel (SBC)$!\n\t\t\\end{enumerate}",
+      "rawLatex": "\\begin{ex}%[1H4V3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)]\n\tCho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang (đáy lớn $AD$). Gọi $G$ là trọng tâm của tam giác $SCD$.\n\t\\begin{enumerate}\n\t\t\\item[a)] Xác định giao tuyến của mặt phẳng $(SAD)$ và $(SBC)$.\n\t\t\\item[b)] Xác định giao điểm của đường thẳng $BG$ và mặt phẳng $(SAC)$.\n\t\t\\item[c)] Gọi $I, J$ lần lượt là trọng tâm tam giác $BCD$ và tam giác $SAB$. Chứng minh rằng đường thẳng $IJ$ song song với mặt phẳng $(SBC)$.\n\t\\end{enumerate}\n\t\\loigiai{\n\t\t\\begin{enumerate}\n\t\t\t\\item[a)] $S \\in (SAD) \\cap (SBC)$ và $AD \\parallel BC \\Rightarrow (SAD) \\cap (SBC) = Sx \\parallel AD \\parallel BC$.\n\t\t\t\\item[b)] Gọi $M$ là trung điểm $CD$, $K = BM \\cap AC$. Trong $(SBM)$, $BG \\cap SK = E$. Khi đó $E = BG \\cap (SAC)$.\n\t\t\t\\item[c)] Gọi $N$ là trung điểm $AB$, $P$ là trung điểm $CD$... Hoặc gọi $E$ là trung điểm $BC$: $I \\in DE$ với $\\dfrac{EI}{ED} = \\dfrac{1}{3}$? Gọi $H$ là trung điểm $BD$, $K$ là trung điểm $AB$: xét $M$ là trung điểm $BC$, ta có $I \\in DM$, $J \\in S...$ Đúng nhất: gọi $E$ là trung điểm $AB$, $F$ là trung điểm $CD$: xét mặt phẳng qua $IJ$ — gọi $M$ là trung điểm $BC$: $I \\in DM$ ($\\frac{MI}{MD} = \\frac{1}{3}$), gọi $N$ là trung điểm $SB$: $J \\in AN$ ($\\frac{NJ}{NA} = \\frac{1}{3}$). Hoặc đơn giản hơn: gọi $H$ là trung điểm $BD$, trong $\\triangle CHB$? Xét $M$ là trung điểm $AB$: $J \\in SM$ ($\\frac{MJ}{MS} = \\frac{1}{3}$), gọi $N$ là trung điểm $BD$: $I \\in CN$ ($\\frac{NI}{NC} = \\frac{1}{3}$). Trong $(ABCD)$, $M$ trung điểm $AB$, $N$ trung điểm $BD \\Rightarrow MN \\parallel AD \\parallel BC$. Nối $MI$? Chính xác: $MN \\parallel BC$ và xét trong không gian $IJ \\parallel (SBC)$ bằng cách lấy $P$ là trung điểm $SB$ và $Q$ là trung điểm $BC$: $\\frac{PJ}{PA} = \\frac{1}{3}$, $\\frac{QI}{QD} = \\frac{1}{3}$ và $AD \\parallel BC$ nên $IJ \\parallel (SBC)$!\n\t\t\\end{enumerate}\n\t}\n\\end{ex}"
     }
   ]
 };

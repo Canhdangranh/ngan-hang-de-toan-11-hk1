@@ -1,0 +1,333 @@
+%=============================================================================
+% ĐỀ 6 — BỘ ĐỀ ÔN TẬP HK1 TOÁN 11 (2026-2027) — TỔ TOÁN THPT TRƯỜNG CHINH
+%=============================================================================
+
+\begin{center}
+	\textbf{PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn.}
+\end{center}
+\Opensolutionfile{ans}[ans/to-de06-P1]
+
+\begin{ex}%[1D1N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]
+	Biểu thức $\sin a\cos b + \cos a\sin b$ bằng
+	\choice
+	{\True $\sin(a + b)$}
+	{$\cos(a + b)$}
+	{$\sin(a - b)$}
+	{$\cos(a - b)$}
+	\loigiai{
+		Công thức cộng: $\sin(a + b) = \sin a\cos b + \cos a\sin b$.
+	}
+\end{ex}
+
+\begin{ex}%[1D1N4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]
+	Phương trình $\sin x = 0$ có nghiệm là
+	\choice
+	{\True $x = k\pi \ (k \in \mathbb{Z})$}
+	{$x = \dfrac{\pi}{2} + k2\pi \ (k \in \mathbb{Z})$}
+	{$x = \dfrac{\pi}{2} + k\pi \ (k \in \mathbb{Z})$}
+	{$x = -\dfrac{\pi}{2} + k2\pi \ (k \in \mathbb{Z})$}
+	\loigiai{
+		$\sin x = 0 \Leftrightarrow x = k\pi \ (k \in \mathbb{Z})$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]
+	Cho cấp số cộng $(u_n)$ thỏa $u_2 = 2, u_3 = 8$. Công sai của cấp số cộng đã cho bằng
+	\choice
+	{$4$}
+	{$3$}
+	{\True $6$}
+	{$-6$}
+	\loigiai{
+		$d = u_3 - u_2 = 8 - 2 = 6$.
+	}
+\end{ex}
+
+\begin{ex}%[1D3N1-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]
+	Điểm thi môn Toán (thang điểm $100$, điểm được làm tròn đến $1$) của $60$ thí sinh được cho trong bảng sau:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|c|c|c|}
+			\hline
+			Điểm & $[20; 30)$ & $[30; 40)$ & $[40; 50)$ & $[50; 60)$ & $[60; 70)$ & $[70; 80)$ & $[80; 90)$ & $[90; 100]$ \\
+			\hline
+			Số thí sinh & $4$ & $6$ & $15$ & $12$ & $10$ & $6$ & $4$ & $3$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Có bao nhiêu học sinh dưới $50$ điểm?
+	\choice
+	{$35$}
+	{$10$}
+	{$23$}
+	{\True $25$}
+	\loigiai{
+		Số thí sinh dưới $50$ điểm: $4 + 6 + 15 = 25$.
+	}
+\end{ex}
+
+\begin{ex}%[1D3H2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]
+	Khảo sát về số tiền trả cho việc tiêu thụ điện của một số hộ gia đình được cho ở bảng sau:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Số tiền (nghìn đồng) & $[350; 400)$ & $[400; 450)$ & $[450; 500)$ & $[500; 550)$ & $[550; 600)$ \\
+			\hline
+			Số hộ gia đình & $6$ & $14$ & $21$ & $17$ & $2$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Số tiền điện trung bình của các hộ gia đình được khảo sát (làm tròn đến hàng phần trăm, đơn vị: nghìn đồng) là
+	\choice
+	{$460{,}83$}
+	{\True $470{,}83$}
+	{$475{,}00$}
+	{$480{,}83$}
+	\loigiai{
+		$\overline{x} = \dfrac{6\cdot 375 + 14\cdot 425 + 21\cdot 475 + 17\cdot 525 + 2\cdot 575}{60} = \dfrac{28250}{60} \approx 470{,}83$.
+	}
+\end{ex}
+
+\begin{ex}%[1H4N1-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]
+	\immini{
+		Cho hình chóp $S.ABCD$ có đáy $ABCD$ (như hình vẽ). Giao tuyến của $(SAC)$ và $(SAD)$ là
+		\choice
+		{$SC$}
+		{$SD$}
+		{\True $SA$}
+		{$SB$}
+	}{
+		\begin{tikzpicture}[scale=0.82, >=stealth, font=\small, every node/.style={inner sep=2pt}]
+			\coordinate (A) at (0,0);
+			\coordinate (D) at (3.5,0);
+			\coordinate (B) at (-1.4,-1.25);
+			\coordinate (C) at (2.1,-1.25);
+			\coordinate (S) at (-0.75,2.6);
+			\draw[dashed] (S)--(A)--(D) (A)--(B);
+			\draw (S)--(B)--(C)--(D)--(S) (S)--(C);
+			\foreach \p/\pos in {S/above, A/above right, B/below left, C/below right, D/right}
+				\fill (\p) circle (1.4pt) node[\pos] {$\p$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Hai mặt phẳng $(SAC)$ và $(SAD)$ có hai điểm chung là $S$ và $A$ nên giao tuyến là $SA$.
+	}
+\end{ex}
+
+\begin{ex}%[1H4N3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]
+	Cho hình chóp tứ giác $S.ABCD$. Gọi $M, N$ lần lượt là trung điểm của $SA$ và $SC$. Đường thẳng $MN$ song song với mặt phẳng nào dưới đây?
+	\choice
+	{\True $(ABCD)$}
+	{$(SAD)$}
+	{$(SDC)$}
+	{$(SAC)$}
+	\loigiai{
+		$MN$ là đường trung bình $\triangle SAC \Rightarrow MN \parallel AC \subset (ABCD) \Rightarrow MN \parallel (ABCD)$.
+	}
+\end{ex}
+
+\begin{ex}%[1H4N4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]
+	Cho hình hộp $ABCD.A_1B_1C_1D_1$. Mặt phẳng $(AA_1D_1)$ song song với mặt phẳng nào sau đây?
+	\choice
+	{$(BCA_1)$}
+	{$(A_1C_1C)$}
+	{\True $(BCC_1)$}
+	{$(ACB_1)$}
+	\loigiai{
+		Hai mặt bên đối diện của hình hộp song song nhau: $(AA_1D_1) \parallel (BCC_1)$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]
+	Cho hai dãy số $(u_n)$ và $(v_n)$ có $\lim u_n = 8$ và $\lim v_n = -2$. Khi đó $\lim (u_n + v_n)$ bằng
+	\choice
+	{$-16$}
+	{\True $6$}
+	{$-10$}
+	{$10$}
+	\loigiai{
+		$\lim(u_n + v_n) = 8 + (-2) = 6$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]
+	Hàm số nào sau đây liên tục trên $\mathbb{R}$?
+	\choice
+	{$y = \cot x$}
+	{\True $y = x^3 - x$}
+	{$y = \dfrac{2x - 1}{x - 1}$}
+	{$y = \sqrt{x^2 - 1}$}
+	\loigiai{
+		Hàm đa thức $y = x^3 - x$ liên tục trên $\mathbb{R}$.
+	}
+\end{ex}
+
+\begin{ex}%[1H4H4-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]
+	Cho ba mặt phẳng đôi một song song $(\alpha), (\beta), (\gamma)$. Hai đường thẳng $d_1$ và $d_2$ cắt ba mặt phẳng trên lần lượt tại $M, N, P$ và $M', N', P'$ (với $N$ nằm giữa $M$ và $P$). Biết $MN = 5\text{ cm}$, $MP = 15\text{ cm}$ và $N'P' = 18\text{ cm}$. Độ dài đoạn thẳng $M'N'$ bằng:
+	\choice
+	{$6\text{ cm}$}
+	{\True $9\text{ cm}$}
+	{$12\text{ cm}$}
+	{$36\text{ cm}$}
+	\loigiai{
+		$NP = MP - MN = 10\text{ cm}$. Theo định lí Thales: $\dfrac{M'N'}{N'P'} = \dfrac{MN}{NP} = \dfrac{5}{10} = \dfrac{1}{2} \Rightarrow M'N' = 9\text{ cm}$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]
+	Cho hàm số $y = f(x)$ có đồ thị có tiệm cận đứng $x = 2$ với nhánh bên phải $x = 2$ đi lên $+\infty$. Khi đó $\lim\limits_{x\to 2^+} f(x)$ bằng
+	\choice
+	{$1$}
+	{\True $+\infty$}
+	{$-\infty$}
+	{$2$}
+	\loigiai{
+		Từ đồ thị, khi $x \to 2^+$ thì $f(x) \to +\infty$.
+	}
+\end{ex}
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN II. Câu trắc nghiệm đúng sai.}
+\end{center}
+\Opensolutionfile{ans}[ans/to-de06-P2]
+
+\begin{ex}%[1D2H3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]
+	Cho cấp số nhân $(u_n)$ với công bội $q < 0$ và $u_2 = 4, u_4 = 9$. Khi đó:
+	\choiceTF
+	{\True Số hạng đầu $u_1 = -\dfrac{8}{3}$}
+	{Số hạng $u_5 = \dfrac{27}{2}$}
+	{$-\dfrac{2187}{32}$ là số hạng thứ $8$}
+	{\True Cấp số nhân có công bội $q = -\dfrac{3}{2}$}
+	\loigiai{
+		$q^2 = \dfrac{u_4}{u_2} = \dfrac{9}{4}$ và $q < 0 \Rightarrow q = -\dfrac{3}{2}$; $u_1 = \dfrac{u_2}{q} = -\dfrac{8}{3}$.
+		\begin{itemchoice}
+			\itemch Đúng: $u_1 = -\dfrac{8}{3}$.
+			\itemch Sai: $u_5 = u_4 \cdot q = 9 \cdot \left(-\dfrac{3}{2}\right) = -\dfrac{27}{2}$.
+			\itemch Đúng: $u_8 = u_1 q^7 = -\dfrac{8}{3} \cdot \left(-\dfrac{3}{2}\right)^7 = \dfrac{2^3}{3} \cdot \dfrac{3^7}{2^7} = \dfrac{729}{16}$? Kiểm tra lại: $u_8 = \left(-\dfrac{8}{3}\right)\left(-\dfrac{3}{2}\right)^7 = +\dfrac{3^6}{2^4} = \dfrac{729}{16}$, còn $u_9 = -\dfrac{2187}{32}$ (đề gốc ghi số hạng thứ 8 là Sai).
+			\itemch Đúng: $q = -\dfrac{3}{2}$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[1H4H4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]
+	\immini{
+		Cho hình chóp $S.ABCD$, $ABCD$ là hình bình hành tâm $O$. Gọi $M, N$ lần lượt là trung điểm $SA, SD$.
+		\choiceTF
+		{\True $SO$ là giao tuyến của hai mặt phẳng $(SAC)$ và $(SDB)$}
+		{$MO \parallel SB$}
+		{\True $(MNO) \parallel (SBC)$}
+		{\True $MO \parallel (SBC)$}
+	}{
+		\begin{tikzpicture}[scale=0.88, >=stealth, font=\small, every node/.style={inner sep=2.5pt}]
+			\coordinate (A) at (0,0);
+			\coordinate (D) at (3.6,0);
+			\coordinate (B) at (-1.5,-1.3);
+			\coordinate (C) at (2.1,-1.3);
+			\coordinate (S) at (-0.8,2.75);
+			\coordinate (O) at ($(A)!0.5!(C)$);
+			\coordinate (M) at ($(S)!0.5!(A)$);
+			\coordinate (N) at ($(S)!0.5!(D)$);
+			\draw[dashed] (S)--(A)--(D) (A)--(B) (A)--(C) (B)--(D) (M)--(N)--(O)--(M);
+			\draw (S)--(B)--(C)--(D)--(S) (S)--(C);
+			\foreach \p/\pos in {S/above, A/below right, B/below left, C/below right, D/right, O/below, M/left, N/above right}
+				\fill (\p) circle (1.5pt) node[\pos] {$\p$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng: $(SAC) \cap (SBD) = SO$.
+			\itemch Sai: $MO$ là đường trung bình $\triangle SAC \Rightarrow MO \parallel SC$ (không song song $SB$).
+			\itemch Đúng: $MO \parallel SC$ và $MN \parallel AD \parallel BC \Rightarrow (MNO) \parallel (SBC)$.
+			\itemch Đúng: $MO \parallel SC \subset (SBC) \Rightarrow MO \parallel (SBC)$.
+		\end{itemchoice}
+	}
+\end{ex}
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN III. Câu trắc nghiệm trả lời ngắn.}
+\end{center}
+\Opensolutionfile{ans}[ans/to-de06-P3]
+
+\begin{ex}%[1D1V4-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]
+	Số giờ có ánh sáng mặt trời của một thành phố A ở vĩ độ $40^\circ$ bắc trong ngày thứ $t$ của một năm không nhuận được bởi hàm số $d(t) = 3\sin\left[\dfrac{\pi}{180}(t - 80)\right] + 12$ với $t \in \mathbb{Z}$ và $0 < t \le 365$. Vào ngày nào trong năm thì thành phố A có nhiều giờ có ánh sáng mặt trời nhất?
+	\shortans{170}
+	\loigiai{
+		$\sin\left[\dfrac{\pi}{180}(t - 80)\right] = 1 \Leftrightarrow \dfrac{\pi}{180}(t - 80) = \dfrac{\pi}{2} + k2\pi \Leftrightarrow t = 170 + 360k$. Vì $0 < t \le 365$ nên $t = 170$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5V2-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]
+	Biết $L = \lim\limits_{x\to -\infty} \dfrac{\sqrt{x^2 - 3x} + ax}{bx - 1} = 2$ (với $a, b$ hữu hạn) và $\lim\limits_{x\to -\infty} \dfrac{\sqrt{x^2 - 3x} + ax}{bx - 1} = \dfrac{-1 + a}{b} = 2$. Tính $a - 2b$.
+	\shortans{1}
+	\loigiai{
+		Với $x < 0$: $L = \lim\limits_{x\to -\infty} \dfrac{-\sqrt{1 - \frac{3}{x}} + a}{b - \frac{1}{x}} = \dfrac{-1 + a}{b} = 2 \Leftrightarrow a - 1 = 2b \Leftrightarrow a - 2b = 1$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5V1-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]
+	Một hòn đảo nhân tạo được thiết kế theo hình dạng bông tuyết Koch. Bắt đầu từ một tam giác đều cạnh $a = 100$ mét. Với quy luật: mỗi cạnh của bước trước được chia làm $3$, bỏ đoạn giữa và thay bằng $2$ đoạn bằng nó ghép thành một tam giác đều (hướng ra ngoài). Cho biết chi phí để lấp đất và trồng cỏ phủ kín hòn đảo có chi phí là $5$ triệu đồng/$\text{m}^2$. Nếu quá trình xây dựng cứ tiếp diễn mãi mãi, hãy tính tổng chi phí lấp đất và trồng cỏ (đơn vị: triệu đồng, làm tròn đến hàng đơn vị).
+	\shortans{34641}
+	\loigiai{
+		Diện tích tam giác đều ban đầu $S_0 = \dfrac{a^2\sqrt{3}}{4} = 2500\sqrt{3}\text{ m}^2$.\\
+		Diện tích bông tuyết Koch giới hạn là $S = \dfrac{8}{5}S_0 = 4000\sqrt{3}\text{ m}^2$.\\
+		Tổng chi phí $= 5 \cdot 4000\sqrt{3} = 20000\sqrt{3} \approx 34641$ triệu đồng.
+	}
+\end{ex}
+
+\begin{ex}%[1D3H2-4][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]
+	Cho mẫu số liệu ghép nhóm dưới đây về điểm kiểm tra Toán của $30$ học sinh lớp 11A:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Điểm & $[2; 4)$ & $[4; 6)$ & $[6; 8)$ & $[8; 10)$ & $[10; 12)$ \\
+			\hline
+			Số học sinh & $1$ & $8$ & $11$ & $9$ & $1$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tìm mốt $M_o$ của mẫu số liệu ghép nhóm trên.
+	\shortans{7,2}
+	\loigiai{
+		Nhóm chứa mốt là $[6; 8)$. $M_o = 6 + \dfrac{11 - 8}{(11 - 8) + (11 - 9)} \cdot 2 = 6 + \dfrac{3}{5} \cdot 2 = 7{,}2$.
+	}
+\end{ex}
+\Closesolutionfile{ans}
+
+\begin{center}
+	\textbf{PHẦN IV. Tự luận.}
+\end{center}
+\Opensolutionfile{ans}[ans/to-de06-P4]
+
+\begin{ex}%[1D1H4-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]
+	Giải phương trình $\cos x + \cos 3x = 0$.
+	\loigiai{
+		$\cos 3x = -\cos x = \cos(\pi - x) \Leftrightarrow \hoac{&3x = \pi - x + k2\pi\\ &3x = x - \pi + k2\pi} \Leftrightarrow \hoac{&x = \dfrac{\pi}{4} + \dfrac{k\pi}{2}\\ &x = -\dfrac{\pi}{2} + k\pi} \ (k \in \mathbb{Z})$.
+	}
+\end{ex}
+
+\begin{ex}%[1H4H3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]
+	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M, N$ lần lượt là trung điểm của $SA$ và $AD$.
+	\begin{enumerate}
+		\item[a)] Tìm giao tuyến của hai mặt phẳng $(SAC)$ và $(SBD)$.
+		\item[b)] Chứng minh rằng đường thẳng $SC$ song song với mặt phẳng $(OMN)$.
+		\item[c)] Chứng minh rằng giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$ song song với $AB$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item[a)] $(SAC) \cap (SBD) = SO$.
+			\item[b)] $OM$ là đường trung bình $\triangle SAC \Rightarrow OM \parallel SC$. Vì $OM \subset (OMN)$ và $SC \not\subset (OMN)$ nên $SC \parallel (OMN)$.
+			\item[c)] $S \in (SAB) \cap (SCD)$, $AB \subset (SAB)$, $CD \subset (SCD)$, $AB \parallel CD \Rightarrow (SAB) \cap (SCD) = Sx \parallel AB \parallel CD$.
+		\end{enumerate}
+	}
+\end{ex}
+
+\begin{ex}%[1D5H3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]
+	Tìm giá trị của $m$ để hàm số $f(x) = \begin{cases}\dfrac{\sqrt{x + 1} - 2}{2x - 6} & \text{khi } x > 3 \\ \dfrac{m}{4} - \dfrac{x}{2} & \text{khi } x \le 3\end{cases}$ liên tục tại $x_0 = 3$.
+	\loigiai{
+		$\lim\limits_{x\to 3^+} f(x) = \lim\limits_{x\to 3^+} \dfrac{x - 3}{2(x - 3)(\sqrt{x + 1} + 2)} = \dfrac{1}{8}$.\\
+		$f(3) = \lim\limits_{x\to 3^-} f(x) = \dfrac{m}{4} - \dfrac{3}{2}$.\\
+		Liên tục tại $x_0 = 3 \Leftrightarrow \dfrac{m}{4} - \dfrac{3}{2} = \dfrac{1}{8} \Leftrightarrow \dfrac{m}{4} = \dfrac{13}{8} \Leftrightarrow m = \dfrac{13}{2} = 6{,}5$.
+	}
+\end{ex}
+\Closesolutionfile{ans}

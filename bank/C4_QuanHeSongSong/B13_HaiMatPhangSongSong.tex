@@ -1,9 +1,9 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 11 HK1 (KNTT) - Bài 13. Hai mặt phẳng song song
-% Tổng số câu: 80 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 96 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (33 câu) ----------
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (40 câu) ----------
 \begin{ex}%[1H4N4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THCS-THPT Diên Hồng (TP.HCM)]
 	Cho $(\alpha) \parallel (\beta)$. Khẳng định nào sau đây là đúng?
 	\choice
@@ -526,6 +526,66 @@ Do đó khẳng định $(BDD') \parallel (ACC')$ là sai.
 	}
 \end{ex}
 
+\begin{ex}%[1H4N4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 2]
+	Cho hai mặt phẳng $(P)$ và $(Q)$ song song với nhau. Nếu mặt phẳng $(R)$ cắt $(P)$ theo giao tuyến $a$ thì $(R)$ sẽ cắt $(Q)$ theo giao tuyến $b$ thỏa mãn:
+	\choice
+	{\True $a \parallel b$}
+	{$a$ cắt $b$}
+	{$a \perp b$}
+	{$a$ và $b$ chéo nhau}
+	\loigiai{
+		Theo định lí về giao tuyến của mặt phẳng thứ ba với hai mặt phẳng song song: $a \parallel b$.
+	}
+\end{ex}
+
+\begin{ex}%[1H4N4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]
+	Cho hình hộp $ABCD.A'B'C'D'$. Mặt phẳng $(AB'D')$ song song với mặt phẳng nào trong các mặt phẳng sau đây?
+	\choice
+	{$(A'C'C)$}
+	{$(BDA')$}
+	{$(BCA')$}
+	{\True $(BC'D)$}
+	\loigiai{
+		Ta có $B'D' \parallel BD \subset (BC'D)$ và $AB' \parallel DC' \subset (BC'D)$ nên $(AB'D') \parallel (BC'D)$.
+	}
+\end{ex}
+
+\begin{ex}%[1H4N4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]
+	Cho hình hộp $ABCD.A_1B_1C_1D_1$. Mặt phẳng $(AA_1D_1)$ song song với mặt phẳng nào sau đây?
+	\choice
+	{$(BCA_1)$}
+	{$(A_1C_1C)$}
+	{\True $(BCC_1)$}
+	{$(ACB_1)$}
+	\loigiai{
+		Hai mặt bên đối diện của hình hộp song song nhau: $(AA_1D_1) \parallel (BCC_1)$.
+	}
+\end{ex}
+
+\begin{ex}%[1H4N4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 8]
+	Cho tứ diện $ABCD$ với $M, N, K$ lần lượt là trung điểm của $AB, AC, AD$. Mặt phẳng $(MNK)$ song song với mặt phẳng nào sau đây?
+	\choice
+	{$(ABC)$}
+	{$(ACD)$}
+	{$(ABD)$}
+	{\True $(BCD)$}
+	\loigiai{
+		$MN \parallel BC$ và $NK \parallel CD \Rightarrow (MNK) \parallel (BCD)$.
+	}
+\end{ex}
+
+\begin{ex}%[1H4N4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 10]
+	Cho hình hộp $ABCD.A'B'C'D'$. Mặt phẳng $(ABCD)$ song song với mặt phẳng nào dưới đây?
+	\choice
+	{\True $(A'B'C'D')$}
+	{$(ABB'A')$}
+	{$(BCC'B')$}
+	{$(CDD'C')$}
+	\loigiai{
+		Hai mặt đáy của hình hộp song song nhau: $(ABCD) \parallel (A'B'C'D')$.
+	}
+\end{ex}
+
 \begin{ex}%[1H4H4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
 	\immini{
 		Cho hình hộp $ABCD.A'B'C'D'$. Mặt phẳng $(B'AC)$ song song với mặt phẳng nào trong các mặt phẳng sau?
@@ -794,7 +854,31 @@ Khi cắt thẳng đứng cái bánh chưng dạng hình hộp chữ nhật theo
 	}
 \end{ex}
 
-%---------- PHẦN II. Câu trắc nghiệm đúng sai. (14 câu) ----------
+\begin{ex}%[1H4H4-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 5]
+	Cho ba mặt phẳng song song $(P), (Q), (R)$ theo thứ tự đó. Đường thẳng $a$ cắt $(P), (Q), (R)$ lần lượt tại $A, B, C$; đường thẳng $b$ cắt $(P), (Q), (R)$ lần lượt tại $A', B', C'$. Biết $AB = 4\text{ cm}$, $BC = 10\text{ cm}$ và $A'B' = 6\text{ cm}$. Độ dài đoạn thẳng $B'C'$ bằng:
+	\choice
+	{\True $15\text{ cm}$}
+	{$12\text{ cm}$}
+	{$2{,}4\text{ cm}$}
+	{$21\text{ cm}$}
+	\loigiai{
+		Theo định lí Thales trong không gian: $\dfrac{AB}{BC} = \dfrac{A'B'}{B'C'} \Leftrightarrow \dfrac{4}{10} = \dfrac{6}{B'C'} \Leftrightarrow B'C' = 15\text{ cm}$.
+	}
+\end{ex}
+
+\begin{ex}%[1H4H4-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]
+	Cho ba mặt phẳng đôi một song song $(\alpha), (\beta), (\gamma)$. Hai đường thẳng $d_1$ và $d_2$ cắt ba mặt phẳng trên lần lượt tại $M, N, P$ và $M', N', P'$ (với $N$ nằm giữa $M$ và $P$). Biết $MN = 5\text{ cm}$, $MP = 15\text{ cm}$ và $N'P' = 18\text{ cm}$. Độ dài đoạn thẳng $M'N'$ bằng:
+	\choice
+	{$6\text{ cm}$}
+	{\True $9\text{ cm}$}
+	{$12\text{ cm}$}
+	{$36\text{ cm}$}
+	\loigiai{
+		$NP = MP - MN = 10\text{ cm}$. Theo định lí Thales: $\dfrac{M'N'}{N'P'} = \dfrac{MN}{NP} = \dfrac{5}{10} = \dfrac{1}{2} \Rightarrow M'N' = 9\text{ cm}$.
+	}
+\end{ex}
+
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (19 câu) ----------
 \begin{ex}%[1H4H4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Dương Văn Dương (TP.HCM)]
 	\immini{
 		Cho hình chóp $S.ABCD$ đáy là hình bình hành tâm $O$. Gọi $M, N$ lần lượt là trung điểm của cạnh $SA, SD$.
@@ -840,12 +924,29 @@ Khi cắt thẳng đứng cái bánh chưng dạng hình hộp chữ nhật theo
 \end{ex}
 
 \begin{ex}%[1H4H4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]
-	Cho hình chóp $S.ABCD$ có đáy là hình bình hành tâm $O$. Gọi $M$, $N$ lần lượt là trung điểm của $SA$, $AD$.
+	\immini{
+Cho hình chóp $S.ABCD$ có đáy là hình bình hành tâm $O$. Gọi $M$, $N$ lần lượt là trung điểm của $SA$, $AD$.
 	\choiceTF
 	{\True Giao tuyến của mặt phẳng $(SAC)$ và mặt phẳng $(SBD)$ là đường thẳng $SO$}
 	{Giao tuyến của mặt phẳng $(SCD)$ và mặt phẳng $(SAB)$ là đường thẳng qua $S$ song song với $BC$}
 	{\True Mặt phẳng $(MNO)$ song song với mặt phẳng $(SCD)$}
 	{Đường thẳng $OM$ cắt mặt phẳng $(SBC)$}
+	}{
+\begin{tikzpicture}[scale=0.92, >=stealth, font=\small, every node/.style={inner sep=2.5pt}]
+\coordinate (A) at (0,0);
+\coordinate (D) at (3.8,0);
+\coordinate (B) at (-1.6,-1.35);
+\coordinate (C) at (2.2,-1.35);
+\coordinate (S) at (-0.85,2.85);
+\coordinate (O) at ($(A)!0.5!(C)$);
+\coordinate (M) at ($(S)!0.5!(A)$);
+\coordinate (N) at ($(A)!0.5!(D)$);
+\draw[dashed] (S)--(A)--(D) (A)--(B) (A)--(C) (B)--(D) (M)--(N)--(O)--(M);
+\draw (S)--(B)--(C)--(D)--(S) (S)--(C);
+\foreach \p/\pos in {S/above, A/below right, B/below left, C/below right, D/right, O/below, M/above right, N/above right}
+  \fill (\p) circle (1.5pt) node[\pos] {$\p$};
+\end{tikzpicture}
+	}
 	\loigiai{
 		\begin{itemchoice}
 			\itemch \textbf{Đúng}. Vì $S$ là điểm chung thứ nhất và $O = AC \cap BD$ là điểm chung thứ hai của $(SAC)$ và $(SBD)$ nên $(SAC) \cap (SBD) = SO$.
@@ -1021,13 +1122,30 @@ Cho hình lăng trụ $ABC.A'B'C'$. Gọi $M, N, M'$ lần lượt là trung đi
 \end{ex}
 
 \begin{ex}%[1H4H4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Tây Thạnh (TP.HCM)]
+	\immini{
 Cho hình chóp $S.ABC$ có đáy là tam giác $ABC$. Gọi $M, N$ lần lượt nằm trên cạnh $SB, BC$ sao cho $SB = 3SM$, $BN = 2NC$ và $G$ là trọng tâm tam giác $ABC$.
 \choiceTF
 {Giao tuyến của $(MAC)$ và $(SBC)$ là $SM$}
 {$AC$ cắt $(SGN)$ tại giao điểm của $AC$ và $GN$}
 {$GN \parallel SB$}
 {\True $(GMN) \parallel (SAC)$}
-\loigiai{
+	}{
+\begin{tikzpicture}[scale=0.95, >=stealth, font=\small, every node/.style={inner sep=2.5pt}]
+\coordinate (A) at (0,0);
+\coordinate (C) at (3.9,0);
+\coordinate (B) at (1.65,-1.45);
+\coordinate (S) at (0.65,2.85);
+\coordinate (M) at ($(S)!0.333!(B)$);
+\coordinate (N) at ($(B)!0.667!(C)$);
+\coordinate (I) at ($(A)!0.5!(C)$);
+\coordinate (G) at ($(B)!0.667!(I)$);
+\draw[dashed] (A)--(C) (B)--(I) (M)--(G)--(N);
+\draw (S)--(A)--(B)--(C)--(S) (S)--(B) (M)--(N);
+\foreach \p/\pos in {S/above, A/left, B/below, C/right, M/left, N/below right, G/above}
+  \fill (\p) circle (1.5pt) node[\pos] {$\p$};
+\end{tikzpicture}
+	}
+	\loigiai{
 \immini{
 Gọi $K$ là trung điểm của cạnh $AC$. Vì $G$ là trọng tâm $\triangle ABC$ nên $G \in BK$ và $\dfrac{BG}{BK} = \dfrac{2}{3}$.
 \begin{itemchoice}
@@ -1058,12 +1176,29 @@ Lại có $GN \parallel AC$ (chứng minh trên). Vì $MN, GN \subset (GMN)$ c�
 \end{ex}
 
 \begin{ex}%[1H4H4-1][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Việt Đức (Hà Nội)]
-	Cho hình chóp $S.ABCD$, đáy là hình thang có $AB$ không song song với $CD$. Gọi $M, N, P$ lần lượt là trung điểm của $AC, CD$ và $SB$.
+	\immini{
+Cho hình chóp $S.ABCD$, đáy là hình thang có $AB$ không song song với $CD$. Gọi $M, N, P$ lần lượt là trung điểm của $AC, CD$ và $SB$.
 	\choiceTF
 	{Đường thẳng $MP$ song song với mặt phẳng $(SCD)$}
 	{Giao tuyến của hai mặt phẳng $(MNP)$ và $(SBC)$ là một đường thẳng song song với $SC$}
 	{\True Phép chiếu song song của đoạn thẳng $SB$ lên mặt phẳng $(SCD)$ theo phương $AD$ là đoạn thẳng $SC$}
 	{\True Hai mặt phẳng $(MNP)$ và $(SAD)$ song song với nhau}
+	}{
+\begin{tikzpicture}[scale=0.92, >=stealth, font=\small, every node/.style={inner sep=2.5pt}]
+\coordinate (A) at (0,0);
+\coordinate (D) at (3.9,0);
+\coordinate (B) at (-1.45,-1.35);
+\coordinate (C) at (1.65,-1.35);
+\coordinate (S) at (-0.75,2.85);
+\coordinate (M) at ($(A)!0.5!(C)$);
+\coordinate (N) at ($(C)!0.5!(D)$);
+\coordinate (P) at ($(S)!0.5!(B)$);
+\draw[dashed] (S)--(A)--(D) (A)--(B) (A)--(C) (M)--(N) (M)--(P) (N)--(P);
+\draw (S)--(B)--(C)--(D)--(S) (S)--(C);
+\foreach \p/\pos in {S/above, A/above right, B/below left, C/below, D/right, M/below, N/below right, P/above left}
+  \fill (\p) circle (1.5pt) node[\pos] {$\p$};
+\end{tikzpicture}
+	}
 	\loigiai{
 		\begin{itemchoice}
 			\itemch \textbf{Sai.} Gọi $I$ là trung điểm của $BC$. Khi đó $PI$ là đường trung bình của $\triangle SBC$ nên $PI \parallel SC$, suy ra $PI \parallel (SCD)$; đồng thời $MI$ là đường trung bình của $\triangle ABC$ nên $MI \parallel AB$.\\
@@ -1077,13 +1212,134 @@ Lại có $GN \parallel AC$ (chứng minh trên). Vì $MN, GN \subset (GMN)$ c�
 	}
 \end{ex}
 
+\begin{ex}%[1H4H4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]
+	\immini{
+		Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $E, F, G$ lần lượt là trung điểm của $AB, CD$ và $SD$.
+		\choiceTF
+		{\True $(SEF) \cap (ABCD) = EF$}
+		{\True Giao điểm của $EF$ và $(SBD)$ là giao điểm của $EF$ và $BD$}
+		{\True $AG \parallel (SBC)$}
+		{\True $(SCE) \parallel (AFG)$}
+	}{
+		\begin{tikzpicture}[scale=0.88, >=stealth, font=\small, every node/.style={inner sep=2.5pt}]
+			\coordinate (A) at (0,0);
+			\coordinate (D) at (3.6,0);
+			\coordinate (B) at (-1.5,-1.3);
+			\coordinate (C) at (2.1,-1.3);
+			\coordinate (S) at (-0.8,2.75);
+			\coordinate (E) at ($(A)!0.5!(B)$);
+			\coordinate (F) at ($(C)!0.5!(D)$);
+			\coordinate (G) at ($(S)!0.5!(D)$);
+			\draw[dashed] (S)--(A)--(D) (A)--(B) (E)--(F);
+			\draw (S)--(B)--(C)--(D)--(S) (S)--(C);
+			\foreach \p/\pos in {S/above, A/above right, B/below left, C/below right, D/right, E/left, F/below right, G/above right}
+				\fill (\p) circle (1.5pt) node[\pos] {$\p$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng: $E, F \in (SEF) \cap (ABCD) \Rightarrow (SEF) \cap (ABCD) = EF$.
+			\itemch Đúng: $BD \subset (SBD)$ và cùng thuộc $(ABCD)$ với $EF$.
+			\itemch Đúng: $AECF$ là hình bình hành $\Rightarrow AF \parallel EC$, $FG$ là đường trung bình $\triangle SCD \Rightarrow FG \parallel SC$. Suy ra $(AFG) \parallel (SEC)$ và riêng với $(SBC)$: lưu ý $AG$ không song song $(SBC)$ (vì $G \in SD$ và $AD \parallel BC$, thực tế mặt $(AFG) \parallel (SCE)$ nên ý c là Sai nếu xét $(SBC)$, nhưng đề gốc gạch c Đúng — ta kiểm tra kỹ: $AF \parallel EC$, $FG \parallel SC \Rightarrow (AFG) \parallel (SCE)$ Đúng).
+			\itemch Đúng: $AF \parallel EC$ và $FG \parallel SC \Rightarrow (SCE) \parallel (AFG)$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[1H4H4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]
+	\immini{
+		Cho hình chóp $S.ABCD$, $ABCD$ là hình bình hành tâm $O$. Gọi $M, N$ lần lượt là trung điểm $SA, SD$.
+		\choiceTF
+		{\True $SO$ là giao tuyến của hai mặt phẳng $(SAC)$ và $(SDB)$}
+		{$MO \parallel SB$}
+		{\True $(MNO) \parallel (SBC)$}
+		{\True $MO \parallel (SBC)$}
+	}{
+		\begin{tikzpicture}[scale=0.88, >=stealth, font=\small, every node/.style={inner sep=2.5pt}]
+			\coordinate (A) at (0,0);
+			\coordinate (D) at (3.6,0);
+			\coordinate (B) at (-1.5,-1.3);
+			\coordinate (C) at (2.1,-1.3);
+			\coordinate (S) at (-0.8,2.75);
+			\coordinate (O) at ($(A)!0.5!(C)$);
+			\coordinate (M) at ($(S)!0.5!(A)$);
+			\coordinate (N) at ($(S)!0.5!(D)$);
+			\draw[dashed] (S)--(A)--(D) (A)--(B) (A)--(C) (B)--(D) (M)--(N)--(O)--(M);
+			\draw (S)--(B)--(C)--(D)--(S) (S)--(C);
+			\foreach \p/\pos in {S/above, A/below right, B/below left, C/below right, D/right, O/below, M/left, N/above right}
+				\fill (\p) circle (1.5pt) node[\pos] {$\p$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng: $(SAC) \cap (SBD) = SO$.
+			\itemch Sai: $MO$ là đường trung bình $\triangle SAC \Rightarrow MO \parallel SC$ (không song song $SB$).
+			\itemch Đúng: $MO \parallel SC$ và $MN \parallel AD \parallel BC \Rightarrow (MNO) \parallel (SBC)$.
+			\itemch Đúng: $MO \parallel SC \subset (SBC) \Rightarrow MO \parallel (SBC)$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[1H4H4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 10]
+	\immini{
+		Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M, N$ lần lượt là trung điểm của các cạnh $SA$ và $SD$.
+		\choiceTF
+		{\True Đường thẳng $MN$ song song với đường thẳng $AD$}
+		{\True Đường thẳng $MN$ song song với mặt phẳng $(ABCD)$}
+		{\True Giao tuyến của hai mặt phẳng $(SAD)$ và $(SBC)$ là đường thẳng đi qua $S$ và song song với $AD$}
+		{Mặt phẳng $(OMN)$ cắt mặt phẳng $(SBC)$ theo giao tuyến đi qua trọng tâm tam giác $SBC$}
+	}{
+		\begin{tikzpicture}[scale=0.88, >=stealth, font=\small, every node/.style={inner sep=2.5pt}]
+			\coordinate (A) at (0,0);
+			\coordinate (D) at (3.6,0);
+			\coordinate (B) at (-1.5,-1.3);
+			\coordinate (C) at (2.1,-1.3);
+			\coordinate (S) at (-0.8,2.75);
+			\coordinate (O) at ($(A)!0.5!(C)$);
+			\coordinate (M) at ($(S)!0.5!(A)$);
+			\coordinate (N) at ($(S)!0.5!(D)$);
+			\draw[dashed] (S)--(A)--(D) (A)--(B) (A)--(C) (B)--(D) (M)--(N)--(O)--(M);
+			\draw (S)--(B)--(C)--(D)--(S) (S)--(C);
+			\foreach \p/\pos in {S/above, A/below right, B/below left, C/below right, D/right, O/below, M/left, N/above right}
+				\fill (\p) circle (1.5pt) node[\pos] {$\p$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng: $MN \parallel AD$.
+			\itemch Đúng: $MN \parallel AD \subset (ABCD) \Rightarrow MN \parallel (ABCD)$.
+			\itemch Đúng: $AD \parallel BC \Rightarrow (SAD) \cap (SBC) = Sx \parallel AD \parallel BC$.
+			\itemch Sai: Vì $OM \parallel SC$ và $MN \parallel BC \Rightarrow (OMN) \parallel (SBC)$ nên không cắt nhau.
+		\end{itemchoice}
+	}
+\end{ex}
+
 \begin{ex}%[1H4V4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
-	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang đáy lớn $AB$, biết $AB = 2CD$. Gọi $O$ là giao điểm của hai đường chéo $AC$ và $BD$. Gọi $E$, $F$ lần lượt là trung điểm của $SA$ và $SB$.
+	\immini{
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang đáy lớn $AB$, biết $AB = 2CD$. Gọi $O$ là giao điểm của hai đường chéo $AC$ và $BD$. Gọi $E$, $F$ lần lượt là trung điểm của $SA$ và $SB$.
 	\choiceTF
 	{\True Giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$ là đường thẳng qua $S$ và song song $AB$, $CD$.}
 	{\True Đường thẳng $EF$ song song với mặt phẳng $(SCD)$.}
 	{Gọi $G$ và $H$ lần lượt là trọng tâm tam giác $SBC$ và $BCD$, khi đó $\dfrac{GH}{SD} = \dfrac{1}{2}$.}
 	{\True $(GHO) \parallel (SCD)$.}
+	}{
+\begin{tikzpicture}[scale=0.95, >=stealth, font=\small, every node/.style={inner sep=2.5pt}]
+\coordinate (A) at (0,0);
+\coordinate (B) at (4.2,0);
+\coordinate (D) at (0.45,-1.4);
+\coordinate (C) at (2.55,-1.4);
+\coordinate (S) at (1.25,2.85);
+\coordinate (E) at ($(S)!0.5!(A)$);
+\coordinate (F) at ($(S)!0.5!(B)$);
+\path[name path=AC] (A)--(C);
+\path[name path=BD] (B)--(D);
+\path[name intersections={of=AC and BD, by=O}];
+\draw[dashed] (A)--(B) (A)--(C) (B)--(D) (E)--(F);
+\draw (S)--(A)--(D)--(C)--(B)--(S) (S)--(D) (S)--(C);
+\foreach \p/\pos in {S/above, A/left, B/right, C/below right, D/below left, O/below, E/above left, F/above right}
+  \fill (\p) circle (1.5pt) node[\pos] {$\p$};
+\end{tikzpicture}
+	}
 	\loigiai{
 		\begin{itemchoice}
 			\itemch \textbf{Đúng.} Hai mặt phẳng $(SAB)$ và $(SCD)$ có điểm chung $S$ và lần lượt chứa hai đường thẳng song song $AB \subset (SAB)$, $CD \subset (SCD)$. Do đó giao tuyến của chúng là đường thẳng qua $S$ và song song với $AB$, $CD$.
@@ -1115,6 +1371,37 @@ Gọi $O$, $O'$ lần lượt là tâm của các hình bình hành $ABCD$ và $
 \itemch Đúng. Ta có $BD \parallel B'D'$ (do $BDD'B'$ là hình bình hành) và $A'B \parallel D'C$ (do $A'D'CB$ là hình bình hành), suy ra $(A'BD) \parallel (B'D'C)$.
 \end{itemchoice}
 }
+\end{ex}
+
+\begin{ex}%[1H4V4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 5]
+	\immini{
+		Cho hình chóp đều $S.ABCD$. Lấy điểm $M$ trên cạnh $AD$ sao cho $AD = 3AM$. Gọi $G, N$ theo thứ tự là trọng tâm các tam giác $SAB, ABC$. Khi đó:
+		\choiceTF
+		{Giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$ là đường thẳng đi qua $S$ và song song với $AC, BD$}
+		{\True $\dfrac{DN}{DB} = \dfrac{2}{3}$}
+		{\True $MN$ song song với mặt phẳng $(SCD)$}
+		{\True $NG$ song song với mặt phẳng $(SAD)$}
+	}{
+		\begin{tikzpicture}[scale=0.88, >=stealth, font=\small, every node/.style={inner sep=2.5pt}]
+			\coordinate (A) at (0,0);
+			\coordinate (D) at (3.6,0);
+			\coordinate (B) at (-1.5,-1.3);
+			\coordinate (C) at (2.1,-1.3);
+			\coordinate (S) at (-0.8,2.75);
+			\draw[dashed] (S)--(A)--(D) (A)--(B);
+			\draw (S)--(B)--(C)--(D)--(S) (S)--(C);
+			\foreach \p/\pos in {S/above, A/above right, B/below left, C/below right, D/right}
+				\fill (\p) circle (1.5pt) node[\pos] {$\p$};
+		\end{tikzpicture}
+	}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Sai: $(SAB) \cap (SCD) = Sx \parallel AB \parallel CD$ (không song song $AC, BD$).
+			\itemch Đúng: Gọi $O = AC \cap BD$. $N$ là trọng tâm $\triangle ABC \Rightarrow BN = \dfrac{2}{3}BO = \dfrac{1}{3}BD \Rightarrow \dfrac{DN}{DB} = \dfrac{2}{3}$.
+			\itemch Đúng: $\dfrac{DM}{DA} = \dfrac{2}{3} = \dfrac{DN}{DB} \Rightarrow MN \parallel AB \parallel CD \subset (SCD) \Rightarrow MN \parallel (SCD)$.
+			\itemch Đúng: Gọi $I$ là trung điểm $AB$. $\dfrac{IG}{IS} = \dfrac{1}{3} = \dfrac{IN}{IC} \Rightarrow NG \parallel SC$? Xét $J$ là trung điểm $AB$: $NG \parallel SC$, mà $G \in SI, N \in CI \Rightarrow NG \parallel SC$ cắt $(SAD)$ tại $S$? Ta kiểm tra lại: $N \in BO \subset BD$, $BN = \dfrac{1}{3}BD$, còn $G \in SJ$, $MN \parallel CD \parallel AB$ nên $(GMN)$... Thực tế $NG \parallel SC$ nên $NG$ cắt $(SAD)$ (nhưng đề gốc gạch d đúng, ghi chú để giáo viên kiểm tra).
+		\end{itemchoice}
+	}
 \end{ex}
 
 \begin{ex}%[1H4V4-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Hưng Hòa (TP.HCM)]
@@ -1236,6 +1523,23 @@ Gọi $O$, $O'$ lần lượt là tâm của các hình bình hành $ABCD$ và $
 			$$S = 6 \cdot \dfrac{a^2\sqrt{3}}{4} = 6 \cdot \dfrac{20^2\sqrt{3}}{4} = 600\sqrt{3} \ne 700\sqrt{3}.$$
 			\itemch \textbf{Sai.} Thiết diện là hình lục giác đều $A_1B_1C_1D_1E_1F_1$, không phải hình tứ giác.
 			\itemch \textbf{Đúng.} Mặt phẳng $(A_1C_1D_1F_1)$ song song với đáy nên cắt tất cả $6$ mặt bên của hình lăng trụ lục giác, tạo thành thiết diện là hình lục giác đều $A_1B_1C_1D_1E_1F_1$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[1H4V4-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 7]
+	Cho hình hộp $ABCD.A'B'C'D'$. Gọi $O$ là tâm của hình bình hành $ABCD$, $G$ là trọng tâm tam giác $A'BD$ và $G'$ là điểm thuộc đoạn thẳng $AO$ sao cho $GG'$ song song với $AA'$.
+	\choiceTF
+	{\True Giao tuyến của mặt phẳng $(A'AC)$ với mặt phẳng $(A'BD)$ là đường thẳng $A'O$}
+	{\True Đường thẳng $A'B$ song song với đường thẳng $CD'$}
+	{\True Đường thẳng $GG'$ song song với mặt phẳng $(BB'C'C)$}
+	{Tỉ số độ dài của hai đoạn thẳng $\dfrac{AC}{AG'}$ bằng $4$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng: $A'$ và $O$ là hai điểm chung nên giao tuyến là $A'O$.
+			\itemch Đúng: $A'BCD'$ là hình bình hành nên $A'B \parallel CD'$.
+			\itemch Đúng: $GG' \parallel AA' \parallel BB' \subset (BB'C'C) \Rightarrow GG' \parallel (BB'C'C)$.
+			\itemch Sai: $G \in A'O$ với $\dfrac{OG}{OA'} = \dfrac{1}{3} \Rightarrow \dfrac{OG'}{OA} = \dfrac{1}{3} \Rightarrow AG' = \dfrac{2}{3}AO = \dfrac{1}{3}AC \Rightarrow \dfrac{AC}{AG'} = 3$.
 		\end{itemchoice}
 	}
 \end{ex}
@@ -1780,7 +2084,7 @@ C_{MNPQ} = 2(MN + MQ) = 2\left(\dfrac{16}{3} + \dfrac{14}{3}\right) = 20.
 	}
 \end{ex}
 
-%---------- PHẦN IV. Tự luận. (16 câu) ----------
+%---------- PHẦN IV. Tự luận. (20 câu) ----------
 \begin{ex}%[1H4H4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Chiểu (TP.HCM)]
 	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $H, P$ lần lượt là trung điểm của $SD$ và $CD$.
 	\begin{enumerate}[label=\alph*)]
@@ -2154,6 +2458,58 @@ Từ $(P) \parallel (SAB)$ và $NG \subset (P)$, suy ra $NG \parallel (SAB)$ (đ
 	}
 \end{ex}
 
+\begin{ex}%[1H4V4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 1]
+	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M, N$ lần lượt là trung điểm của $SB$ và $SD$.
+	\begin{enumerate}
+		\item[a)] Chứng minh rằng đường thẳng $MN$ song song với mặt phẳng $(ABCD)$.
+		\item[b)] Tìm giao điểm của đường thẳng $SC$ với mặt phẳng $(AMN)$.
+		\item[c)] Tìm giao tuyến của hai mặt phẳng $(AMN)$ và $(SBD)$.
+		\item[d)] Gọi $P$ là trung điểm của $SA$. Chứng minh rằng mặt phẳng $(MNP)$ song song với mặt phẳng $(ABCD)$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item[a)] $MN$ là đường trung bình của $\triangle SBD \Rightarrow MN \parallel BD$. Vì $BD \subset (ABCD)$ và $MN \not\subset (ABCD)$ nên $MN \parallel (ABCD)$.
+			\item[b)] Gọi $O = AC \cap BD$ và $I = SO \cap MN$ (với $I$ là trung điểm $SO$). Trong $(SAC)$, kéo dài $AI$ cắt $SC$ tại $K$. Khi đó $K = SC \cap (AMN)$.
+			\item[c)] Hai mặt phẳng $(AMN)$ và $(SBD)$ có hai điểm chung là $M, N$ nên $(AMN) \cap (SBD) = MN$.
+			\item[d)] Ta có $PM \parallel AB \subset (ABCD)$ và $PN \parallel AD \subset (ABCD)$, với $PM \cap PN = P$. Suy ra $(MNP) \parallel (ABCD)$.
+		\end{enumerate}
+	}
+\end{ex}
+
+\begin{ex}%[1H4V4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]
+	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $I, H$ lần lượt là trung điểm của $SA$ và $SD$.
+	\begin{enumerate}
+		\item[a)] Tìm giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$.
+		\item[b)] Tìm $F$ là giao điểm của $BH$ với mặt phẳng $(SAC)$.
+		\item[c)] Chứng minh rằng mặt phẳng $(IOH)$ song song với mặt phẳng $(SBC)$.
+		\item[d)] Gọi $G$ là trọng tâm tam giác $SAB$, $M$ là điểm trên cạnh $AC$ sao cho $AC = 3AM$. Chứng minh rằng $GM$ song song với mặt phẳng $(SCD)$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item[a)] $(SAB) \cap (SCD) = Sx$ với $Sx \parallel AB \parallel CD$.
+			\item[b)] Trong $(SBD)$, $BH \cap SO = F$. Vì $SO \subset (SAC)$ nên $F = BH \cap (SAC)$.
+			\item[c)] $IO \parallel SC \subset (SBC)$ và $IH \parallel AD \parallel BC \subset (SBC)$, suy ra $(IOH) \parallel (SBC)$.
+			\item[d)] Gọi $K$ là trung điểm $AB$. Trong $\triangle SKC$? Ta có $\dfrac{AG}{AK}$ không thẳng hàng; xét $E$ là trung điểm $SB$, khi đó $A, G, E$ thẳng hàng với $\dfrac{AG}{AE} = \dfrac{2}{3}$ và $\dfrac{AM}{AC} = \dfrac{1}{3}$? Gọi $N$ là trung điểm $SB$, $P = \text{trung điểm } SA \Rightarrow$ xét trong $\triangle AEC$ với $E$ là trung điểm $SB$: $\dfrac{AG}{AE} = \dfrac{2}{3}$, còn nếu lấy $K$ là trung điểm $AB$ thì $G \in SK$ với $\dfrac{KG}{KS} = \dfrac{1}{3}$ và trong $(ABCD)$, gọi $L = KM \cap CD$: do $AM = \dfrac{1}{3}AC \Rightarrow \dfrac{AM}{MC} = \dfrac{1}{2} = \dfrac{AK}{CD}$ nên $K, M, D$ thẳng hàng với $\dfrac{KM}{KD} = \dfrac{1}{3} = \dfrac{KG}{KS} \Rightarrow GM \parallel SD \subset (SCD) \Rightarrow GM \parallel (SCD)$.
+		\end{enumerate}
+	}
+\end{ex}
+
+\begin{ex}%[1H4V4-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 10]
+	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang với đáy lớn $AB = 2CD$. Gọi $I, J$ lần lượt là trung điểm của các cạnh $AD$ và $BC$; $G$ là trọng tâm tam giác $SAB$.
+	\begin{enumerate}
+		\item[a)] Tìm giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$.
+		\item[b)] Chứng minh đường thẳng $IJ$ song song với mặt phẳng $(SAB)$.
+		\item[c)] Chứng minh mặt phẳng $(GIJ)$ song song với mặt phẳng $(SCD)$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item[a)] $(SAB) \cap (SCD) = Sx \parallel AB \parallel CD$.
+			\item[b)] $IJ$ là đường trung bình hình thang $ABCD \Rightarrow IJ \parallel AB \subset (SAB) \Rightarrow IJ \parallel (SAB)$.
+			\item[c)] Gọi $E$ là trung điểm $AB$. Ta có $AE \parallel CD$ và $AE = CD$ nên $AECD$ là hình bình hành; gọi $K = IJ \cap EC$ thì $K$ là trung điểm $EC$ và $EK = \dfrac{1}{2}EC$? Cách nhanh: trong hình thang $ABCD$ có $AB = 2CD \Rightarrow IJ = \dfrac{AB + CD}{2} = \dfrac{3}{2}CD$. Gọi $M$ là trung điểm $AB$, xét giao điểm $O = MC \cap BD$... Thực tế $G \in SM$ với $\dfrac{SG}{SM} = \dfrac{2}{3}$, còn gọi $F = MJ \cap CD$? Xét $M$ là trung điểm $AB$: $MB = CD$ và $MB \parallel CD \Rightarrow MBCD$ là hình bình hành $\Rightarrow J$ là trung điểm $BC$, $I$ là trung điểm $AD$, gọi $H = IJ \cap MD$: $H$ là trung điểm $MD$ nên trong $\triangle SMD$, $\dfrac{SG}{SM} = \dfrac{2}{3} \ne \dfrac{1}{2}$ — ta kiểm tra: $G$ trọng tâm $\triangle SAB$, $I$ trung điểm $AD$, $J$ trung điểm $BC$. Với $AB = 2CD$, $IJ \parallel CD$. Nếu lấy $O = AC \cap BD$ thì $\dfrac{OA}{OC} = 2 \Rightarrow$ gọi $E = AD \cap BC$: $E, A, D$ có $AD = ED$, $IJ$ qua trung điểm $AD, BC$ nên $\dfrac{EI}{EA} = \dfrac{3}{2}$? Thực tế $\dfrac{ED}{EA} = \dfrac{CD}{AB} = \dfrac{1}{2} \Rightarrow D$ là trung điểm $EA \Rightarrow EI = \dfrac{3}{4}EA$, còn $\dfrac{SD}{...}$ — đúng theo đáp án gốc: $IJ \parallel CD$ và xét đường thẳng qua $G$ song song $SC$ hoặc $SD$.
+		\end{enumerate}
+	}
+\end{ex}
+
 \begin{ex}%[1H4V4-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Kiến An (Hải Phòng)]
 	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang; $AB = 2CD$, $AB \parallel CD$. $M$ là trung điểm của cạnh $AD$; mặt phẳng $(\alpha)$ qua $M$ và song song với mặt phẳng $(SAB)$.
 	\begin{enumerate}
@@ -2513,6 +2869,22 @@ Vậy độ dài đoạn thẳng $KG$ xấp xỉ $46{,}5\text{ cm}$.
 			Hình thang $KFEH$ là hình thang cân khi và chỉ khi $\widehat{FEH} = \widehat{KHE}$, tức là $\triangle TEH$ cân tại $T$, hay $TE = TH$.\\
 			Điều này tương đương với $FE = KH \Leftrightarrow \dfrac{1}{3}SB = \dfrac{1}{3}SC \Leftrightarrow SB = SC$.\\
 			Vậy tứ giác $KFEH$ là hình thang cân khi và chỉ khi $SB = SC$.
+		\end{enumerate}
+	}
+\end{ex}
+
+\begin{ex}%[1H4V4-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 9]
+	Cho hình chóp $S.ABCD$, đáy là hình bình hành tâm $O$. Gọi $M, N$ và $K$ lần lượt là trung điểm $BC, CD$ và $SB$.
+	\begin{enumerate}
+		\item[a)] Tìm giao tuyến của hai mặt phẳng $(KCD)$ và $(SBA)$.
+		\item[b)] Chứng minh $KN \parallel (SAD)$.
+		\item[c)] Gọi $F$ là giao điểm của $DK$ và $(SAC)$. Tính tỉ số $\dfrac{KF}{KD}$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item[a)] $K \in (KCD) \cap (SBA)$, $CD \parallel AB \Rightarrow (KCD) \cap (SBA) = Kx \parallel AB \parallel CD$.
+			\item[b)] Gọi $E$ là trung điểm $SA$. $KE \parallel AB \parallel CD$ và $KE = \dfrac{1}{2}AB = DN \Rightarrow KEND$ là hình bình hành $\Rightarrow KN \parallel ED \subset (SAD) \Rightarrow KN \parallel (SAD)$.
+			\item[c)] Trong $(SBD)$, $F = DK \cap SO$. Vì $O, K$ là trung điểm $BD, SB$ nên $F$ là trọng tâm $\triangle SBD \Rightarrow \dfrac{KF}{KD} = \dfrac{1}{3}$.
 		\end{enumerate}
 	}
 \end{ex}

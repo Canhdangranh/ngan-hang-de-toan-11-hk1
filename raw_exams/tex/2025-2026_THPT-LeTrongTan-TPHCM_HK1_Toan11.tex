@@ -227,12 +227,29 @@
 \end{ex}
 
 \begin{ex}%[1H4V1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Trọng Tấn (TP.HCM)]
-	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M$, $N$, $P$ theo thứ tự là trung điểm của các cạnh $SB$, $BC$ và $SD$. Xét tính đúng, sai của các mệnh đề sau:
+	\immini{
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M$, $N$, $P$ theo thứ tự là trung điểm của các cạnh $SB$, $BC$ và $SD$. Xét tính đúng, sai của các mệnh đề sau:
 	\choiceTF
 	{\True Đường thẳng $SA$ là giao tuyến của hai mặt phẳng $(SAB)$ và $(SAC)$}
 	{Hai đường thẳng $MP$ và $SC$ cắt nhau}
 	{\True Giao tuyến của mặt phẳng $(MNP)$ và mặt phẳng $(ABCD)$ là đường thẳng đi qua $N$ và song song với đường thẳng $BD$}
 	{Biết rằng đường thẳng $SA$ cắt mặt phẳng $(MNP)$ tại điểm $K$, khi đó $\dfrac{SK}{SA} = \dfrac{3}{4}$}
+	}{
+\begin{tikzpicture}[scale=0.92, >=stealth, font=\small, every node/.style={inner sep=2.5pt}]
+\coordinate (A) at (0,0);
+\coordinate (D) at (3.8,0);
+\coordinate (B) at (-1.6,-1.35);
+\coordinate (C) at (2.2,-1.35);
+\coordinate (S) at (-0.85,2.85);
+\coordinate (M) at ($(S)!0.5!(B)$);
+\coordinate (N) at ($(B)!0.5!(C)$);
+\coordinate (P) at ($(S)!0.5!(D)$);
+\draw[dashed] (S)--(A)--(D) (A)--(B) (M)--(P)--(N);
+\draw (S)--(B)--(C)--(D)--(S) (S)--(C) (M)--(N);
+\foreach \p/\pos in {S/above, A/above right, B/below left, C/below right, D/right, M/above left, N/below, P/above right}
+  \fill (\p) circle (1.5pt) node[\pos] {$\p$};
+\end{tikzpicture}
+	}
 	\loigiai{
 		\begin{itemchoice}
 			\itemch \textbf{Đúng.} Hai mặt phẳng $(SAB)$ và $(SAC)$ có hai điểm chung phân biệt là $S$ và $A$ nên $(SAB) \cap (SAC) = SA$.

@@ -340,13 +340,29 @@ S_7 = u_1 \cdot \dfrac{1 - q^7}{1 - q} = 3 \cdot \dfrac{1 - (-2)^7}{1 - (-2)} = 
 \end{ex}
 
 \begin{ex}%[1H4H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Marie Curie (TP.HCM)]
+	\immini{
 Cho tứ diện $S.ABC$. Gọi $M$ là trung điểm của cạnh $AB$. Lấy điểm $I$ và $G$ lần lượt là trọng tâm của tam giác $SAB$ và tam giác $ABC$.
 \choiceTF
 {\True Điểm $I$ thuộc mặt phẳng $(SAB)$ và $I$ nằm trên đoạn thẳng $SM$}
 {\True Tỉ số $\dfrac{MI}{MS} = \dfrac{1}{3}$}
 {\True Đường thẳng $IG$ song song với đường thẳng $SC$}
 {Đường thẳng $IG$ cắt mặt phẳng $(SBC)$}
-\loigiai{
+	}{
+\begin{tikzpicture}[scale=0.95, >=stealth, font=\small, every node/.style={inner sep=2.5pt}]
+\coordinate (A) at (0,0);
+\coordinate (C) at (3.9,0);
+\coordinate (B) at (1.65,-1.45);
+\coordinate (S) at (0.65,2.85);
+\coordinate (M) at ($(A)!0.5!(B)$);
+\coordinate (I) at ($(S)!0.667!(M)$);
+\coordinate (G) at ($(C)!0.667!(M)$);
+\draw[dashed] (A)--(C) (C)--(M) (I)--(G);
+\draw (S)--(A)--(B)--(C)--(S) (S)--(B) (S)--(M);
+\foreach \p/\pos in {S/above, A/left, B/below, C/right, M/below left, I/above left, G/below right}
+  \fill (\p) circle (1.5pt) node[\pos] {$\p$};
+\end{tikzpicture}
+	}
+	\loigiai{
 \begin{itemchoice}
 \itemch \textbf{Đúng.} Vì $M$ là trung điểm của $AB$ nên $SM$ là đường trung tuyến của $\triangle SAB$. Trọng tâm $I$ của $\triangle SAB$ thuộc đoạn thẳng $SM$ và $SM \subset (SAB)$ nên $I \in (SAB)$.
 \itemch \textbf{Đúng.} Theo tính chất trọng tâm của tam giác $SAB$, ta có $\dfrac{MI}{MS} = \dfrac{1}{3}$.

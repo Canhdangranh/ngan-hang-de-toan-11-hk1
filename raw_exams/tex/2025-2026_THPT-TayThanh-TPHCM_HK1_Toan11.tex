@@ -218,13 +218,30 @@ Theo giả thiết $-\dfrac{b}{90} = -\dfrac{1}{90} \Rightarrow b = 1$. Suy ra $
 \end{ex}
 
 \begin{ex}%[1H4H4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Tây Thạnh (TP.HCM)]
+	\immini{
 Cho hình chóp $S.ABC$ có đáy là tam giác $ABC$. Gọi $M, N$ lần lượt nằm trên cạnh $SB, BC$ sao cho $SB = 3SM$, $BN = 2NC$ và $G$ là trọng tâm tam giác $ABC$.
 \choiceTF
 {Giao tuyến của $(MAC)$ và $(SBC)$ là $SM$}
 {$AC$ cắt $(SGN)$ tại giao điểm của $AC$ và $GN$}
 {$GN \parallel SB$}
 {\True $(GMN) \parallel (SAC)$}
-\loigiai{
+	}{
+\begin{tikzpicture}[scale=0.95, >=stealth, font=\small, every node/.style={inner sep=2.5pt}]
+\coordinate (A) at (0,0);
+\coordinate (C) at (3.9,0);
+\coordinate (B) at (1.65,-1.45);
+\coordinate (S) at (0.65,2.85);
+\coordinate (M) at ($(S)!0.333!(B)$);
+\coordinate (N) at ($(B)!0.667!(C)$);
+\coordinate (I) at ($(A)!0.5!(C)$);
+\coordinate (G) at ($(B)!0.667!(I)$);
+\draw[dashed] (A)--(C) (B)--(I) (M)--(G)--(N);
+\draw (S)--(A)--(B)--(C)--(S) (S)--(B) (M)--(N);
+\foreach \p/\pos in {S/above, A/left, B/below, C/right, M/left, N/below right, G/above}
+  \fill (\p) circle (1.5pt) node[\pos] {$\p$};
+\end{tikzpicture}
+	}
+	\loigiai{
 \immini{
 Gọi $K$ là trung điểm của cạnh $AC$. Vì $G$ là trọng tâm $\triangle ABC$ nên $G \in BK$ và $\dfrac{BG}{BK} = \dfrac{2}{3}$.
 \begin{itemchoice}

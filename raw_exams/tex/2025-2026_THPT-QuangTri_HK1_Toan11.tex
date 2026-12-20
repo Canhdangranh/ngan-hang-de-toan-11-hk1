@@ -194,12 +194,29 @@
 
 % Câu 1 (TF)
 \begin{ex}%[1H4H2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quảng Trị (Quảng Trị)]
-	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M$, $N$ lần lượt là trung điểm của $SA$, $SB$, $O$ là giao điểm của $AC$ và $BD$. Xét tính đúng sai của các khẳng định sau:
+	\immini{
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M$, $N$ lần lượt là trung điểm của $SA$, $SB$, $O$ là giao điểm của $AC$ và $BD$. Xét tính đúng sai của các khẳng định sau:
 	\choiceTF
 	{Đường thẳng $SC$ cắt đường thẳng $AD$}
 	{\True Giao tuyến mặt phẳng $(SBD)$ và $(SAC)$ là đường thẳng $SO$}
 	{\True Đường thẳng $MN$ song song với đường thẳng $CD$}
 	{\True Gọi $I$ là giao điểm của $MC$ và $ND$. Khi đó ba điểm $S$, $I$, $O$ thẳng hàng}
+	}{
+\begin{tikzpicture}[scale=0.92, >=stealth, font=\small, every node/.style={inner sep=2.5pt}]
+\coordinate (A) at (0,0);
+\coordinate (D) at (3.8,0);
+\coordinate (B) at (-1.6,-1.35);
+\coordinate (C) at (2.2,-1.35);
+\coordinate (S) at (-0.85,2.85);
+\coordinate (O) at ($(A)!0.5!(C)$);
+\coordinate (M) at ($(S)!0.5!(A)$);
+\coordinate (N) at ($(S)!0.5!(B)$);
+\draw[dashed] (S)--(A)--(D) (A)--(B) (A)--(C) (B)--(D) (M)--(N);
+\draw (S)--(B)--(C)--(D)--(S) (S)--(C);
+\foreach \p/\pos in {S/above, A/below right, B/below left, C/below right, D/right, O/below, M/above right, N/above left}
+  \fill (\p) circle (1.5pt) node[\pos] {$\p$};
+\end{tikzpicture}
+	}
 	\loigiai{
 		\begin{itemchoice}
 			\itemch \textbf{Sai.} Ta có $AD \subset (ABCD)$ và $SC \cap (ABCD) = C \notin AD$, nên $SC$ và $AD$ là hai đường thẳng chéo nhau.
@@ -214,12 +231,30 @@
 
 % Câu 2 (TF)
 \begin{ex}%[1H4H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quảng Trị (Quảng Trị)]
-	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M$, $N$ lần lượt là trung điểm các cạnh $AB$ và $CD$, $P$ là trung điểm cạnh $SA$. Khi đó:
+	\immini{
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $M$, $N$ lần lượt là trung điểm các cạnh $AB$ và $CD$, $P$ là trung điểm cạnh $SA$. Khi đó:
 	\choiceTF
 	{\True $MN \parallel (SBC)$}
 	{$MP \parallel (SCD)$}
 	{$SB$ cắt mặt phẳng $(MNP)$}
 	{\True Gọi $K$ là giao điểm của $SD$ với mặt phẳng $(MNP)$. Khi đó $\dfrac{SK}{KD} = 1$}
+	}{
+\begin{tikzpicture}[scale=0.92, >=stealth, font=\small, every node/.style={inner sep=2.5pt}]
+\coordinate (A) at (0,0);
+\coordinate (D) at (3.8,0);
+\coordinate (B) at (-1.6,-1.35);
+\coordinate (C) at (2.2,-1.35);
+\coordinate (S) at (-0.85,2.85);
+\coordinate (O) at ($(A)!0.5!(C)$);
+\coordinate (M) at ($(A)!0.5!(B)$);
+\coordinate (N) at ($(C)!0.5!(D)$);
+\coordinate (P) at ($(S)!0.5!(A)$);
+\draw[dashed] (S)--(A)--(D) (A)--(B) (A)--(C) (B)--(D) (M)--(N)--(P)--(M);
+\draw (S)--(B)--(C)--(D)--(S) (S)--(C);
+\foreach \p/\pos in {S/above, A/below right, B/below left, C/below right, D/right, O/below, M/left, N/below right, P/above right}
+  \fill (\p) circle (1.5pt) node[\pos] {$\p$};
+\end{tikzpicture}
+	}
 	\loigiai{
 		\begin{itemchoice}
 			\itemch \textbf{Đúng.} Vì $M$, $N$ lần lượt là trung điểm hai cạnh đối $AB$, $CD$ của hình bình hành $ABCD$ nên $MN \parallel BC$. Mà $BC \subset (SBC)$ và $MN \not\subset (SBC)$, suy ra $MN \parallel (SBC)$.

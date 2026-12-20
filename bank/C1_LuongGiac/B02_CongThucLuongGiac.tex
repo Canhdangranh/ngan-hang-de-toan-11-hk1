@@ -1,9 +1,9 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 11 HK1 (KNTT) - Bài 2. Công thức lượng giác
-% Tổng số câu: 20 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 25 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (15 câu) ----------
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (19 câu) ----------
 \begin{ex}%[1D1N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trung học Thực hành ĐHSP (TP.HCM)]
 Công thức nào sau đây đúng?
 \choice
@@ -103,6 +103,42 @@ Do đó khẳng định $\cos(a + b) = \sin a \sin b - \cos a \cos b$ là sai.
 	}
 \end{ex}
 
+\begin{ex}%[1D1N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 3]
+	Trong các công thức sau, công thức nào đúng?
+	\choice
+	{$\sin(a + b) = \sin a\cos b - \cos a\sin b$}
+	{$\cos(a - b) = \cos a\cos b - \sin a\sin b$}
+	{\True $\sin(a - b) = \sin a\cos b - \cos a\sin b$}
+	{$\cos(a + b) = \cos a\cos b + \sin a\sin b$}
+	\loigiai{
+		Công thức cộng đúng là $\sin(a - b) = \sin a\cos b - \cos a\sin b$.
+	}
+\end{ex}
+
+\begin{ex}%[1D1N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]
+	Biểu thức $\sin a\cos b + \cos a\sin b$ bằng
+	\choice
+	{\True $\sin(a + b)$}
+	{$\cos(a + b)$}
+	{$\sin(a - b)$}
+	{$\cos(a - b)$}
+	\loigiai{
+		Công thức cộng: $\sin(a + b) = \sin a\cos b + \cos a\sin b$.
+	}
+\end{ex}
+
+\begin{ex}%[1D1N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 8]
+	Khẳng định nào sau đây là đúng?
+	\choice
+	{$\cos(a + b) = \cos a\cos b + \sin a\sin b$}
+	{$\cos(a + b) = \sin a\cos b + \cos a\sin b$}
+	{\True $\cos(a + b) = \cos a\cos b - \sin a\sin b$}
+	{$\cos(a + b) = \sin a\cos b - \cos a\sin b$}
+	\loigiai{
+		Công thức cộng đúng là $\cos(a + b) = \cos a\cos b - \sin a\sin b$.
+	}
+\end{ex}
+
 \begin{ex}%[1D1H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
 	Cho các góc lượng giác $a, b$ thỏa mãn $0 < a < \dfrac{\pi}{2}$; $0 < b < \dfrac{\pi}{2}$ và $\sin a = \dfrac{2}{5}$; $\cos b = \dfrac{3}{5}$. Tính $\cos(a + b)$?
 	\choice
@@ -168,6 +204,18 @@ $$T = \cos^2 2x - \sin^2 2x = \cos(2 \cdot 2x) = \cos 4x.$$
 	\loigiai{
 		Theo công thức hạ bậc, ta có $\sin^2 x = \dfrac{1 - \cos 2x}{2}$.\\
 		Do đó khẳng định $\sin^2 x = \dfrac{\cos 2x - 1}{2}$ là sai.
+	}
+\end{ex}
+
+\begin{ex}%[1D1N2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]
+	Trong các công thức sau, công thức nào đúng?
+	\choice
+	{$\cos 2a = 1 - 2\cos^2 a$}
+	{\True $\sin 2a = 2\sin a\cos a$}
+	{$\cot 2a = \dfrac{2\cot a}{1 + \cot^2 a}$}
+	{$\tan 2a = \dfrac{1 - \tan^2 a}{2\tan a}$}
+	\loigiai{
+		Công thức nhân đôi đúng là $\sin 2a = 2\sin a\cos a$.
 	}
 \end{ex}
 
@@ -289,5 +337,15 @@ $$T = \cos^2 2x - \sin^2 2x = \cos(2 \cdot 2x) = \cos 4x.$$
 			&= 2\sqrt{2}\cos\left(\dfrac{\pi}{3}t - \dfrac{\pi}{12}\right).
 		\end{align*}
 		Vậy biên độ của dao động tổng hợp là $A = 2\sqrt{2} \approx 2{,}83$ (cm).
+	}
+\end{ex}
+
+%---------- PHẦN IV. Tự luận. (1 câu) ----------
+\begin{ex}%[1D1H2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 8]
+	Cho $\tan x = \dfrac{4}{3}$ và $x \in \left(\pi; \dfrac{3\pi}{2}\right)$. Tính $\cos x, \sin x, \cos 2x, \sin 2x$.
+	\loigiai{
+		Vì $x \in \left(\pi; \dfrac{3\pi}{2}\right)$ nên $\cos x < 0, \sin x < 0$.\\
+		$\cos^2 x = \dfrac{1}{1 + \tan^2 x} = \dfrac{9}{25} \Rightarrow \cos x = -\dfrac{3}{5}$, $\sin x = \tan x \cos x = -\dfrac{4}{5}$.\\
+		$\cos 2x = 2\cos^2 x - 1 = -\dfrac{7}{25}$; $\sin 2x = 2\sin x\cos x = \dfrac{24}{25}$.
 	}
 \end{ex}

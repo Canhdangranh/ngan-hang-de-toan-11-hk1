@@ -1,9 +1,9 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 11 HK1 (KNTT) - Bài 15. Giới hạn của dãy số
-% Tổng số câu: 78 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 96 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (50 câu) ----------
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (61 câu) ----------
 \begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
 	Tính giới hạn $\lim \dfrac{-5n + 5}{n + 2}$.
 	\choice
@@ -383,6 +383,78 @@ Ta có $L = \lim\limits_{n\to +\infty}\dfrac{4n^5-3n+1}{n^5+5} = \lim\limits_{n\
 	}
 \end{ex}
 
+\begin{ex}%[1D5N1-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 1]
+	Giới hạn $\lim\limits_{n\to+\infty} \dfrac{1}{n^k}$ với $k \in \mathbb{N}^*$ bằng:
+	\choice
+	{$1$}
+	{\True $0$}
+	{$+\infty$}
+	{$-\infty$}
+	\loigiai{
+		Theo giới hạn cơ bản của dãy số, $\lim\limits_{n\to+\infty} \dfrac{1}{n^k} = 0$ với mọi $k \in \mathbb{N}^*$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 2]
+	Tính giới hạn $\lim\limits_{n\to+\infty} \dfrac{2n + 1}{n + 3}$. Kết quả bằng:
+	\choice
+	{\True $2$}
+	{$1$}
+	{$\dfrac{1}{3}$}
+	{$0$}
+	\loigiai{
+		$\lim\limits_{n\to+\infty} \dfrac{2n+1}{n+3} = \lim\limits_{n\to+\infty} \dfrac{2 + \frac{1}{n}}{1 + \frac{3}{n}} = 2$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 3]
+	Giới hạn $\lim\limits_{n\to+\infty} \dfrac{3n - 7}{2n^2 + 3n - 1}$ bằng
+	\choice
+	{$\dfrac{3}{2}$}
+	{$3$}
+	{\True $0$}
+	{$\dfrac{-3}{2}$}
+	\loigiai{
+		Bậc tử nhỏ hơn bậc mẫu nên giới hạn bằng $0$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]
+	Cho hai dãy số $(u_n)$ và $(v_n)$ có $\lim u_n = 8$ và $\lim v_n = -2$. Khi đó $\lim (u_n + v_n)$ bằng
+	\choice
+	{$-16$}
+	{\True $6$}
+	{$-10$}
+	{$10$}
+	\loigiai{
+		$\lim(u_n + v_n) = 8 + (-2) = 6$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 8]
+	Cho hai dãy số $(u_n)$ và $(v_n)$ thỏa $\lim\limits_{n\to+\infty} u_n = 4$ và $\lim\limits_{n\to+\infty} v_n = 3$. Tính $\lim\limits_{n\to+\infty} (u_n - v_n)$.
+	\choice
+	{$-1$}
+	{$2$}
+	{\True $1$}
+	{$-2$}
+	\loigiai{
+		$\lim(u_n - v_n) = 4 - 3 = 1$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 10]
+	Giới hạn $\lim\limits_{n\to+\infty} \dfrac{1}{n}$ bằng:
+	\choice
+	{$1$}
+	{$+\infty$}
+	{\True $0$}
+	{$-\infty$}
+	\loigiai{
+		$\lim\limits_{n\to+\infty} \dfrac{1}{n} = 0$.
+	}
+\end{ex}
+
 \begin{ex}%[1D5H1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Hồng Phong 1 (Đắk Lắk)]
 Tìm $\lim\limits_{n \to +\infty} \dfrac{7n^2+5n+1954}{n^2+1}$?
 \choice
@@ -587,6 +659,66 @@ Vì $\sqrt{2} > 1$ nên $\lim (\sqrt{2})^n = +\infty$. Do đó khẳng định $
 	}
 \end{ex}
 
+\begin{ex}%[1D5N1-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]
+	Giới hạn $\lim\limits_{n\to+\infty} \dfrac{3^n - 4^n + 5^n}{3^n + 4^n - 5^n}$ bằng
+	\choice
+	{$3$}
+	{$1$}
+	{\True $-1$}
+	{$2$}
+	\loigiai{
+		Chia tử và mẫu cho $5^n$: $\lim\limits_{n\to+\infty} \dfrac{\left(\frac{3}{5}\right)^n - \left(\frac{4}{5}\right)^n + 1}{\left(\frac{3}{5}\right)^n + \left(\frac{4}{5}\right)^n - 1} = -1$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 5]
+	Tính giới hạn $\lim\limits_{n\to+\infty} \left(\dfrac{3}{5}\right)^n$ được kết quả là:
+	\choice
+	{$3$}
+	{$+\infty$}
+	{$1$}
+	{\True $0$}
+	\loigiai{
+		Vì $\left|\dfrac{3}{5}\right| < 1$ nên $\lim\limits_{n\to+\infty} \left(\dfrac{3}{5}\right)^n = 0$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 7]
+	Mệnh đề nào sau đây \textbf{sai}?
+	\choice
+	{$\lim\limits_{n\to+\infty} \left(\dfrac{2026}{2025}\right)^n = +\infty$}
+	{$\lim\limits_{n\to+\infty} (\sqrt{3})^n = +\infty$}
+	{$\lim\limits_{n\to+\infty} \left(\dfrac{1}{3}\right)^n = 0$}
+	{\True $\lim\limits_{n\to+\infty} \left(\dfrac{5}{3}\right)^n = 0$}
+	\loigiai{
+		Vì $\dfrac{5}{3} > 1$ nên $\lim\limits_{n\to+\infty} \left(\dfrac{5}{3}\right)^n = +\infty$, không phải $0$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 9]
+	Phát biểu nào sau đây là \textbf{sai} về giới hạn dãy số?
+	\choice
+	{$\lim c = c \ (c \in \mathbb{R})$}
+	{\True $\lim q^n = +\infty$ (với $|q| > 1$)}
+	{$\lim \dfrac{1}{n} = 0$}
+	{$\lim q^n = 0$ (với $|q| < 1$)}
+	\loigiai{
+		Với $q < -1$ (như $q = -2$), dãy $q^n$ đan dấu nên không có giới hạn bằng $+\infty$ (chỉ đúng khi $q > 1$).
+	}
+\end{ex}
+
+\begin{ex}%[1D5N1-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)]
+	Phát biểu nào sau đây là \textbf{sai}?
+	\choice
+	{\True $\lim q^n = 0 \ (|q| > 1)$}
+	{$\lim u_n = c$ ($u_n = c$ là hằng số)}
+	{$\lim \dfrac{1}{n} = 0$}
+	{$\lim \dfrac{1}{n^k} = 0 \ (k > 1)$}
+	\loigiai{
+		$\lim q^n = 0$ chỉ đúng khi $|q| < 1$.
+	}
+\end{ex}
+
 \begin{ex}%[1D5N1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trung học Thực hành ĐHSP (TP.HCM)]
 Tổng $S = 1 - \dfrac{1}{2} + \dfrac{1}{4} - \dfrac{1}{8} + \cdots + \left(-\dfrac{1}{2}\right)^{n-1} + \cdots$ bằng
 \choice
@@ -736,7 +868,7 @@ Tổng của cấp số nhân lùi vô hạn là $S = \dfrac{u_1}{1-q} = \dfrac{
 	}
 \end{ex}
 
-%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (15 câu) ----------
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (22 câu) ----------
 \begin{ex}%[1D5N1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trần Khai Nguyên (TP.HCM)]
 	Tính $\lim \dfrac{3n^2 - 2n + 1}{4n^3 + 11n^2 - 5n - 13}$.
 	\shortans{0}
@@ -802,6 +934,22 @@ Theo đề bài, $\dfrac{b}{2} = 3 \Rightarrow b = 6$.
 	}
 \end{ex}
 
+\begin{ex}%[1D5H1-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 9]
+	Cho $\lim\limits_{n\to+\infty} \dfrac{bn + 3}{2n + 4} = 3$ với $b \in \mathbb{R}$. Tìm $b$.
+	\shortans{6}
+	\loigiai{
+		$\lim\limits_{n\to+\infty} \dfrac{bn + 3}{2n + 4} = \dfrac{b}{2} = 3 \Rightarrow b = 6$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5H1-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 10]
+	Tính giới hạn $\lim\limits_{n\to+\infty} \dfrac{3n^2 - 2n + 1}{n^2 + 5}$.
+	\shortans{3}
+	\loigiai{
+		Chia tử và mẫu cho $n^2$: $\lim\limits_{n\to+\infty} \dfrac{3 - \frac{2}{n} + \frac{1}{n^2}}{1 + \frac{5}{n^2}} = 3$.
+	}
+\end{ex}
+
 \begin{ex}%[1D5V1-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Ngô Gia Tự 1 (Đắk Lắk)]
 Tính $\lim\limits_{n \to +\infty} \dfrac{\sqrt{5n^2 + 1} - \sqrt{2n + 2}}{2n - 3}$ được kết quả là $\dfrac{\sqrt{a}}{b}$, với $a, b$ là các số nguyên tố. Tính $a + b$.
 \shortans{7}
@@ -823,6 +971,14 @@ Chia cả tử và mẫu cho $4^n$, ta được
 $$\lim \dfrac{2^{n+1} + 7 \cdot 4^n}{3^n + 4^{n+1}} = \lim \dfrac{2 \cdot \left(\dfrac{1}{2}\right)^n + 7}{\left(\dfrac{3}{4}\right)^n + 4} = \dfrac{0 + 7}{0 + 4} = \dfrac{7}{4}.$$
 Suy ra $a = 7$, $b = 4$. Vậy $a^2 + b^2 = 7^2 + 4^2 = 49 + 16 = 65$.
 }
+\end{ex}
+
+\begin{ex}%[1D5H1-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 2]
+	Tính giới hạn $L = \lim\limits_{n\to+\infty} \dfrac{3^{n+1} - 2^n}{3^n + 5 \cdot 2^n}$.
+	\shortans{3}
+	\loigiai{
+		Chia cả tử và mẫu cho $3^n$: $L = \lim\limits_{n\to+\infty} \dfrac{3 - \left(\frac{2}{3}\right)^n}{1 + 5\left(\frac{2}{3}\right)^n} = 3$.
+	}
 \end{ex}
 
 \begin{ex}%[1D5H1-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Quý Đôn (Quảng Ngãi)]
@@ -1041,6 +1197,41 @@ Tương tự, ở bước thứ $n$ ($n \ge 2$), tổng diện tích hai hình v
 Do đó tổng diện tích được tô màu là:
 \[S = S_1 + (S_2 + S_3 + S_4 + \cdots) = 16 + \dfrac{8}{1 - \dfrac{1}{4}} = 16 + \dfrac{32}{3} = \dfrac{80}{3} \approx 26{,}7\text{ m}^2.\]
 }
+\end{ex}
+
+\begin{ex}%[1D5V1-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 1]
+	Một nhà đầu tư gửi ngân hàng $500$ triệu đồng với lãi suất kép $6\%$/năm. Công thức tính tổng số tiền cả gốc lẫn lãi thu được sau $n$ năm là $T_n = 500 \cdot (1 + 0{,}06)^n$ (triệu đồng). Tính giới hạn tỉ lệ tăng trưởng tích lũy trung bình $\lim\limits_{n\to+\infty} \dfrac{T_{n+1} - T_n}{T_n}$.
+	\shortans{0,06}
+	\loigiai{
+		Ta có $\dfrac{T_{n+1} - T_n}{T_n} = \dfrac{500(1{,}06)^{n+1} - 500(1{,}06)^n}{500(1{,}06)^n} = 1{,}06 - 1 = 0{,}06$ với mọi $n$. Do đó giới hạn bằng $0{,}06$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5V1-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 5]
+	Bạn Nam thả một quả bóng cao su từ độ cao $15$ (m) so với mặt đất, mỗi lần chạm đất quả bóng lại nảy lên một độ cao bằng bốn phần năm độ cao lần rơi trước. Biết rằng quả bóng luôn chuyển động vuông góc với mặt đất. Tổng quãng đường quả bóng đã di chuyển được (từ lúc thả bóng cho đến lúc bóng không nảy nữa, kết quả làm tròn đến hàng đơn vị).
+	\shortans{135}
+	\loigiai{
+		$S = 15 + 2 \cdot 15 \cdot \dfrac{\frac{4}{5}}{1 - \frac{4}{5}} = 15 + 2 \cdot 15 \cdot 4 = 135\text{ m}$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5V1-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]
+	Một hòn đảo nhân tạo được thiết kế theo hình dạng bông tuyết Koch. Bắt đầu từ một tam giác đều cạnh $a = 100$ mét. Với quy luật: mỗi cạnh của bước trước được chia làm $3$, bỏ đoạn giữa và thay bằng $2$ đoạn bằng nó ghép thành một tam giác đều (hướng ra ngoài). Cho biết chi phí để lấp đất và trồng cỏ phủ kín hòn đảo có chi phí là $5$ triệu đồng/$\text{m}^2$. Nếu quá trình xây dựng cứ tiếp diễn mãi mãi, hãy tính tổng chi phí lấp đất và trồng cỏ (đơn vị: triệu đồng, làm tròn đến hàng đơn vị).
+	\shortans{34641}
+	\loigiai{
+		Diện tích tam giác đều ban đầu $S_0 = \dfrac{a^2\sqrt{3}}{4} = 2500\sqrt{3}\text{ m}^2$.\\
+		Diện tích bông tuyết Koch giới hạn là $S = \dfrac{8}{5}S_0 = 4000\sqrt{3}\text{ m}^2$.\\
+		Tổng chi phí $= 5 \cdot 4000\sqrt{3} = 20000\sqrt{3} \approx 34641$ triệu đồng.
+	}
+\end{ex}
+
+\begin{ex}%[1D5V1-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 7]
+	Cho một hình vuông lớn có cạnh bằng $1$. Từ hình vuông này, ta thực hiện quá trình tô màu như sau: Bước 1: Tô màu tam giác vuông có $2$ cạnh là cạnh của hình vuông ban đầu (diện tích $\dfrac{1}{2}$). Bước 2: Ở tam giác vuông còn lại chưa được tô màu, ta dựng hình vuông mới có $3$ trong $4$ đỉnh là trung điểm của các cạnh của tam giác, rồi tô màu tam giác vuông nửa hình vuông mới đó. Quá trình lặp lại liên tục. Tính tổng diện tích phần tô màu (làm tròn đến hàng phần trăm).
+	\shortans{0,67}
+	\loigiai{
+		Diện tích tô màu ở các bước lập thành CSN lùi vô hạn với $u_1 = \dfrac{1}{2}$, $q = \dfrac{1}{4}$.\\
+		Tổng diện tích $S = \dfrac{1/2}{1 - 1/4} = \dfrac{2}{3} \approx 0{,}67$.
+	}
 \end{ex}
 
 %---------- PHẦN IV. Tự luận. (10 câu) ----------

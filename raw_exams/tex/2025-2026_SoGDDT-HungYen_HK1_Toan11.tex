@@ -194,12 +194,29 @@
 \end{ex}
 
 \begin{ex}%[1H4V3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - Sở GD&ĐT Hưng Yên]
-	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $G$ là trọng tâm tam giác $SAB$.
+	\immini{
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành tâm $O$. Gọi $G$ là trọng tâm tam giác $SAB$.
 	\choiceTF
 	{\True Giao tuyến hai mặt phẳng $(SAC)$ và $(SBD)$ là $SO$}
 	{Giao tuyến hai mặt phẳng $(SAD)$ và $(SBC)$ là đường thẳng qua $S$ và song song với $AB$}
 	{Đường thẳng $OG$ song song với mặt phẳng $(SBC)$}
 	{\True Gọi $K$ là giao điểm của đường thẳng $OG$ với mặt phẳng $(SAD)$ thì $\dfrac{KG}{KO} = \dfrac{2}{3}$}
+	}{
+\begin{tikzpicture}[scale=0.92, >=stealth, font=\small, every node/.style={inner sep=2.5pt}]
+\coordinate (A) at (0,0);
+\coordinate (D) at (3.8,0);
+\coordinate (B) at (-1.6,-1.35);
+\coordinate (C) at (2.2,-1.35);
+\coordinate (S) at (-0.85,2.85);
+\coordinate (O) at ($(A)!0.5!(C)$);
+\coordinate (M) at ($(A)!0.5!(B)$);
+\coordinate (G) at ($(S)!0.667!(M)$);
+\draw[dashed] (S)--(A)--(D) (A)--(B) (A)--(C) (B)--(D) (S)--(O) (S)--(M);
+\draw (S)--(B)--(C)--(D)--(S) (S)--(C);
+\foreach \p/\pos in {S/above, A/above right, B/below left, C/below right, D/right, O/below, G/left}
+  \fill (\p) circle (1.5pt) node[\pos] {$\p$};
+\end{tikzpicture}
+	}
 	\loigiai{
 		\begin{itemchoice}
 			\itemch \textbf{Đúng.} Ta có $S \in (SAC) \cap (SBD)$ và $O = AC \cap BD \Rightarrow O \in (SAC) \cap (SBD)$. Do đó $(SAC) \cap (SBD) = SO$.

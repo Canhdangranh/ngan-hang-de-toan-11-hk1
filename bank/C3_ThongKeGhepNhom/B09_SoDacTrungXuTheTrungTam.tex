@@ -1,9 +1,9 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 11 HK1 (KNTT) - Bài 9. Các số đặc trưng đo xu thế trung tâm
-% Tổng số câu: 53 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 84 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (31 câu) ----------
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (50 câu) ----------
 \begin{ex}%[1D3N2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trung học Thực hành ĐHSP (TP.HCM)]
 Điều tra về số tiền mua đồ dùng học tập trong một tháng của $40$ học sinh, ta có mẫu số liệu như sau (đơn vị: nghìn đồng):
 \begin{center}
@@ -126,6 +126,18 @@ Số trung bình của mẫu số liệu ghép nhóm là:
 		Giá trị đại diện của các nhóm lần lượt là $3;\, 9;\, 15;\, 21;\, 27$.\\
 		Số trung bình của mẫu số liệu là
 		\[\overline{x} = \dfrac{2 \cdot 3 + 10 \cdot 9 + 9 \cdot 15 + 18 \cdot 21 + 11 \cdot 27}{50} = \dfrac{906}{50} = 18{,}12.\]
+	}
+\end{ex}
+
+\begin{ex}%[1D3N2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 1]
+	Cho mẫu số liệu ghép nhóm với tần số tương ứng $n_1, n_2, \ldots, n_k$ và kích thước mẫu $n = \sum\limits_{i=1}^{k} n_i$. Gọi $x_i$ là giá trị đại diện của nhóm thứ $i$. Công thức tính số trung bình $\overline{x}$ là
+	\choice
+	{$\overline{x} = \dfrac{x_1 + x_2 + \cdots + x_k}{n}$}
+	{\True $\overline{x} = \dfrac{n_1 x_1 + n_2 x_2 + \cdots + n_k x_k}{n}$}
+	{$\overline{x} = \dfrac{n_1 + n_2 + \cdots + n_k}{x_1 + x_2 + \cdots + x_k}$}
+	{$\overline{x} = n_1 x_1 + n_2 x_2 + \cdots + n_k x_k$}
+	\loigiai{
+		Theo định nghĩa, số trung bình của mẫu số liệu ghép nhóm là $\overline{x} = \dfrac{n_1 x_1 + n_2 x_2 + \cdots + n_k x_k}{n}$.
 	}
 \end{ex}
 
@@ -308,6 +320,116 @@ Số trung bình của mẫu số liệu ghép nhóm là:
 	}
 \end{ex}
 
+\begin{ex}%[1D3H2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 3]
+	Bảng sau đây là thống kê về việc trồng lúa của một xã A:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|}
+			\hline
+			Năng suất (tấn/ha) & $[3; 4)$ & $[4; 5)$ & $[5; 6]$ \\
+			\hline
+			Số hộ gia đình & $30$ & $40$ & $20$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tìm số trung bình (làm tròn hai chữ số sau dấu phẩy).
+	\choice
+	{$4{,}38$}
+	{$4{,}50$}
+	{$4{,}4$}
+	{\True $4{,}39$}
+	\loigiai{
+		$\overline{x} = \dfrac{30 \cdot 3{,}5 + 40 \cdot 4{,}5 + 20 \cdot 5{,}5}{90} = \dfrac{395}{90} \approx 4{,}39$.
+	}
+\end{ex}
+
+\begin{ex}%[1D3H2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]
+	Khảo sát thời gian xem ti vi trong một ngày của một nhóm học sinh khối 11 thu được mẫu số liệu ghép nhóm sau:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[0; 20)$ & $[20; 40)$ & $[40; 60)$ & $[60; 80)$ & $[80; 100)$ \\
+			\hline
+			Số học sinh & $5$ & $9$ & $12$ & $10$ & $6$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Thời gian trung bình (phút) xem ti vi trong một ngày của học sinh khối 11 là (làm tròn đến hàng phần trăm):
+	\choice
+	{$50{,}43$}
+	{\True $51{,}43$}
+	{$40{,}43$}
+	{$61{,}43$}
+	\loigiai{
+		$\overline{x} = \dfrac{5\cdot 10 + 9\cdot 30 + 12\cdot 50 + 10\cdot 70 + 6\cdot 90}{42} = \dfrac{2160}{42} \approx 51{,}43$.
+	}
+\end{ex}
+
+\begin{ex}%[1D3H2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]
+	Khảo sát về số tiền trả cho việc tiêu thụ điện của một số hộ gia đình được cho ở bảng sau:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Số tiền (nghìn đồng) & $[350; 400)$ & $[400; 450)$ & $[450; 500)$ & $[500; 550)$ & $[550; 600)$ \\
+			\hline
+			Số hộ gia đình & $6$ & $14$ & $21$ & $17$ & $2$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Số tiền điện trung bình của các hộ gia đình được khảo sát (làm tròn đến hàng phần trăm, đơn vị: nghìn đồng) là
+	\choice
+	{$460{,}83$}
+	{\True $470{,}83$}
+	{$475{,}00$}
+	{$480{,}83$}
+	\loigiai{
+		$\overline{x} = \dfrac{6\cdot 375 + 14\cdot 425 + 21\cdot 475 + 17\cdot 525 + 2\cdot 575}{60} = \dfrac{28250}{60} \approx 470{,}83$.
+	}
+\end{ex}
+
+\begin{ex}%[1D3H2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 9]
+	Chiều cao (đơn vị: cm) của học sinh lớp 11A được cho trong bảng sau:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|c|}
+			\hline
+			Chiều cao (cm) & $[145; 150)$ & $[150; 155)$ & $[155; 160)$ & $[160; 165)$ & $[165; 170)$ & $[170; 175)$ \\
+			\hline
+			Số học sinh & $2$ & $5$ & $12$ & $11$ & $6$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tìm chiều cao trung bình của học sinh lớp 11A.
+	\choice
+	{$162{,}75$}
+	{$162{,}35$}
+	{$163{,}5$}
+	{\True $160{,}75$}
+	\loigiai{
+		$\overline{x} = \dfrac{2\cdot 147{,}5 + 5\cdot 152{,}5 + 12\cdot 157{,}5 + 11\cdot 162{,}5 + 6\cdot 167{,}5 + 4\cdot 172{,}5}{40} = \dfrac{6430}{40} = 160{,}75$.
+	}
+\end{ex}
+
+\begin{ex}%[1D3H2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)]
+	Cho mẫu số liệu ghép nhóm về thống kê thời gian hoàn thành (phút) một bài kiểm tra trực tuyến của $100$ học sinh, ta có bảng số liệu sau:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[33; 35)$ & $[35; 37)$ & $[37; 39)$ & $[39; 41)$ & $[41; 43)$ & $[43; 45)$ \\
+			\hline
+			Số học sinh & $4$ & $13$ & $38$ & $27$ & $14$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Thời gian trung bình để $100$ học sinh hoàn thành bài kiểm tra là:
+	\choice
+	{$39{,}28$ phút}
+	{$38{,}29$ phút}
+	{\True $38{,}92$ phút}
+	{$39{,}82$ phút}
+	\loigiai{
+		$\overline{x} = \dfrac{4\cdot 34 + 13\cdot 36 + 38\cdot 38 + 27\cdot 40 + 14\cdot 42 + 4\cdot 44}{100} = \dfrac{3892}{100} = 38{,}92$ phút.
+	}
+\end{ex}
+
 \begin{ex}%[1D3N2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Trường Chinh (TP.HCM)]
 	Khảo sát thời gian tập thể dục của một số học sinh khối 11 thu được mẫu số liệu ghép nhóm sau:
 	\begin{center}
@@ -329,6 +451,62 @@ Số trung bình của mẫu số liệu ghép nhóm là:
 		Cỡ mẫu là $n = 5 + 9 + 12 + 10 + 6 = 42$, suy ra $\dfrac{n}{2} = 21$.\\
 		Tần số tích lũy của các nhóm lần lượt là $5$; $14$; $26$; $36$; $42$.\\
 		Vì $14 < 21 \le 26$ nên nhóm chứa trung vị là $[40;60)$.
+	}
+\end{ex}
+
+\begin{ex}%[1D3N2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 2]
+	Cho mẫu số liệu ghép nhóm có tổng số tần số $N = 60$. Thứ tự của trung vị $Q_2$ nằm ở vị trí thứ bao nhiêu trong mẫu số liệu đã sắp xếp?
+	\choice
+	{\True $30$}
+	{$15$}
+	{$45$}
+	{$60$}
+	\loigiai{
+		Với $N = 60$, vị trí xác định nhóm chứa trung vị là $\dfrac{N}{2} = 30$.
+	}
+\end{ex}
+
+\begin{ex}%[1D3N2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 3]
+	Khảo sát thời gian tập thể dục của một số học sinh khối 11 thu được mẫu số liệu ghép nhóm sau:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[0; 20)$ & $[20; 40)$ & $[40; 60)$ & $[60; 80)$ & $[80; 100)$ \\
+			\hline
+			Số học sinh & $5$ & $9$ & $12$ & $10$ & $6$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Nhóm chứa trung vị của mẫu số liệu trên là
+	\choice
+	{\True $[40; 60)$}
+	{$[20; 40)$}
+	{$[60; 80)$}
+	{$[80; 100)$}
+	\loigiai{
+		Cỡ mẫu $n = 42$, $\dfrac{n}{2} = 21$. Tần số tích lũy đến $[20; 40)$ là $14 < 21$, đến $[40; 60)$ là $26 \ge 21$ nên nhóm chứa trung vị là $[40; 60)$.
+	}
+\end{ex}
+
+\begin{ex}%[1D3N2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 8]
+	Một công ty cung cấp nước sạch thống kê lượng nước các hộ gia đình trong $1$ khu vực tiêu thụ trong $1$ tháng ở bảng sau:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Lượng nước tiêu thụ ($\text{m}^3$) & $[3; 6)$ & $[6; 9)$ & $[9; 12)$ & $[12; 15)$ & $[15; 18)$ \\
+			\hline
+			Số hộ gia đình & $24$ & $57$ & $42$ & $29$ & $8$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Nhóm chứa trung vị là nhóm nào?
+	\choice
+	{\True $[6; 9)$}
+	{$[9; 12)$}
+	{$[12; 15)$}
+	{$[3; 6)$}
+	\loigiai{
+		Cỡ mẫu $n = 160$, $\dfrac{n}{2} = 80$. Tần số tích lũy đến $[6; 9)$ là $24 + 57 = 81 \ge 80$ nên nhóm chứa trung vị là $[6; 9)$.
 	}
 \end{ex}
 
@@ -355,6 +533,50 @@ Ta có $3 + 12 = 15 < 28 < 15 + 15 = 30$, nên nhóm chứa trung vị là $[15{
 Với $u_m = 15{,}5$, $C = 15$, $n_m = 15$, $h = 18{,}5 - 15{,}5 = 3$, trung vị của mẫu số liệu là:
 \[M_e = 15{,}5 + \dfrac{28 - 15}{15} \cdot 3 = 15{,}5 + 2{,}6 = 18{,}1.\]
 }
+\end{ex}
+
+\begin{ex}%[1D3H2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 3]
+	Cho mẫu số liệu ghép nhóm về chiều cao của $25$ cây dừa giống như sau:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Chiều cao (cm) & $[0; 10)$ & $[10; 20)$ & $[20; 30)$ & $[30; 40)$ & $[40; 50)$ \\
+			\hline
+			Số cây & $4$ & $6$ & $7$ & $5$ & $3$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Trung vị của mẫu số liệu ghép nhóm này là:
+	\choice
+	{$M_e = \dfrac{175}{7}$}
+	{$M_e = \dfrac{165}{5}$}
+	{\True $M_e = \dfrac{165}{7}$}
+	{$M_e = \dfrac{165}{3}$}
+	\loigiai{
+		$\dfrac{n}{2} = 12{,}5 \in (10; 17] \Rightarrow M_e = 20 + \dfrac{12{,}5 - 10}{7} \cdot 10 = \dfrac{165}{7}$.
+	}
+\end{ex}
+
+\begin{ex}%[1D3H2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]
+	Tốc độ của $42$ ô tô đi qua một trạm đo tốc độ được ghi lại ở bảng sau:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|c|}
+			\hline
+			Tốc độ (km/h) & $[40; 45)$ & $[45; 50)$ & $[50; 55)$ & $[55; 60)$ & $[60; 65)$ & $[65; 70)$ \\
+			\hline
+			Số xe ô tô & $5$ & $10$ & $7$ & $9$ & $7$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Trung vị của mẫu số liệu ghép nhóm trên gần với số nào trong các số sau?
+	\choice
+	{\True $54{,}3$}
+	{$54{,}2$}
+	{$54$}
+	{$55$}
+	\loigiai{
+		$\dfrac{n}{2} = 21 \in (15; 22] \Rightarrow M_e = 50 + \dfrac{21 - 15}{7} \cdot 5 = 50 + \dfrac{30}{7} \approx 54{,}29 \approx 54{,}3$.
+	}
 \end{ex}
 
 \begin{ex}%[1D3N2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Hưng Hòa (TP.HCM)]
@@ -510,6 +732,50 @@ Với $u_m = 15{,}5$, $C = 15$, $n_m = 15$, $h = 18{,}5 - 15{,}5 = 3$, trung v�
 	}
 \end{ex}
 
+\begin{ex}%[1D3H2-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]
+	Doanh thu bán hàng trong $20$ ngày được lựa chọn ngẫu nhiên của một cửa hàng được ghi lại ở bảng sau (đơn vị: triệu đồng):
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Doanh thu & $[5; 7)$ & $[7; 9)$ & $[9; 11)$ & $[11; 13)$ & $[13; 15)$ \\
+			\hline
+			Số ngày & $1$ & $8$ & $8$ & $2$ & $1$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tứ phân vị thứ ba của mẫu số liệu trên có giá trị được ước lượng khoảng bao nhiêu?
+	\choice
+	{$10$}
+	{$11$}
+	{$11{,}5$}
+	{\True $10{,}5$}
+	\loigiai{
+		$\dfrac{3n}{4} = 15 \in (9; 17] \Rightarrow Q_3 = 9 + \dfrac{15 - 9}{8} \cdot 2 = 10{,}5$.
+	}
+\end{ex}
+
+\begin{ex}%[1D3H2-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 5]
+	Thời gian (tính bằng giây) khi chạy $200$ m của một số vận động viên điền kinh thế giới được cho trong bảng sau:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Thời gian & $[19; 20{,}2)$ & $[20{,}2; 21{,}4)$ & $[21{,}4; 22{,}6)$ & $[22{,}6; 23{,}8)$ & $[23{,}8; 25)$ \\
+			\hline
+			Số vận động viên & $12$ & $25$ & $28$ & $20$ & $15$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tứ phân vị thứ ba của mẫu số liệu trên là:
+	\choice
+	{$Q_3 = 23{,}1$}
+	{$Q_3 = 23{,}3$}
+	{\True $Q_3 = 23{,}2$}
+	{$Q_3 = 23{,}15$}
+	\loigiai{
+		Cỡ mẫu $n = 100$, $\dfrac{3n}{4} = 75 \in (65; 85] \Rightarrow Q_3 = 22{,}6 + \dfrac{75 - 65}{20} \cdot 1{,}2 = 23{,}2$.
+	}
+\end{ex}
+
 \begin{ex}%[1D3N2-4][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Phú Lộc (Huế)]
 	Điểm thi môn Toán (thang điểm $100$) của $60$ thí sinh được cho trong bảng sau:
 	\begin{center}
@@ -553,6 +819,86 @@ Với $u_m = 15{,}5$, $C = 15$, $n_m = 15$, $h = 18{,}5 - 15{,}5 = 3$, trung v�
 	\loigiai{
 		Nhóm $[40; 60)$ có tần số lớn nhất (bằng $14$) nên là nhóm chứa mốt.\\
 		Giá trị đại diện của nhóm $[40; 60)$ là $\dfrac{40 + 60}{2} = 50$.
+	}
+\end{ex}
+
+\begin{ex}%[1D3N2-4][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 1]
+	Nhóm chứa mốt của mẫu số liệu ghép nhóm là nhóm có:
+	\choice
+	{Giá trị đại diện lớn nhất}
+	{Độ dài nhóm lớn nhất}
+	{\True Tần số lớn nhất}
+	{Tần số nhỏ nhất}
+	\loigiai{
+		Nhóm chứa mốt là nhóm có tần số lớn nhất (với các nhóm có độ dài bằng nhau).
+	}
+\end{ex}
+
+\begin{ex}%[1D3N2-4][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 2]
+	Khảo sát thời gian tự học trong ngày của $40$ học sinh thu được bảng số liệu ghép nhóm. Nhóm chứa mốt là nhóm:
+	\choice
+	{\True Có tần số lớn nhất}
+	{Có độ dài lớn nhất}
+	{Đứng ở vị trí đầu tiên}
+	{Đứng ở vị trí cuối cùng}
+	\loigiai{
+		Nhóm chứa mốt là nhóm có tần số lớn nhất.
+	}
+\end{ex}
+
+\begin{ex}%[1D3N2-4][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 7]
+	Khảo sát về số tiền trả cho việc tiêu thụ điện của một số hộ gia đình được cho ở bảng sau:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Số tiền (nghìn đồng) & $[350; 400)$ & $[400; 450)$ & $[450; 500)$ & $[500; 550)$ & $[550; 600)$ \\
+			\hline
+			Số hộ gia đình & $6$ & $14$ & $21$ & $17$ & $2$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Nhóm chứa mốt của mẫu số liệu ghép nhóm trên là
+	\choice
+	{$[400; 450)$}
+	{\True $[450; 500)$}
+	{$[500; 550)$}
+	{$[550; 600)$}
+	\loigiai{
+		Nhóm $[450; 500)$ có tần số lớn nhất ($21$).
+	}
+\end{ex}
+
+\begin{ex}%[1D3N2-4][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 8]
+	Một công ty cung cấp nước sạch thống kê lượng nước các hộ gia đình trong $1$ khu vực tiêu thụ trong $1$ tháng ở bảng sau:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Lượng nước tiêu thụ ($\text{m}^3$) & $[3; 6)$ & $[6; 9)$ & $[9; 12)$ & $[12; 15)$ & $[15; 18)$ \\
+			\hline
+			Số hộ gia đình & $24$ & $57$ & $42$ & $29$ & $8$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Nhóm chứa mốt là nhóm nào?
+	\choice
+	{\True $[6; 9)$}
+	{$[9; 12)$}
+	{$[12; 15)$}
+	{$[3; 6)$}
+	\loigiai{
+		Nhóm $[6; 9)$ có tần số lớn nhất là $57$.
+	}
+\end{ex}
+
+\begin{ex}%[1D3N2-4][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 10]
+	Trong một mẫu số liệu ghép nhóm, mốt của mẫu số liệu đo lường đặc trưng nào sau đây?
+	\choice
+	{Mức độ phân tán của dữ liệu}
+	{\True Xu thế trung tâm (giá trị xuất hiện phổ biến nhất)}
+	{Khoảng biến thiên của mẫu}
+	{Độ lệch chuẩn của mẫu}
+	\loigiai{
+		Mốt là số đặc trưng đo xu thế trung tâm, biểu thị giá trị xuất hiện phổ biến nhất.
 	}
 \end{ex}
 
@@ -777,7 +1123,55 @@ $$M_o = u_m + \dfrac{n_m - n_{m-1}}{(n_m - n_{m-1}) + (n_m - n_{m+1})} \cdot (u_
 	}
 \end{ex}
 
-%---------- PHẦN II. Câu trắc nghiệm đúng sai. (4 câu) ----------
+\begin{ex}%[1D3H2-4][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 5]
+	Chiều cao của $200$ cây keo được thống kê như bảng sau:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Chiều cao (m) & $[8{,}5; 8{,}8)$ & $[8{,}8; 9{,}1)$ & $[9{,}1; 9{,}4)$ & $[9{,}4; 9{,}7)$ & $[9{,}7; 10)$ \\
+			\hline
+			Số cây & $20$ & $35$ & $60$ & $55$ & $30$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Mốt của mẫu số liệu trên là
+	\choice
+	{$9{,}2\text{ m}$}
+	{\True $9{,}35\text{ m}$}
+	{$9{,}1\text{ m}$}
+	{$9{,}32\text{ m}$}
+	\loigiai{
+		Nhóm chứa mốt là $[9{,}1; 9{,}4)$. $M_o = 9{,}1 + \dfrac{60 - 35}{(60 - 35) + (60 - 55)} \cdot 0{,}3 = 9{,}1 + \dfrac{25}{30} \cdot 0{,}3 = 9{,}35\text{ m}$.
+	}
+\end{ex}
+
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (5 câu) ----------
+\begin{ex}%[1D3H2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 2]
+	Khảo sát thời gian (phút) đi từ nhà đến trường của $50$ học sinh khối 11 thu được mẫu số liệu ghép nhóm sau:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[0; 10)$ & $[10; 20)$ & $[20; 30)$ & $[30; 40)$ & $[40; 50)$ \\
+			\hline
+			Số học sinh & $5$ & $12$ & $18$ & $10$ & $5$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	\choiceTF
+	{\True Nhóm chứa mốt của mẫu số liệu là nhóm $[20; 30)$}
+	{Tần số của nhóm $[10; 20)$ là $17$}
+	{Giá trị trung bình của mẫu số liệu ghép nhóm trên là $\overline{x} = 23{,}8$ phút}
+	{\True Trung vị $Q_2$ của mẫu số liệu thuộc nhóm $[20; 30)$ và có giá trị nhỏ hơn $25$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng: Nhóm $[20; 30)$ có tần số lớn nhất là $18$.
+			\itemch Sai: Tần số của nhóm $[10; 20)$ là $12$ ($17$ là tần số tích lũy).
+			\itemch Sai: $\overline{x} = \dfrac{5\cdot 5 + 12\cdot 15 + 18\cdot 25 + 10\cdot 35 + 5\cdot 45}{50} = \dfrac{1230}{50} = 24{,}6$ phút.
+			\itemch Đúng: $\dfrac{n}{2} = 25 \in (17; 35]$ nên $Q_2 \in [20; 30)$ và $Q_2 = 20 + \dfrac{25 - 17}{18}\cdot 10 = 24{,}44 < 25$.
+		\end{itemchoice}
+	}
+\end{ex}
+
 \begin{ex}%[1D3H2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Bình Hưng Hòa (TP.HCM)]
 	Kết quả kiểm tra giữa học kì I môn Toán của lớp $11\text{B}$ được biểu diễn trong biểu đồ dưới đây:
 	\begin{center}
@@ -921,7 +1315,7 @@ Trung vị của mẫu số liệu là
 }
 \end{ex}
 
-%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (16 câu) ----------
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (27 câu) ----------
 \begin{ex}%[1D3H2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Phú Lộc (Huế)]
 	Tìm hiểu thời gian hoàn thành một bài tập khó của một số học sinh thu được kết quả sau:
 	\begin{center}
@@ -972,6 +1366,42 @@ Trung vị của mẫu số liệu là
 	}
 \end{ex}
 
+\begin{ex}%[1D3H2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 3]
+	Cho mẫu số liệu ghép nhóm cho bởi bảng sau:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|}
+			\hline
+			Nhóm & $[5; 10)$ & $[10; 15)$ & $[15; 20)$ & $[20; 25)$ \\
+			\hline
+			Tần số & $18$ & $a$ & $13$ & $18$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Ước lượng số trung bình của mẫu số liệu ghép nhóm trên, ta được kết quả là $\overline{x} = \dfrac{103}{7}$. Tìm tần số $a$ của nhóm $[10; 15)$, biết rằng $a$ là số tự nhiên.
+	\shortans{21}
+	\loigiai{
+		$\overline{x} = \dfrac{18 \cdot 7{,}5 + 12{,}5a + 13 \cdot 17{,}5 + 18 \cdot 22{,}5}{49 + a} = \dfrac{767{,}5 + 12{,}5a}{49 + a} = \dfrac{103}{7} \Leftrightarrow 5372{,}5 + 87{,}5a = 5047 + 103a \Leftrightarrow 15{,}5a = 325{,}5 \Leftrightarrow a = 21$.
+	}
+\end{ex}
+
+\begin{ex}%[1D3H2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 7]
+	Khảo sát về số tiền trả cho việc tiêu thụ điện của một số hộ gia đình được cho ở bảng sau:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Số tiền (nghìn đồng) & $[350; 400)$ & $[400; 450)$ & $[450; 500)$ & $[500; 550)$ & $[550; 600)$ \\
+			\hline
+			Số hộ gia đình & $6$ & $14$ & $21$ & $a$ & $2$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Biết số tiền điện trung bình của các hộ gia đình được khảo sát là $470{,}8$ (đơn vị: nghìn đồng; làm tròn đến hàng phần mười). Tìm tần số $a$ của nhóm $[500; 550)$.
+	\shortans{17}
+	\loigiai{
+		$\overline{x} = \dfrac{6\cdot 375 + 14\cdot 425 + 21\cdot 475 + 525a + 2\cdot 575}{43 + a} = \dfrac{19325 + 525a}{43 + a} \approx 470{,}8 \Rightarrow a \approx 16{,}97 \Rightarrow a = 17$.
+	}
+\end{ex}
+
 \begin{ex}%[1D3V2-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quế Sơn (Đà Nẵng)]
 	Khảo sát thời gian chơi thể thao trong một ngày của một số học sinh khối $11$, thu được mẫu số liệu ghép nhóm sau:
 	\begin{center}
@@ -991,6 +1421,26 @@ Trung vị của mẫu số liệu là
 		Giá trị đại diện của các nhóm $[0; 20)$, $[20; 40)$, $[40; 60)$, $[60; 80)$, $[80; 100)$ lần lượt là $10$; $30$; $50$; $70$; $90$.\\
 		Thời gian chơi thể thao trung bình trong một ngày của các học sinh là:
 		\[\overline{x} = \dfrac{9 \cdot 10 + 5 \cdot 30 + 12 \cdot 50 + 6 \cdot 70 + 10 \cdot 90}{42} = \dfrac{2160}{42} = \dfrac{360}{7} \approx 51{,}4 \text{ (phút)}.\]
+	}
+\end{ex}
+
+\begin{ex}%[1D3V2-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]
+	Một công ty công nghệ thống kê thời gian (tính bằng phút) hoàn thành một bài kiểm tra lập trình trực tuyến của $80$ ứng viên. Do lỗi hệ thống, bảng số liệu bị mất một số thông tin ở hai nhóm cuối, chỉ còn lại dữ liệu như sau:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Thời gian (phút) & $[20; 30)$ & $[30; 40)$ & $[40; 50)$ & $[50; 60)$ & $[60; 70)$ \\
+			\hline
+			Số ứng viên & $8$ & $22$ & $30$ & $x$ & $y$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Biết rằng số ứng viên hoàn thành bài kiểm tra trong khoảng thời gian từ $50$ phút trở lên chiếm $25\%$ tổng số ứng viên, và thời gian hoàn thành trung bình của cả $80$ ứng viên (ước lượng theo giá trị đại diện) là $43{,}5$ phút. Hãy tính hiệu số $x - y$.
+	\shortans{8}
+	\loigiai{
+		Ta có $x + y = 25\% \cdot 80 = 20$.\\
+		$\overline{x} = \dfrac{8 \cdot 25 + 22 \cdot 35 + 30 \cdot 45 + 55x + 65y}{80} = 43{,}5 \Leftrightarrow 2320 + 55x + 65y = 3480 \Leftrightarrow 55x + 65y = 1160$.\\
+		Giải hệ $\heva{&x + y = 20\\ &55x + 65y = 1160} \Leftrightarrow \heva{&x = 14\\ &y = 6} \Rightarrow x - y = 8$.
 	}
 \end{ex}
 
@@ -1109,6 +1559,107 @@ M_e = 6 + \dfrac{80 - 24}{57} \cdot 3 = 6 + \dfrac{56}{19} = \dfrac{170}{19} \ap
 	}
 \end{ex}
 
+\begin{ex}%[1D3H2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 1]
+	Cho bảng số liệu ghép nhóm về thời gian tự học trong một ngày (tính bằng giờ) của $40$ học sinh lớp 11:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Thời gian (giờ) & $[0; 1)$ & $[1; 2)$ & $[2; 3)$ & $[3; 4)$ & $[4; 5)$ \\
+			\hline
+			Số học sinh & $4$ & $10$ & $14$ & $8$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tìm trung vị $M_e$ của mẫu số liệu ghép nhóm trên (kết quả làm tròn đến chữ số thập phân thứ hai).
+	\shortans{2,43}
+	\loigiai{
+		Cỡ mẫu $n = 40$, $\dfrac{n}{2} = 20$. Tần số tích lũy đến nhóm $[1; 2)$ là $4 + 10 = 14 < 20$, đến nhóm $[2; 3)$ là $28 \ge 20$ nên nhóm chứa trung vị là $[2; 3)$.\\
+		$M_e = 2 + \dfrac{20 - 14}{14} \cdot 1 = 2 + \dfrac{6}{14} = \dfrac{17}{7} \approx 2{,}43$.
+	}
+\end{ex}
+
+\begin{ex}%[1D3H2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 2]
+	Kết quả thu thập điểm số môn Toán của $25$ học sinh khi tham gia kì thi học sinh giỏi Toán 11 (thang điểm $20$) cho ta bảng tần số ghép nhóm sau:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Nhóm & $[0; 4)$ & $[4; 8)$ & $[8; 12)$ & $[12; 16)$ & $[16; 20)$ \\
+			\hline
+			Số học sinh & $1$ & $7$ & $12$ & $3$ & $2$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tìm trung vị của mẫu số liệu ghép nhóm trên.
+	\shortans{9,5}
+	\loigiai{
+		Cỡ mẫu $n = 25$, $\dfrac{n}{2} = 12{,}5$. Tần số tích lũy đến $[4; 8)$ là $8 < 12{,}5$, đến $[8; 12)$ là $20 \ge 12{,}5$.\\
+		$M_e = 8 + \dfrac{12{,}5 - 8}{12} \cdot 4 = 8 + 1{,}5 = 9{,}5$.
+	}
+\end{ex}
+
+\begin{ex}%[1D3H2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 5]
+	Điểm bài kiểm tra môn Toán của học sinh trường THPT Trần Phú được thống kê như sau:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Điểm & $[0; 2)$ & $[2; 4)$ & $[4; 6)$ & $[6; 8)$ & $[8; 10)$ \\
+			\hline
+			Số học sinh & $100$ & $400$ & $500$ & $100$ & $100$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tính trung vị của mẫu số liệu ghép nhóm này.
+	\shortans{4,4}
+	\loigiai{
+		Cỡ mẫu $n = 1200$, $\dfrac{n}{2} = 600 \in (500; 1000]$.\\
+		$M_e = 4 + \dfrac{600 - 500}{500} \cdot 2 = 4{,}4$.
+	}
+\end{ex}
+
+\begin{ex}%[1D3H2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 9]
+	Bảng số liệu ghép nhóm sau cho biết chiều cao (cm) của $50$ học sinh lớp 11A:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Khoảng chiều cao (cm) & $[145; 150)$ & $[150; 155)$ & $[155; 160)$ & $[160; 165)$ & $[165; 170)$ \\
+			\hline
+			Số học sinh & $7$ & $14$ & $10$ & $10$ & $9$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Trung vị của mẫu số liệu ghép nhóm này bằng bao nhiêu?
+	\shortans{157}
+	\loigiai{
+		Cỡ mẫu $n = 50$, $\dfrac{n}{2} = 25 \in (21; 31] \Rightarrow M_e = 155 + \dfrac{25 - 21}{10} \cdot 5 = 157$.
+	}
+\end{ex}
+
+\begin{ex}%[1D3H2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 10]
+	Khảo sát quãng đường chạy bộ mỗi sáng (đơn vị: km) của $50$ người cao tuổi tại một câu lạc bộ thu được bảng số liệu: $[1; 2)$: $8$ người; $[2; 3)$: $18$ người; $[3; 4)$: $16$ người; $[4; 5)$: $8$ người. Tính trung vị của mẫu số liệu ghép nhóm trên (làm tròn kết quả đến hàng phần trăm).
+	\shortans{2,94}
+	\loigiai{
+		Cỡ mẫu $n = 50$, $\dfrac{n}{2} = 25 \in (8; 26] \Rightarrow M_e = 2 + \dfrac{25 - 8}{18} \cdot 1 = 2 + \dfrac{17}{18} \approx 2{,}94$.
+	}
+\end{ex}
+
+\begin{ex}%[1D3H2-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)]
+	Một mẫu số liệu có bảng tần số ghép nhóm như sau:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Nhóm & $[1; 5)$ & $[5; 9)$ & $[9; 13)$ & $[13; 17)$ & $[17; 21)$ \\
+			\hline
+			Tần số & $4$ & $8$ & $13$ & $6$ & $4$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tìm trung vị của mẫu số liệu ghép nhóm trên (làm tròn đến phần hàng chục).
+	\shortans{10,7}
+	\loigiai{
+		Cỡ mẫu $n = 35$, $\dfrac{n}{2} = 17{,}5 \in (12; 25] \Rightarrow M_e = 9 + \dfrac{17{,}5 - 12}{13} \cdot 4 \approx 10{,}7$.
+	}
+\end{ex}
+
 \begin{ex}%[1D3H2-3][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Quảng Trị (Quảng Trị)]
 	Trong một cuộc đua Marathon được tổ chức ở thành phố A, người ta thống kê lại được như sau:
 	\begin{center}
@@ -1196,6 +1747,25 @@ M_e = 6 + \dfrac{80 - 24}{57} \cdot 3 = 6 + \dfrac{56}{19} = \dfrac{170}{19} \ap
 		Ta có $\dfrac{n}{4} = 25$. Vì $24 < 25 \le 24 + 36$ nên nhóm chứa tứ phân vị thứ nhất là $[15;20)$.\\
 		Áp dụng công thức tính tứ phân vị thứ nhất:
 		\[Q_1 = 15 + \dfrac{25 - 24}{36} \cdot 5 = 15 + \dfrac{5}{36} \approx 15{,}1.\]
+	}
+\end{ex}
+
+\begin{ex}%[1D3H2-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 8]
+	Một công ty cung cấp nước sạch thống kê lượng nước các hộ gia đình trong $1$ khu vực tiêu thụ trong $1$ tháng ở bảng sau:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Lượng nước tiêu thụ ($\text{m}^3$) & $[3; 6)$ & $[6; 9)$ & $[9; 12)$ & $[12; 15)$ & $[15; 18)$ \\
+			\hline
+			Số hộ gia đình & $24$ & $57$ & $42$ & $29$ & $8$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Công ty cung cấp nước muốn chọn ra khoảng $25\%$ hộ gia đình tiêu thụ nước nhiều nhất để lập danh sách nhắc nhở. Hỏi các hộ gia đình tiêu thụ nước trên bao nhiêu $\text{m}^3$ thuộc danh sách này? (Làm tròn kết quả đến hàng phần chục).
+	\shortans{11,8}
+	\loigiai{
+		$25\%$ hộ nhiều nhất tương ứng với trên tứ phân vị $Q_3$. Cỡ mẫu $n = 160$, $\dfrac{3n}{4} = 120 \in (81; 123]$.\\
+		$Q_3 = 9 + \dfrac{120 - 81}{42} \cdot 3 = 9 + \dfrac{117}{42} \approx 11{,}8\text{ m}^3$.
 	}
 \end{ex}
 
@@ -1287,6 +1857,24 @@ Vậy khách hàng nam ở tuổi $46$ hay mua bảo hiểm nhất.
 		Ta có $u_m = 40$, độ dài nhóm $h = 55 - 40 = 15$, tần số nhóm liền trước $n_{m-1} = 11$, tần số nhóm liền sau $n_{m+1} = 9$.\\
 		Mốt của mẫu số liệu ghép nhóm là
 		\[M_o = u_m + \dfrac{n_m - n_{m-1}}{(n_m - n_{m-1}) + (n_m - n_{m+1})} \cdot h = 40 + \dfrac{15 - 11}{(15 - 11) + (15 - 9)} \cdot 15 = 40 + \dfrac{4}{10} \cdot 15 = 46.\]
+	}
+\end{ex}
+
+\begin{ex}%[1D3H2-4][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]
+	Cho mẫu số liệu ghép nhóm dưới đây về điểm kiểm tra Toán của $30$ học sinh lớp 11A:
+	\begin{center}
+		\begin{tabular}{|l|c|c|c|c|c|}
+			\hline
+			Điểm & $[2; 4)$ & $[4; 6)$ & $[6; 8)$ & $[8; 10)$ & $[10; 12)$ \\
+			\hline
+			Số học sinh & $1$ & $8$ & $11$ & $9$ & $1$ \\
+			\hline
+		\end{tabular}
+	\end{center}
+	Tìm mốt $M_o$ của mẫu số liệu ghép nhóm trên.
+	\shortans{7,2}
+	\loigiai{
+		Nhóm chứa mốt là $[6; 8)$. $M_o = 6 + \dfrac{11 - 8}{(11 - 8) + (11 - 9)} \cdot 2 = 6 + \dfrac{3}{5} \cdot 2 = 7{,}2$.
 	}
 \end{ex}
 

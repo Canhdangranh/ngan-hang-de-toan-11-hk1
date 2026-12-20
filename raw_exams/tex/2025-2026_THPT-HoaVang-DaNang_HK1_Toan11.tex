@@ -229,12 +229,29 @@
 
 % Câu 1
 \begin{ex}%[1H4H4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Hòa Vang (Đà Nẵng)]
-	Cho hình chóp $S.ABCD$ có đáy là hình bình hành tâm $O$. Gọi $M$, $N$ lần lượt là trung điểm của $SA$, $AD$.
+	\immini{
+Cho hình chóp $S.ABCD$ có đáy là hình bình hành tâm $O$. Gọi $M$, $N$ lần lượt là trung điểm của $SA$, $AD$.
 	\choiceTF
 	{\True Giao tuyến của mặt phẳng $(SAC)$ và mặt phẳng $(SBD)$ là đường thẳng $SO$}
 	{Giao tuyến của mặt phẳng $(SCD)$ và mặt phẳng $(SAB)$ là đường thẳng qua $S$ song song với $BC$}
 	{\True Mặt phẳng $(MNO)$ song song với mặt phẳng $(SCD)$}
 	{Đường thẳng $OM$ cắt mặt phẳng $(SBC)$}
+	}{
+\begin{tikzpicture}[scale=0.92, >=stealth, font=\small, every node/.style={inner sep=2.5pt}]
+\coordinate (A) at (0,0);
+\coordinate (D) at (3.8,0);
+\coordinate (B) at (-1.6,-1.35);
+\coordinate (C) at (2.2,-1.35);
+\coordinate (S) at (-0.85,2.85);
+\coordinate (O) at ($(A)!0.5!(C)$);
+\coordinate (M) at ($(S)!0.5!(A)$);
+\coordinate (N) at ($(A)!0.5!(D)$);
+\draw[dashed] (S)--(A)--(D) (A)--(B) (A)--(C) (B)--(D) (M)--(N)--(O)--(M);
+\draw (S)--(B)--(C)--(D)--(S) (S)--(C);
+\foreach \p/\pos in {S/above, A/below right, B/below left, C/below right, D/right, O/below, M/above right, N/above right}
+  \fill (\p) circle (1.5pt) node[\pos] {$\p$};
+\end{tikzpicture}
+	}
 	\loigiai{
 		\begin{itemchoice}
 			\itemch \textbf{Đúng}. Vì $S$ là điểm chung thứ nhất và $O = AC \cap BD$ là điểm chung thứ hai của $(SAC)$ và $(SBD)$ nên $(SAC) \cap (SBD) = SO$.

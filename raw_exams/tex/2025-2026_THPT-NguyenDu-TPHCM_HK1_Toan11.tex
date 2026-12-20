@@ -256,12 +256,31 @@
 
 % Câu 2
 \begin{ex}%[1H4V2-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Du (TP.HCM)]
-	Cho hình chóp $S.ABCD$ có đáy là hình chữ nhật tâm $I$. Gọi $H, G$ lần lượt là các trung điểm của $AB, CD$ và $M, K$ lần lượt là trọng tâm các tam giác $SAB, SCD$.
+	\immini{
+Cho hình chóp $S.ABCD$ có đáy là hình chữ nhật tâm $I$. Gọi $H, G$ lần lượt là các trung điểm của $AB, CD$ và $M, K$ lần lượt là trọng tâm các tam giác $SAB, SCD$.
 	\choiceTF
 	{\True Hai đường thẳng $AG$ và $BC$ cắt nhau}
 	{$HG \parallel (SCD)$}
 	{\True $AM \subset (SBH)$}
 	{\True $(KBC) \cap (SAD) = JP$ với $J, P$ lần lượt là trung điểm của $SA, SD$}
+	}{
+\begin{tikzpicture}[scale=0.92, >=stealth, font=\small, every node/.style={inner sep=2.5pt}]
+\coordinate (A) at (0,0);
+\coordinate (D) at (3.8,0);
+\coordinate (B) at (-1.6,-1.35);
+\coordinate (C) at (2.2,-1.35);
+\coordinate (S) at (-0.85,2.85);
+\coordinate (I) at ($(A)!0.5!(C)$);
+\coordinate (H) at ($(A)!0.5!(B)$);
+\coordinate (G) at ($(C)!0.5!(D)$);
+\coordinate (M) at ($(S)!0.667!(H)$);
+\coordinate (K) at ($(S)!0.667!(G)$);
+\draw[dashed] (S)--(A)--(D) (A)--(B) (A)--(C) (B)--(D) (S)--(H) (H)--(G);
+\draw (S)--(B)--(C)--(D)--(S) (S)--(C) (S)--(G);
+\foreach \p/\pos in {S/above, A/above right, B/below left, C/below right, D/right, I/below, H/below left, G/below right, M/left, K/above right}
+  \fill (\p) circle (1.5pt) node[\pos] {$\p$};
+\end{tikzpicture}
+	}
 	\loigiai{
 		\begin{itemchoice}
 			\itemch \textbf{Đúng.} Trong mặt phẳng $(ABCD)$, tứ giác $ABCG$ là hình thang vuông có hai đáy $CG \parallel AB$ và $CG = \dfrac{1}{2}AB \ne AB$, do đó hai cạnh bên $AG$ và $BC$ cắt nhau.

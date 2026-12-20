@@ -285,12 +285,31 @@
 
 % Câu 3 TF
 \begin{ex}%[1H4V4-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
-	Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang đáy lớn $AB$, biết $AB = 2CD$. Gọi $O$ là giao điểm của hai đường chéo $AC$ và $BD$. Gọi $E$, $F$ lần lượt là trung điểm của $SA$ và $SB$.
+	\immini{
+Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thang đáy lớn $AB$, biết $AB = 2CD$. Gọi $O$ là giao điểm của hai đường chéo $AC$ và $BD$. Gọi $E$, $F$ lần lượt là trung điểm của $SA$ và $SB$.
 	\choiceTF
 	{\True Giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$ là đường thẳng qua $S$ và song song $AB$, $CD$.}
 	{\True Đường thẳng $EF$ song song với mặt phẳng $(SCD)$.}
 	{Gọi $G$ và $H$ lần lượt là trọng tâm tam giác $SBC$ và $BCD$, khi đó $\dfrac{GH}{SD} = \dfrac{1}{2}$.}
 	{\True $(GHO) \parallel (SCD)$.}
+	}{
+\begin{tikzpicture}[scale=0.95, >=stealth, font=\small, every node/.style={inner sep=2.5pt}]
+\coordinate (A) at (0,0);
+\coordinate (B) at (4.2,0);
+\coordinate (D) at (0.45,-1.4);
+\coordinate (C) at (2.55,-1.4);
+\coordinate (S) at (1.25,2.85);
+\coordinate (E) at ($(S)!0.5!(A)$);
+\coordinate (F) at ($(S)!0.5!(B)$);
+\path[name path=AC] (A)--(C);
+\path[name path=BD] (B)--(D);
+\path[name intersections={of=AC and BD, by=O}];
+\draw[dashed] (A)--(B) (A)--(C) (B)--(D) (E)--(F);
+\draw (S)--(A)--(D)--(C)--(B)--(S) (S)--(D) (S)--(C);
+\foreach \p/\pos in {S/above, A/left, B/right, C/below right, D/below left, O/below, E/above left, F/above right}
+  \fill (\p) circle (1.5pt) node[\pos] {$\p$};
+\end{tikzpicture}
+	}
 	\loigiai{
 		\begin{itemchoice}
 			\itemch \textbf{Đúng.} Hai mặt phẳng $(SAB)$ và $(SCD)$ có điểm chung $S$ và lần lượt chứa hai đường thẳng song song $AB \subset (SAB)$, $CD \subset (SCD)$. Do đó giao tuyến của chúng là đường thẳng qua $S$ và song song với $AB$, $CD$.

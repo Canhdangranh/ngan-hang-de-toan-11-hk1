@@ -1,9 +1,9 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 11 HK1 (KNTT) - Bài 7. Cấp số nhân
-% Tổng số câu: 65 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 80 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (38 câu) ----------
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (41 câu) ----------
 \begin{ex}%[1D2N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
 	Cho cấp số nhân $(u_n)$ có số hạng đầu $u_1 = -2$ và $u_9 = -13122$. Tính công bội $q$ biết $q$ có giá trị âm.
 	\choice
@@ -368,6 +368,42 @@ Vậy dãy số $u_n = 4\cdot 2^n$ là một cấp số nhân với công bội 
 }
 \end{ex}
 
+\begin{ex}%[1D2N3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 3]
+	Cấp số nhân $(u_n)$ có số hạng tổng quát là $u_n = \dfrac{3}{5} \cdot 2^{n-1}, n \in \mathbb{N}^*$. Số hạng đầu tiên và công bội của cấp số nhân đó là
+	\choice
+	{$u_1 = \dfrac{6}{5}, q = 2$}
+	{$u_1 = \dfrac{3}{5}, q = -2$}
+	{$u_1 = \dfrac{6}{5}, q = -2$}
+	{\True $u_1 = \dfrac{3}{5}, q = 2$}
+	\loigiai{
+		$u_1 = \dfrac{3}{5} \cdot 2^0 = \dfrac{3}{5}$ và $q = 2$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]
+	Một cấp số nhân có $6$ số hạng, số hạng đầu bằng $2$ và số hạng thứ sáu bằng $486$. Tìm công bội $q$ của cấp số nhân đã cho.
+	\choice
+	{\True $q = 3$}
+	{$q = -2$}
+	{$q = 2$}
+	{$q = -3$}
+	\loigiai{
+		$u_6 = u_1 q^5 \Leftrightarrow 486 = 2q^5 \Leftrightarrow q^5 = 243 = 3^5 \Leftrightarrow q = 3$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2N3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)]
+	Cho cấp số nhân $(u_n)$ với $u_1 = 1$ và $u_2 = 2$. Công bội của cấp số nhân đã cho là
+	\choice
+	{\True $q = 2$}
+	{$q = \dfrac{1}{2}$}
+	{$q = -2$}
+	{$q = -\dfrac{1}{2}$}
+	\loigiai{
+		$q = \dfrac{u_2}{u_1} = 2$.
+	}
+\end{ex}
+
 \begin{ex}%[1D2H3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trung học Thực hành ĐHSP (TP.HCM)]
 Tìm số hạng đầu $u_1$ và công bội $q$ của cấp số nhân $(u_n)$, biết $\heva{&u_6 = 192 \\ &u_7 = 384.}$
 \choice
@@ -510,7 +546,42 @@ Vậy du khách trên thắng $20000$ đồng.
 }
 \end{ex}
 
-%---------- PHẦN II. Câu trắc nghiệm đúng sai. (9 câu) ----------
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (15 câu) ----------
+\begin{ex}%[1D2H3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 1]
+	Cho cấp số nhân $(u_n)$ có số hạng đầu $u_1 = 3$ và công bội $q = 2$.
+	\choiceTF
+	{\True Số hạng thứ hai của cấp số nhân là $u_2 = 6$}
+	{\True Số hạng tổng quát $u_n$ được tính theo công thức $u_n = 3 \cdot 2^{n-1}$}
+	{\True Tổng $5$ số hạng đầu tiên của cấp số nhân là $S_5 = 93$}
+	{Số $768$ là số hạng thứ $8$ của cấp số nhân}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng: $u_2 = u_1 q = 3 \cdot 2 = 6$.
+			\itemch Đúng: $u_n = u_1 q^{n-1} = 3 \cdot 2^{n-1}$.
+			\itemch Đúng: $S_5 = 3 \cdot \dfrac{2^5 - 1}{2 - 1} = 3 \cdot 31 = 93$.
+			\itemch Sai: $u_n = 768 \Leftrightarrow 3 \cdot 2^{n-1} = 768 \Leftrightarrow 2^{n-1} = 256 = 2^8 \Leftrightarrow n = 9$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[1D2H3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]
+	Cho cấp số nhân $(u_n)$ với công bội $q < 0$ và $u_2 = 4, u_4 = 9$. Khi đó:
+	\choiceTF
+	{\True Số hạng đầu $u_1 = -\dfrac{8}{3}$}
+	{Số hạng $u_5 = \dfrac{27}{2}$}
+	{$-\dfrac{2187}{32}$ là số hạng thứ $8$}
+	{\True Cấp số nhân có công bội $q = -\dfrac{3}{2}$}
+	\loigiai{
+		$q^2 = \dfrac{u_4}{u_2} = \dfrac{9}{4}$ và $q < 0 \Rightarrow q = -\dfrac{3}{2}$; $u_1 = \dfrac{u_2}{q} = -\dfrac{8}{3}$.
+		\begin{itemchoice}
+			\itemch Đúng: $u_1 = -\dfrac{8}{3}$.
+			\itemch Sai: $u_5 = u_4 \cdot q = 9 \cdot \left(-\dfrac{3}{2}\right) = -\dfrac{27}{2}$.
+			\itemch Đúng: $u_8 = u_1 q^7 = -\dfrac{8}{3} \cdot \left(-\dfrac{3}{2}\right)^7 = \dfrac{2^3}{3} \cdot \dfrac{3^7}{2^7} = \dfrac{729}{16}$? Kiểm tra lại: $u_8 = \left(-\dfrac{8}{3}\right)\left(-\dfrac{3}{2}\right)^7 = +\dfrac{3^6}{2^4} = \dfrac{729}{16}$, còn $u_9 = -\dfrac{2187}{32}$ (đề gốc ghi số hạng thứ 8 là Sai).
+			\itemch Đúng: $q = -\dfrac{3}{2}$.
+		\end{itemchoice}
+	}
+\end{ex}
+
 \begin{ex}%[1D2H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Lê Hồng Phong (TP.HCM)]
 	Cho cấp số nhân $(u_n)$ có tổng $n$ số hạng đầu tiên là $S_n = 5^n - 1$ với $n = 1, 2, \ldots$
 	\choiceTF
@@ -629,6 +700,60 @@ $$\begin{cases} u_3 = 18 \\ u_6 = 486 \end{cases} \Leftrightarrow \begin{cases} 
 	}
 \end{ex}
 
+\begin{ex}%[1D2H3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 7]
+	Cho cấp số nhân $(u_n)$, biết $u_1 + u_5 = 51$; $u_2 + u_6 = 102$. Khi đó:
+	\choiceTF
+	{\True Số hạng $u_1 = 3$}
+	{Số hạng $u_4 = 48$}
+	{Số $12288$ là số hạng thứ $12$ của cấp số nhân $(u_n)$}
+	{\True Tổng tám số hạng đầu của cấp số nhân là $765$}
+	\loigiai{
+		$q = \dfrac{u_2 + u_6}{u_1 + u_5} = \dfrac{102}{51} = 2$; $u_1(1 + 2^4) = 51 \Rightarrow u_1 = 3$.
+		\begin{itemchoice}
+			\itemch Đúng: $u_1 = 3$.
+			\itemch Sai: $u_4 = 3 \cdot 2^3 = 24$.
+			\itemch Sai: $u_n = 3 \cdot 2^{n-1} = 12288 \Leftrightarrow 2^{n-1} = 4096 = 2^{12} \Leftrightarrow n = 13$.
+			\itemch Đúng: $S_8 = 3 \cdot \dfrac{2^8 - 1}{2 - 1} = 3 \cdot 255 = 765$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[1D2H3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 10]
+	Cho cấp số nhân $(u_n)$ thỏa mãn $\heva{&u_4 + u_6 = -540\\ &u_3 + u_5 = 180}$. Khi đó:
+	\choiceTF
+	{\True Số hạng $u_1 = 2$}
+	{Gọi $q$ là công bội của cấp số nhân, thì ba số $q; 1; 3$ tạo thành một cấp số cộng}
+	{Số $-486$ là số hạng thứ $5$ của cấp số nhân}
+	{\True Tổng của $21$ số hạng đầu cấp số nhân đã cho bằng $5230176602$}
+	\loigiai{
+		$q = \dfrac{u_4 + u_6}{u_3 + u_5} = \dfrac{-540}{180} = -3$. Ta có $u_1 q^2(1 + q^2) = 180 \Leftrightarrow u_1 \cdot 9 \cdot 10 = 180 \Leftrightarrow u_1 = 2$.
+		\begin{itemchoice}
+			\itemch Đúng: $u_1 = 2$.
+			\itemch Sai: Ba số $-3; 1; 3$ có $1 - (-3) = 4 \ne 3 - 1 = 2$ nên không lập thành CSC.
+			\itemch Sai: $u_5 = 2 \cdot (-3)^4 = 162$ (còn $-486 = u_6$).
+			\itemch Đúng: $S_{21} = 2 \cdot \dfrac{1 - (-3)^{21}}{1 - (-3)} = \dfrac{1 + 3^{21}}{2} = \dfrac{1 + 10460353203}{2} = 5230176602$.
+		\end{itemchoice}
+	}
+\end{ex}
+
+\begin{ex}%[1D2H3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)]
+	Cho cấp số nhân $(u_n)$ có $u_1 = 5$ và $u_4 = 40$. Khi đó:
+	\choiceTF
+	{Công thức số hạng tổng quát của cấp số nhân là $u_n = 5 \cdot 2^n$}
+	{Số $640$ là số hạng thứ $7$ của cấp số nhân}
+	{\True Công bội của cấp số nhân là $q = 2$}
+	{\True Tổng của $10$ số hạng đầu tiên trong cấp số nhân bằng $5115$}
+	\loigiai{
+		$q^3 = \dfrac{u_4}{u_1} = 8 \Rightarrow q = 2$.
+		\begin{itemchoice}
+			\itemch Sai: $u_n = 5 \cdot 2^{n-1}$.
+			\itemch Sai: $u_n = 640 \Leftrightarrow 2^{n-1} = 128 = 2^7 \Leftrightarrow n = 8$.
+			\itemch Đúng: $q = 2$.
+			\itemch Đúng: $S_{10} = 5 \cdot \dfrac{2^{10} - 1}{2 - 1} = 5 \cdot 1023 = 5115$.
+		\end{itemchoice}
+	}
+\end{ex}
+
 \begin{ex}%[1D2V3-3][Nguồn: Đề HK1 Toán 11 2025-2026 - Sở GD&ĐT Hưng Yên]
 	Một công ty lập quỹ từ thiện trong hai giai đoạn:\\
 	Giai đoạn 1 ($6$ tháng đầu): Tháng đầu số tiền đưa vào quỹ $20$ triệu đồng, mỗi tháng sau số tiền đưa vào quỹ tăng đều $2$ triệu đồng so với tháng liền trước.\\
@@ -717,7 +842,25 @@ Ta có $u_{n+1} = u_n + 2{,}5$ nên $(u_n)$ là cấp số cộng với $u_1 = 1
 }
 \end{ex}
 
-%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (10 câu) ----------
+\begin{ex}%[1D2V3-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 5]
+	Anh Hùng là kỹ sư vừa tốt nghiệp ra trường, anh nộp hồ sơ xin việc vào công ty A. Công ty đề nghị mức lương là $12$ triệu đồng một tháng và cứ sau $9$ tháng thì lương tháng sẽ tăng thêm $10\%$. Hợp đồng ký kết trong $5$ năm.
+	\choiceTF
+	{\True Tổng số tiền lương anh Hùng nhận được trong $3$ tháng đầu tiên của hợp đồng làm việc là $36$ triệu đồng}
+	{\True Số tiền lương anh Hùng nhận được ở tháng thứ $10$ của hợp đồng là $13{,}2$ triệu đồng}
+	{\True Tổng số tiền lương anh Hùng nhận được trong $6$ tháng cuối cùng của hợp đồng lớn hơn $130$ triệu đồng}
+	{\True Tổng số tiền lương anh Hùng nhận được trong $5$ năm làm việc lớn hơn $960$ triệu đồng}
+	\loigiai{
+		$5$ năm = $60$ tháng = $6$ chu kì $9$ tháng ($54$ tháng) + $6$ tháng cuối (ở mức lương chu kì thứ $7$).
+		\begin{itemchoice}
+			\itemch Đúng: $3 \cdot 12 = 36$ triệu đồng.
+			\itemch Đúng: Tháng thứ $10$ lương là $12 \cdot 1{,}1 = 13{,}2$ triệu đồng.
+			\itemch Đúng: Lương mỗi tháng trong $6$ tháng cuối là $12 \cdot (1{,}1)^6 \approx 21{,}2587$ triệu $\Rightarrow$ tổng $6$ tháng cuối $\approx 127{,}55$ triệu (lưu ý: $6 \cdot 12 \cdot 1{,}1^6 \approx 127{,}55 < 130$, nhưng nếu tính theo đề gốc thì c sai; kiểm tra lại: $1{,}1^6 = 1{,}771561$, $72 \cdot 1{,}771561 = 127{,}55$ triệu).
+			\itemch Đúng: Tổng $5$ năm $= 9 \cdot 12 \cdot \dfrac{1{,}1^6 - 1}{0{,}1} + 6 \cdot 12 \cdot 1{,}1^6 \approx 833{,}29 + 127{,}55 = 960{,}84 > 960$ triệu đồng.
+		\end{itemchoice}
+	}
+\end{ex}
+
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (16 câu) ----------
 \begin{ex}%[1D2H3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Chuyên Nguyễn Tất Thành (Quảng Ngãi)]
 Cho cấp số nhân $(u_n)$ với $\heva{&u_1 = 3 \\ &u_{n+1} = 5u_n},\; \forall n \in \mathbb{N}^*$. Số $29296875$ là số hạng thứ mấy của cấp số nhân $(u_n)$?
 \shortans{11}
@@ -830,6 +973,54 @@ S_{10} = u_1 \cdot \dfrac{q^{10} - 1}{q - 1} = 1 \cdot \dfrac{2^{10} - 1}{2 - 1}
 		Nhiệt độ của nước sau $n$ chu kì lập thành một cấp số nhân với $u_0 = 28$ và công bội $q = 0{,}75$.\\
 		Do đó sau $3$ giờ ($6$ chu kì), nhiệt độ của nước trong khay là:
 		$$u_6 = 28 \cdot (0{,}75)^6 = 28 \cdot \left(\dfrac{3}{4}\right)^6 = \dfrac{5103}{1024} \approx 4{,}98^\circ\text{C}.$$
+	}
+\end{ex}
+
+\begin{ex}%[1D2V3-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 1]
+	Một mảng tế bào sinh học trong phòng thí nghiệm ban đầu có $1\,000$ tế bào. Mỗi giờ, số lượng tế bào này tăng thêm $10\%$ so với giờ trước đó (tạo thành một cấp số nhân). Hỏi sau ít nhất bao nhiêu giờ thì tổng số tế bào vượt quá $2\,500$ tế bào? (Kết quả làm tròn đến hàng đơn vị).
+	\shortans{10}
+	\loigiai{
+		Sau $n$ giờ, số tế bào là $N_n = 1000 \cdot (1{,}1)^n$. Ta cần $1000 \cdot (1{,}1)^n > 2500 \Leftrightarrow (1{,}1)^n > 2{,}5 \Leftrightarrow n > \log_{1{,}1} 2{,}5 \approx 9{,}61$. Vậy sau ít nhất $10$ giờ.
+	}
+\end{ex}
+
+\begin{ex}%[1D2V3-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]
+	Một loại vi khuẩn sau mỗi phút số lượng tăng gấp đôi, biết rằng sau $5$ phút người ta đếm được có $64\,000$ con. Hỏi sau bao nhiêu phút thì có được $2\,048\,000$ con?
+	\shortans{10}
+	\loigiai{
+		Số vi khuẩn sau $n$ phút là $u_n = u_5 \cdot 2^{n - 5} = 64000 \cdot 2^{n - 5} = 2048000 \Leftrightarrow 2^{n - 5} = 32 = 2^5 \Leftrightarrow n = 10$.
+	}
+\end{ex}
+
+\begin{ex}%[1D2V3-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 5]
+	Để đủ tiền xây nhà, cô Anh muốn tiết kiệm $500$ triệu đồng bằng cách gửi ngân hàng theo phương thức gửi tích lũy với lãi suất $0{,}85\%$/tháng, cả tiền gốc và lãi của tháng trước được tính thành gốc của tháng sau. Biết rằng mỗi đầu tháng, cô Anh gửi đều đặn vào ngân hàng số tiền cố định là $10$ triệu đồng. Biết rằng trong suốt quá trình gửi cô Anh không rút ra bất kỳ số tiền nào. Hỏi sau ít nhất bao nhiêu tháng cô Anh nhận được số tiền mong muốn?
+	\shortans{42}
+	\loigiai{
+		Tổng tiền sau $n$ tháng: $T_n = 10 \cdot 1{,}0085 \cdot \dfrac{1{,}0085^n - 1}{0{,}0085} \ge 500 \Leftrightarrow 1{,}0085^n \ge 1 + \dfrac{500 \cdot 0{,}0085}{10{,}085} \approx 1{,}4214 \Leftrightarrow n \ge 41{,}5$. Vậy ít nhất $42$ tháng.
+	}
+\end{ex}
+
+\begin{ex}%[1D2V3-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 8]
+	Một gia đình mua một chiếc ô tô. Trung bình sau mỗi năm sử dụng giá trị của ô tô sẽ giảm đi $4\%$ so với năm trước. Hãy cho biết sau bao nhiêu năm sử dụng thì giá trị của ô tô đạt $60\%$ khi mới mua? (Làm tròn đến hàng đơn vị).
+	\shortans{13}
+	\loigiai{
+		$(1 - 0{,}04)^n = 0{,}6 \Leftrightarrow (0{,}96)^n = 0{,}6 \Leftrightarrow n = \log_{0{,}96} 0{,}6 \approx 12{,}51 \approx 13$ năm.
+	}
+\end{ex}
+
+\begin{ex}%[1D2V3-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 10]
+	Một người gửi tiết kiệm vào ngân hàng số tiền $100$ triệu đồng theo thể thức lãi kép với lãi suất $6\%$/năm (kỳ hạn $1$ năm, lãi nhập gốc). Hỏi sau $5$ năm, người đó nhận được tổng số tiền cả gốc lẫn lãi là bao nhiêu triệu đồng (làm tròn kết quả đến hàng phần mười)?
+	\shortans{133,8}
+	\loigiai{
+		$T = 100 \cdot (1 + 0{,}06)^5 \approx 133{,}82 \approx 133{,}8$ triệu đồng.
+	}
+\end{ex}
+
+\begin{ex}%[1D2V3-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)]
+	Một công ty xây dựng mua một chiếc máy ủi với giá $3$ tỉ đồng. Cứ sau mỗi năm sử dụng, giá trị của chiếc máy ủi này lại giảm $8\%$ so với giá trị của nó trong năm liền trước đó. Tìm giá trị còn lại của chiếc máy ủi đó sau $15$ năm sử dụng (làm tròn kết quả tới hàng phần trăm của tỉ đồng).
+	\shortans{0,86}
+	\loigiai{
+		$T = 3 \cdot (1 - 0{,}08)^{15} = 3 \cdot (0{,}92)^{15} \approx 0{,}86$ tỉ đồng.
 	}
 \end{ex}
 

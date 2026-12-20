@@ -1,9 +1,9 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 11 HK1 (KNTT) - Bài 17. Hàm số liên tục
-% Tổng số câu: 83 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 101 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (31 câu) ----------
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (39 câu) ----------
 \begin{ex}%[1D5N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Sở GD&ĐT Hưng Yên]
 	Hàm số nào sau đây liên tục trên khoảng $(-\infty; +\infty)$?
 	\choice
@@ -444,6 +444,93 @@ Trong bốn hàm số đã cho, chỉ có hàm số $y = \dfrac{x^2+1}{x-1}$ kh�
 	}
 \end{ex}
 
+\begin{ex}%[1D5N3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 1]
+	Cho hàm số $y = f(x)$ xác định trên khoảng $(a; b)$ và $x_0 \in (a; b)$. Hàm số $y = f(x)$ liên tục tại $x_0$ khi và chỉ khi
+	\choice
+	{\True $\lim\limits_{x\to x_0} f(x) = f(x_0)$}
+	{$\lim\limits_{x\to x_0} f(x) = x_0$}
+	{$f(x)$ xác định tại $x_0$}
+	{$\lim\limits_{x\to x_0^+} f(x) = \lim\limits_{x\to x_0^-} f(x)$}
+	\loigiai{
+		Theo định nghĩa, $f(x)$ liên tục tại $x_0 \Leftrightarrow \lim\limits_{x\to x_0} f(x) = f(x_0)$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 2]
+	Hàm số $y = f(x)$ liên tục tại điểm $x_0 = 1$ khi và chỉ khi:
+	\choice
+	{$\lim\limits_{x\to 1^+} f(x) = f(1)$}
+	{$f(1) = 0$}
+	{$\lim\limits_{x\to 1} f(x) = 0$}
+	{\True $\lim\limits_{x\to 1} f(x) = f(1)$}
+	\loigiai{
+		Theo định nghĩa hàm số liên tục tại $x_0 = 1$: $\lim\limits_{x\to 1} f(x) = f(1)$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 5]
+	\immini{
+		Cho hàm số $y = f(x)$ có đồ thị như hình vẽ. Hàm số gián đoạn tại điểm $x_0$ bằng
+		\choice
+		{$-2$}
+		{$3$}
+		{\True $1$}
+		{$0$}
+	}{
+		\begin{tikzpicture}[scale=0.62, >=stealth, font=\footnotesize]
+			\draw[->] (-2.2,0) -- (3.8,0) node[below]{$x$};
+			\draw[->] (0,-1.6) -- (0,4.2) node[right]{$y$};
+			\node[below left] at (0,0) {$O$};
+			\draw[thick, domain=-1.9:1, samples=50] plot (\x, {\x*\x - 1});
+			\draw[thick] (1,1) -- (3.5,3.5);
+			\draw[dashed] (1,0) node[below]{$1$} -- (1,1) -- (0,1) node[left]{$1$};
+			\node[left] at (0,-1) {$-1$};
+			\fill (1,1) circle (2pt);
+			\fill[white] (1,0) circle (2pt);
+			\draw (1,0) circle (2pt);
+		\end{tikzpicture}
+	}
+	\loigiai{
+		Tại $x_0 = 1$, $\lim\limits_{x\to 1^-} f(x) = 0 \ne 1 = \lim\limits_{x\to 1^+} f(x)$ nên hàm số gián đoạn tại $x_0 = 1$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]
+	Hàm số nào sau đây liên tục trên $\mathbb{R}$?
+	\choice
+	{$y = \cot x$}
+	{\True $y = x^3 - x$}
+	{$y = \dfrac{2x - 1}{x - 1}$}
+	{$y = \sqrt{x^2 - 1}$}
+	\loigiai{
+		Hàm đa thức $y = x^3 - x$ liên tục trên $\mathbb{R}$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 8]
+	Cho hàm số $y = f(x)$ có đồ thị có $2$ đường tiệm cận đứng là $x = 1$ và $x = 2$. Hàm số $y = f(x)$ có bao nhiêu điểm gián đoạn?
+	\choice
+	{$1$}
+	{\True $2$}
+	{Vô số}
+	{$0$}
+	\loigiai{
+		Từ đồ thị, hàm số gián đoạn tại $2$ điểm $x = 1$ và $x = 2$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5N3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 10]
+	Hàm số nào sau đây liên tục trên toàn bộ tập số thực $\mathbb{R}$?
+	\choice
+	{$y = \dfrac{1}{x}$}
+	{$y = \tan x$}
+	{\True $y = x^3 - 2x + 1$}
+	{$y = \sqrt{x - 1}$}
+	\loigiai{
+		Hàm đa thức $y = x^3 - 2x + 1$ liên tục trên $\mathbb{R}$.
+	}
+\end{ex}
+
 \begin{ex}%[1D5H3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trung học Thực hành ĐHSP (TP.HCM)]
 Hàm số nào sau đây liên tục tại điểm $x_0 = 1$:
 \choice
@@ -500,6 +587,18 @@ Vậy hàm số không liên tục tại $x = 2$.
 		Xét tại $x = 2$: ta có $f(2) = 2 + 2025 = 2027$, và
 		\[\lim\limits_{x \to 2} f(x) = \lim\limits_{x \to 2} \dfrac{2x^2 - 3x - 2}{x^3 - 8} = \lim\limits_{x \to 2} \dfrac{(x - 2)(2x + 1)}{(x - 2)(x^2 + 2x + 4)} = \lim\limits_{x \to 2} \dfrac{2x + 1}{x^2 + 2x + 4} = \dfrac{5}{12}.\]
 		Vì $\lim\limits_{x \to 2} f(x) \ne f(2)$ nên hàm số không liên tục tại $x = 2$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5H3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)]
+	Cho hàm số $f(x) = \begin{cases}\dfrac{x - 2}{\sqrt{x + 2} - 2} & \text{khi } x \ne 2 \\ 4 & \text{khi } x = 2\end{cases}$. Chọn mệnh đề đúng?
+	\choice
+	{$\lim\limits_{x\to 2} f(x) = 2$}
+	{$f(4) = 2$}
+	{Hàm số gián đoạn tại $x = 2$}
+	{\True Hàm số liên tục tại $x = 2$}
+	\loigiai{
+		$\lim\limits_{x\to 2} f(x) = \lim\limits_{x\to 2} (\sqrt{x + 2} + 2) = 4 = f(2)$ nên hàm số liên tục tại $x = 2$.
 	}
 \end{ex}
 
@@ -588,6 +687,18 @@ Hàm số $f(x)$ liên tục tại điểm $x = 3$ khi và chỉ khi $\lim_{x \t
 	}
 \end{ex}
 
+\begin{ex}%[1D5H3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 3]
+	Cho hàm số $f(x) = \begin{cases}\dfrac{x^2 - 3x + 2}{x - 2} & \text{khi } x \ne 2 \\ a & \text{khi } x = 2\end{cases}$. Hàm số liên tục tại $x = 2$ khi $a$ bằng
+	\choice
+	{\True $1$}
+	{$0$}
+	{$2$}
+	{$-1$}
+	\loigiai{
+		$\lim\limits_{x\to 2} \dfrac{(x-1)(x-2)}{x-2} = 1 \Rightarrow a = 1$.
+	}
+\end{ex}
+
 \begin{ex}%[1D5V3-2][Nguồn: Đề HK1 Toán 11 2026-2027 - THPT Nguyễn Khuyến (TP.HCM)]
 Cho hàm số $f(x) = \begin{cases} \dfrac{\sqrt{x^2+ax+b}-(x+1)}{x-2} & \text{khi } x \ne 2 \\ \dfrac{1}{2} & \text{khi } x = 2 \end{cases}$ (với $a, b$ là các tham số thực). Để hàm số $f(x)$ liên tục tại $x = 2$ thì giá trị của $3a - b$ bằng
 \choice
@@ -608,7 +719,7 @@ Vậy $3a - b = 3\cdot 5 - (-5) = 20$.
 }
 \end{ex}
 
-%---------- PHẦN II. Câu trắc nghiệm đúng sai. (18 câu) ----------
+%---------- PHẦN II. Câu trắc nghiệm đúng sai. (19 câu) ----------
 \begin{ex}%[1D5H3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Sở GD&ĐT Hưng Yên]
 	Cho hàm số $f(x) = \begin{cases} \dfrac{x^2 - 5x + 4}{x - 1} & \text{khi } x < 1 \\ 3x - 6 & \text{khi } x \ge 1. \end{cases}$
 	\choiceTF
@@ -810,6 +921,23 @@ Cho hàm số $f(x) = \begin{cases} \dfrac{\sqrt{2x+5}-3}{x-2} & \text{khi } x >
 	}
 \end{ex}
 
+\begin{ex}%[1D5H3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)]
+	Cho các hàm số sau: $f(x) = x^2 - x + 5$ và $g(x) = \begin{cases}\dfrac{x}{4} & \text{khi } x = 1 \\ \dfrac{\sqrt{x + 3} - 2}{x - 1} & \text{khi } x \ne 1\end{cases}$. Khi đó:
+	\choiceTF
+	{\True Hàm số $f(x)$ liên tục tại điểm $x_0 = 1$}
+	{$\lim\limits_{x\to 1} g(x) = 4$}
+	{\True $\lim\limits_{x\to 1} f(x) < 7$}
+	{Hàm số $y = f(x) + g(x)$ không liên tục tại điểm $x_0 = 1$}
+	\loigiai{
+		\begin{itemchoice}
+			\itemch Đúng: $f(x)$ là đa thức nên liên tục trên $\mathbb{R}$.
+			\itemch Sai: $\lim\limits_{x\to 1} g(x) = \lim\limits_{x\to 1} \dfrac{1}{\sqrt{x + 3} + 2} = \dfrac{1}{4}$.
+			\itemch Đúng: $\lim\limits_{x\to 1} f(x) = f(1) = 5 < 7$.
+			\itemch Sai: Vì $g(1) = \dfrac{1}{4} = \lim\limits_{x\to 1} g(x)$ nên $g(x)$ cũng liên tục tại $x_0 = 1$, suy ra $f(x) + g(x)$ liên tục tại $x_0 = 1$.
+		\end{itemchoice}
+	}
+\end{ex}
+
 \begin{ex}%[1D5H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Dương Văn Dương (TP.HCM)]
 	Cho hàm số $f(x) = \begin{cases} \dfrac{\sqrt{x+1}-2}{x-3} & \text{khi } x > 3 \\ \dfrac{13}{4} - ax & \text{khi } x \le 3 \end{cases}$. Khi đó ta có:
 	\choiceTF
@@ -979,7 +1107,7 @@ Với $x \ne 1$, ta có $f(x) = \dfrac{x^2-1}{x-1} = \dfrac{(x-1)(x+1)}{x-1} = x
 	}
 \end{ex}
 
-%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (24 câu) ----------
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (27 câu) ----------
 \begin{ex}%[1D5H3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Lê Hồng Phong 1 (Đắk Lắk)]
 Cho hàm số $y = f(x) = \begin{cases} |x^2-3x+2| & \text{khi } x \ge 0 \\ x+1 & \text{khi } x < 0 \end{cases}$. Hàm số $f(x)$ gián đoạn tại bao nhiêu điểm?
 \shortans{1}
@@ -1307,7 +1435,35 @@ Khi trường học đặt mua $60$ hộp bút bi, tổng số tiền phải tr�
 	}
 \end{ex}
 
-%---------- PHẦN IV. Tự luận. (10 câu) ----------
+\begin{ex}%[1D5V3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 3]
+	Cho hàm số $f(x) = \begin{cases}\dfrac{\sqrt{5x + 1} - \sqrt{4x + 4}}{2x - 6} & \text{khi } x > 3 \\ m - \dfrac{21x}{16} & \text{khi } x \le 3\end{cases}$. Tìm giá trị $m$ để hàm số $f(x)$ liên tục tại điểm $x = 3$.
+	\shortans{4}
+	\loigiai{
+		$\lim\limits_{x\to 3^+} f(x) = \lim\limits_{x\to 3^+} \dfrac{x - 3}{2(x - 3)(\sqrt{5x+1} + \sqrt{4x+4})} = \dfrac{1}{2(4 + 4)} = \dfrac{1}{16}$.\\
+		$f(3) = \lim\limits_{x\to 3^-} f(x) = m - \dfrac{63}{16}$. Liên tục tại $x = 3 \Leftrightarrow m - \dfrac{63}{16} = \dfrac{1}{16} \Leftrightarrow m = 4$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5V3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]
+	Hàm số $v(t) = \begin{cases}-t^2 + 4t + 12 & \text{khi } 0 \le t \le 5 \\ at - 3 & \text{khi } 5 < t \le 10\end{cases}$ mô tả vận tốc (m/s) của một vật tại thời điểm $t$ (giây) trong khoảng thời gian $10$ giây đầu tiên kể từ khi vật bắt đầu chuyển động. Biết rằng $v(t)$ là hàm liên tục trên đoạn $[0; 10]$ và trong $10$ giây đầu tiên, có hai lần vật đạt vận tốc $10$ (m/s) vào các thời điểm $t_1$ giây và $t_2$ giây. Tính $t_1 + t_2$ (Kết quả làm tròn đến hàng phần chục).
+	\shortans{10,9}
+	\loigiai{
+		Liên tục tại $t = 5 \Leftrightarrow 5a - 3 = -25 + 20 + 12 = 7 \Leftrightarrow a = 2$.\\
+		Với $t \in [0; 5]$: $-t^2 + 4t + 12 = 10 \Leftrightarrow t^2 - 4t - 2 = 0 \Rightarrow t_1 = 2 + \sqrt{6} \approx 4{,}45$.\\
+		Với $t \in (5; 10]$: $2t - 3 = 10 \Rightarrow t_2 = 6{,}5$.\\
+		Vậy $t_1 + t_2 = 8{,}5 + \sqrt{6} \approx 10{,}9$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5V3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 8]
+	Tìm giá trị $m$ để hàm số $f(x) = \begin{cases}\dfrac{\sqrt{x^2 + 9} - 5}{x - 4} & \text{nếu } x \ne 4 \\ m & \text{nếu } x = 4\end{cases}$ liên tục tại $x = 4$.
+	\shortans{0,8}
+	\loigiai{
+		$\lim\limits_{x\to 4} f(x) = \lim\limits_{x\to 4} \dfrac{x^2 - 16}{(x - 4)(\sqrt{x^2 + 9} + 5)} = \lim\limits_{x\to 4} \dfrac{x + 4}{\sqrt{x^2 + 9} + 5} = \dfrac{8}{10} = 0{,}8 \Rightarrow m = 0{,}8$.
+	}
+\end{ex}
+
+%---------- PHẦN IV. Tự luận. (16 câu) ----------
 \begin{ex}%[1D5H3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trung học Thực hành Sài Gòn (TP.HCM)]
 Cho hàm số $y = f(x) = \begin{cases} \dfrac{2x^2 - x - 1}{x - 1} & \text{khi } x < 1 \\ 2x - 1 & \text{khi } x \ge 1 \end{cases}$.\\
 Xét tính liên tục của hàm số $y = f(x)$ tại $x_0 = 1$.
@@ -1384,6 +1540,14 @@ Vì $\lim\limits_{x \to 5} f(x) = 13 \ne -3 = f(5)$ nên hàm số $f(x)$ không
 	}
 \end{ex}
 
+\begin{ex}%[1D5H3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 9]
+	Xét tính liên tục của hàm số $f(x) = \begin{cases}\dfrac{x^2 - x - 6}{x + 2} & \text{khi } x \ne -2 \\ 1 - 2x & \text{khi } x = -2\end{cases}$ tại $x_0 = -2$.
+	\loigiai{
+		$\lim\limits_{x\to -2} f(x) = \lim\limits_{x\to -2} \dfrac{(x + 2)(x - 3)}{x + 2} = -5$; $f(-2) = 1 - 2(-2) = 5 \ne -5$.\\
+		Vậy hàm số gián đoạn tại $x_0 = -2$.
+	}
+\end{ex}
+
 \begin{ex}%[1D5H3-2][Nguồn: Đề HK1 Toán 11 2025-2026 - Trường Trung học Thực hành ĐHSP (TP.HCM)]
 (0,4 điểm) Cho hàm số $f(x) = \heva{&\dfrac{\sqrt{2x + 3} - 1}{3x^2 - x - 4} && ; \ x > -1 \\ &mx + 1 && ; \ x \le -1.}$ Tìm các giá trị của $m$ để hàm số $f(x)$ liên tục tại $x = -1$.
 \loigiai{
@@ -1453,6 +1617,59 @@ Vậy $m = \dfrac{8}{7}$.
 		Hàm số $s(t)$ liên tục tại $t = 6$ khi và chỉ khi
 		\[\lim\limits_{t \to 6^+} s(t) = \lim\limits_{t \to 6^-} s(t) = s(6) \Leftrightarrow 36a + 21 = 138 \Leftrightarrow 36a = 117 \Leftrightarrow a = \dfrac{13}{4}.\]
 		Vậy $a = \dfrac{13}{4}$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5H3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 1]
+	\begin{enumerate}
+		\item[a)] Cho hàm số $f(x) = \begin{cases}\dfrac{x^2 - 4}{x - 2} & \text{khi } x \ne 2 \\ m + 1 & \text{khi } x = 2\end{cases}$. Tìm giá trị của tham số $m$ để hàm số $f(x)$ liên tục tại điểm $x_0 = 2$.
+		\item[b)] Tìm tất cả các giá trị của tham số $m$ để hàm số $f(x) = \begin{cases}\dfrac{x^2 - 3x + 2}{x - 1} & \text{khi } x > 1 \\ mx + 1 & \text{khi } x \le 1\end{cases}$ liên tục tại điểm $x_0 = 1$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item[a)] $\lim\limits_{x\to 2} f(x) = \lim\limits_{x\to 2} (x + 2) = 4$; $f(2) = m + 1$. Hàm số liên tục tại $x_0 = 2 \Leftrightarrow m + 1 = 4 \Leftrightarrow m = 3$.
+			\item[b)] $\lim\limits_{x\to 1^+} f(x) = \lim\limits_{x\to 1^+} \dfrac{(x-1)(x-2)}{x-1} = -1$; $\lim\limits_{x\to 1^-} f(x) = f(1) = m + 1$.\\
+			Hàm số liên tục tại $x_0 = 1 \Leftrightarrow m + 1 = -1 \Leftrightarrow m = -2$.
+		\end{enumerate}
+	}
+\end{ex}
+
+\begin{ex}%[1D5H3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 4]
+	\begin{enumerate}
+		\item[a)] Xác định $a$ để hàm số $y = f(x) = \begin{cases}\dfrac{x^2 - 4x + 3}{x - 3} & \text{khi } x \ne 3 \\ 3a - 4 & \text{khi } x = 3\end{cases}$ liên tục tại $x_0 = 3$.
+		\item[b)] Cho hàm số $f(x) = \begin{cases}\dfrac{x^2 - 5x + 6}{\sqrt{4x - 3} - x} & \text{khi } x > 3 \\ 24 - a^2 x & \text{khi } x \le 3\end{cases}$, $a$ làm tham số. Tìm tất cả các giá trị của tham số $a$ để hàm số $f(x)$ liên tục tại điểm $x_0 = 3$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item[a)] $\lim\limits_{x\to 3} f(x) = \lim\limits_{x\to 3} (x - 1) = 2$; $f(3) = 3a - 4$. Liên tục $\Leftrightarrow 3a - 4 = 2 \Leftrightarrow a = 2$.
+			\item[b)] $\lim\limits_{x\to 3^+} f(x) = \lim\limits_{x\to 3^+} \dfrac{(x-2)(x-3)(\sqrt{4x-3}+x)}{-(x-1)(x-3)} = \dfrac{1 \cdot 6}{-2} = -3$.\\
+			$\lim\limits_{x\to 3^-} f(x) = f(3) = 24 - 3a^2$. Liên tục $\Leftrightarrow 24 - 3a^2 = -3 \Leftrightarrow a^2 = 9 \Leftrightarrow a = \pm 3$.
+		\end{enumerate}
+	}
+\end{ex}
+
+\begin{ex}%[1D5H3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 6]
+	Tìm giá trị của $m$ để hàm số $f(x) = \begin{cases}\dfrac{\sqrt{x + 1} - 2}{2x - 6} & \text{khi } x > 3 \\ \dfrac{m}{4} - \dfrac{x}{2} & \text{khi } x \le 3\end{cases}$ liên tục tại $x_0 = 3$.
+	\loigiai{
+		$\lim\limits_{x\to 3^+} f(x) = \lim\limits_{x\to 3^+} \dfrac{x - 3}{2(x - 3)(\sqrt{x + 1} + 2)} = \dfrac{1}{8}$.\\
+		$f(3) = \lim\limits_{x\to 3^-} f(x) = \dfrac{m}{4} - \dfrac{3}{2}$.\\
+		Liên tục tại $x_0 = 3 \Leftrightarrow \dfrac{m}{4} - \dfrac{3}{2} = \dfrac{1}{8} \Leftrightarrow \dfrac{m}{4} = \dfrac{13}{8} \Leftrightarrow m = \dfrac{13}{2} = 6{,}5$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5H3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 7]
+	Cho hàm số $f(x) = \begin{cases}\dfrac{x^2 - x - 2}{x - 2} & \text{khi } x \ne 2 \\ mx + 1 & \text{khi } x = 2\end{cases}$. Tìm giá trị của tham số $m$ để hàm số liên tục trên $\mathbb{R}$.
+	\loigiai{
+		$\lim\limits_{x\to 2} f(x) = \lim\limits_{x\to 2} \dfrac{(x - 2)(x + 1)}{x - 2} = 3$; $f(2) = 2m + 1$.\\
+		Hàm số liên tục tại $x = 2$ (nên liên tục trên $\mathbb{R}$) $\Leftrightarrow 2m + 1 = 3 \Leftrightarrow m = 1$.
+	}
+\end{ex}
+
+\begin{ex}%[1D5H3-2][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 10]
+	Tìm giá trị của tham số $m$ để hàm số $f(x) = \begin{cases}\dfrac{x^2 - 4x + 3}{x - 1} & \text{khi } x \ne 1 \\ 2m + 1 & \text{khi } x = 1\end{cases}$ liên tục tại điểm $x_0 = 1$.
+	\loigiai{
+		$\lim\limits_{x\to 1} f(x) = \lim\limits_{x\to 1} (x - 3) = -2$; $f(1) = 2m + 1$.\\
+		Liên tục tại $x_0 = 1 \Leftrightarrow 2m + 1 = -2 \Leftrightarrow m = -\dfrac{3}{2}$.
 	}
 \end{ex}
 

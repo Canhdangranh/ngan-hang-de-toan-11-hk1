@@ -1,9 +1,9 @@
 %=============================================================================
 % NGÂN HÀNG CÂU HỎI TOÁN 11 HK1 (KNTT) - Bài 3. Hàm số lượng giác
-% Tổng số câu: 30 (tự động cập nhật bởi scripts/bank_manager.py)
+% Tổng số câu: 35 (tự động cập nhật bởi scripts/bank_manager.py)
 %=============================================================================
 
-%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (19 câu) ----------
+%---------- PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn. (21 câu) ----------
 \begin{ex}%[1D1N3-1][Nguồn: Đề HK1 Toán 11 2025-2026 - THCS-THPT Diên Hồng (TP.HCM)]
 	Tìm tập xác định $\mathcal{D}$ của hàm số $y = \dfrac{2023}{\sin x}$.
 	\choice
@@ -28,6 +28,18 @@
 		Hàm số xác định khi và chỉ khi
 		$$\cos\left(2x - \dfrac{\pi}{4}\right) \ne 0 \Leftrightarrow 2x - \dfrac{\pi}{4} \ne \dfrac{\pi}{2} + k\pi \Leftrightarrow 2x \ne \dfrac{3\pi}{4} + k\pi \Leftrightarrow x \ne \dfrac{3\pi}{8} + \dfrac{k\pi}{2} \quad (k \in \mathbb{Z}).$$
 		Vậy tập xác định là $D = \mathbb{R} \setminus \left\{\dfrac{3\pi}{8} + \dfrac{k\pi}{2}, k \in \mathbb{Z}\right\}$.
+	}
+\end{ex}
+
+\begin{ex}%[1D1N3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)]
+	Tập xác định của hàm số $y = \dfrac{1}{\sin x}$ là
+	\choice
+	{$D = \mathbb{R} \setminus \{0\}$}
+	{\True $D = \mathbb{R} \setminus \{k\pi, k \in \mathbb{Z}\}$}
+	{$D = \mathbb{R} \setminus \{k2\pi, k \in \mathbb{Z}\}$}
+	{$D = \mathbb{R} \setminus \{0; \pi\}$}
+	\loigiai{
+		Điều kiện $\sin x \ne 0 \Leftrightarrow x \ne k\pi \ (k \in \mathbb{Z})$.
 	}
 \end{ex}
 
@@ -207,6 +219,18 @@ Tập giá trị của hàm số $y = \sin x$ là
 \loigiai{
 Vì $-1 \le \sin x \le 1$ với mọi $x \in \mathbb{R}$ nên tập giá trị của hàm số $y = \sin x$ là $[-1; 1]$.
 }
+\end{ex}
+
+\begin{ex}%[1D1N3-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 7]
+	Tập giá trị của hàm số $y = \sin x$ là
+	\choice
+	{$(-1; 1)$}
+	{$\mathbb{R}$}
+	{\True $[-1; 1]$}
+	{$\mathbb{R} \setminus \{-1; 1\}$}
+	\loigiai{
+		Tập giá trị của hàm số $y = \sin x$ là $[-1; 1]$.
+	}
 \end{ex}
 
 \begin{ex}%[1D1N3-4][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Marie Curie (TP.HCM)]
@@ -499,7 +523,7 @@ Do $k \in \mathbb{Z}$ nên $k \in \{0;1\}$, tương ứng có đúng $2$ nghiệ
 	}
 \end{ex}
 
-%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (5 câu) ----------
+%---------- PHẦN III. Câu trắc nghiệm trả lời ngắn. (6 câu) ----------
 \begin{ex}%[1D1H3-4][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Thái Bình (TP.HCM)]
 Mực nước của một con sông hàng ngày lên xuống theo thủy triều. Độ sâu $h$ (m) của mực nước con sông tại thời điểm $t$ (giờ) trong một ngày ($0 \le t \le 24$) được tính theo công thức
 $$h = -4\sin\left(\dfrac{\pi t}{6} + \dfrac{\pi}{3}\right) + 5.$$
@@ -565,4 +589,37 @@ Huyết áp (mmHg) của một người tại thời điểm $t$ (phút) đượ
 \loigiai{
 Chu kì $T=\dfrac{2\pi}{160\pi}=\dfrac{1}{80}$ (phút). Số nhịp mỗi phút là $\dfrac{1}{T}=80$.
 }
+\end{ex}
+
+\begin{ex}%[1D1V3-4][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 1]
+	Một học sinh thiết kế đồ thị thể hiện sự chuyển động nhịp nhàng của một chiếc phao trên mặt biển. Tọa độ độ cao $h$ (tính bằng mét) của phao theo thời gian $t$ (tính bằng giây) được mô hình hóa bởi hàm số lượng giác $h(t) = 2\sin\left(\dfrac{\pi}{6}t\right) + 3$. Hỏi trong $60$ giây đầu tiên (từ $t = 0$ đến $t = 60$), chiếc phao đạt độ cao cao nhất là bao nhiêu mét?
+	\shortans{5}
+	\loigiai{
+		Ta có $\sin\left(\dfrac{\pi}{6}t\right) \le 1 \Rightarrow h(t) \le 2 \cdot 1 + 3 = 5$. Dấu bằng xảy ra khi $\dfrac{\pi}{6}t = \dfrac{\pi}{2} \Leftrightarrow t = 3 \in [0; 60]$. Vậy độ cao lớn nhất là $5$ m.
+	}
+\end{ex}
+
+%---------- PHẦN IV. Tự luận. (2 câu) ----------
+\begin{ex}%[1D1H3-1][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 3]
+	Tìm tập xác định của các hàm số sau:
+	\begin{enumerate}
+		\item[a)] $y = \dfrac{1}{\sin 2x + 1}$.
+		\item[b)] $y = \tan\left(x + \dfrac{\pi}{4}\right)$.
+		\item[c)] $y = \cot\left(x - \dfrac{\pi}{3}\right)$.
+	\end{enumerate}
+	\loigiai{
+		\begin{enumerate}
+			\item[a)] $\sin 2x \ne -1 \Leftrightarrow 2x \ne -\dfrac{\pi}{2} + k2\pi \Leftrightarrow x \ne -\dfrac{\pi}{4} + k\pi \ (k \in \mathbb{Z})$.
+			\item[b)] $x + \dfrac{\pi}{4} \ne \dfrac{\pi}{2} + k\pi \Leftrightarrow x \ne \dfrac{\pi}{4} + k\pi \ (k \in \mathbb{Z})$.
+			\item[c)] $x - \dfrac{\pi}{3} \ne k\pi \Leftrightarrow x \ne \dfrac{\pi}{3} + k\pi \ (k \in \mathbb{Z})$.
+		\end{enumerate}
+	}
+\end{ex}
+
+\begin{ex}%[1D1H3-3][Nguồn: Bộ đề Tổ Toán THPT Trường Chinh - Đề 11 (Mã 611)]
+	Tìm tập giá trị của hàm số lượng giác $y = \sqrt{5\cos^2 x + 4} - 7$.
+	\loigiai{
+		Vì $0 \le \cos^2 x \le 1 \Rightarrow 4 \le 5\cos^2 x + 4 \le 9 \Rightarrow 2 \le \sqrt{5\cos^2 x + 4} \le 3 \Rightarrow -5 \le y \le -4$.\\
+		Vậy tập giá trị là $[-5; -4]$.
+	}
 \end{ex}
