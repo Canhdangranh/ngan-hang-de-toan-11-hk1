@@ -500,6 +500,51 @@
     .sa-input.ok { border-color: var(--green); background: var(--green-soft); color: var(--green); }
     .sa-input.bad { border-color: var(--red); background: var(--red-soft); color: var(--red); }
 
+    /* Essay (Tự luận) */
+    .tl-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 6px;
+    }
+    .tl-textarea {
+      width: 100%;
+      min-height: 86px;
+      padding: 10px 12px;
+      border: 1.5px solid var(--border);
+      border-radius: 9px;
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--text);
+      resize: vertical;
+      background: #fcfdff;
+    }
+    .tl-textarea:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px rgba(15,76,129,0.12); background: #fff; }
+    .tl-textarea:disabled { background: #f8fafc; color: var(--muted); }
+    .tl-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .tl-done-btn {
+      padding: 7px 14px;
+      border-radius: 8px;
+      border: 1.5px solid var(--border);
+      background: #fff;
+      font-weight: 600;
+      font-size: 13.5px;
+      color: var(--text);
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .tl-done-btn:hover { border-color: var(--primary); color: var(--primary); }
+    .tl-done-btn.active { background: var(--green-soft); border-color: var(--green); color: var(--green); }
+    .q-card.review-essay { border-left: 4px solid #6366f1; }
+    .pill-indigo { background: #eef2ff; color: #4338ca; }
+    .nav-cell.res-essay { background: #eef2ff; color: #4338ca; border-color: #a5b4fc; }
+
     /* Solution box */
     .sol-box {
       margin-top: 12px;
@@ -590,7 +635,7 @@
     .score-sub { font-size: 13px; opacity: 0.9; margin-top: 4px; }
     .breakdown-grid {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
       gap: 10px;
       margin-bottom: 12px;
     }
@@ -713,7 +758,7 @@
         <div class="card">
           <div class="card-title">
             <span>📋 Ma Trận Đề Kiểm Tra Cuối HK1 — Toán 11 (KNTT)</span>
-            <span class="pill pill-teal">22 câu • 90 phút • 10 điểm</span>
+            <span class="pill pill-teal">21 câu • 90 phút • 10 điểm</span>
           </div>
           <div style="overflow-x:auto;">
             <table class="matrix-table">
@@ -723,57 +768,64 @@
                   <th style="text-align:center;">Phần I (MC)</th>
                   <th style="text-align:center;">Phần II (Đ/S)</th>
                   <th style="text-align:center;">Phần III (TLN)</th>
+                  <th style="text-align:center;">Phần IV (TL)</th>
                   <th style="text-align:center;">Điểm</th>
                 </tr>
               </thead>
               <tbody id="hcmMatrixBody">
                 <tr>
-                  <td><strong>Chương I.</strong> Hàm số lượng giác và phương trình lượng giác</td>
-                  <td style="text-align:center;">2 câu</td>
-                  <td style="text-align:center;">1 câu</td>
-                  <td style="text-align:center;">1 câu</td>
-                  <td style="text-align:center;"><strong>2,00 đ</strong></td>
-                </tr>
-                <tr>
-                  <td><strong>Chương II.</strong> Dãy số. Cấp số cộng và cấp số nhân</td>
-                  <td style="text-align:center;">2 câu</td>
-                  <td style="text-align:center;">1 câu</td>
-                  <td style="text-align:center;">1 câu</td>
-                  <td style="text-align:center;"><strong>2,00 đ</strong></td>
-                </tr>
-                <tr>
-                  <td><strong>Chương III.</strong> Các số đặc trưng đo xu thế trung tâm (MSL ghép nhóm)</td>
+                  <td><strong>Chương I.</strong> Hàm số lượng giác & PT lượng giác (Bài 2, 3, 4)</td>
                   <td style="text-align:center;">2 câu</td>
                   <td style="text-align:center;">0 câu</td>
                   <td style="text-align:center;">1 câu</td>
-                  <td style="text-align:center;"><strong>1,00 đ</strong></td>
+                  <td style="text-align:center;">1 câu</td>
+                  <td style="text-align:center;"><strong>2,00 đ</strong></td>
                 </tr>
                 <tr>
-                  <td><strong>Chương IV.</strong> Quan hệ song song trong không gian</td>
+                  <td><strong>Chương II.</strong> Dãy số, Cấp số cộng & Cấp số nhân (Bài 6–7)</td>
+                  <td style="text-align:center;">1 câu</td>
+                  <td style="text-align:center;">1 câu</td>
+                  <td style="text-align:center;">1 câu</td>
+                  <td style="text-align:center;">0 câu</td>
+                  <td style="text-align:center;"><strong>1,75 đ</strong></td>
+                </tr>
+                <tr>
+                  <td><strong>Chương III.</strong> Thống kê mẫu số liệu ghép nhóm (Bài 8, 9)</td>
                   <td style="text-align:center;">3 câu</td>
+                  <td style="text-align:center;">0 câu</td>
+                  <td style="text-align:center;">1 câu</td>
+                  <td style="text-align:center;">0 câu</td>
+                  <td style="text-align:center;"><strong>1,25 đ</strong></td>
+                </tr>
+                <tr>
+                  <td><strong>Chương IV.</strong> Quan hệ song song trong không gian (Bài 10–13)</td>
+                  <td style="text-align:center;">3 câu</td>
+                  <td style="text-align:center;">1 câu</td>
+                  <td style="text-align:center;">0 câu</td>
+                  <td style="text-align:center;">1 câu</td>
+                  <td style="text-align:center;"><strong>2,75 đ</strong></td>
+                </tr>
+                <tr>
+                  <td><strong>Chương V.</strong> Giới hạn & Hàm số liên tục (Bài 15, 16, 17)</td>
+                  <td style="text-align:center;">3 câu</td>
+                  <td style="text-align:center;">0 câu</td>
                   <td style="text-align:center;">1 câu</td>
                   <td style="text-align:center;">1 câu</td>
                   <td style="text-align:center;"><strong>2,25 đ</strong></td>
                 </tr>
-                <tr>
-                  <td><strong>Chương V.</strong> Giới hạn. Hàm số liên tục</td>
-                  <td style="text-align:center;">3 câu</td>
-                  <td style="text-align:center;">1 câu</td>
-                  <td style="text-align:center;">2 câu</td>
-                  <td style="text-align:center;"><strong>2,75 đ</strong></td>
-                </tr>
                 <tr style="background:var(--surface-2);font-weight:700;">
-                  <td>Tổng cộng (chuẩn Bộ GD&ĐT 2025)</td>
+                  <td>Tổng cộng (7,0đ Trắc nghiệm + 3,0đ Tự luận)</td>
                   <td style="text-align:center;">12 câu (3,0đ)</td>
-                  <td style="text-align:center;">4 câu (4,0đ)</td>
-                  <td style="text-align:center;">6 câu (3,0đ)</td>
+                  <td style="text-align:center;">2 câu (2,0đ)</td>
+                  <td style="text-align:center;">4 câu (2,0đ)</td>
+                  <td style="text-align:center;">3 câu (3,0đ)</td>
                   <td style="text-align:center;color:var(--primary);">10,00 đ</td>
                 </tr>
               </tbody>
             </table>
           </div>
           <div class="muted" style="margin-top:10px;">
-            Mỗi lần bấm làm bài, hệ thống tự bốc ngẫu nhiên 22 câu không trùng lặp từ kho câu hỏi theo đúng ma trận trên.
+            Mỗi lần bấm làm bài, hệ thống bốc ngẫu nhiên 21 câu không trùng lặp đúng từng bài/dạng theo ma trận trên. Phần I–III chấm tự động (7,0đ); Phần IV Tự luận (3,0đ) hiển thị đề để học sinh làm ra giấy/nháp và mở lời giải chi tiết tự đối chiếu khi nộp bài.
           </div>
         </div>
       </div>
@@ -783,15 +835,15 @@
         <div class="card" style="border-color:#bfdbfe;background:linear-gradient(180deg,#ffffff,#f8fbff);">
           <div class="card-title"><span>🚀 Sẵn sàng làm bài</span></div>
           <div style="font-size:13.5px;color:var(--muted);margin-bottom:14px;">
-            <div>• <strong>Cấu trúc:</strong> 12 MC + 4 Đúng/Sai + 6 Trả lời ngắn</div>
+            <div>• <strong>Cấu trúc:</strong> 12 MC (3đ) + 2 Đúng/Sai (2đ) + 4 TLN (2đ) + 3 Tự luận (3đ)</div>
             <div>• <strong>Thời gian làm bài:</strong> 90 phút (tự động nộp khi hết giờ)</div>
-            <div>• <strong>Chấm điểm:</strong> Tự động + mở lời giải chi tiết sau khi nộp</div>
+            <div>• <strong>Chấm điểm:</strong> Tự động 7,0đ trắc nghiệm + mở lời giải chi tiết cả 3 câu tự luận</div>
           </div>
           <button class="btn btn-primary btn-lg" style="width:100%;" onclick="startExam()">
             🎲 Sinh đề ngẫu nhiên & Bắt đầu làm bài
           </button>
           <div style="margin-top:10px;font-size:12px;color:var(--muted);text-align:center;">
-            Thang điểm chuẩn 2025: MC 0,25đ • Đ/S (0,1 / 0,25 / 0,5 / 1,0đ) • TLN 0,5đ
+            Thang điểm: MC 0,25đ • Đ/S (0,1 / 0,25 / 0,5 / 1,0đ) • TLN 0,5đ • Tự luận 1,0đ/câu
           </div>
         </div>
 
@@ -921,7 +973,7 @@
     // =========================================================================
     const RAW_DATA = window.BANK_DATA || { total: 0, lessons: [], questions: [], matrix: {} };
 
-    function isValidAutoGradable(q) {
+    function isValidExamQuestion(q) {
       if (!q || !q.qtype) return false;
       if (q.qtype === "MC") {
         return Array.isArray(q.options) && q.options.length === 4 && q.options.some(op => op.isTrue);
@@ -932,13 +984,16 @@
       if (q.qtype === "SA") {
         return q.answer !== undefined && q.answer !== null && String(q.answer).trim().length > 0;
       }
+      if (q.qtype === "TL") {
+        return typeof q.stem === "string" && q.stem.trim().length > 0;
+      }
       return false;
     }
 
     const DATA = {
       ...RAW_DATA,
       allTotal: (RAW_DATA.questions || []).length,
-      questions: (RAW_DATA.questions || []).filter(isValidAutoGradable)
+      questions: (RAW_DATA.questions || []).filter(isValidExamQuestion)
     };
     const CHAPTERS = [
       { code: "", name: "Tất cả chương" },
@@ -960,9 +1015,10 @@
     const QTYPES = [
       { code: "MC", name: "Phần I (MC - 0.25đ)" },
       { code: "TF", name: "Phần II (Đ/S - 1.0đ)" },
-      { code: "SA", name: "Phần III (TLN - 0.5đ)" }
+      { code: "SA", name: "Phần III (TLN - 0.5đ)" },
+      { code: "TL", name: "Phần IV (Tự luận - 1.0đ)" }
     ];
-    const SCORE_WEIGHT = { MC: 0.25, TF: 1.0, SA: 0.5 };
+    const SCORE_WEIGHT = { MC: 0.25, TF: 1.0, SA: 0.5, TL: 1.0 };
     const TF_SCORE_TABLE = [0, 0.1, 0.25, 0.5, 1.0];
 
     function buildPresets() {
@@ -972,30 +1028,36 @@
             lesson: s.lesson || "",
             level: s.level || "",
             type: s.type || "MC",
-            count: Number(s.count) || 1
+            count: Number(s.count) || 1,
+            require_fig: Boolean(s.require_fig || s.requireFig)
           }))
         : [
-            { chapter: "1D1", lesson: "", level: "", type: "MC", count: 2 },
-            { chapter: "1D2", lesson: "", level: "", type: "MC", count: 2 },
-            { chapter: "1D3", lesson: "", level: "", type: "MC", count: 2 },
-            { chapter: "1H4", lesson: "", level: "", type: "MC", count: 3 },
-            { chapter: "1D5", lesson: "", level: "", type: "MC", count: 3 },
-            { chapter: "1D1", lesson: "", level: "", type: "TF", count: 1 },
-            { chapter: "1D2", lesson: "", level: "", type: "TF", count: 1 },
-            { chapter: "1H4", lesson: "", level: "", type: "TF", count: 1 },
-            { chapter: "1D5", lesson: "", level: "", type: "TF", count: 1 },
-            { chapter: "1D1", lesson: "", level: "", type: "SA", count: 1 },
-            { chapter: "1D2", lesson: "", level: "", type: "SA", count: 1 },
-            { chapter: "1D3", lesson: "", level: "", type: "SA", count: 1 },
-            { chapter: "1H4", lesson: "", level: "", type: "SA", count: 1 },
-            { chapter: "1D5", lesson: "", level: "", type: "SA", count: 2 }
+            { chapter: "1D1", lesson: "2", level: "", type: "MC", count: 1 },
+            { chapter: "1D1", lesson: "4", level: "", type: "MC", count: 1 },
+            { chapter: "1D2", lesson: "2,3", level: "", type: "MC", count: 1 },
+            { chapter: "1D3", lesson: "1", level: "", type: "MC", count: 1 },
+            { chapter: "1D3", lesson: "2", level: "", type: "MC", count: 2 },
+            { chapter: "1H4", lesson: "1", level: "", type: "MC", count: 1 },
+            { chapter: "1H4", lesson: "2,3,4", level: "", type: "MC", count: 2 },
+            { chapter: "1D5", lesson: "1", level: "", type: "MC", count: 1 },
+            { chapter: "1D5", lesson: "2", level: "", type: "MC", count: 1 },
+            { chapter: "1D5", lesson: "3", level: "", type: "MC", count: 1 },
+            { chapter: "1D2", lesson: "2,3", level: "", type: "TF", count: 1 },
+            { chapter: "1H4", lesson: "1,2,3,4", level: "", type: "TF", count: 1, require_fig: true },
+            { chapter: "1D1", lesson: "3,4", level: "", type: "SA", count: 1 },
+            { chapter: "1D2", lesson: "2,3", level: "", type: "SA", count: 1 },
+            { chapter: "1D3", lesson: "2", level: "", type: "SA", count: 1 },
+            { chapter: "1D5", lesson: "3", level: "", type: "SA", count: 1 },
+            { chapter: "1D1", lesson: "4", level: "", type: "TL", count: 1 },
+            { chapter: "1D5", lesson: "2", level: "", type: "TL", count: 1 },
+            { chapter: "1H4", lesson: "1,2,3,4", level: "", type: "TL", count: 1 }
           ];
 
       return [
         {
           id: "hk1_full",
-          name: "Đề cuối HK1 chuẩn 2025 (Toán 11 KNTT)",
-          desc: "22 câu (12 MC + 4 Đ/S + 6 TLN) • 90 phút • Thang 10",
+          name: "Đề cuối HK1 chuẩn ma trận (Toán 11 KNTT)",
+          desc: "21 câu (12 MC + 2 Đ/S + 4 TLN + 3 Tự luận) • 90 phút • Thang 10",
           duration: 90,
           slots: defaultSlots
         },
@@ -1507,10 +1569,16 @@
     function matchSlot(q, slot) {
       if (slot.type && q.qtype !== slot.type) return false;
       if (slot.chapter && q.chapter !== slot.chapter) return false;
-      if (slot.lesson && String(q.lesson) !== String(slot.lesson)) return false;
+      if (slot.lesson) {
+        const allowedLessons = String(slot.lesson).split(",").map(x => x.trim()).filter(Boolean);
+        if (allowedLessons.length && !allowedLessons.includes(String(q.lesson))) return false;
+      }
       if (slot.level) {
         const allowed = slot.level.split(",").map(x => x.trim()).filter(Boolean);
         if (allowed.length && !allowed.includes(q.level)) return false;
+      }
+      if ((slot.require_fig || slot.requireFig) && !(q.figures && q.figures.length > 0)) {
+        return false;
       }
       return true;
     }
@@ -1769,7 +1837,7 @@
       const shuffleOpt = document.getElementById("optShuffleOpt").checked;
 
       const usedUids = new Set();
-      const picked = { MC: [], TF: [], SA: [] };
+      const picked = { MC: [], TF: [], SA: [], TL: [] };
       const warnings = [];
 
       appState.slots.forEach((slot, idx) => {
@@ -1790,7 +1858,7 @@
             const labels = ["A", "B", "C", "D"];
             clone.options = shuffled.map((op, i) => ({ ...op, label: labels[i] || op.label }));
           }
-          picked[clone.qtype].push(clone);
+          if (picked[clone.qtype]) picked[clone.qtype].push(clone);
         });
       });
 
@@ -1800,19 +1868,23 @@
         picked.SA = shuffleArr(picked.SA, rngUse);
       }
 
-      const ordered = [...picked.MC, ...picked.TF, ...picked.SA];
-      const maxScore = ordered.reduce((acc, q) => acc + (SCORE_WEIGHT[q.qtype] || 0.25), 0);
+      const ordered = [...picked.MC, ...picked.TF, ...picked.SA, ...picked.TL];
+      const autoMaxScore = [...picked.MC, ...picked.TF, ...picked.SA].reduce((acc, q) => acc + (SCORE_WEIGHT[q.qtype] || 0.25), 0);
+      const essayMaxScore = picked.TL.reduce((acc, q) => acc + (SCORE_WEIGHT[q.qtype] || 1.0), 0);
+      const maxScore = autoMaxScore + essayMaxScore;
 
       return {
         code,
-        title: "Kiểm tra cuối HK1 Toán 11 — Chuẩn Ma Trận GDPT 2018 (KNTT)",
-        duration: 90,
+        title: (DATA.matrix && DATA.matrix.name) || "Kiểm tra cuối HK1 Toán 11 — Chuẩn Ma Trận (KNTT)",
+        duration: (DATA.matrix && DATA.matrix.duration) || 90,
         showSol: true,
         webhook: "",
         studentName: document.getElementById("studentName").value.trim() || "Thí sinh tự do",
         studentClass: document.getElementById("studentClass").value.trim() || "—",
         questions: ordered,
-        counts: { MC: picked.MC.length, TF: picked.TF.length, SA: picked.SA.length },
+        counts: { MC: picked.MC.length, TF: picked.TF.length, SA: picked.SA.length, TL: picked.TL.length },
+        autoMaxScore,
+        essayMaxScore,
         maxScore,
         warnings
       };
@@ -1921,7 +1993,8 @@
       const parts = [
         { type: "MC", title: "PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn", desc: "Mỗi câu hỏi thí sinh chỉ chọn một phương án (0,25 điểm/câu)." },
         { type: "TF", title: "PHẦN II. Câu trắc nghiệm đúng sai", desc: "Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn Đúng hoặc Sai (tối đa 1,0 điểm/câu)." },
-        { type: "SA", title: "PHẦN III. Câu trắc nghiệm trả lời ngắn", desc: "Thí sinh điền đáp số ngắn gọn vào ô trống (0,5 điểm/câu)." }
+        { type: "SA", title: "PHẦN III. Câu trắc nghiệm trả lời ngắn", desc: "Thí sinh điền đáp số ngắn gọn vào ô trống (0,5 điểm/câu)." },
+        { type: "TL", title: "PHẦN IV. Tự luận", desc: "Mỗi câu 1,0 điểm. Học sinh trình bày lời giải ra giấy (hoặc ghi nháp bên dưới); sau khi nộp bài hệ thống sẽ mở lời giải chi tiết để tự đối chiếu." }
       ];
 
       let html = "";
@@ -1954,7 +2027,7 @@
 
       // Filter visibility in review mode
       if (appState.submitted && appState.reviewFilter !== "all") {
-        if (appState.reviewFilter === "wrong" && evalInfo.status === "ok") return "";
+        if (appState.reviewFilter === "wrong" && (evalInfo.status === "ok" || evalInfo.isEssay)) return "";
         if (appState.reviewFilter === "correct" && evalInfo.status !== "ok") return "";
         if (appState.reviewFilter === "skipped" && !evalInfo.skipped) return "";
       }
@@ -1962,9 +2035,14 @@
       let reviewClass = "";
       let scorePill = "";
       if (appState.submitted) {
-        reviewClass = evalInfo.status === "ok" ? "review-ok" : evalInfo.status === "part" ? "review-part" : "review-bad";
-        const pillCls = evalInfo.status === "ok" ? "pill-green" : evalInfo.status === "part" ? "pill-amber" : "pill-red";
-        scorePill = `<span class="pill ${pillCls}">+${evalInfo.score.toFixed(2)} / ${evalInfo.max.toFixed(2)} đ</span>`;
+        if (evalInfo.isEssay) {
+          reviewClass = "review-essay";
+          scorePill = `<span class="pill pill-indigo">Tự luận • ${evalInfo.max.toFixed(2)} đ (tự đối chiếu)</span>`;
+        } else {
+          reviewClass = evalInfo.status === "ok" ? "review-ok" : evalInfo.status === "part" ? "review-part" : "review-bad";
+          const pillCls = evalInfo.status === "ok" ? "pill-green" : evalInfo.status === "part" ? "pill-amber" : "pill-red";
+          scorePill = `<span class="pill ${pillCls}">+${evalInfo.score.toFixed(2)} / ${evalInfo.max.toFixed(2)} đ</span>`;
+        }
       }
 
       const figHtml = (q.figures && q.figures.length)
@@ -2018,7 +2096,7 @@
             </div>
           `;
         }).join("") + `</div>`;
-      } else {
+      } else if (q.qtype === "SA") {
         const val = ans || "";
         const saCls = appState.submitted ? (evalInfo.status === "ok" ? "ok" : "bad") : "";
         const dis = appState.submitted ? "disabled" : "";
@@ -2027,6 +2105,22 @@
             <input class="sa-input ${saCls}" type="text" value="${escapeHtml(val)}" placeholder="Nhập đáp số (vd: 12,5)" ${dis}
               oninput="inputSA(${gIdx}, this.value)" />
             ${appState.submitted ? `<span class="pill pill-teal" style="font-size:13.5px;padding:6px 12px;">Đáp án chuẩn: ${escapeHtml(q.answer)}</span>` : ""}
+          </div>
+        `;
+      } else {
+        const tlObj = (ans && typeof ans === "object") ? ans : { done: false, note: "" };
+        const dis = appState.submitted ? "disabled" : "";
+        inputHtml = `
+          <div class="tl-wrap">
+            <textarea class="tl-textarea" placeholder="Ghi nháp, dàn ý hoặc kết quả của bạn tại đây (không bắt buộc — có thể trình bày trực tiếp ra giấy)..." ${dis}
+              oninput="inputTLNote(${gIdx}, this.value)">${escapeHtml(tlObj.note || "")}</textarea>
+            <div class="tl-actions">
+              ${!appState.submitted
+                ? `<button type="button" class="tl-done-btn ${tlObj.done ? "active" : ""}" onclick="toggleTLDone(${gIdx})">${tlObj.done ? "✓ Đã làm xong ra giấy" : "✏️ Đánh dấu đã làm xong ra giấy"}</button>
+                   <span class="muted">Lời giải chi tiết sẽ mở sau khi nộp bài.</span>`
+                : `<span class="muted">${tlObj.done || (tlObj.note && tlObj.note.trim()) ? "✓ Bạn đã đánh dấu hoàn thành câu tự luận này." : "Đối chiếu bài làm trên giấy với lời giải chi tiết bên dưới."}</span>`
+              }
+            </div>
           </div>
         `;
       }
@@ -2088,6 +2182,32 @@
       renderNavigator();
     }
 
+    function inputTLNote(gIdx, val) {
+      const cur = (appState.answers[gIdx] && typeof appState.answers[gIdx] === "object")
+        ? appState.answers[gIdx]
+        : { done: false, note: "" };
+      cur.note = val;
+      appState.answers[gIdx] = cur;
+      renderNavigator();
+    }
+
+    function toggleTLDone(gIdx) {
+      const cur = (appState.answers[gIdx] && typeof appState.answers[gIdx] === "object")
+        ? appState.answers[gIdx]
+        : { done: false, note: "" };
+      cur.done = !cur.done;
+      appState.answers[gIdx] = cur;
+      const card = document.getElementById(`qcard_${gIdx}`);
+      if (card) {
+        const btn = card.querySelector(".tl-done-btn");
+        if (btn) {
+          btn.classList.toggle("active", cur.done);
+          btn.textContent = cur.done ? "✓ Đã làm xong ra giấy" : "✏️ Đánh dấu đã làm xong ra giấy";
+        }
+      }
+      renderNavigator();
+    }
+
     function toggleFlag(gIdx) {
       if (appState.flags.has(gIdx)) appState.flags.delete(gIdx);
       else appState.flags.add(gIdx);
@@ -2104,6 +2224,7 @@
     function isQuestionAnswered(q, ans) {
       if (q.qtype === "MC") return ans !== undefined && ans !== null;
       if (q.qtype === "TF") return Array.isArray(ans) && ans.every(x => x === true || x === false);
+      if (q.qtype === "TL") return !!(ans && typeof ans === "object" && (ans.done || (ans.note && ans.note.trim().length > 0)));
       return typeof ans === "string" && ans.trim().length > 0;
     }
     function isQuestionPartial(q, ans) {
@@ -2122,7 +2243,8 @@
       const parts = [
         { type: "MC", label: "Phần I — Nhiều phương án" },
         { type: "TF", label: "Phần II — Đúng / Sai" },
-        { type: "SA", label: "Phần III — Trả lời ngắn" }
+        { type: "SA", label: "Phần III — Trả lời ngắn" },
+        { type: "TL", label: "Phần IV — Tự luận" }
       ];
 
       let html = "";
@@ -2138,7 +2260,7 @@
             if (appState.flags.has(it.i)) cls += " flagged";
           } else {
             const ev = evaluateQuestion(it.q, appState.answers[it.i]);
-            cls = ev.skipped ? "res-skip" : ev.status === "ok" ? "res-ok" : ev.status === "part" ? "res-part" : "res-bad";
+            cls = ev.isEssay ? "res-essay" : ev.skipped ? "res-skip" : ev.status === "ok" ? "res-ok" : ev.status === "part" ? "res-part" : "res-bad";
           }
           html += `<button type="button" class="nav-cell ${cls}" onclick="scrollToQ(${it.i})">${localIdx + 1}</button>`;
         });
@@ -2180,6 +2302,10 @@
         const status = correctCount === 4 ? "ok" : correctCount > 0 ? "part" : "bad";
         return { score: sc, max: 1.0, status, skipped, correctCount };
       }
+      if (q.qtype === "TL") {
+        const done = !!(ans && typeof ans === "object" && (ans.done || (ans.note && ans.note.trim().length > 0)));
+        return { score: 0, max: 1.0, status: "essay", isEssay: true, skipped: !done };
+      }
       // SA
       const skipped = !ans || !String(ans).trim();
       if (skipped) return { score: 0, max: 0.5, status: "bad", skipped: true };
@@ -2206,7 +2332,12 @@
       appState.elapsedSeconds = Math.max(1, Math.round((Date.now() - appState.startedAt) / 1000));
 
       const exam = appState.exam;
-      const parts = { MC: { sc: 0, max: 0, ok: 0, n: 0 }, TF: { sc: 0, max: 0, ok: 0, n: 0 }, SA: { sc: 0, max: 0, ok: 0, n: 0 } };
+      const parts = {
+        MC: { sc: 0, max: 0, ok: 0, n: 0 },
+        TF: { sc: 0, max: 0, ok: 0, n: 0 },
+        SA: { sc: 0, max: 0, ok: 0, n: 0 },
+        TL: { sc: 0, max: 0, ok: 0, n: 0 }
+      };
       const chapStats = {
         "1D1": { name: "Chương I (Lượng giác)", sc: 0, max: 0 },
         "1D2": { name: "Chương II (Dãy số, CSC, CSN)", sc: 0, max: 0 },
@@ -2218,30 +2349,37 @@
       let totalScore = 0;
       exam.questions.forEach((q, idx) => {
         const ev = evaluateQuestion(q, appState.answers[idx]);
-        totalScore += ev.score;
+        if (!ev.isEssay) {
+          totalScore += ev.score;
+          if (chapStats[q.chapter]) {
+            chapStats[q.chapter].sc += ev.score;
+            chapStats[q.chapter].max += ev.max;
+          }
+        }
         parts[q.qtype].sc += ev.score;
         parts[q.qtype].max += ev.max;
         parts[q.qtype].n++;
         if (ev.status === "ok") parts[q.qtype].ok++;
-        if (chapStats[q.chapter]) {
-          chapStats[q.chapter].sc += ev.score;
-          chapStats[q.chapter].max += ev.max;
-        }
       });
 
       totalScore = Math.round(totalScore * 100) / 100;
+      const autoMax = exam.autoMaxScore !== undefined ? exam.autoMaxScore : exam.maxScore;
+      const essayMax = exam.essayMaxScore || 0;
       const elapsedStr = formatClock(appState.elapsedSeconds);
 
       // Update Result Banner
       document.getElementById("resScoreBig").textContent = totalScore.toFixed(2);
-      document.getElementById("resScoreSub").textContent = `/ ${exam.maxScore.toFixed(2)} điểm`;
+      document.getElementById("resScoreSub").textContent = essayMax > 0
+        ? `/ ${autoMax.toFixed(2)} đ TN (+ ${essayMax.toFixed(2)} đ Tự luận)`
+        : `/ ${exam.maxScore.toFixed(2)} điểm`;
       document.getElementById("resTitle").textContent = autoTimeUp ? "⏰ Hết giờ — Hệ thống đã tự động nộp bài" : `🎉 Kết quả: ${exam.studentName} (${exam.studentClass})`;
       document.getElementById("resMeta").textContent = `${exam.title} • Mã đề ${exam.code} • Thời gian làm bài: ${elapsedStr}`;
 
       document.getElementById("resBreakdown").innerHTML = `
-        <div class="bd-card"><div class="bd-label">Phần I (MC — ${parts.MC.ok}/${parts.MC.n} câu đúng)</div><div class="bd-val">${parts.MC.sc.toFixed(2)} / ${parts.MC.max.toFixed(2)} đ</div></div>
+        <div class="bd-card"><div class="bd-label">Phần I (MC — ${parts.MC.ok}/${parts.MC.n} đúng)</div><div class="bd-val">${parts.MC.sc.toFixed(2)} / ${parts.MC.max.toFixed(2)} đ</div></div>
         <div class="bd-card"><div class="bd-label">Phần II (Đúng/Sai — ${parts.TF.n} câu)</div><div class="bd-val">${parts.TF.sc.toFixed(2)} / ${parts.TF.max.toFixed(2)} đ</div></div>
-        <div class="bd-card"><div class="bd-label">Phần III (TLN — ${parts.SA.ok}/${parts.SA.n} câu đúng)</div><div class="bd-val">${parts.SA.sc.toFixed(2)} / ${parts.SA.max.toFixed(2)} đ</div></div>
+        <div class="bd-card"><div class="bd-label">Phần III (TLN — ${parts.SA.ok}/${parts.SA.n} đúng)</div><div class="bd-val">${parts.SA.sc.toFixed(2)} / ${parts.SA.max.toFixed(2)} đ</div></div>
+        ${parts.TL.n > 0 ? `<div class="bd-card" style="background:#eef2ff;border-color:#c7d2fe;"><div class="bd-label" style="color:#4338ca;">Phần IV (Tự luận — ${parts.TL.n} câu)</div><div class="bd-val" style="color:#4338ca;font-size:15px;">${parts.TL.max.toFixed(2)} đ (tự đối chiếu)</div></div>` : ""}
       `;
 
       document.getElementById("resChapterBars").innerHTML = Object.values(chapStats)
@@ -2268,7 +2406,7 @@
         code: exam.code,
         title: exam.title,
         score: totalScore.toFixed(2),
-        maxScore: exam.maxScore.toFixed(2),
+        maxScore: autoMax.toFixed(2) + (essayMax > 0 ? " TN" : ""),
         elapsed: elapsedStr
       });
 
@@ -2397,12 +2535,13 @@
     // =========================================================================
     (function init() {
       const total = DATA.questions ? DATA.questions.length : 0;
-      const essayCount = (DATA.allTotal || total) - total;
+      const essayCount = (DATA.questions || []).filter(q => q.qtype === "TL").length;
+      const objCount = total - essayCount;
       document.getElementById("bankCountBadge").textContent = total;
       const pill = document.getElementById("bankStatusPill");
       if (total > 0) {
         pill.textContent = essayCount > 0
-          ? `✓ ${total} câu trắc nghiệm (đã lọc ${essayCount} câu tự luận)`
+          ? `✓ Sẵn sàng ${total} câu (${objCount} TN + ${essayCount} TL)`
           : `✓ Sẵn sàng ${total} câu hỏi`;
         pill.className = "pill pill-green";
       } else {

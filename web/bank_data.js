@@ -2,97 +2,149 @@
 window.BANK_DATA = {
   "total": 1095,
   "matrix": {
-    "name": "Ma trận kiểm tra cuối HK1 Toán 11 - KNTT (Chuẩn 2025)",
-    "total_questions": 22,
+    "name": "Ma trận kiểm tra cuối HK1 Toán 11 - KNTT (21 câu • 7đ TN + 3đ Tự luận)",
+    "total_questions": 21,
+    "duration": 90,
     "scoring": {
       "MC": 0.25,
       "TF": 1.0,
-      "SA": 0.5
+      "SA": 0.5,
+      "TL": 1.0
     },
     "slots": [
       {
         "chapter": "1D1",
+        "lesson": "2",
         "type": "MC",
-        "count": 2,
-        "label": "Chương I (Lượng giác) - Trắc nghiệm 4 phương án"
-      },
-      {
-        "chapter": "1D2",
-        "type": "MC",
-        "count": 2,
-        "label": "Chương II (Dãy số, CSC, CSN) - Trắc nghiệm 4 phương án"
-      },
-      {
-        "chapter": "1D3",
-        "type": "MC",
-        "count": 2,
-        "label": "Chương III (Thống kê ghép nhóm) - Trắc nghiệm 4 phương án"
-      },
-      {
-        "chapter": "1H4",
-        "type": "MC",
-        "count": 3,
-        "label": "Chương IV (Quan hệ song song) - Trắc nghiệm 4 phương án"
-      },
-      {
-        "chapter": "1D5",
-        "type": "MC",
-        "count": 3,
-        "label": "Chương V (Giới hạn, liên tục) - Trắc nghiệm 4 phương án"
+        "count": 1,
+        "label": "Câu 1: Bài 2 (Công thức lượng giác) - MC"
       },
       {
         "chapter": "1D1",
-        "type": "TF",
+        "lesson": "4",
+        "type": "MC",
         "count": 1,
-        "label": "Chương I (Lượng giác) - Trắc nghiệm đúng sai"
+        "label": "Câu 2: Bài 4 (Phương trình lượng giác cơ bản) - MC"
       },
       {
         "chapter": "1D2",
-        "type": "TF",
+        "lesson": "2,3",
+        "type": "MC",
         "count": 1,
-        "label": "Chương II (Dãy số, CSC, CSN) - Trắc nghiệm đúng sai"
-      },
-      {
-        "chapter": "1H4",
-        "type": "TF",
-        "count": 1,
-        "label": "Chương IV (Quan hệ song song) - Trắc nghiệm đúng sai"
-      },
-      {
-        "chapter": "1D5",
-        "type": "TF",
-        "count": 1,
-        "label": "Chương V (Giới hạn, liên tục) - Trắc nghiệm đúng sai"
-      },
-      {
-        "chapter": "1D1",
-        "type": "SA",
-        "count": 1,
-        "label": "Chương I (Lượng giác) - Trả lời ngắn"
-      },
-      {
-        "chapter": "1D2",
-        "type": "SA",
-        "count": 1,
-        "label": "Chương II (Dãy số, CSC, CSN) - Trả lời ngắn"
+        "label": "Câu 3: Bài 6-7 (Cấp số cộng / Cấp số nhân) - MC"
       },
       {
         "chapter": "1D3",
-        "type": "SA",
+        "lesson": "1",
+        "type": "MC",
         "count": 1,
-        "label": "Chương III (Thống kê ghép nhóm) - Trả lời ngắn"
+        "label": "Câu 4: Bài 8 (Mẫu số liệu ghép nhóm) - MC"
+      },
+      {
+        "chapter": "1D3",
+        "lesson": "2",
+        "type": "MC",
+        "count": 2,
+        "label": "Câu 5-6: Bài 9 (Số đặc trưng đo xu thế trung tâm) - MC"
       },
       {
         "chapter": "1H4",
-        "type": "SA",
+        "lesson": "1",
+        "type": "MC",
         "count": 1,
-        "label": "Chương IV (Quan hệ song song) - Trả lời ngắn"
+        "label": "Câu 7: Bài 10 (Đường thẳng và mặt phẳng trong không gian) - MC"
+      },
+      {
+        "chapter": "1H4",
+        "lesson": "2,3,4",
+        "type": "MC",
+        "count": 2,
+        "label": "Câu 8-9: Bài 11-13 (Quan hệ song song trong không gian) - MC"
       },
       {
         "chapter": "1D5",
+        "lesson": "1",
+        "type": "MC",
+        "count": 1,
+        "label": "Câu 10: Bài 15 (Giới hạn của dãy số) - MC"
+      },
+      {
+        "chapter": "1D5",
+        "lesson": "2",
+        "type": "MC",
+        "count": 1,
+        "label": "Câu 11: Bài 16 (Giới hạn của hàm số) - MC"
+      },
+      {
+        "chapter": "1D5",
+        "lesson": "3",
+        "type": "MC",
+        "count": 1,
+        "label": "Câu 12: Bài 17 (Hàm số liên tục) - MC"
+      },
+      {
+        "chapter": "1D2",
+        "lesson": "2,3",
+        "type": "TF",
+        "count": 1,
+        "label": "Câu 13: Bài 6-7 (Cấp số cộng / Cấp số nhân) - Đúng/Sai"
+      },
+      {
+        "chapter": "1H4",
+        "lesson": "1,2,3,4",
+        "type": "TF",
+        "count": 1,
+        "require_fig": true,
+        "label": "Câu 14: Bài 10-13 (Hình chóp có sẵn hình) - Đúng/Sai"
+      },
+      {
+        "chapter": "1D1",
+        "lesson": "3,4",
         "type": "SA",
-        "count": 2,
-        "label": "Chương V (Giới hạn, liên tục) - Trả lời ngắn"
+        "count": 1,
+        "label": "Câu 15: Bài 3-4 (Thực tế hàm số & PT lượng giác) - TLN"
+      },
+      {
+        "chapter": "1D2",
+        "lesson": "2,3",
+        "type": "SA",
+        "count": 1,
+        "label": "Câu 16: Bài 6-7 (Thực tế CSC / CSN) - TLN"
+      },
+      {
+        "chapter": "1D3",
+        "lesson": "2",
+        "type": "SA",
+        "count": 1,
+        "label": "Câu 17: Bài 9 (Số đặc trưng đo xu thế trung tâm) - TLN"
+      },
+      {
+        "chapter": "1D5",
+        "lesson": "3",
+        "type": "SA",
+        "count": 1,
+        "label": "Câu 18: Bài 17 (Tìm tham số để hàm liên tục) - TLN"
+      },
+      {
+        "chapter": "1D1",
+        "lesson": "4",
+        "type": "TL",
+        "count": 1,
+        "label": "Câu 19: Bài 4 (Giải phương trình lượng giác cơ bản) - Tự luận"
+      },
+      {
+        "chapter": "1D5",
+        "lesson": "2",
+        "type": "TL",
+        "count": 1,
+        "label": "Câu 20: Bài 16 (Tính giới hạn hữu hạn của hàm số) - Tự luận"
+      },
+      {
+        "chapter": "1H4",
+        "lesson": "1,2,3,4",
+        "type": "TL",
+        "count": 1,
+        "label": "Câu 21: Bài 10-13 (Hình chóp: giao tuyến / song song) - Tự luận"
       }
     ]
   },

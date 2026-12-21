@@ -518,7 +518,7 @@ def cmd_build_exam(out_file: str, seed: int | None, make_pdf: bool = False, ma_d
     questions = parse_all_raw_questions()
     rng = random.Random(seed)
 
-    by_part = {"MC": [], "TF": [], "SA": []}
+    by_part = {"MC": [], "TF": [], "SA": [], "TL": []}
     used = set()
     warnings = []
 
@@ -526,7 +526,17 @@ def cmd_build_exam(out_file: str, seed: int | None, make_pdf: bool = False, ma_d
         chap = slot["chapter"]
         qtype = slot["type"]
         need = slot["count"]
-        pool = [q for q in questions if q["chapter"] == chap and q["qtype"] == qtype and q["uid"] not in used]
+        lesson_str = str(slot.get("lesson") or "").strip()
+        allowed_lessons = {x.strip() for x in lesson_str.split(",") if x.strip()} if lesson_str else None
+        require_fig = bool(slot.get("require_fig"))
+        pool = [
+            q for q in questions
+            if q["chapter"] == chap
+            and q["qtype"] == qtype
+            and q["uid"] not in used
+            and (not allowed_lessons or str(q["lesson"]) in allowed_lessons)
+            and (not require_fig or bool(q.get("figures")))
+        ]
         if len(pool) < need:
             warnings.append(f"Thiếu câu cho {slot['label']}: cần {need}, hiện có {len(pool)}")
             picked = pool
@@ -547,11 +557,14 @@ def cmd_build_exam(out_file: str, seed: int | None, make_pdf: bool = False, ma_d
         "",
     ]
     part_intros = {
-        "MC": "Học sinh trả lời từ câu 1 đến câu 12. Mỗi câu hỏi học sinh chỉ chọn một phương án.",
-        "TF": "Học sinh trả lời từ câu 1 đến câu 4. Trong mỗi ý a), b), c), d) ở mỗi câu, học sinh chọn đúng hoặc sai.",
-        "SA": "Học sinh trả lời từ câu 1 đến câu 6.",
+        "MC": f"Học sinh trả lời từ câu 1 đến câu {len(by_part['MC'])}. Mỗi câu hỏi học sinh chỉ chọn một phương án.",
+        "TF": f"Học sinh trả lời từ câu 1 đến câu {len(by_part['TF'])}. Trong mỗi ý a), b), c), d) ở mỗi câu, học sinh chọn đúng hoặc sai.",
+        "SA": f"Học sinh trả lời từ câu 1 đến câu {len(by_part['SA'])}.",
+        "TL": f"Học sinh trình bày lời giải chi tiết từ câu 1 đến câu {len(by_part['TL'])}.",
     }
-    for idx, qtype in enumerate(("MC", "TF", "SA"), start=1):
+    for idx, qtype in enumerate(("MC", "TF", "SA", "TL"), start=1):
+        if not by_part[qtype]:
+            continue
         lines.append(r"\begin{center}")
         lines.append(f"\t\\textbf{{{TYPE_LABELS[qtype]}}}")
         lines.append(f"\t\\textit{{{part_intros[qtype]}}}")
