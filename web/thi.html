@@ -415,10 +415,13 @@
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 10px;
     }
+    .mc-grid.cols-1 { grid-template-columns: 1fr; }
     .mc-opt {
       display: flex;
       align-items: flex-start;
       gap: 10px;
+      min-width: 0;
+      overflow-x: auto;
       padding: 11px 13px;
       border: 1.5px solid var(--border);
       border-radius: 10px;
@@ -2063,7 +2066,8 @@
 
       let inputHtml = "";
       if (q.qtype === "MC") {
-        inputHtml = `<div class="mc-grid">` + q.options.map((op, oIdx) => {
+        const hasHuge = q.options.some(o => (o.text || "").length > 110 || /\\begin\{aligned\}|\\begin\{cases\}/.test(o.text || ""));
+        inputHtml = `<div class="mc-grid ${hasHuge ? "cols-1" : ""}">` + q.options.map((op, oIdx) => {
           let cls = "";
           if (!appState.submitted) {
             if (ans === oIdx) cls = "selected";
