@@ -125,33 +125,33 @@ Suy ra đường thẳng $OE$ nằm trong mặt phẳng $(SAC)$.
 \begin{ex}%[1D1N3-4][Nguồn: Đề HK1 Toán 11 2025-2026 - THPT Marie Curie (TP.HCM)]
 Cho hàm số $y = f(x)$ có đồ thị như hình vẽ.
 \begin{center}
-\begin{tikzpicture}[scale=0.68,>=Stealth]
-\draw[->] (-6.5,0) -- (6.7,0) node[below] {$x$};
-\draw[->] (0,-1.5) -- (0,1.7) node[right] {$y$};
+\begin{tikzpicture}[xscale=0.92, yscale=1.35, >=Stealth]
+\draw[->] (-6.6,0) -- (6.8,0) node[below] {$x$};
+\draw[->] (0,-1.55) -- (0,1.75) node[right] {$y$};
 \draw[dashed] (-6.3,1) -- (6.3,1);
 \draw[dashed] (-6.3,-1) -- (6.3,-1);
-\draw[thick,domain=-6.283:6.283,samples=160] plot (\x,{sin(\x*90)});
-\node[below right] at (0,0) {\footnotesize $O$};
-\node[above left] at (0,1) {\footnotesize $1$};
-\node[below left] at (0,-1) {\footnotesize $-1$};
+\draw[thick,domain=-6.25:6.25,samples=180] plot (\x,{sin(\x*90)});
 \draw[dashed] (1,0) -- (1,1);
 \draw[dashed] (3,0) -- (3,-1);
 \draw[dashed] (5,0) -- (5,1);
 \draw[dashed] (-1,0) -- (-1,-1);
 \draw[dashed] (-3,0) -- (-3,1);
 \draw[dashed] (-5,0) -- (-5,-1);
-\node[below] at (1,0) {\footnotesize $\frac{\pi}{2}$};
-\node[below] at (2,0) {\footnotesize $\pi$};
-\node[above] at (3,0) {\footnotesize $\frac{3\pi}{2}$};
-\node[below] at (4,0) {\footnotesize $2\pi$};
-\node[below] at (5,0) {\footnotesize $\frac{5\pi}{2}$};
-\node[below] at (6,0) {\footnotesize $3\pi$};
-\node[above] at (-1,0) {\footnotesize $-\frac{\pi}{2}$};
-\node[below] at (-2,0) {\footnotesize $-\pi$};
-\node[below] at (-3,0) {\footnotesize $-\frac{3\pi}{2}$};
-\node[below] at (-4,0) {\footnotesize $-2\pi$};
-\node[above] at (-5,0) {\footnotesize $-\frac{5\pi}{2}$};
-\node[below] at (-6,0) {\footnotesize $-3\pi$};
+\node[below right=1pt, fill=white, inner sep=1pt] at (0,0) {\footnotesize $O$};
+\node[above left=1pt, fill=white, inner sep=1pt] at (0,1) {\footnotesize $1$};
+\node[below left=1pt, fill=white, inner sep=1pt] at (0,-1) {\footnotesize $-1$};
+\node[below=2pt, fill=white, inner sep=1pt] at (1,0) {\footnotesize $\frac{\pi}{2}$};
+\node[above right=1pt, fill=white, inner sep=1pt] at (2,0) {\footnotesize $\pi$};
+\node[above=2pt, fill=white, inner sep=1pt] at (3,0) {\footnotesize $\frac{3\pi}{2}$};
+\node[below right=1pt, fill=white, inner sep=1pt] at (4,0) {\footnotesize $2\pi$};
+\node[below=2pt, fill=white, inner sep=1pt] at (5,0) {\footnotesize $\frac{5\pi}{2}$};
+\node[above right=1pt, fill=white, inner sep=1pt] at (6,0) {\footnotesize $3\pi$};
+\node[above=2pt, fill=white, inner sep=1pt] at (-1,0) {\footnotesize $-\frac{\pi}{2}$};
+\node[above right=1pt, fill=white, inner sep=1pt] at (-2,0) {\footnotesize $-\pi$};
+\node[below=2pt, fill=white, inner sep=1pt] at (-3,0) {\footnotesize $-\frac{3\pi}{2}$};
+\node[below right=1pt, fill=white, inner sep=1pt] at (-4,0) {\footnotesize $-2\pi$};
+\node[above=2pt, fill=white, inner sep=1pt] at (-5,0) {\footnotesize $-\frac{5\pi}{2}$};
+\node[below=2pt, fill=white, inner sep=1pt] at (-6,0) {\footnotesize $-3\pi$};
 \end{tikzpicture}
 \end{center}
 Đồ thị hàm số $y = f(x)$ là đồ thị của hàm số nào dưới đây?
@@ -280,28 +280,31 @@ Cho hàm số $y = f(x) = \tan x$.
 {\True Tập xác định của hàm số $f(x)$ là $\mathcal{D} = \mathbb{R} \setminus \left\{\dfrac{\pi}{2} + k\pi \mid k \in \mathbb{Z}\right\}$ và tập giá trị là $\mathbb{R}$}
 {Với mọi $x \in \mathcal{D}$, ta có $f(-x) = f(x)$}
 {\True \begin{minipage}[t]{0.92\linewidth}
-Đồ thị của hàm số $f(x)$ có dạng như sau:\\[4pt]
+Đồ thị của hàm số $f(x)$ có dạng như sau:
 \centering
-\begin{tikzpicture}[scale=0.68,>=Stealth]
-\draw[->] (-5.2,0) -- (5.4,0) node[below] {$x$};
-\draw[->] (0,-2.6) -- (0,2.8) node[right] {$y$};
+\begin{tikzpicture}[xscale=1.22, yscale=0.92, >=Stealth]
+\draw[->] (-4.8,0) -- (5.0,0) node[below] {$x$};
+\draw[->] (0,-2.5) -- (0,2.7) node[right] {$y$};
 \foreach \x in {-3,-1,1,3} {
-  \draw[thin] (\x,-2.4) -- (\x,2.5);
+  \draw[dashed] (\x,-2.35) -- (\x,2.35);
 }
-\draw[thick,domain=-0.76:0.76,samples=60] plot (\x,{tan(\x*90)*0.8});
-\draw[thick,domain=1.24:2.76,samples=60] plot (\x,{tan((\x-2)*90)*0.8});
-\draw[thick,domain=-2.76:-1.24,samples=60] plot (\x,{tan((\x+2)*90)*0.8});
-\draw[thick,domain=3.24:4.5,samples=45] plot (\x,{tan((\x-4)*90)*0.8});
-\draw[thick,domain=-4.5:-3.24,samples=45] plot (\x,{tan((\x+4)*90)*0.8});
-\node[below right] at (0,0) {\footnotesize $O$};
-\node[below left] at (1,0) {\footnotesize $\frac{\pi}{2}$};
-\node[above left] at (2,0) {\footnotesize $\pi$};
-\node[below left] at (3,0) {\footnotesize $\frac{3\pi}{2}$};
-\node[below right] at (4,0) {\footnotesize $2\pi$};
-\node[below left] at (-1,0) {\footnotesize $-\frac{\pi}{2}$};
-\node[above left] at (-2,0) {\footnotesize $-\pi$};
-\node[below left] at (-3,0) {\footnotesize $-\frac{3\pi}{2}$};
-\node[above left] at (-4,0) {\footnotesize $-2\pi$};
+\begin{scope}
+  \clip (-4.6,-2.3) rectangle (4.6,2.3);
+  \draw[thick,domain=-0.87:0.87,samples=80] plot (\x,{0.55*tan(\x*90)});
+  \draw[thick,domain=1.13:2.87,samples=80] plot (\x,{0.55*tan((\x-2)*90)});
+  \draw[thick,domain=-2.87:-1.13,samples=80] plot (\x,{0.55*tan((\x+2)*90)});
+  \draw[thick,domain=3.13:4.6,samples=60] plot (\x,{0.55*tan((\x-4)*90)});
+  \draw[thick,domain=-4.6:-3.13,samples=60] plot (\x,{0.55*tan((\x+4)*90)});
+\end{scope}
+\node[below right=1pt, fill=white, inner sep=1pt] at (0,0) {\footnotesize $O$};
+\node[below right=1pt, fill=white, inner sep=1pt] at (1,0) {\footnotesize $\frac{\pi}{2}$};
+\node[above left=1pt, fill=white, inner sep=1pt] at (2,0) {\footnotesize $\pi$};
+\node[below right=1pt, fill=white, inner sep=1pt] at (3,0) {\footnotesize $\frac{3\pi}{2}$};
+\node[above left=1pt, fill=white, inner sep=1pt] at (4,0) {\footnotesize $2\pi$};
+\node[below left=1pt, fill=white, inner sep=1pt] at (-1,0) {\footnotesize $-\frac{\pi}{2}$};
+\node[above left=1pt, fill=white, inner sep=1pt] at (-2,0) {\footnotesize $-\pi$};
+\node[below left=1pt, fill=white, inner sep=1pt] at (-3,0) {\footnotesize $-\frac{3\pi}{2}$};
+\node[above left=1pt, fill=white, inner sep=1pt] at (-4,0) {\footnotesize $-2\pi$};
 \end{tikzpicture}
 \end{minipage}}
 {Phương trình $f(x) = 0$ có đúng $3$ nghiệm thuộc khoảng $\left(-\pi; \dfrac{3\pi}{2}\right)$}

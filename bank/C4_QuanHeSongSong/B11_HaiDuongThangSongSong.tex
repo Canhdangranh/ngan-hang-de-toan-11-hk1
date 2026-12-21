@@ -584,26 +584,26 @@ Cho hình chóp $S.ABCD$ có đáy là hình bình hành. Gọi $M, N$ lần lư
 {$PD$}
 {\True Đường thẳng qua $P$ và song song với $AD$}
 }{
-\begin{tikzpicture}[scale=0.85, font=\footnotesize]
+\begin{tikzpicture}[scale=0.9, line join=round, line cap=round, font=\footnotesize]
 \coordinate (A) at (0,0);
-\coordinate (D) at (-1.2,-1.4);
-\coordinate (B) at (3.2,0);
-\coordinate (C) at (2,-1.4);
-\coordinate (S) at (0,2.6);
+\coordinate (D) at (-1.35,-1.45);
+\coordinate (B) at (3.6,0);
+\coordinate (C) at (2.25,-1.45);
+\coordinate (S) at (-0.85,2.85);
 \coordinate (M) at ($(A)!0.5!(B)$);
 \coordinate (N) at ($(C)!0.5!(D)$);
-\coordinate (P) at ($(S)!0.3!(A)$);
+\coordinate (P) at ($(S)!0.38!(A)$);
 \draw (S)--(D)--(C)--(B)--(S) (S)--(C);
 \draw[dashed] (S)--(A)--(B) (A)--(D) (M)--(N) (P)--(M) (P)--(N);
-\fill (M) circle (1.3pt) (N) circle (1.3pt) (P) circle (1.3pt);
-\node[above] at (S) {$S$};
-\node[left] at (A) {$A$};
-\node[right] at (B) {$B$};
-\node[below] at (C) {$C$};
-\node[below] at (D) {$D$};
-\node[above right] at (M) {$M$};
-\node[below] at (N) {$N$};
-\node[right] at (P) {$P$};
+\fill (M) circle (1.5pt) (N) circle (1.5pt) (P) circle (1.5pt);
+\node[above=2pt] at (S) {$S$};
+\node[left=2pt] at (A) {$A$};
+\node[right=2pt] at (B) {$B$};
+\node[below=2pt] at (C) {$C$};
+\node[below=2pt] at (D) {$D$};
+\node[above right=2pt] at (M) {$M$};
+\node[below=2pt] at (N) {$N$};
+\node[left=2pt] at (P) {$P$};
 \end{tikzpicture}
 }
 \loigiai{

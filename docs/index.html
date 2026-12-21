@@ -7,7 +7,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
-  <script src="./bank_data.js?v=20261221c"></script>
+  <script src="./bank_data.js?v=20261221d"></script>
   <style>
     :root {
       --bg: #f4f7fb;
@@ -509,10 +509,11 @@
       <div class="row">
         <button id="toggleAnsBtn" class="btn">Hiện tất cả Đáp án & Lời giải</button>
         <a href="./thi.html" class="btn btn-primary" style="text-decoration:none">📝 Vào trang Thi Thử Học Sinh</a>
-        <button id="matrixBtn" class="btn btn-primary">Bốc đề 22 câu chuẩn Ma trận</button>
+        <button id="matrixBtn" class="btn btn-primary">Bốc đề 21 câu chuẩn Ma trận</button>
         <button class="btn btn-teal" onclick="compileOverleaf(false)">🚀 PDF LaTeX (Đề thi)</button>
         <button class="btn btn-teal" onclick="compileOverleaf(true)">🚀 PDF LaTeX (Lời giải)</button>
         <button id="cartBtn" class="btn">📄 Tải .tex All-in-One (<span id="cartCount">0</span>)</button>
+        <button id="publishBtn" class="btn" style="display:none;background:#fef3c7;border-color:#f59e0b;color:#92400e;font-weight:600;" onclick="publishToGitHub()">☁️ Đẩy chỉnh sửa lên Web</button>
         <button id="resetViewBtn" class="btn" style="display:none">Quay lại toàn kho</button>
       </div>
     </div>
@@ -534,8 +535,26 @@
     </div>
   </div>
 
+  <div class="modal-bg" id="editModal">
+    <div class="modal">
+      <div class="row" style="justify-content: space-between;">
+        <strong id="editModalTitle" style="color: var(--primary); font-size: 16px;">✏️ Sửa trực tiếp mã LaTeX câu hỏi</strong>
+        <button class="btn" onclick="closeEditModal()">Đóng</button>
+      </div>
+      <div style="font-size:12.5px;color:var(--muted);">
+        Chỉnh sửa trực tiếp đoạn <code>\begin{ex} ... \end{ex}</code> (kể cả mã <code>tikzpicture</code>). Bấm <strong>Lưu &amp; Đồng bộ</strong> để hệ thống tự ghi vào file <code>.tex</code> và vẽ lại hình SVG ngay lập tức.
+      </div>
+      <textarea id="editTextarea" spellcheck="false" style="min-height:360px;"></textarea>
+      <div id="editStatus" style="font-size:13px;min-height:18px;"></div>
+      <div class="row" style="justify-content: flex-end;">
+        <button class="btn" onclick="closeEditModal()">Hủy</button>
+        <button id="saveEditBtn" class="btn btn-primary" onclick="saveEditedQuestion()">💾 Lưu &amp; Đồng bộ (Render TikZ)</button>
+      </div>
+    </div>
+  </div>
+
   <script>
-    const DATA = window.BANK_DATA || { total: 0, lessons: [], questions: [], matrix: {} };
+    let DATA = window.BANK_DATA || { total: 0, lessons: [], questions: [], matrix: {} };
     let state = {
       chapter: "",
       lesson: "",
@@ -876,6 +895,7 @@
               <div class="q-actions">
                 <button onclick="toggleSol('${q.uid}')">${showSol ? "Ẩn lời giải" : "Xem lời giải"}</button>
                 <button onclick="toggleLatex('${q.uid}')">${showTex ? "Ẩn LaTeX" : "LaTeX"}</button>
+                ${TEACHER_MODE ? `<button onclick="openEditModal('${q.uid}')" style="background:#fef3c7;border-color:#f59e0b;color:#92400e;font-weight:600;">✏️ Sửa</button>` : ""}
                 <button onclick="toggleSelect('${q.uid}')" style="${isSel ? "background:var(--teal);color:#fff;border-color:var(--teal)" : ""}">${isSel ? "✓ Đã chọn" : "+ Chọn"}</button>
               </div>
             </div>
@@ -1042,9 +1062,99 @@ ${body}
     }
 
     let HAS_LOCAL_LATEX = false;
+    let TEACHER_MODE = false;
+    let editingQuestion = null;
+
     fetch("/api/health").then(r => r.ok ? r.json() : null).then(d => {
       if (d && d.localLatex) HAS_LOCAL_LATEX = true;
+      if (d && d.teacherMode) {
+        TEACHER_MODE = true;
+        const pubBtn = document.getElementById("publishBtn");
+        if (pubBtn) pubBtn.style.display = "inline-flex";
+        renderQuestions();
+      }
     }).catch(() => {});
+
+    function openEditModal(uid) {
+      const q = DATA.questions.find(x => x.uid === uid);
+      if (!q) return;
+      editingQuestion = q;
+      document.getElementById("editModalTitle").textContent = `✏️ Sửa câu hỏi ${q.id6} (${q.source})`;
+      document.getElementById("editTextarea").value = q.rawLatex || "";
+      document.getElementById("editStatus").innerHTML = "";
+      document.getElementById("editModal").classList.add("open");
+    }
+    function closeEditModal() {
+      document.getElementById("editModal").classList.remove("open");
+      editingQuestion = null;
+    }
+
+    function reloadBankData() {
+      return new Promise((resolve, reject) => {
+        const sc = document.createElement("script");
+        sc.src = `./bank_data.js?t=${Date.now()}`;
+        sc.onload = () => {
+          DATA = window.BANK_DATA || DATA;
+          sc.remove();
+          resolve();
+        };
+        sc.onerror = () => { sc.remove(); reject(new Error("Không tải lại được bank_data.js")); };
+        document.head.appendChild(sc);
+      });
+    }
+
+    async function saveEditedQuestion() {
+      if (!editingQuestion) return;
+      const newLatex = document.getElementById("editTextarea").value.trim();
+      const statusEl = document.getElementById("editStatus");
+      const btn = document.getElementById("saveEditBtn");
+      btn.disabled = true;
+      btn.textContent = "⏳ Đang lưu & render hình...";
+      statusEl.innerHTML = '<span style="color:var(--primary)">Đang cập nhật file .tex và đồng bộ dữ liệu...</span>';
+      try {
+        const resp = await fetch("/api/edit-question", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            uid: editingQuestion.uid,
+            oldLatex: editingQuestion.rawLatex,
+            newLatex
+          })
+        });
+        const res = await resp.json();
+        if (!resp.ok || !res.ok) {
+          throw new Error(res.error || "Lưu thất bại");
+        }
+        await reloadBankData();
+        renderSidebar();
+        renderQuestions();
+        statusEl.innerHTML = `<span style="color:var(--green);font-weight:600;">✓ Đã lưu vào ${res.file} & cập nhật giao diện!</span>`;
+        setTimeout(() => closeEditModal(), 700);
+      } catch (err) {
+        statusEl.innerHTML = `<span style="color:var(--red);font-weight:600;">❌ ${err.message}</span>`;
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "💾 Lưu & Đồng bộ (Render TikZ)";
+      }
+    }
+
+    async function publishToGitHub() {
+      const btn = document.getElementById("publishBtn");
+      if (!confirm("Đẩy toàn bộ câu hỏi & hình vẽ vừa chỉnh sửa lên GitHub Pages cho học sinh?")) return;
+      btn.disabled = true;
+      btn.textContent = "⏳ Đang đẩy lên Web...";
+      try {
+        const resp = await fetch("/api/publish", { method: "POST" });
+        const res = await resp.json();
+        if (!resp.ok || !res.ok) throw new Error(res.error || "Đẩy thất bại");
+        alert("✓ " + res.message);
+      } catch (err) {
+        alert("❌ " + err.message);
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "☁️ Đẩy chỉnh sửa lên Web";
+      }
+    }
 
     async function compileOverleaf(withSolutions) {
       const picked = getTargetQuestionsForExport();
