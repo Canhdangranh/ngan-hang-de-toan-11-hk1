@@ -408,6 +408,15 @@ def cmd_sync():
         out_path.write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")
 
     export_web_data(questions)
+    # Tự động cập nhật tham số phá cache ?v=... cho bank_data.js trên HTML
+    import time as _time
+    ver = str(int(_time.time()))
+    for html_name in ("index.html", "thi.html"):
+        hp = WEB_DIR / html_name
+        if hp.exists():
+            htxt = hp.read_text(encoding="utf-8")
+            htxt = re.sub(r'bank_data\.js(\?v=[^"\']*)?', f'bank_data.js?v={ver}', htxt)
+            hp.write_text(htxt, encoding="utf-8")
     sync_web_to_docs()
     print(f"Đã đồng bộ {len(questions)} câu hỏi duy nhất vào bank/, web/bank_data.js và docs/ ({len(unclassified)} câu chưa gắn ID6).")
     cmd_stats(questions)

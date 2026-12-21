@@ -829,17 +829,39 @@ Khi cắt thẳng đứng cái bánh chưng dạng hình hộp chữ nhật theo
 	\immini{
 		Một chiếc bình nước hình trụ được đặt trên bàn, lượng nước trong bình bằng đúng một phần ba dung tích của bình. An đặt một chiếc ống hút dài $21\text{ cm}$ vào trong bình. Khi đó một đầu của ống hút chạm vào đáy bình, đầu còn lại chạm vào miệng bình. Hỏi độ dài của phần ống hút bị ướt bằng bao nhiêu?
 	}{
-		\begin{tikzpicture}[scale=0.65]
-			\draw (0,0) ellipse (1.2 and 0.35);
-			\draw (-1.2,0) -- (-1.2,-3.6);
-			\draw (1.2,0) -- (1.2,-3.6);
-			\draw (-1.2,-3.6) arc (180:360:1.2 and 0.35);
-			\draw[dashed] (1.2,-3.6) arc (0:180:1.2 and 0.35);
-			\draw (-1.2,-2.4) arc (180:360:1.2 and 0.35);
-			\draw[dashed] (1.2,-2.4) arc (0:180:1.2 and 0.35);
-			\draw[thick] (-0.85,-3.65) -- (0.55,-0.32);
-			\draw[thick] (-0.70,-3.65) -- (0.70,-0.30);
-		\end{tikzpicture}
+		\begin{tikzpicture}[scale=0.65, line width=0.8pt]
+	% 1. Nét đứt phía sau của đáy trụ
+	\draw[dashed] (1.2,-3.6) arc (0:180:1.2 and 0.35);
+	% 2. Đường mặt nước phía sau (nét liền, bị thanh che khuất)
+	\draw (1.2,-2.5) arc (0:180:1.2 and 0.35);
+
+	% Tọa độ 4 đỉnh của thanh đặt nghiêng (2 cạnh song song, đầu trên tựa vào vành trước)
+	\coordinate (B1) at (-0.82,-3.70);
+	\coordinate (B2) at (-0.69,-3.75);
+	\coordinate (T1) at (0.41,-0.33);
+	\coordinate (T2) at (0.57,-0.31);
+
+	% 3. Tô trắng thân thanh để che nét đứt đáy và đường mặt nước phía sau
+	\fill[white] (B1) -- (T1) -- (T2) -- (B2) -- cycle;
+
+	% 4. Tô bóng phần thanh ngập trong nước (phía dưới đường mặt nước trước)
+	\begin{scope}
+		\clip (-1.2,-2.5) arc (180:360:1.2 and 0.35) -- (1.2,-4.1) -- (-1.2,-4.1) -- cycle;
+		\fill[gray!40] (B1) -- (T1) -- (T2) -- (B2) -- cycle;
+	\end{scope}
+
+	% Viền thanh (có đóng kín đầu dưới)
+	\draw[line width=0.85pt] (T1) -- (B1) -- (B2) -- (T2);
+
+	% 5. Đường mặt nước phía trước (nằm trước thanh)
+	\draw (-1.2,-2.5) arc (180:360:1.2 and 0.35);
+
+	% 6. Thân trụ, đáy trước và miệng trụ
+	\draw (-1.2,0) -- (-1.2,-3.6);
+	\draw (1.2,0) -- (1.2,-3.6);
+	\draw (-1.2,-3.6) arc (180:360:1.2 and 0.35);
+	\draw (0,0) ellipse (1.2 and 0.35);
+\end{tikzpicture}
 	}
 	\choice
 	{$10{,}5\text{ cm}$}

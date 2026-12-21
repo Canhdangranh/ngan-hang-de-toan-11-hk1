@@ -12,7 +12,6 @@ permissions:
 
 jobs:
   sync:
-    if: "!contains(github.event.head_commit.message, '[skip ci]')"
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -33,17 +32,7 @@ jobs:
             pdf2svg
 
       - name: Sync bank & render updated TikZ SVGs
-        run: |
-          python3 scripts/bank_manager.py sync
-          VER=$(date +%Y%m%d%H%M%S)
-          python3 -c "
-          import pathlib, re
-          for p in ['web/index.html', 'web/thi.html', 'docs/index.html', 'docs/thi.html']:
-              f = pathlib.Path(p)
-              s = f.read_text(encoding='utf-8')
-              s = re.sub(r'bank_data\.js(\?v=[^\"'\'']*)?', 'bank_data.js?v=${VER}', s)
-              f.write_text(s, encoding='utf-8')
-          "
+        run: python3 scripts/bank_manager.py sync
 
       - name: Commit & push updated bank_data.js and SVGs
         run: |
@@ -51,6 +40,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add bank/ web/ docs/ BANK_STATS.md
           if ! git diff --cached --quiet; then
-            git commit -m "chore: auto-sync bank_data.js & TikZ SVGs [skip ci]"
+            git commit -m "chore: auto-sync bank_data.js & TikZ SVGs"
             git push
           fi
