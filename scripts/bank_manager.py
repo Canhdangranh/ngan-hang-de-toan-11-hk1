@@ -180,6 +180,49 @@ def parse_question_for_web(q: dict) -> dict:
                 figures.append(svg_rel)
         body = im_args[0] + "\n" + body_no_im
 
+    # Tách đáp án \choice / \choiceTF / \shortans TRƯỚC khi tách TikZ khỏi stem
+    # để hình vẽ nằm bên trong phương án A, B, C, D gắn trực tiếp vào từng phương án!
+    def _replace_inline_tikz(m):
+        code = m.group(0)
+        if r"\tkzTabInit" in code:
+            return code
+        svg_rel = render_tikz_to_svg(code)
+        if svg_rel:
+            return f"[[SOL_FIG:{svg_rel}]]"
+        return code
+
+    options = []
+    answer = ""
+    if q["qtype"] == "MC":
+        ch_args, body = extract_cmd_args(body, r"\choice", 4)
+        if ch_args:
+            labels = ["A", "B", "C", "D"]
+            for lbl, raw in zip(labels, ch_args):
+                is_true = r"\True" in raw
+                clean = raw.replace(r"\True", "").strip()
+                if TIKZ_PATTERN.search(clean):
+                    clean = TIKZ_PATTERN.sub(_replace_inline_tikz, clean)
+                options.append({"label": lbl, "text": clean, "isTrue": is_true})
+                if is_true:
+                    answer = lbl
+    elif q["qtype"] == "TF":
+        tf_args, body = extract_cmd_args(body, r"\choiceTF", 4)
+        if tf_args:
+            labels = ["a", "b", "c", "d"]
+            ans_str = ""
+            for lbl, raw in zip(labels, tf_args):
+                is_true = r"\True" in raw
+                clean = raw.replace(r"\True", "").strip()
+                if TIKZ_PATTERN.search(clean):
+                    clean = TIKZ_PATTERN.sub(_replace_inline_tikz, clean)
+                options.append({"label": lbl, "text": clean, "isTrue": is_true})
+                ans_str += "Đ" if is_true else "S"
+            answer = ans_str
+    elif q["qtype"] == "SA":
+        sa_args, body = extract_cmd_args(body, r"\shortans", 1)
+        if sa_args:
+            answer = sa_args[0].strip()
+
     for m in TIKZ_PATTERN.finditer(body):
         svg_rel = render_tikz_to_svg(m.group(0))
         if svg_rel and svg_rel not in figures:
@@ -199,34 +242,6 @@ def parse_question_for_web(q: dict) -> dict:
                 return f"\n[[SOL_FIG:{svg_rel}]]\n"
             return code
         solution = TIKZ_PATTERN.sub(_replace_sol_tikz, solution)
-
-    options = []
-    answer = ""
-    if q["qtype"] == "MC":
-        ch_args, body = extract_cmd_args(body, r"\choice", 4)
-        if ch_args:
-            labels = ["A", "B", "C", "D"]
-            for lbl, raw in zip(labels, ch_args):
-                is_true = r"\True" in raw
-                clean = raw.replace(r"\True", "").strip()
-                options.append({"label": lbl, "text": clean, "isTrue": is_true})
-                if is_true:
-                    answer = lbl
-    elif q["qtype"] == "TF":
-        tf_args, body = extract_cmd_args(body, r"\choiceTF", 4)
-        if tf_args:
-            labels = ["a", "b", "c", "d"]
-            ans_str = ""
-            for lbl, raw in zip(labels, tf_args):
-                is_true = r"\True" in raw
-                clean = raw.replace(r"\True", "").strip()
-                options.append({"label": lbl, "text": clean, "isTrue": is_true})
-                ans_str += "Đ" if is_true else "S"
-            answer = ans_str
-    elif q["qtype"] == "SA":
-        sa_args, body = extract_cmd_args(body, r"\shortans", 1)
-        if sa_args:
-            answer = sa_args[0].strip()
 
     body = re.sub(r"\\begin\{center\}|\\end\{center\}", "", body)
 

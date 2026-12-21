@@ -2966,33 +2966,28 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề HK1 Toán 11 2025-2026 - Trường Trung học Thực hành ĐHSP (TP.HCM)",
-      "figures": [
-        "figures/fig_770bf8a7f71d.svg",
-        "figures/fig_9149bc59beec.svg",
-        "figures/fig_28928cca79b7.svg",
-        "figures/fig_b805b87597e9.svg"
-      ],
+      "figures": [],
       "solFigures": [],
       "stem": "Hình nào trong các hình dưới đây là đồ thị của hàm số không liên tục tại $x = 1$?",
       "options": [
         {
           "label": "A",
-          "text": "",
+          "text": "[[SOL_FIG:figures/fig_770bf8a7f71d.svg]]",
           "isTrue": false
         },
         {
           "label": "B",
-          "text": "",
+          "text": "[[SOL_FIG:figures/fig_9149bc59beec.svg]]",
           "isTrue": true
         },
         {
           "label": "C",
-          "text": "",
+          "text": "[[SOL_FIG:figures/fig_28928cca79b7.svg]]",
           "isTrue": false
         },
         {
           "label": "D",
-          "text": "",
+          "text": "[[SOL_FIG:figures/fig_b805b87597e9.svg]]",
           "isTrue": false
         }
       ],
@@ -12917,9 +12912,7 @@ window.BANK_DATA = {
       "form": "4",
       "qtype": "TF",
       "source": "Đề HK1 Toán 11 2025-2026 - THPT Marie Curie (TP.HCM)",
-      "figures": [
-        "figures/fig_86b8197906b9.svg"
-      ],
+      "figures": [],
       "solFigures": [],
       "stem": "Cho hàm số $y = f(x) = \\tan x$.",
       "options": [
@@ -12935,7 +12928,7 @@ window.BANK_DATA = {
         },
         {
           "label": "c",
-          "text": "\\begin{minipage}[t]{0.92\\linewidth}\nĐồ thị của hàm số $f(x)$ có dạng như sau:\\\\[4pt]\n\\centering\n\n\\end{minipage}",
+          "text": "\\begin{minipage}[t]{0.92\\linewidth}\nĐồ thị của hàm số $f(x)$ có dạng như sau:\\\\[4pt]\n\\centering\n[[SOL_FIG:figures/fig_86b8197906b9.svg]]\n\\end{minipage}",
           "isTrue": true
         },
         {
@@ -14226,33 +14219,28 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề HK1 Toán 11 2025-2026 - THPT Nguyễn Công Trứ (TP.HCM)",
-      "figures": [
-        "figures/fig_38c5248bf204.svg",
-        "figures/fig_8b84d052139f.svg",
-        "figures/fig_a5a71c16b869.svg",
-        "figures/fig_dbedb620a0e8.svg"
-      ],
+      "figures": [],
       "solFigures": [],
       "stem": "Hình nào dưới đây là đồ thị của hàm số liên tục trên khoảng $(0;3)$?",
       "options": [
         {
           "label": "A",
-          "text": "",
+          "text": "[[SOL_FIG:figures/fig_38c5248bf204.svg]]",
           "isTrue": true
         },
         {
           "label": "B",
-          "text": "",
+          "text": "[[SOL_FIG:figures/fig_8b84d052139f.svg]]",
           "isTrue": false
         },
         {
           "label": "C",
-          "text": "",
+          "text": "[[SOL_FIG:figures/fig_a5a71c16b869.svg]]",
           "isTrue": false
         },
         {
           "label": "D",
-          "text": "",
+          "text": "[[SOL_FIG:figures/fig_dbedb620a0e8.svg]]",
           "isTrue": false
         }
       ],
@@ -22025,33 +22013,28 @@ window.BANK_DATA = {
       "form": "1",
       "qtype": "MC",
       "source": "Đề HK1 Toán 11 2025-2026 - THPT Thanh Miện (Hải Phòng)",
-      "figures": [
-        "figures/fig_15bc0b2f39e0.svg",
-        "figures/fig_73bc8eb8a2ce.svg",
-        "figures/fig_cb2780bde1f1.svg",
-        "figures/fig_0dca2dd08938.svg"
-      ],
+      "figures": [],
       "solFigures": [],
       "stem": "Hình vẽ nào sau đây không phải là hình biểu diễn của hình chóp tứ giác $S.ABCD$?",
       "options": [
         {
           "label": "A",
-          "text": "",
+          "text": "[[SOL_FIG:figures/fig_15bc0b2f39e0.svg]]",
           "isTrue": false
         },
         {
           "label": "B",
-          "text": "",
+          "text": "[[SOL_FIG:figures/fig_73bc8eb8a2ce.svg]]",
           "isTrue": false
         },
         {
           "label": "C",
-          "text": "",
+          "text": "[[SOL_FIG:figures/fig_cb2780bde1f1.svg]]",
           "isTrue": true
         },
         {
           "label": "D",
-          "text": "",
+          "text": "[[SOL_FIG:figures/fig_0dca2dd08938.svg]]",
           "isTrue": false
         }
       ],
