@@ -7,7 +7,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
-  <script src="./bank_data.js?v=1797834829"></script>
+  <script src="./bank_data.js?v=1797835314"></script>
   <style>
     :root {
       --bg: #f4f7fb;
@@ -1218,13 +1218,7 @@ ${body}
     function reloadBankData() {
       return new Promise((resolve, reject) => {
         const sc = document.createElement("script");
-        sc.src = `./bank_data.js?v=1797834829?t=${Date.now()}`;
-        sc.onload = () => {
-          DATA = window.BANK_DATA || DATA;
-          sc.remove();
-          resolve();
-        };
-        sc.onerror = () => { sc.remove(); reject(new Error("Không tải lại được bank_data.js?v=1797834829")); };
+        sc.src = `./bank_data.js?v=1797835314"Không tải lại được bank_data.js?v=1797835314")); };
         document.head.appendChild(sc);
       });
     }
