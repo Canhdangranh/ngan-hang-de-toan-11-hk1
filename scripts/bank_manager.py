@@ -260,6 +260,7 @@ def parse_question_for_web(q: dict) -> dict:
         "form": q["form"],
         "qtype": q["qtype"],
         "source": q["source"],
+        "sourceFile": q["source_file"],
         "figures": figures,
         "solFigures": sol_figures,
         "stem": body.strip(),

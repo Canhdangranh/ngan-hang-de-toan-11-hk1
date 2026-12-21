@@ -7,7 +7,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
-  <script src="./bank_data.js?v=20261221d"></script>
+  <script src="./bank_data.js?v=20261221e"></script>
   <style>
     :root {
       --bg: #f4f7fb;
@@ -513,6 +513,7 @@
         <button class="btn btn-teal" onclick="compileOverleaf(false)">🚀 PDF LaTeX (Đề thi)</button>
         <button class="btn btn-teal" onclick="compileOverleaf(true)">🚀 PDF LaTeX (Lời giải)</button>
         <button id="cartBtn" class="btn">📄 Tải .tex All-in-One (<span id="cartCount">0</span>)</button>
+        <button id="ghAuthBtn" class="btn" onclick="openGhAuthModal()">🔐 Sửa đề (Giáo viên)</button>
         <button id="publishBtn" class="btn" style="display:none;background:#fef3c7;border-color:#f59e0b;color:#92400e;font-weight:600;" onclick="publishToGitHub()">☁️ Đẩy chỉnh sửa lên Web</button>
         <button id="resetViewBtn" class="btn" style="display:none">Quay lại toàn kho</button>
       </div>
@@ -531,6 +532,30 @@
       <div class="row" style="justify-content: flex-end;">
         <button class="btn" onclick="copyExport()">Copy mã LaTeX</button>
         <button class="btn btn-primary" onclick="downloadExport()">Tải file .tex</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-bg" id="ghAuthModal">
+    <div class="modal" style="max-width:560px;">
+      <div class="row" style="justify-content: space-between;">
+        <strong style="color: var(--primary); font-size: 16px;">🔐 Đăng nhập quyền Giáo viên (Sửa trực tiếp trên GitHub)</strong>
+        <button class="btn" onclick="closeGhAuthModal()">Đóng</button>
+      </div>
+      <div style="font-size:13.5px;color:var(--text);line-height:1.6;">
+        Chỉ tài khoản có quyền ghi vào repo <code>Canhdangranh/ngan-hang-de-toan-11-hk1</code> mới sửa được. Token chỉ lưu cục bộ trên trình duyệt máy bạn.
+        <ol style="margin:8px 0 10px 18px;padding:0;">
+          <li>Mở <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" style="color:var(--primary);font-weight:600;">GitHub → Fine-grained Token</a> (chỉ cần tạo 1 lần duy nhất).</li>
+          <li>Ở mục <strong>Repository access</strong> chọn <em>Only select repositories</em> → chọn <code>ngan-hang-de-toan-11-hk1</code>.</li>
+          <li>Ở mục <strong>Permissions → Repository permissions</strong> bật <strong>Contents: Read and write</strong> rồi bấm <em>Generate token</em> và dán vào ô dưới đây:</li>
+        </ol>
+      </div>
+      <input id="ghTokenInput" type="password" placeholder="Dán GitHub Token (github_pat_... hoặc ghp_...)" style="width:100%;padding:10px 12px;border:1.5px solid var(--border);border-radius:8px;font-size:14px;" />
+      <div id="ghAuthStatus" style="font-size:13px;min-height:18px;"></div>
+      <div class="row" style="justify-content: flex-end;">
+        <button id="ghLogoutBtn" class="btn" style="display:none;color:#dc2626;" onclick="logoutGhTeacher()">Đăng xuất</button>
+        <button class="btn" onclick="closeGhAuthModal()">Hủy</button>
+        <button id="ghVerifyBtn" class="btn btn-primary" onclick="verifyAndSaveGhToken()">🔓 Mở khóa quyền sửa</button>
       </div>
     </div>
   </div>
@@ -1061,19 +1086,117 @@ ${body}
       return DATA.questions.filter(q => state.selectedUids.has(q.uid));
     }
 
+    const GH_REPO = "Canhdangranh/ngan-hang-de-toan-11-hk1";
+    const GH_TOKEN_KEY = "toan11_gh_pat";
     let HAS_LOCAL_LATEX = false;
     let TEACHER_MODE = false;
+    let GH_TOKEN = "";
     let editingQuestion = null;
+
+    function utf8ToBase64(str) {
+      const bytes = new TextEncoder().encode(str);
+      let bin = "";
+      for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+      return btoa(bin);
+    }
+    function base64ToUtf8(b64) {
+      const bin = atob(b64.replace(/\s/g, ""));
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      return new TextDecoder("utf-8").decode(bytes);
+    }
+
+    function updateTeacherUi() {
+      const authBtn = document.getElementById("ghAuthBtn");
+      const pubBtn = document.getElementById("publishBtn");
+      if (HAS_LOCAL_LATEX) {
+        if (authBtn) authBtn.style.display = "none";
+        if (pubBtn) pubBtn.style.display = "inline-flex";
+      } else if (authBtn) {
+        if (TEACHER_MODE) {
+          authBtn.textContent = "🔓 Giáo viên (Đang mở quyền sửa)";
+          authBtn.style.background = "#dcfce7";
+          authBtn.style.borderColor = "#16a34a";
+          authBtn.style.color = "#15803d";
+          authBtn.style.fontWeight = "600";
+        } else {
+          authBtn.textContent = "🔐 Sửa đề (Giáo viên)";
+          authBtn.style.background = "";
+          authBtn.style.borderColor = "";
+          authBtn.style.color = "";
+          authBtn.style.fontWeight = "";
+        }
+      }
+      renderQuestions();
+    }
+
+    // Check saved GitHub PAT in browser localStorage
+    try {
+      const savedPat = localStorage.getItem(GH_TOKEN_KEY);
+      if (savedPat) {
+        GH_TOKEN = savedPat;
+        TEACHER_MODE = true;
+      }
+    } catch {}
 
     fetch("/api/health").then(r => r.ok ? r.json() : null).then(d => {
       if (d && d.localLatex) HAS_LOCAL_LATEX = true;
       if (d && d.teacherMode) {
         TEACHER_MODE = true;
-        const pubBtn = document.getElementById("publishBtn");
-        if (pubBtn) pubBtn.style.display = "inline-flex";
-        renderQuestions();
+        updateTeacherUi();
       }
     }).catch(() => {});
+
+    function openGhAuthModal() {
+      document.getElementById("ghTokenInput").value = GH_TOKEN || "";
+      document.getElementById("ghAuthStatus").innerHTML = TEACHER_MODE
+        ? '<span style="color:var(--green);font-weight:600;">✓ Đang mở quyền Giáo viên trên trình duyệt này.</span>'
+        : "";
+      document.getElementById("ghLogoutBtn").style.display = TEACHER_MODE ? "inline-flex" : "none";
+      document.getElementById("ghAuthModal").classList.add("open");
+    }
+    function closeGhAuthModal() {
+      document.getElementById("ghAuthModal").classList.remove("open");
+    }
+    function logoutGhTeacher() {
+      GH_TOKEN = "";
+      TEACHER_MODE = HAS_LOCAL_LATEX;
+      try { localStorage.removeItem(GH_TOKEN_KEY); } catch {}
+      closeGhAuthModal();
+      updateTeacherUi();
+    }
+    async function verifyAndSaveGhToken() {
+      const tok = document.getElementById("ghTokenInput").value.trim();
+      const st = document.getElementById("ghAuthStatus");
+      const btn = document.getElementById("ghVerifyBtn");
+      if (!tok) {
+        st.innerHTML = '<span style="color:#dc2626;">Vui lòng dán GitHub Token trước.</span>';
+        return;
+      }
+      btn.disabled = true;
+      btn.textContent = "⏳ Đang kiểm tra quyền...";
+      try {
+        const resp = await fetch(`https://api.github.com/repos/${GH_REPO}`, {
+          headers: { Authorization: `Bearer ${tok}`, Accept: "application/vnd.github+json" }
+        });
+        if (!resp.ok) throw new Error("Token không hợp lệ hoặc không có quyền truy cập repo.");
+        const info = await resp.json();
+        if (!info.permissions || !info.permissions.push) {
+          throw new Error("Token này chỉ có quyền đọc, chưa bật quyền ghi (Contents: Read and write).");
+        }
+        GH_TOKEN = tok;
+        TEACHER_MODE = true;
+        try { localStorage.setItem(GH_TOKEN_KEY, tok); } catch {}
+        st.innerHTML = '<span style="color:var(--green);font-weight:600;">✓ Xác thực thành công! Đã mở nút ✏️ Sửa trên mọi câu hỏi.</span>';
+        updateTeacherUi();
+        setTimeout(() => closeGhAuthModal(), 700);
+      } catch (err) {
+        st.innerHTML = `<span style="color:#dc2626;font-weight:600;">❌ ${err.message}</span>`;
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "🔓 Mở khóa quyền sửa";
+      }
+    }
 
     function openEditModal(uid) {
       const q = DATA.questions.find(x => x.uid === uid);
@@ -1082,6 +1205,9 @@ ${body}
       document.getElementById("editModalTitle").textContent = `✏️ Sửa câu hỏi ${q.id6} (${q.source})`;
       document.getElementById("editTextarea").value = q.rawLatex || "";
       document.getElementById("editStatus").innerHTML = "";
+      document.getElementById("saveEditBtn").textContent = HAS_LOCAL_LATEX
+        ? "💾 Lưu & Đồng bộ (Render TikZ)"
+        : "💾 Lưu trực tiếp lên GitHub";
       document.getElementById("editModal").classList.add("open");
     }
     function closeEditModal() {
@@ -1108,33 +1234,75 @@ ${body}
       const newLatex = document.getElementById("editTextarea").value.trim();
       const statusEl = document.getElementById("editStatus");
       const btn = document.getElementById("saveEditBtn");
+      if (!newLatex.startsWith("\\begin{ex}") || !newLatex.endsWith("\\end{ex}")) {
+        statusEl.innerHTML = '<span style="color:#dc2626;font-weight:600;">❌ Mã LaTeX phải bắt đầu bằng \\begin{ex} và kết thúc bằng \\end{ex}.</span>';
+        return;
+      }
       btn.disabled = true;
-      btn.textContent = "⏳ Đang lưu & render hình...";
-      statusEl.innerHTML = '<span style="color:var(--primary)">Đang cập nhật file .tex và đồng bộ dữ liệu...</span>';
+      btn.textContent = "⏳ Đang lưu...";
       try {
-        const resp = await fetch("/api/edit-question", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            uid: editingQuestion.uid,
-            oldLatex: editingQuestion.rawLatex,
-            newLatex
-          })
-        });
-        const res = await resp.json();
-        if (!resp.ok || !res.ok) {
-          throw new Error(res.error || "Lưu thất bại");
+        if (HAS_LOCAL_LATEX) {
+          statusEl.innerHTML = '<span style="color:var(--primary)">Đang cập nhật file .tex cục bộ và vẽ lại hình TikZ...</span>';
+          const resp = await fetch("/api/edit-question", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              uid: editingQuestion.uid,
+              oldLatex: editingQuestion.rawLatex,
+              newLatex
+            })
+          });
+          const res = await resp.json();
+          if (!resp.ok || !res.ok) throw new Error(res.error || "Lưu thất bại");
+          await reloadBankData();
+          renderSidebar();
+          renderQuestions();
+          statusEl.innerHTML = `<span style="color:var(--green);font-weight:600;">✓ Đã lưu vào ${res.file} & cập nhật giao diện!</span>`;
+          setTimeout(() => closeEditModal(), 700);
+        } else if (GH_TOKEN) {
+          const srcFile = editingQuestion.sourceFile;
+          if (!srcFile) throw new Error("Thiếu thông tin file nguồn (sourceFile). Hãy tải lại trang (Cmd+Shift+R).");
+          statusEl.innerHTML = `<span style="color:var(--primary)">Đang đọc file ${srcFile} từ GitHub...</span>`;
+          const apiUrl = `https://api.github.com/repos/${GH_REPO}/contents/raw_exams/tex/${encodeURIComponent(srcFile)}`;
+          const getResp = await fetch(apiUrl, {
+            headers: { Authorization: `Bearer ${GH_TOKEN}`, Accept: "application/vnd.github+json" }
+          });
+          if (!getResp.ok) throw new Error("Không đọc được file trên GitHub (kiểm tra lại Token).");
+          const fileData = await getResp.json();
+          const currentText = base64ToUtf8(fileData.content);
+          const oldBlock = (editingQuestion.rawLatex || "").trim();
+          if (!oldBlock || !currentText.includes(oldBlock)) {
+            throw new Error("Không khớp đoạn câu hỏi cũ trong file (có thể câu này vừa được sửa trước đó — hãy đợi 1 phút rồi tải lại trang).");
+          }
+          const updatedText = currentText.replace(oldBlock, newLatex);
+          statusEl.innerHTML = `<span style="color:var(--primary)">Đang ghi bản sửa lên GitHub...</span>`;
+          const putResp = await fetch(apiUrl, {
+            method: "PUT",
+            headers: {
+              Authorization: `Bearer ${GH_TOKEN}`,
+              Accept: "application/vnd.github+json",
+              "Content-Type": "application/json"
+            },
+            body: JSON.stringify({
+              message: `edit: update question ${editingQuestion.id6} via web editor`,
+              content: utf8ToBase64(updatedText),
+              sha: fileData.sha
+            })
+          });
+          if (!putResp.ok) {
+            const errObj = await putResp.json().catch(() => ({}));
+            throw new Error(errObj.message || "Lỗi khi ghi lên GitHub.");
+          }
+          editingQuestion.rawLatex = newLatex;
+          statusEl.innerHTML = `<span style="color:var(--green);font-weight:600;">✓ Đã lưu trực tiếp lên GitHub (${srcFile})! GitHub Actions đang tự động đồng bộ & vẽ lại hình TikZ (~1–2 phút sau tải lại trang là thấy ngay).</span>`;
+        } else {
+          throw new Error("Bạn chưa đăng nhập quyền Giáo viên.");
         }
-        await reloadBankData();
-        renderSidebar();
-        renderQuestions();
-        statusEl.innerHTML = `<span style="color:var(--green);font-weight:600;">✓ Đã lưu vào ${res.file} & cập nhật giao diện!</span>`;
-        setTimeout(() => closeEditModal(), 700);
       } catch (err) {
-        statusEl.innerHTML = `<span style="color:var(--red);font-weight:600;">❌ ${err.message}</span>`;
+        statusEl.innerHTML = `<span style="color:#dc2626;font-weight:600;">❌ ${err.message}</span>`;
       } finally {
         btn.disabled = false;
-        btn.textContent = "💾 Lưu & Đồng bộ (Render TikZ)";
+        btn.textContent = HAS_LOCAL_LATEX ? "💾 Lưu & Đồng bộ (Render TikZ)" : "💾 Lưu trực tiếp lên GitHub";
       }
     }
 
@@ -1247,7 +1415,7 @@ ${body}
 
     window.addEventListener("DOMContentLoaded", () => {
       renderSidebar();
-      renderQuestions();
+      updateTeacherUi();
     });
   </script>
 </body>
