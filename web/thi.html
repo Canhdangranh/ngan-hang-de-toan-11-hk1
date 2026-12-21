@@ -1527,11 +1527,21 @@
           items.map((it, i) => `<div><strong>${lbls[i] || ""}</strong> ${it}</div>`).join("") + "</div>";
       });
       s = s.replace(/\\begin\{itemize\}([\s\S]*?)\\end\{itemize\}/g, (_, body) => {
-        const items = body.split(/\\item\b/).map(x => x.trim()).filter(Boolean);
-        return '<ul style="margin:6px 0 6px 20px">' + items.map(it => `<li>${it}</li>`).join("") + "</ul>";
+        const items = body.split(/\\item(?=\s|\[)/).map(x => x.trim()).filter(Boolean);
+        return '<ul style="margin:6px 0 6px 20px">' + items.map(it => {
+          const m = it.match(/^\[([^\]]+)\]\s*([\s\S]*)$/);
+          return m ? `<li><strong>${m[1]}</strong> ${m[2]}</li>` : `<li>${it}</li>`;
+        }).join("") + "</ul>";
       });
       s = s.replace(/\\begin\{enumerate\}(?:\[[^\]]*\])?([\s\S]*?)\\end\{enumerate\}/g, (_, body) => {
-        const items = body.split(/\\item\b/).map(x => x.trim()).filter(Boolean);
+        const items = body.split(/\\item(?=\s|\[)/).map(x => x.trim()).filter(Boolean);
+        if (items.some(it => /^\[[^\]]+\]/.test(it))) {
+          return '<div style="margin:6px 0 6px 8px;display:flex;flex-direction:column;gap:4px;">' +
+            items.map(it => {
+              const m = it.match(/^\[([^\]]+)\]\s*([\s\S]*)$/);
+              return m ? `<div><strong>${m[1]}</strong> ${m[2]}</div>` : `<div>${it}</div>`;
+            }).join("") + "</div>";
+        }
         return '<ol style="margin:6px 0 6px 20px">' + items.map(it => `<li>${it}</li>`).join("") + "</ol>";
       });
 

@@ -556,6 +556,62 @@
       return null;
     }
 
+    function convertTabularsIdx(input) {
+      let s = input;
+      const BEGIN = "\\begin{tabular}";
+      const END = "\\end{tabular}";
+      let guard = 0;
+      while (s.includes(BEGIN) && guard++ < 50) {
+        const endIdx = s.indexOf(END);
+        if (endIdx === -1) break;
+        const startIdx = s.lastIndexOf(BEGIN, endIdx);
+        if (startIdx === -1) break;
+
+        let pos = startIdx + BEGIN.length;
+        while (pos < endIdx && /\s/.test(s[pos])) pos++;
+        if (s[pos] === "[") {
+          const closeBr = s.indexOf("]", pos);
+          if (closeBr !== -1 && closeBr < endIdx) pos = closeBr + 1;
+        }
+        while (pos < endIdx && /\s/.test(s[pos])) pos++;
+        if (s[pos] === "{") {
+          let depth = 0;
+          while (pos < endIdx) {
+            if (s[pos] === "{") depth++;
+            else if (s[pos] === "}") {
+              depth--;
+              if (depth === 0) { pos++; break; }
+            }
+            pos++;
+          }
+        }
+
+        const body = s.slice(pos, endIdx);
+        const before = s.slice(0, startIdx);
+        const after = s.slice(endIdx + END.length);
+        const openBefore = (before.match(/\\begin\{tabular\}/g) || []).length;
+        const closeBefore = (before.match(/\\end\{tabular\}/g) || []).length;
+        const isNested = openBefore > closeBefore;
+
+        let replacement = "";
+        if (isNested) {
+          replacement = body.replace(/\\hline/g, "").trim().replace(/\\\\/g, "<br/>");
+        } else {
+          const rows = body.replace(/\\hline/g, "").trim().split(/\\\\/).map(r => r.trim()).filter(Boolean);
+          let html = '<table class="math-table">';
+          rows.forEach((r, idx) => {
+            const cells = r.split("&").map(c => c.trim());
+            const tag = idx === 0 ? "th" : "td";
+            html += "<tr>" + cells.map(c => `<${tag}>${c}</${tag}>`).join("") + "</tr>";
+          });
+          html += "</table>";
+          replacement = html;
+        }
+        s = before + replacement + after;
+      }
+      return s;
+    }
+
     function latexToHtml(raw) {
       if (!raw) return "";
       let s = String(raw);
@@ -564,9 +620,6 @@
       s = s.replace(/\\begin\{minipage\}(?:\[[^\]]*\])?\{[^}]*\}/g, "");
       s = s.replace(/\\end\{minipage\}/g, "");
       s = s.replace(/\\lq\\lq/g, "“").replace(/\\rq\\rq/g, "”").replace(/\\lq\b/g, "‘").replace(/\\rq\b/g, "’");
-      s = s.replace(/\[\[SOL_FIG:([^\]]+)\]\]/g, (_, src) =>
-        `<div class="q-figures"><img src="./${src}" alt="Hình lời giải" loading="lazy" /></div>`
-      );
       let imGuard = 0;
       while (s.includes("\\immini") && imGuard++ < 20) {
         const idx = s.indexOf("\\immini");
@@ -576,6 +629,27 @@
         if (!a2) break;
         s = s.slice(0, idx) + a1.content + "\n" + a2.content + s.slice(a2.next);
       }
+      s = s.replace(/\\(centering|noindent|medskip|smallskip|bigskip|hfill|small|footnotesize|scriptsize|tiny|normalsize|large|Large|LARGE)\b/g, "");
+      s = s.replace(/\\vspace\*?\{[^}]*\}/g, "");
+      s = s.replace(/\\hspace\*?\{[^}]*\}/g, " ");
+      s = s.replace(/\\begin\{center\}([\s\S]*?)\\end\{center\}/g, '<div style="text-align:center;margin:6px 0;">$1</div>');
+      s = s.replace(/\\begin\{tikzpicture\}[\s\S]*?\\end\{tikzpicture\}/g,
+        '<div class="fig-note">📐 Hình minh họa (xem trong mã LaTeX hoặc bản PDF)</div>');
+      s = s.replace(/\[\[SOL_FIG:([^\]]+)\]\]/g, (_, src) =>
+        `<div class="q-figures"><img src="./${src}" alt="Hình lời giải" loading="lazy" /></div>`
+      );
+      s = s.replace(/\\begin\{(align\*?|gather\*?)\}([\s\S]*?)\\end\{\1\}/g, (_, env, body) => {
+        const inner = env.startsWith("gather") ? "gathered" : "aligned";
+        return `$$\\begin{${inner}}${body}\\end{${inner}}$$`;
+      });
+
+      const mathBlocks = [];
+      const stash = (m) => {
+        const idx = mathBlocks.length;
+        mathBlocks.push(m);
+        return `@@MATHBLOCK_${idx}@@`;
+      };
+
       const expandMacro = (str, macro, openTpl, closeTpl) => {
         let out = str, g = 0;
         while (out.includes(macro) && g++ < 50) {
@@ -586,43 +660,66 @@
         }
         return out;
       };
-      // Convert \hoac{...} and \heva{...} for KaTeX (balanced braces)
       s = expandMacro(s, "\\hoac", "\\left[\\begin{aligned}", "\\end{aligned}\\right.");
       s = expandMacro(s, "\\heva", "\\left\\{\\begin{aligned}", "\\end{aligned}\\right.");
-      s = s.replace(/\\text\{([^}]*)\}/g, "\\text{$1}");
+
+      // Stash math blocks BEFORE text/table/newline transforms so \\ inside aligned/cases is never broken
+      s = s.replace(/\$\$[\s\S]*?\$\$/g, stash);
+      s = s.replace(/\\\[[\s\S]*?\\\]/g, stash);
+      s = s.replace(/\$(?!\$)([\s\S]+?)\$/g, stash);
+      s = s.replace(/\\begin\{(aligned|gathered|cases|pmatrix|bmatrix|vmatrix|matrix|array)\}[\s\S]*?\\end\{\1\}/g, (m) => stash(`$$${m}$$`));
+
+      // Text formatting macros outside math
+      s = s.replace(/\\textbf\{([^{}]*)\}/g, "<strong>$1</strong>");
+      s = s.replace(/\\textit\{([^{}]*)\}/g, "<em>$1</em>");
+      s = s.replace(/\\emph\{([^{}]*)\}/g, "<em>$1</em>");
+      s = s.replace(/\\underline\{([^{}]*)\}/g, "<u>$1</u>");
+      s = s.replace(/\\qquad\b/g, "&emsp;&emsp;");
+      s = s.replace(/\\quad\b/g, "&emsp;");
       s = s.replace(/---/g, "—").replace(/--/g, "–");
       s = s.replace(/``/g, "“").replace(/''/g, "”");
 
-      // Convert tabular to HTML table
-      s = s.replace(/\\begin\{tabular\}\{[^}]*\}([\s\S]*?)\\end\{tabular\}/g, (_, body) => {
-        const rows = body.replace(/\\hline/g, "").trim().split(/\\\\/).map(r => r.trim()).filter(Boolean);
-        let html = '<table class="math-table">';
-        rows.forEach((r, idx) => {
-          const cells = r.split("&").map(c => c.trim());
-          const tag = idx === 0 ? "th" : "td";
-          html += "<tr>" + cells.map(c => `<${tag}>${c}</${tag}>`).join("") + "</tr>";
-        });
-        html += "</table>";
-        return html;
-      });
+      // Convert nested & outer tabular
+      s = convertTabularsIdx(s);
 
-      // Convert itemchoice & itemize
+      // Convert itemchoice, itemize, enumerate (including \item[a)] custom labels)
       s = s.replace(/\\begin\{itemchoice\}([\s\S]*?)\\end\{itemchoice\}/g, (_, body) => {
         const items = body.split(/\\itemch\b/).map(x => x.trim()).filter(Boolean);
         const lbls = ["a)", "b)", "c)", "d)"];
-        return '<div style="margin-top:6px">' + items.map((it, i) => `<div><strong>${lbls[i] || ""}</strong> ${it}</div>`).join("") + "</div>";
+        return '<div style="margin-top:6px;display:flex;flex-direction:column;gap:4px;">' +
+          items.map((it, i) => `<div><strong>${lbls[i] || ""}</strong> ${it}</div>`).join("") + "</div>";
       });
       s = s.replace(/\\begin\{itemize\}([\s\S]*?)\\end\{itemize\}/g, (_, body) => {
-        const items = body.split(/\\item\b/).map(x => x.trim()).filter(Boolean);
-        return '<ul style="margin:6px 0 6px 18px">' + items.map(it => `<li>${it}</li>`).join("") + "</ul>";
+        const items = body.split(/\\item(?=\s|\[)/).map(x => x.trim()).filter(Boolean);
+        return '<ul style="margin:6px 0 6px 20px">' + items.map(it => {
+          const m = it.match(/^\[([^\]]+)\]\s*([\s\S]*)$/);
+          return m ? `<li><strong>${m[1]}</strong> ${m[2]}</li>` : `<li>${it}</li>`;
+        }).join("") + "</ul>";
+      });
+      s = s.replace(/\\begin\{enumerate\}(?:\[[^\]]*\])?([\s\S]*?)\\end\{enumerate\}/g, (_, body) => {
+        const items = body.split(/\\item(?=\s|\[)/).map(x => x.trim()).filter(Boolean);
+        if (items.some(it => /^\[[^\]]+\]/.test(it))) {
+          return '<div style="margin:6px 0 6px 8px;display:flex;flex-direction:column;gap:4px;">' +
+            items.map(it => {
+              const m = it.match(/^\[([^\]]+)\]\s*([\s\S]*)$/);
+              return m ? `<div><strong>${m[1]}</strong> ${m[2]}</div>` : `<div>${it}</div>`;
+            }).join("") + "</div>";
+        }
+        return '<ol style="margin:6px 0 6px 20px">' + items.map(it => `<li>${it}</li>`).join("") + "</ol>";
       });
 
-      // Placeholder for TikZ
       s = s.replace(/\[HÌNH VẼ \/ BẢNG BIẾN THIÊN TRONG MÃ LATEX\]/g,
         '<div class="fig-note">📐 Có hình vẽ / bảng biến thiên TikZ (xem trong mã LaTeX hoặc bản PDF)</div>');
 
-      // Line breaks outside display math
+      // Line breaks outside stashed math blocks
       s = s.replace(/\\\\/g, "<br/>");
+      s = s.replace(/\\par\b/g, "<br/>");
+
+      // Restore math blocks (loop for nested stashes)
+      let restoreGuard = 0;
+      while (/@@MATHBLOCK_\d+@@/.test(s) && restoreGuard++ < 10) {
+        s = s.replace(/@@MATHBLOCK_(\d+)@@/g, (_, idx) => mathBlocks[Number(idx)]);
+      }
       return s;
     }
 
